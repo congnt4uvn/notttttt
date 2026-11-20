@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Text to Audio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      background: #f1f3f6;
+      min-height: 100vh;
+    }
+
+    #app-card {
+      max-width: 720px;
+    }
+
+    #text {
+      resize: vertical;
+    }
+  </style>
+</head>
+<body>
+  <main class="container py-5">
+    <div class="card shadow-sm mx-auto" id="app-card">
+      <div class="card-body p-4">
+        <h1 class="h3 mb-4 text-center">Text to Audio</h1>
+
+        <div id="alert-box" class="alert alert-danger d-none" role="alert"></div>
+
+        <div class="mb-3">
+          <label for="text" class="form-label">Text</label>
+          <textarea id="text" class="form-control" rows="6" maxlength="5000"
+                    placeholder="Enter text here..."></textarea>
+          <div class="form-text text-end"><span id="char-count">0</span> / 5000</div>
+        </div>
+
+        <div class="row g-3 mb-3">
+          <div class="col-md-6">
+            <label for="language" class="form-label">Language</label>
+            <select id="language" class="form-select"></select>
+          </div>
+          <div class="col-md-6">
+            <label for="voice" class="form-label">Voice</label>
+            <select id="voice" class="form-select"></select>
+          </div>
+        </div>
+
+        <div class="row g-3 mb-4">
+          <div class="col-md-6">
+            <label for="rate" class="form-label">Speed: <span id="rate-label">+0%</span></label>
+            <input type="range" class="form-range" id="rate" min="-50" max="50" step="10" value="0">
+          </div>
+          <div class="col-md-6">
+            <label for="pitch" class="form-label">Pitch: <span id="pitch-label">+0Hz</span></label>
+            <input type="range" class="form-range" id="pitch" min="-50" max="50" step="10" value="0">
+          </div>
+        </div>
+
+        <button id="convert" class="btn btn-primary w-100">
+          <span class="spinner-border spinner-border-sm d-none" role="status" aria-hidden="true"></span>
+          <span class="btn-label">Convert to Audio</span>
+        </button>
+
+        <div id="result" class="mt-4 d-none">
+          <audio id="player" controls class="w-100"></audio>
+          <a id="download" class="btn btn-outline-success w-100 mt-2" download>Download MP3</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script>
+    $(function () {
+      const $text = $("#text");
+      const $language = $("#language");
+      const $voice = $("#voice");
+      const $convert = $("#convert");
+      const $alert = $("#alert-box");
+      const $result = $("#result");
+
+      const signed = (v, unit) => (v >= 0 ? "+" : "") + v + unit;
+
+      function showError(msg) {
+        $alert.text(msg).removeClass("d-none");
+      }
+
+      function setLoading(loading) {
+        $convert.prop("disabled", loading);
+        $convert.find(".spinner-border").toggleClass("d-none", !loading);
+        $convert.find(".btn-label").text(loading ? "Converting..." : "Convert to Audio");
+      }
+
+      function loadVoices() {
+        $voice.empty().prop("disabled", true);
+        $.ajax({ url: "/api/voices", data: { language: $language.val() }, method: "GET" })
+          .done(function (voices) {
+            voices.forEach(function (v) {
+              $("<option>").val(v.id).text(v.name + " (" + v.gender + ")").appendTo($voice);
+            });
+            $voice.prop("disabled", false);
+          })
+          .fail(function () {
+            showError("Could not load voices.");
+          });
+      }
+
+      function loadLanguages() {
+        $.ajax({ url: "/api/languages", method: "GET" })
+          .done(function (langs) {
+            langs.forEach(function (l) {
+              $("<option>").val(l.code).text(l.name).appendTo($language);
+            });
+            loadVoices();
+          })
+          .fail(function () {
+            showError("Could not load languages.");
+          });
+      }
+
+      $text.on("input", function () {
+        $("#char-count").text($text.val().length);
+      });
+
+      $("#rate").on("input", function () {
+        $("#rate-label").text(signed(+this.value, "%"));
+      });
+
+      $("#pitch").on("input", function () {
+        $("#pitch-label").text(signed(+this.value, "Hz"));
+      });
+
+      $language.on("change", loadVoices);
+
+      $convert.on("click", function () {
+        $alert.addClass("d-none");
+        const text = $text.val().trim();
+        if (!text) {
+          showError("Please enter some text.");
+          return;
+        }
+        if (!$voice.val()) {
+          showError("Please select a voice.");
+          return;
+        }
+
+        setLoading(true);
+        $.ajax({
+          url: "/api/tts",
+          method: "POST",
+          contentType: "application/json",
+          data: JSON.stringify({
+            text: text,
+            voice: $voice.val(),
+            rate: signed(+$("#rate").val(), "%"),
+            pitch: signed(+$("#pitch").val(), "Hz"),
+          }),
+        })
+          .done(function (res) {
+            $("#player").attr("src", res.audio_url)[0].play().catch(function () {});
+            $("#download").attr({ href: res.audio_url, download: res.filename });
+            $result.removeClass("d-none");
+          })
+          .fail(function (xhr) {
+            const detail = xhr.responseJSON && xhr.responseJSON.detail;
+            showError(typeof detail === "string" ? detail : "Conversion failed.");
+          })
+          .always(function () {
+            setLoading(false);
+          });
+      });
+
+      loadLanguages();
+    });
+  </script>
+</body>
+</html>
