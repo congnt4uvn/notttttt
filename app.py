@@ -8,6 +8,10 @@ from pathlib import Path
 
 import truststore
 
+## py -m pip install -r requirements.txt
+
+## py .\app.py  
+
 # Must run before edge_tts import so it trusts the OS cert store (corporate proxies).
 truststore.inject_into_ssl()
 
