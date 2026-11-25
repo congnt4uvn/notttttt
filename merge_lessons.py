@@ -2,44 +2,17 @@
 Merge lesson files into one text file.
 
 Usage:
-    python merge_lessons.py                        # days 1-50 -> lessons-0001-0050.txt
-    python merge_lessons.py --start 51 --end 100
-    python merge_lessons.py --output all.txt
     
-    python merge_lessons.py --start 1 --end 100; 
-    python split_lessons.py --input lessons-0001-0100.txt --start 1 --end 100
-    
-    python merge_lessons.py --start 101 --end 200; 
-    python split_lessons.py --input lessons-0101-0200.txt --start 101 --end 200
-    
-    python split_lessons.py --input lessons-0101-0200.txt --start 101 --end 200
-
-    python merge_lessons.py --start 201 --end 300; 
-    python split_lessons.py --input lessons-0201-0300.txt --start 201 --end 300
-
-    python merge_lessons.py --start 301 --end 400; 
-    python split_lessons.py --input lessons-0301-0400.txt --start 301 --end 400
-
-    python merge_lessons.py --start 401 --end 500; 
-    python split_lessons.py --input lessons-0401-0500.txt --start 401 --end 500 
-
-    python merge_lessons.py --start 501 --end 600; 
-    python split_lessons.py --input lessons-0501-0600.txt --start 501 --end 600
-
-    python merge_lessons.py --start 601 --end 700; 
-    python split_lessons.py --input lessons-0601-0700.txt --start 601 --end 700
-
-    python merge_lessons.py --start 701 --end 800; 
-    python split_lessons.py --input lessons-0701-0800.txt --start 701 --end 800
-
-    python merge_lessons.py --start 801 --end 900; 
-    python split_lessons.py --input lessons-0801-0900.txt --start 801 --end 900
-
-    python merge_lessons.py --start 901 --end 1000; 
-    python split_lessons.py --input lessons-0901-1000.txt --start 901 --end 1000
-
-    python merge_lessons.py --start 1001 --end 1100; 
-    python split_lessons.py --input lessons-1001-1100.txt --start 1001 --end 1100
+    py split_lessons.py --input lessons-0001-0100.txt --start 1 --end 100
+    py split_lessons.py --input lessons-0101-0200.txt --start 101 --end 200
+    py split_lessons.py --input lessons-0201-0300.txt --start 201 --end 300
+    py split_lessons.py --input lessons-0301-0400.txt --start 301 --end 400
+    py split_lessons.py --input lessons-0401-0500.txt --start 401 --end 500
+    py split_lessons.py --input lessons-0501-0600.txt --start 501 --end 600
+    py split_lessons.py --input lessons-0601-0700.txt --start 601 --end 700
+    py split_lessons.py --input lessons-0701-0800.txt --start 701 --end 800
+    py split_lessons.py --input lessons-0801-0900.txt --start 801 --end 900
+    py split_lessons.py --input lessons-0901-1000.txt --start 901 --end 1000
 
 
 """
