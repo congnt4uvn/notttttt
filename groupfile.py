@@ -6,7 +6,7 @@ import shutil
 # CONFIGURATION
 # ============================================================
 
-BASE_DIR = Path("lessons/aws")
+BASE_DIR = Path("lessons/golang")
 
 TOTAL_FILES = 1000
 FILES_PER_FOLDER = 100

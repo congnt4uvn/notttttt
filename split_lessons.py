@@ -12,7 +12,7 @@ import re
 from pathlib import Path
 
 BASE_DIR = Path(__file__).resolve().parent
-LESSONS_DIR = BASE_DIR / "lessons/semiconductor"
+LESSONS_DIR = BASE_DIR / "lessons/rust"
 SEPARATOR_RE = re.compile(r"^={80}$", re.MULTILINE)
 DAY_RE = re.compile(r"^#\s+Day\s+(\d+)", re.MULTILINE)
 
