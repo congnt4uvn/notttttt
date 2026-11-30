@@ -1,0 +1,57 @@
+{
+  "id": "c2-02-philosophy-ethics",
+  "level": "C2",
+  "order": 2,
+  "title": "Philosophy and Moral Reasoning",
+  "description": "Discuss abstract ideas and concede points with sophisticated structures",
+  "vocabulary": [
+    { "word": "dilemma", "phonetic": "/dɪˈlemə/", "meaning": "tình thế khó xử", "example": "She faced a moral dilemma." },
+    { "word": "paradox", "phonetic": "/ˈpærədɒks/", "meaning": "nghịch lý", "example": "It is a paradox that more choice causes more stress." },
+    { "word": "inherent", "phonetic": "/ɪnˈhɪərənt/", "meaning": "vốn có, cố hữu", "example": "There is an inherent risk." },
+    { "word": "contention", "phonetic": "/kənˈtenʃn/", "meaning": "luận điểm, quan điểm", "example": "His contention is that morality is relative." },
+    { "word": "tenable", "phonetic": "/ˈtenəbl/", "meaning": "có thể bảo vệ được (lập luận)", "example": "The argument is no longer tenable." },
+    { "word": "epitomize", "phonetic": "/ɪˈpɪtəmaɪz/", "meaning": "là hiện thân của", "example": "She epitomizes integrity." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "My contention is that moral duties are universal." },
+    { "speaker": "B", "text": "Be that as it may, cultural context cannot be ignored." },
+    { "speaker": "A", "text": "Admittedly so, yet an inherent respect for life seems common to all." },
+    { "speaker": "B", "text": "Granted, but whether that view is tenable in every situation remains debatable." }
+  ],
+  "sentences": [
+    { "text": "Be that as it may, cultural context cannot be ignored.", "meaning": "Dù vậy đi nữa, không thể bỏ qua bối cảnh văn hóa." },
+    { "text": "Whatever one's view, the dilemma remains.", "meaning": "Dù quan điểm của mỗi người là gì, tình thế khó xử vẫn còn đó." },
+    { "text": "Granted, but whether that view is tenable remains debatable.", "meaning": "Đành thừa nhận vậy, nhưng việc quan điểm đó có đứng vững không vẫn còn tranh cãi." }
+  ],
+  "grammar": [
+    {
+      "title": "Concessive structures: be that as it may, granted, admittedly, much as",
+      "explanation": "Use these to concede a point before presenting a counterargument. 'Much as + subject + verb' = although very much: Much as I admire her, I cannot agree.\nDùng để nhượng bộ rồi đưa ra phản biện.",
+      "examples": [
+        { "text": "Much as I respect him, I cannot support his view.", "meaning": "Dù rất tôn trọng ông ấy, tôi không thể ủng hộ quan điểm đó." },
+        { "text": "Admittedly, the evidence is limited; nevertheless, the trend is clear.", "meaning": "Đành thừa nhận bằng chứng còn hạn chế; tuy nhiên xu hướng rất rõ ràng." }
+      ]
+    },
+    {
+      "title": "Whatever / however / whoever (free-choice clauses)",
+      "explanation": "Use -ever words for 'it doesn't matter which / how / who': Whatever you decide, I'll support you. However difficult it is, we must try.",
+      "examples": [
+        { "text": "However complex the issue, we must engage with it.", "meaning": "Vấn đề phức tạp đến đâu, chúng ta vẫn phải đối mặt." },
+        { "text": "Whoever is responsible must answer for it.", "meaning": "Bất kỳ ai chịu trách nhiệm đều phải giải trình." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'nghịch lý'?", "options": ["Paradox", "Dilemma", "Contention"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'tình thế khó xử'?", "options": ["Paradox", "Dilemma", "Tenable"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'vốn có, cố hữu'?", "options": ["Tenable", "Contention", "Inherent"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'có thể bảo vệ được (lập luận)'?", "options": ["Tenable", "Inherent", "Paradox"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the best concession: ___, cultural context cannot be ignored.", "options": ["Because of that", "Be that as it may", "In order to"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct form: ___ as I respect him, I cannot support his view.", "options": ["Although much", "Despite", "Much"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct form: ___ complex the issue, we must engage with it.", "options": ["However", "Whatever", "Whoever"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct form: ___ is responsible must answer for it.", "options": ["However", "Whoever", "Whichever"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which phrase concedes a point?", "options": ["Admittedly,", "Moreover,", "Therefore,"], "answer": 0 },
+    { "type": "multiple_choice", "question": "What does 'Be that as it may' mean?", "options": ["Dù vậy đi nữa", "Vì vậy", "Hơn nữa"], "answer": 0 }
+  ],
+  "pass_score": 70
+}

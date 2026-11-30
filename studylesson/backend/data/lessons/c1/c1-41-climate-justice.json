@@ -1,0 +1,210 @@
+{
+  "id": "c1-41-climate-justice",
+  "level": "C1",
+  "order": 41,
+  "title": "Climate Justice",
+  "description": "Discuss fairness in who causes and suffers from climate change",
+  "vocabulary": [
+    {
+      "word": "equity",
+      "phonetic": "/ˈekwəti/",
+      "meaning": "sự công bằng",
+      "example": "Climate equity matters."
+    },
+    {
+      "word": "vulnerable",
+      "phonetic": "/ˈvʌlnərəbl/",
+      "meaning": "dễ bị tổn thương",
+      "example": "Vulnerable nations suffer most."
+    },
+    {
+      "word": "reparations",
+      "phonetic": "/ˌrepəˈreɪʃnz/",
+      "meaning": "bồi thường",
+      "example": "Reparations are debated."
+    },
+    {
+      "word": "adaptation",
+      "phonetic": "/ˌædæpˈteɪʃn/",
+      "meaning": "sự thích ứng",
+      "example": "Adaptation requires funding."
+    },
+    {
+      "word": "historical emissions",
+      "phonetic": "/hɪˈstɒrɪkl ɪˈmɪʃnz/",
+      "meaning": "khí thải lịch sử",
+      "example": "Historical emissions are unevenly distributed."
+    },
+    {
+      "word": "disproportionate",
+      "phonetic": "/ˌdɪsprəˈpɔːʃənət/",
+      "meaning": "không cân xứng",
+      "example": "The impact is disproportionate."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "It is the nations that contributed least which suffer most."
+    },
+    {
+      "speaker": "B",
+      "text": "So disproportionate is the impact that adaptation funds are urgently needed."
+    },
+    {
+      "speaker": "A",
+      "text": "Were historical emissions taken into account, responsibilities would be clearer."
+    },
+    {
+      "speaker": "B",
+      "text": "What vulnerable countries demand is not charity but justice."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "It is the nations that contributed least which suffer most.",
+      "meaning": "Chính các quốc gia đóng góp ít nhất lại chịu thiệt nhiều nhất."
+    },
+    {
+      "text": "So disproportionate is the impact that adaptation funds are urgently needed.",
+      "meaning": "Tác động không cân xứng đến mức cần gấp quỹ thích ứng."
+    },
+    {
+      "text": "What vulnerable countries demand is not charity but justice.",
+      "meaning": "Điều các nước dễ tổn thương đòi hỏi không phải từ thiện mà là công lý."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Cleft sentence: It is ... that/which",
+      "explanation": "Use 'It is + noun + that/who/which' to emphasize.",
+      "examples": [
+        {
+          "text": "It is the poor who suffer.",
+          "meaning": "Chính người nghèo chịu thiệt."
+        },
+        {
+          "text": "It is emissions that cause warming.",
+          "meaning": "Chính khí thải gây nóng lên."
+        }
+      ]
+    },
+    {
+      "title": "Not ... but ... (contrast)",
+      "explanation": "Use 'not ... but ...' to contrast.",
+      "examples": [
+        {
+          "text": "They want not charity but justice.",
+          "meaning": "Họ muốn không phải từ thiện mà là công lý."
+        },
+        {
+          "text": "It is not words but action that counts.",
+          "meaning": "Không phải lời nói mà hành động mới quan trọng."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự công bằng'?",
+      "options": [
+        "equity",
+        "vulnerable",
+        "reparations"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'dễ bị tổn thương'?",
+      "options": [
+        "reparations",
+        "vulnerable",
+        "adaptation"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'bồi thường'?",
+      "options": [
+        "adaptation",
+        "historical emissions",
+        "reparations"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự thích ứng'?",
+      "options": [
+        "adaptation",
+        "historical emissions",
+        "disproportionate"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'khí thải lịch sử'?",
+      "options": [
+        "disproportionate",
+        "historical emissions",
+        "equity"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'không cân xứng'?",
+      "options": [
+        "equity",
+        "vulnerable",
+        "disproportionate"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: It is the poor ___ suffer.",
+      "options": [
+        "which",
+        "who",
+        "what"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: They want not charity ___ justice.",
+      "options": [
+        "or",
+        "and",
+        "but"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: So disproportionate ___ the impact that funds are needed.",
+      "options": [
+        "is",
+        "it is",
+        "does"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'The impact is disproportionate.' mean?",
+      "options": [
+        "Tác động công bằng.",
+        "Tác động không cân xứng.",
+        "Tác động nhỏ."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

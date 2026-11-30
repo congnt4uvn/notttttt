@@ -1,0 +1,210 @@
+{
+  "id": "a2-43-first-conditional-basics",
+  "level": "A2",
+  "order": 43,
+  "title": "If It Rains...",
+  "description": "Talk about real future situations with if",
+  "vocabulary": [
+    {
+      "word": "if",
+      "phonetic": "/ɪf/",
+      "meaning": "nếu",
+      "example": "If it rains, I will stay home."
+    },
+    {
+      "word": "stay at home",
+      "phonetic": "/steɪ æt həʊm/",
+      "meaning": "ở nhà",
+      "example": "We will stay at home."
+    },
+    {
+      "word": "pass",
+      "phonetic": "/pɑːs/",
+      "meaning": "đậu (kỳ thi)",
+      "example": "If I study, I will pass the exam."
+    },
+    {
+      "word": "miss",
+      "phonetic": "/mɪs/",
+      "meaning": "lỡ",
+      "example": "If you hurry, you won't miss the bus."
+    },
+    {
+      "word": "hurry",
+      "phonetic": "/ˈhʌri/",
+      "meaning": "vội, nhanh lên",
+      "example": "Hurry up!"
+    },
+    {
+      "word": "probably",
+      "phonetic": "/ˈprɒbəbli/",
+      "meaning": "có lẽ",
+      "example": "It will probably rain."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "What will you do if it rains tomorrow?"
+    },
+    {
+      "speaker": "B",
+      "text": "If it rains, I will stay at home and read a book."
+    },
+    {
+      "speaker": "A",
+      "text": "And if it is sunny?"
+    },
+    {
+      "speaker": "B",
+      "text": "If it is sunny, I will go to the park."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "If it rains, I will stay at home.",
+      "meaning": "Nếu trời mưa, tôi sẽ ở nhà."
+    },
+    {
+      "text": "If you hurry, you won't miss the bus.",
+      "meaning": "Nếu bạn nhanh lên, bạn sẽ không lỡ xe buýt."
+    },
+    {
+      "text": "If I study, I will pass the exam.",
+      "meaning": "Nếu tôi học, tôi sẽ đậu kỳ thi."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "First conditional: if + present, will + verb",
+      "explanation": "Use it for real possible situations in the future.",
+      "examples": [
+        {
+          "text": "If it is sunny, we will go out.",
+          "meaning": "Nếu trời nắng, chúng tôi sẽ ra ngoài."
+        },
+        {
+          "text": "If she calls, I will answer.",
+          "meaning": "Nếu cô ấy gọi, tôi sẽ trả lời."
+        }
+      ]
+    },
+    {
+      "title": "Negative and question forms",
+      "explanation": "Negative: won't. Question: What will you do if ...?",
+      "examples": [
+        {
+          "text": "If you don't hurry, you will miss the bus.",
+          "meaning": "Nếu bạn không nhanh lên, bạn sẽ lỡ xe."
+        },
+        {
+          "text": "What will you do if it rains?",
+          "meaning": "Bạn sẽ làm gì nếu trời mưa?"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'nếu'?",
+      "options": [
+        "if",
+        "stay at home",
+        "pass"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'ở nhà'?",
+      "options": [
+        "pass",
+        "stay at home",
+        "miss"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'đậu (kỳ thi)'?",
+      "options": [
+        "miss",
+        "hurry",
+        "pass"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'lỡ'?",
+      "options": [
+        "miss",
+        "hurry",
+        "probably"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'vội, nhanh lên'?",
+      "options": [
+        "probably",
+        "hurry",
+        "if"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'có lẽ'?",
+      "options": [
+        "if",
+        "stay at home",
+        "probably"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: If it rains, I ___ stay at home.",
+      "options": [
+        "would",
+        "will",
+        "am"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: If I ___, I will pass the exam.",
+      "options": [
+        "will study",
+        "studied",
+        "study"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: If you ___ hurry, you will miss the bus.",
+      "options": [
+        "don't",
+        "won't",
+        "didn't"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'If it rains, I will stay at home.' mean?",
+      "options": [
+        "Trời mưa vì tôi ở nhà.",
+        "Nếu trời mưa, tôi sẽ ở nhà.",
+        "Tôi ở nhà nên trời mưa."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

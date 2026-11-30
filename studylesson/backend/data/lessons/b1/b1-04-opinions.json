@@ -1,0 +1,57 @@
+{
+  "id": "b1-04-opinions",
+  "level": "B1",
+  "order": 4,
+  "title": "Giving Opinions",
+  "description": "Agree, disagree and explain your point of view",
+  "vocabulary": [
+    { "word": "opinion", "phonetic": "/əˈpɪnjən/", "meaning": "ý kiến", "example": "In my opinion, English is useful." },
+    { "word": "agree", "phonetic": "/əˈɡriː/", "meaning": "đồng ý", "example": "I agree with you." },
+    { "word": "disagree", "phonetic": "/ˌdɪsəˈɡriː/", "meaning": "không đồng ý", "example": "I disagree with that idea." },
+    { "word": "reason", "phonetic": "/ˈriːzn/", "meaning": "lý do", "example": "What is the reason for this?" },
+    { "word": "advantage", "phonetic": "/ədˈvɑːntɪdʒ/", "meaning": "ưu điểm", "example": "One advantage is that it is cheap." },
+    { "word": "disadvantage", "phonetic": "/ˌdɪsədˈvɑːntɪdʒ/", "meaning": "nhược điểm", "example": "A disadvantage is the noise." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "In my opinion, students should wear uniforms." },
+    { "speaker": "B", "text": "I disagree. I think students should choose their own clothes." },
+    { "speaker": "A", "text": "Why do you think so?" },
+    { "speaker": "B", "text": "Because it helps them to express themselves." }
+  ],
+  "sentences": [
+    { "text": "In my opinion, English is very useful.", "meaning": "Theo tôi, tiếng Anh rất hữu ích." },
+    { "text": "I agree with you because it saves time.", "meaning": "Tôi đồng ý với bạn vì nó tiết kiệm thời gian." },
+    { "text": "One disadvantage is that it is expensive.", "meaning": "Một nhược điểm là nó đắt." }
+  ],
+  "grammar": [
+    {
+      "title": "Expressing opinions",
+      "explanation": "Useful phrases: In my opinion, ... / I think ... / I believe ... / As far as I am concerned, ...",
+      "examples": [
+        { "text": "I think online classes are convenient.", "meaning": "Tôi nghĩ lớp học trực tuyến rất tiện." },
+        { "text": "I believe sport is good for health.", "meaning": "Tôi tin thể thao tốt cho sức khỏe." }
+      ]
+    },
+    {
+      "title": "Giving reasons: because / so",
+      "explanation": "'Because' introduces the reason. 'So' introduces the result.\n'Because' giới thiệu lý do, 'so' giới thiệu kết quả.",
+      "examples": [
+        { "text": "I like it because it is cheap.", "meaning": "Tôi thích nó vì nó rẻ." },
+        { "text": "It is cheap, so I like it.", "meaning": "Nó rẻ nên tôi thích nó." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'ý kiến'?", "options": ["Opinion", "Reason", "Advantage"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'đồng ý'?", "options": ["Disagree", "Agree", "Believe"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'không đồng ý'?", "options": ["Agree", "Reason", "Disagree"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'ưu điểm'?", "options": ["Advantage", "Disadvantage", "Reason"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'nhược điểm'?", "options": ["Advantage", "Disadvantage", "Opinion"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which phrase introduces an opinion?", "options": ["Because of", "Thank you", "In my opinion"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct word: I like it ___ it is cheap.", "options": ["because", "so", "but"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct word: It is cheap, ___ I like it.", "options": ["because", "so", "if"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone says: 'I think students should wear uniforms.' If you don't agree, you say:", "options": ["I agree.", "I am ten.", "I disagree. I think they should choose their clothes."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'One disadvantage is that it is expensive.' mean?", "options": ["Một nhược điểm là nó đắt.", "Một ưu điểm là nó rẻ.", "Một lý do là nó đắt."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

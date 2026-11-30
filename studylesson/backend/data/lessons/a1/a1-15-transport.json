@@ -1,0 +1,57 @@
+{
+  "id": "a1-15-transport",
+  "level": "A1",
+  "order": 15,
+  "title": "Transport",
+  "description": "Say how you travel to places",
+  "vocabulary": [
+    { "word": "bus", "phonetic": "/bʌs/", "meaning": "xe buýt", "example": "I go to school by bus." },
+    { "word": "car", "phonetic": "/kɑːr/", "meaning": "xe ô tô", "example": "My father drives a car." },
+    { "word": "bike", "phonetic": "/baɪk/", "meaning": "xe đạp", "example": "She rides a bike to work." },
+    { "word": "train", "phonetic": "/treɪn/", "meaning": "tàu hỏa", "example": "The train is fast." },
+    { "word": "plane", "phonetic": "/pleɪn/", "meaning": "máy bay", "example": "We go to Hanoi by plane." },
+    { "word": "walk", "phonetic": "/wɔːk/", "meaning": "đi bộ", "example": "I walk to the market." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "How do you go to school?" },
+    { "speaker": "B", "text": "I go by bus. And you?" },
+    { "speaker": "A", "text": "I go by bike." },
+    { "speaker": "B", "text": "That is good exercise!" }
+  ],
+  "sentences": [
+    { "text": "I go to school by bus.", "meaning": "Tôi đi học bằng xe buýt." },
+    { "text": "She rides a bike to work.", "meaning": "Cô ấy đạp xe đi làm." },
+    { "text": "We go to Hanoi by plane.", "meaning": "Chúng tôi đi Hà Nội bằng máy bay." }
+  ],
+  "grammar": [
+    {
+      "title": "By + transport",
+      "explanation": "Use 'by' with a type of transport: by bus, by car, by train, by plane. For walking, say 'on foot' or 'walk'.\nKhông dùng 'a/the' sau 'by'.",
+      "examples": [
+        { "text": "I go by bus.", "meaning": "Tôi đi bằng xe buýt." },
+        { "text": "He goes to work by car.", "meaning": "Anh ấy đi làm bằng ô tô." }
+      ]
+    },
+    {
+      "title": "How do you go ...?",
+      "explanation": "Use 'How' to ask about the way of travelling.",
+      "examples": [
+        { "text": "How do you go to school?", "meaning": "Bạn đi học bằng gì?" },
+        { "text": "I walk to school.", "meaning": "Tôi đi bộ đến trường." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'xe buýt'?", "options": ["Bus", "Car", "Bike"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'xe ô tô'?", "options": ["Train", "Car", "Plane"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'xe đạp'?", "options": ["Bus", "Car", "Bike"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'tàu hỏa'?", "options": ["Train", "Plane", "Walk"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'máy bay'?", "options": ["Bus", "Plane", "Bike"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'đi bộ'?", "options": ["Car", "Train", "Walk"], "answer": 2 },
+    { "type": "multiple_choice", "question": "I go to school ___ bus.", "options": ["by", "on", "at"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which sentence is correct?", "options": ["I go by a car.", "I go by car.", "I go by the car to."], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'How do you go to school?' The best answer is:", "options": ["It is blue.", "I am ten.", "I go by bus."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'We go to Hanoi by plane.' mean?", "options": ["Chúng tôi đi Hà Nội bằng máy bay.", "Chúng tôi đi Hà Nội bằng tàu hỏa.", "Chúng tôi đi bộ đến Hà Nội."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

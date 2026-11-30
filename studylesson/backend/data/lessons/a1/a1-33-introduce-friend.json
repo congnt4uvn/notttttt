@@ -1,0 +1,57 @@
+{
+  "id": "a1-33-introduce-friend",
+  "level": "A1",
+  "order": 33,
+  "title": "Introducing a Friend",
+  "description": "Introduce another person and say simple facts about them",
+  "vocabulary": [
+    { "word": "friend", "phonetic": "/frend/", "meaning": "bạn", "example": "This is my friend." },
+    { "word": "meet", "phonetic": "/miːt/", "meaning": "gặp", "example": "Nice to meet you." },
+    { "word": "student", "phonetic": "/ˈstjuːdnt/", "meaning": "học sinh", "example": "He is a student." },
+    { "word": "from", "phonetic": "/frɒm/", "meaning": "từ, đến từ", "example": "She is from Da Nang." },
+    { "word": "years old", "phonetic": "/jɪəz əʊld/", "meaning": "tuổi", "example": "He is twelve years old." },
+    { "word": "nice", "phonetic": "/naɪs/", "meaning": "tốt bụng, dễ thương", "example": "She is very nice." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "Mai, this is my friend Nam." },
+    { "speaker": "B", "text": "Hello, Nam. Nice to meet you." },
+    { "speaker": "A", "text": "Nam is from Hue. He is twelve years old." },
+    { "speaker": "B", "text": "Nice to meet you too." }
+  ],
+  "sentences": [
+    { "text": "This is my friend Nam.", "meaning": "Đây là bạn tôi, Nam." },
+    { "text": "He is from Hue.", "meaning": "Cậu ấy đến từ Huế." },
+    { "text": "She is twelve years old.", "meaning": "Cô ấy mười hai tuổi." }
+  ],
+  "grammar": [
+    {
+      "title": "He / she + is",
+      "explanation": "Use 'he' for a boy or man and 'she' for a girl or woman. With both use 'is'.",
+      "examples": [
+        { "text": "He is a student.", "meaning": "Cậu ấy là học sinh." },
+        { "text": "She is my friend.", "meaning": "Cô ấy là bạn tôi." }
+      ]
+    },
+    {
+      "title": "This is ... / Nice to meet you",
+      "explanation": "Use 'This is + name' to introduce someone. Reply with 'Nice to meet you.'",
+      "examples": [
+        { "text": "This is my sister Lan.", "meaning": "Đây là chị gái tôi, Lan." },
+        { "text": "Nice to meet you too.", "meaning": "Tôi cũng rất vui được gặp bạn." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'bạn'?", "options": ["Friend", "Student", "Meet"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'gặp'?", "options": ["Friend", "Meet", "Nice"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'học sinh'?", "options": ["Friend", "Meet", "Student"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'tốt bụng, dễ thương'?", "options": ["Nice", "From", "Meet"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct word: ___ is my friend Nam. (introducing)", "options": ["That", "This", "These"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct word: Nam is a boy. ___ is twelve.", "options": ["She", "It", "He"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct word: Mai is a girl. ___ is nice.", "options": ["She", "He", "They"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Someone says: 'Nice to meet you.' You answer:", "options": ["Goodbye.", "Nice to meet you too.", "I am ten."], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which is a good way to introduce a friend?", "options": ["It is blue.", "Go away.", "This is my friend Nam."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'He is from Hue.' mean?", "options": ["Cậu ấy đến từ Huế.", "Cậu ấy sống ở Huế.", "Cậu ấy thích Huế."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

@@ -1,0 +1,210 @@
+{
+  "id": "c2-47-critical-review",
+  "level": "C2",
+  "order": 47,
+  "title": "Writing a Critical Review",
+  "description": "Evaluate a work with balance and authority",
+  "vocabulary": [
+    {
+      "word": "critique",
+      "phonetic": "/krɪˈtiːk/",
+      "meaning": "bài phê bình",
+      "example": "He wrote a sharp critique."
+    },
+    {
+      "word": "strengths",
+      "phonetic": "/streŋθs/",
+      "meaning": "điểm mạnh",
+      "example": "The book's strengths are clear."
+    },
+    {
+      "word": "shortcomings",
+      "phonetic": "/ˈʃɔːtkʌmɪŋz/",
+      "meaning": "thiếu sót",
+      "example": "Its shortcomings are minor."
+    },
+    {
+      "word": "compelling",
+      "phonetic": "/kəmˈpelɪŋ/",
+      "meaning": "hấp dẫn, thuyết phục",
+      "example": "A compelling argument."
+    },
+    {
+      "word": "derivative",
+      "phonetic": "/dɪˈrɪvətɪv/",
+      "meaning": "thiếu độc đáo",
+      "example": "The plot is derivative."
+    },
+    {
+      "word": "noteworthy",
+      "phonetic": "/ˈnəʊtwɜːði/",
+      "meaning": "đáng chú ý",
+      "example": "A noteworthy achievement."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "While the argument is compelling, it is not without its shortcomings."
+    },
+    {
+      "speaker": "B",
+      "text": "What is particularly noteworthy is the author's command of detail."
+    },
+    {
+      "speaker": "A",
+      "text": "Though derivative in places, the book nevertheless offers a fresh perspective."
+    },
+    {
+      "speaker": "B",
+      "text": "Were the final chapter more rigorous, this would be an outstanding work."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "While the argument is compelling, it is not without its shortcomings.",
+      "meaning": "Dù lập luận thuyết phục, nó không phải không có thiếu sót."
+    },
+    {
+      "text": "What is particularly noteworthy is the author's command of detail.",
+      "meaning": "Điều đặc biệt đáng chú ý là sự nắm vững chi tiết của tác giả."
+    },
+    {
+      "text": "Though derivative in places, the book offers a fresh perspective.",
+      "meaning": "Tuy có chỗ thiếu độc đáo, cuốn sách vẫn đem lại góc nhìn mới."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Balanced evaluation with while / though",
+      "explanation": "Use 'While / Though + clause, main clause' to balance praise and criticism.",
+      "examples": [
+        {
+          "text": "While it is long, it is rewarding.",
+          "meaning": "Dù dài, nó đáng đọc."
+        },
+        {
+          "text": "Though flawed, it is important.",
+          "meaning": "Dù có khiếm khuyết, nó quan trọng."
+        }
+      ]
+    },
+    {
+      "title": "Litotes for tact",
+      "explanation": "'not without its flaws' = has flaws; 'not unimpressive' = impressive.",
+      "examples": [
+        {
+          "text": "It is not without merit.",
+          "meaning": "Nó không phải không có giá trị."
+        },
+        {
+          "text": "The ending is not unconvincing.",
+          "meaning": "Cái kết không phải không thuyết phục."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'bài phê bình'?",
+      "options": [
+        "critique",
+        "strengths",
+        "shortcomings"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'điểm mạnh'?",
+      "options": [
+        "shortcomings",
+        "strengths",
+        "compelling"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'thiếu sót'?",
+      "options": [
+        "compelling",
+        "derivative",
+        "shortcomings"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'hấp dẫn, thuyết phục'?",
+      "options": [
+        "compelling",
+        "derivative",
+        "noteworthy"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'thiếu độc đáo'?",
+      "options": [
+        "noteworthy",
+        "derivative",
+        "critique"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'đáng chú ý'?",
+      "options": [
+        "critique",
+        "strengths",
+        "noteworthy"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: ___ it is long, it is rewarding.",
+      "options": [
+        "Because",
+        "While",
+        "Unless"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "'Not without its flaws' means it:",
+      "options": [
+        "has no flaws",
+        "is perfect",
+        "has some flaws"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: ___ the final chapter more rigorous, this would be outstanding.",
+      "options": [
+        "Were",
+        "Was",
+        "Had"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'The plot is derivative.' mean?",
+      "options": [
+        "Cốt truyện rất độc đáo.",
+        "Cốt truyện thiếu độc đáo.",
+        "Cốt truyện rất ngắn."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

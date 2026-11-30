@@ -1,0 +1,210 @@
+{
+  "id": "c1-27-translation-studies",
+  "level": "C1",
+  "order": 27,
+  "title": "Translation Studies",
+  "description": "Discuss challenges of translation and equivalence",
+  "vocabulary": [
+    {
+      "word": "equivalent",
+      "phonetic": "/ɪˈkwɪvələnt/",
+      "meaning": "tương đương",
+      "example": "There is no direct equivalent."
+    },
+    {
+      "word": "nuance",
+      "phonetic": "/ˈnjuːɑːns/",
+      "meaning": "sắc thái",
+      "example": "The nuance is lost in translation."
+    },
+    {
+      "word": "idiomatic",
+      "phonetic": "/ˌɪdiəˈmætɪk/",
+      "meaning": "mang tính thành ngữ",
+      "example": "An idiomatic translation sounds natural."
+    },
+    {
+      "word": "literal",
+      "phonetic": "/ˈlɪtərəl/",
+      "meaning": "theo nghĩa đen",
+      "example": "A literal translation can mislead."
+    },
+    {
+      "word": "fidelity",
+      "phonetic": "/fɪˈdeləti/",
+      "meaning": "sự trung thực với bản gốc",
+      "example": "Fidelity to the source matters."
+    },
+    {
+      "word": "localize",
+      "phonetic": "/ˈləʊkəlaɪz/",
+      "meaning": "địa phương hóa",
+      "example": "The game was localized."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "Seldom does a literal translation capture the nuance of the original."
+    },
+    {
+      "speaker": "B",
+      "text": "What translators strive for is fidelity without sacrificing naturalness."
+    },
+    {
+      "speaker": "A",
+      "text": "Were there a direct equivalent for every word, translation would be simple."
+    },
+    {
+      "speaker": "B",
+      "text": "So subtle is some humor that it is almost untranslatable."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "Seldom does a literal translation capture the nuance.",
+      "meaning": "Hiếm khi bản dịch sát nghĩa nắm được sắc thái."
+    },
+    {
+      "text": "What translators strive for is fidelity without sacrificing naturalness.",
+      "meaning": "Điều dịch giả hướng tới là trung thành mà vẫn tự nhiên."
+    },
+    {
+      "text": "So subtle is some humor that it is almost untranslatable.",
+      "meaning": "Một số kiểu hài hước tinh tế đến mức gần như không thể dịch."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Seldom does ... inversion",
+      "explanation": "Use 'Seldom / Rarely + auxiliary + subject'.",
+      "examples": [
+        {
+          "text": "Rarely does it work.",
+          "meaning": "Hiếm khi nó hiệu quả."
+        },
+        {
+          "text": "Seldom do they agree.",
+          "meaning": "Hiếm khi họ đồng ý."
+        }
+      ]
+    },
+    {
+      "title": "What-clause",
+      "explanation": "Use 'What + clause + is / was ...' to emphasize.",
+      "examples": [
+        {
+          "text": "What matters is meaning.",
+          "meaning": "Điều quan trọng là ý nghĩa."
+        },
+        {
+          "text": "What he wants is clarity.",
+          "meaning": "Điều anh ấy muốn là sự rõ ràng."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'tương đương'?",
+      "options": [
+        "equivalent",
+        "nuance",
+        "idiomatic"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sắc thái'?",
+      "options": [
+        "idiomatic",
+        "nuance",
+        "literal"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'mang tính thành ngữ'?",
+      "options": [
+        "literal",
+        "fidelity",
+        "idiomatic"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'theo nghĩa đen'?",
+      "options": [
+        "literal",
+        "fidelity",
+        "localize"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự trung thực với bản gốc'?",
+      "options": [
+        "localize",
+        "fidelity",
+        "equivalent"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'địa phương hóa'?",
+      "options": [
+        "equivalent",
+        "nuance",
+        "localize"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: Seldom ___ a literal translation capture nuance.",
+      "options": [
+        "a literal translation does",
+        "does",
+        "is"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: ___ matters is meaning.",
+      "options": [
+        "That",
+        "It",
+        "What"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: So subtle ___ some humor that it is untranslatable.",
+      "options": [
+        "is",
+        "it is",
+        "does"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Fidelity to the source matters.' mean?",
+      "options": [
+        "Bản gốc không quan trọng.",
+        "Sự trung thực với bản gốc rất quan trọng.",
+        "Bản dịch luôn sai."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

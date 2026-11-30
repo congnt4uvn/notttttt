@@ -1,0 +1,57 @@
+{
+  "id": "b1-41-urban-problems",
+  "level": "B1",
+  "order": 41,
+  "title": "Urban Problems",
+  "description": "Discuss problems in big cities and use quantity expressions",
+  "vocabulary": [
+    { "word": "overpopulation", "phonetic": "/ˌəʊvəˌpɒpjuˈleɪʃn/", "meaning": "dân số quá tải", "example": "Overpopulation is a serious problem." },
+    { "word": "traffic jam", "phonetic": "/ˈtræfɪk dʒæm/", "meaning": "kẹt xe", "example": "I was stuck in a traffic jam." },
+    { "word": "housing", "phonetic": "/ˈhaʊzɪŋ/", "meaning": "nhà ở", "example": "Housing is expensive in cities." },
+    { "word": "unemployment", "phonetic": "/ˌʌnɪmˈplɔɪmənt/", "meaning": "thất nghiệp", "example": "Unemployment is rising." },
+    { "word": "public transport", "phonetic": "/ˌpʌblɪk ˈtrænspɔːt/", "meaning": "phương tiện công cộng", "example": "We need better public transport." },
+    { "word": "solution", "phonetic": "/səˈluːʃn/", "meaning": "giải pháp", "example": "We must find a solution." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "There are a great number of cars in the city center." },
+    { "speaker": "B", "text": "Yes, and there is a great deal of pollution as a result." },
+    { "speaker": "A", "text": "What do you think is the best solution?" },
+    { "speaker": "B", "text": "Plenty of cities have improved their public transport, so I think we should do the same." }
+  ],
+  "sentences": [
+    { "text": "There are a great number of cars in the city center.", "meaning": "Có rất nhiều xe ô tô ở trung tâm thành phố." },
+    { "text": "There is a great deal of pollution.", "meaning": "Có rất nhiều ô nhiễm." },
+    { "text": "We should improve public transport.", "meaning": "Chúng ta nên cải thiện giao thông công cộng." }
+  ],
+  "grammar": [
+    {
+      "title": "Quantifiers: a number of, a great deal of, plenty of",
+      "explanation": "'A number of / a great number of' + plural countable noun. 'A great deal of' + uncountable noun. 'Plenty of' works with both.\nCác từ chỉ số lượng dùng với danh từ đếm được hay không đếm được.",
+      "examples": [
+        { "text": "A number of people lost their jobs.", "meaning": "Một số người đã mất việc." },
+        { "text": "There is plenty of time.", "meaning": "Có nhiều thời gian." }
+      ]
+    },
+    {
+      "title": "Cause and result: as a result, therefore",
+      "explanation": "'As a result' and 'therefore' show the result of something. They start a new sentence and are followed by a comma.",
+      "examples": [
+        { "text": "There are many cars. As a result, there is a lot of pollution.", "meaning": "Có nhiều ô tô. Do đó có nhiều ô nhiễm." },
+        { "text": "Rent is high. Therefore, many people can't afford to live here.", "meaning": "Tiền thuê nhà cao. Vì vậy nhiều người không đủ khả năng sống ở đây." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'dân số quá tải'?", "options": ["Overpopulation", "Housing", "Solution"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which phrase means 'kẹt xe'?", "options": ["Public transport", "Traffic jam", "Housing"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'thất nghiệp'?", "options": ["Solution", "Housing", "Unemployment"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'giải pháp'?", "options": ["Solution", "Housing", "Unemployment"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct word: There is a great ___ of pollution.", "options": ["number", "deal", "few"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct word: A great ___ of cars are on the road.", "options": ["deal", "much", "number"], "answer": 2 },
+    { "type": "multiple_choice", "question": "'Plenty of' can be used with:", "options": ["both countable and uncountable nouns", "only uncountable nouns", "only singular nouns"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the best word: There are many cars. ___, there is a lot of pollution.", "options": ["Although", "As a result", "Until"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'What is the best solution?' A good answer is:", "options": ["It is blue.", "I am ten.", "We should improve public transport."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'There is plenty of time.' mean?", "options": ["Có nhiều thời gian.", "Không có thời gian.", "Có rất ít thời gian."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

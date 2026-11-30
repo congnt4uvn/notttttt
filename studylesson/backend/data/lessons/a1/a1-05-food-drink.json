@@ -1,0 +1,57 @@
+{
+  "id": "a1-05-food-drink",
+  "level": "A1",
+  "order": 5,
+  "title": "Food and Drink",
+  "description": "Talk about what you eat and drink",
+  "vocabulary": [
+    { "word": "water", "phonetic": "/ˈwɔːtər/", "meaning": "nước", "example": "I drink water every day." },
+    { "word": "rice", "phonetic": "/raɪs/", "meaning": "cơm, gạo", "example": "We eat rice for lunch." },
+    { "word": "bread", "phonetic": "/bred/", "meaning": "bánh mì", "example": "I eat bread for breakfast." },
+    { "word": "milk", "phonetic": "/mɪlk/", "meaning": "sữa", "example": "She drinks milk in the morning." },
+    { "word": "apple", "phonetic": "/ˈæpl/", "meaning": "quả táo", "example": "He likes apples." },
+    { "word": "hungry", "phonetic": "/ˈhʌŋɡri/", "meaning": "đói", "example": "I am hungry." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "Are you hungry?" },
+    { "speaker": "B", "text": "Yes, I am. I would like some rice, please." },
+    { "speaker": "A", "text": "Do you want some water?" },
+    { "speaker": "B", "text": "Yes, please. Thank you!" }
+  ],
+  "sentences": [
+    { "text": "I like apples.", "meaning": "Tôi thích táo." },
+    { "text": "I drink milk every morning.", "meaning": "Tôi uống sữa mỗi sáng." },
+    { "text": "Do you want some bread?", "meaning": "Bạn có muốn một ít bánh mì không?" }
+  ],
+  "grammar": [
+    {
+      "title": "I like / I don't like",
+      "explanation": "Use 'like' to say what you enjoy. Use 'don't like' for the opposite.\nDùng 'like' để nói thích, 'don't like' để nói không thích.",
+      "examples": [
+        { "text": "I like rice.", "meaning": "Tôi thích cơm." },
+        { "text": "I don't like milk.", "meaning": "Tôi không thích sữa." }
+      ]
+    },
+    {
+      "title": "Do you want ...? / I would like ...",
+      "explanation": "'Do you want ...?' offers something. 'I would like ...' is a polite way to ask for something.",
+      "examples": [
+        { "text": "Do you want some water?", "meaning": "Bạn có muốn uống nước không?" },
+        { "text": "I would like some bread, please.", "meaning": "Làm ơn cho tôi một ít bánh mì." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'nước'?", "options": ["Water", "Milk", "Rice"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'cơm, gạo'?", "options": ["Bread", "Rice", "Apple"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'bánh mì'?", "options": ["Milk", "Water", "Bread"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'sữa'?", "options": ["Milk", "Apple", "Rice"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'quả táo'?", "options": ["Bread", "Apple", "Water"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'đói'?", "options": ["Happy", "Tired", "Hungry"], "answer": 2 },
+    { "type": "multiple_choice", "question": "You want to say you do not enjoy milk. You say:", "options": ["I don't like milk.", "I like milk.", "I am milk."], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which sentence is a polite request?", "options": ["Give me bread.", "I would like some bread, please.", "Bread now."], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'Are you hungry?' The best answer is:", "options": ["It is blue.", "I am ten.", "Yes, I am."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'I drink milk every morning.' mean?", "options": ["Tôi uống sữa mỗi sáng.", "Tôi uống nước mỗi tối.", "Tôi ăn bánh mì mỗi sáng."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

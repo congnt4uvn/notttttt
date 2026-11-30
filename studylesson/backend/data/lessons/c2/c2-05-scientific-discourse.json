@@ -1,0 +1,57 @@
+{
+  "id": "c2-05-scientific-discourse",
+  "level": "C2",
+  "order": 5,
+  "title": "Scientific and Academic Discourse",
+  "description": "Write and speak about research using complex noun phrases and precise language",
+  "vocabulary": [
+    { "word": "hypothesis", "phonetic": "/haɪˈpɒθəsɪs/", "meaning": "giả thuyết", "example": "The hypothesis was tested." },
+    { "word": "empirical", "phonetic": "/ɪmˈpɪrɪkl/", "meaning": "dựa trên thực nghiệm", "example": "There is empirical evidence." },
+    { "word": "corroborate", "phonetic": "/kəˈrɒbəreɪt/", "meaning": "củng cố, xác nhận", "example": "The data corroborate the theory." },
+    { "word": "methodology", "phonetic": "/ˌmeθəˈdɒlədʒi/", "meaning": "phương pháp luận", "example": "The methodology was rigorous." },
+    { "word": "correlation", "phonetic": "/ˌkɒrəˈleɪʃn/", "meaning": "mối tương quan", "example": "Correlation does not imply causation." },
+    { "word": "peer-reviewed", "phonetic": "/ˈpɪə rɪˌvjuːd/", "meaning": "được bình duyệt", "example": "It was published in a peer-reviewed journal." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "The findings, which were published in a peer-reviewed journal, corroborate the original hypothesis." },
+    { "speaker": "B", "text": "That is not to say the methodology is beyond criticism." },
+    { "speaker": "A", "text": "Quite. The apparent correlation between the two variables does not imply causation." },
+    { "speaker": "B", "text": "Further empirical research is therefore warranted." }
+  ],
+  "sentences": [
+    { "text": "The findings corroborate the original hypothesis.", "meaning": "Các phát hiện củng cố giả thuyết ban đầu." },
+    { "text": "The apparent correlation does not imply causation.", "meaning": "Mối tương quan rõ ràng không hàm ý quan hệ nhân quả." },
+    { "text": "Further empirical research is therefore warranted.", "meaning": "Do đó cần có thêm nghiên cứu thực nghiệm." }
+  ],
+  "grammar": [
+    {
+      "title": "Complex noun phrases",
+      "explanation": "Academic writing packs information into noun phrases: determiner + modifiers + noun + post-modifier. e.g. 'the rapid increase in global temperatures over the past century'.\nVăn học thuật dồn thông tin vào cụm danh từ dài.",
+      "examples": [
+        { "text": "the widespread adoption of renewable energy technologies", "meaning": "việc áp dụng rộng rãi các công nghệ năng lượng tái tạo" },
+        { "text": "a statistically significant reduction in the risk of disease", "meaning": "sự giảm đáng kể về mặt thống kê nguy cơ mắc bệnh" }
+      ]
+    },
+    {
+      "title": "Impersonal passive and hedging in academic style",
+      "explanation": "Use impersonal structures: It has been suggested that ... / It is widely accepted that ... / There appears to be ... Avoid 'I think'.",
+      "examples": [
+        { "text": "It has been suggested that sleep affects memory.", "meaning": "Người ta cho rằng giấc ngủ ảnh hưởng đến trí nhớ." },
+        { "text": "There appears to be a link between diet and mood.", "meaning": "Dường như có mối liên hệ giữa chế độ ăn và tâm trạng." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'giả thuyết'?", "options": ["Hypothesis", "Correlation", "Methodology"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'dựa trên thực nghiệm'?", "options": ["Corroborate", "Empirical", "Peer-reviewed"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'củng cố, xác nhận'?", "options": ["Hypothesis", "Empirical", "Corroborate"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'mối tương quan'?", "options": ["Correlation", "Hypothesis", "Methodology"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which sounds more academic?", "options": ["I think sleep affects memory.", "It has been suggested that sleep affects memory.", "Sleep is cool for memory."], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which sentence is an impersonal structure?", "options": ["I believe it works.", "We know it works.", "There appears to be a link between diet and mood."], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which is a complex noun phrase?", "options": ["the widespread adoption of renewable energy technologies", "adopt it", "it was adopted"], "answer": 0 },
+    { "type": "multiple_choice", "question": "'Correlation does not imply causation' means:", "options": ["Two things related are always cause and effect.", "Two related things are not necessarily cause and effect.", "Correlation is false."], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone says: 'The data confirm the theory.' A more cautious academic reply is:", "options": ["It is blue.", "I don't care.", "The data appear to corroborate it, although further research is warranted."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'Further empirical research is therefore warranted.' mean?", "options": ["Do đó cần có thêm nghiên cứu thực nghiệm.", "Không cần nghiên cứu thêm.", "Nghiên cứu đã hoàn tất."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

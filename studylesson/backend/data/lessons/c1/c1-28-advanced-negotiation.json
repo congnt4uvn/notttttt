@@ -1,0 +1,210 @@
+{
+  "id": "c1-28-advanced-negotiation",
+  "level": "C1",
+  "order": 28,
+  "title": "Advanced Negotiation",
+  "description": "Handle complex negotiations with tact",
+  "vocabulary": [
+    {
+      "word": "leverage",
+      "phonetic": "/ˈliːvərɪdʒ/",
+      "meaning": "đòn bẩy, lợi thế",
+      "example": "They used leverage to win concessions."
+    },
+    {
+      "word": "stalemate",
+      "phonetic": "/ˈsteɪlmeɪt/",
+      "meaning": "thế bế tắc",
+      "example": "Talks reached a stalemate."
+    },
+    {
+      "word": "compromise",
+      "phonetic": "/ˈkɒmprəmaɪz/",
+      "meaning": "thỏa hiệp",
+      "example": "We reached a compromise."
+    },
+    {
+      "word": "walk away",
+      "phonetic": "/wɔːk əˈweɪ/",
+      "meaning": "bỏ đi (khỏi đàm phán)",
+      "example": "He was prepared to walk away."
+    },
+    {
+      "word": "stipulate",
+      "phonetic": "/ˈstɪpjuleɪt/",
+      "meaning": "quy định, nêu rõ",
+      "example": "The contract stipulates payment terms."
+    },
+    {
+      "word": "binding",
+      "phonetic": "/ˈbaɪndɪŋ/",
+      "meaning": "có tính ràng buộc",
+      "example": "The agreement is legally binding."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "Were the other side to withdraw, we would be left with no leverage."
+    },
+    {
+      "speaker": "B",
+      "text": "Under no circumstances should we accept terms that are not binding."
+    },
+    {
+      "speaker": "A",
+      "text": "It was not until a compromise was offered that the stalemate ended."
+    },
+    {
+      "speaker": "B",
+      "text": "Provided that payment terms are stipulated clearly, we are prepared to proceed."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "Were the other side to withdraw, we would have no leverage.",
+      "meaning": "Nếu phía bên kia rút lui, chúng ta sẽ mất lợi thế."
+    },
+    {
+      "text": "Under no circumstances should we accept non-binding terms.",
+      "meaning": "Trong mọi trường hợp không được chấp nhận điều khoản không ràng buộc."
+    },
+    {
+      "text": "It was not until a compromise was offered that the stalemate ended.",
+      "meaning": "Mãi đến khi có thỏa hiệp thì thế bế tắc mới kết thúc."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "It was not until ... that ...",
+      "explanation": "Use 'It was not until + time/event + that + clause' to emphasize when something happened.",
+      "examples": [
+        {
+          "text": "It was not until Monday that he called.",
+          "meaning": "Mãi đến thứ Hai anh ấy mới gọi."
+        },
+        {
+          "text": "It was not until later that she realized.",
+          "meaning": "Mãi sau này cô ấy mới nhận ra."
+        }
+      ]
+    },
+    {
+      "title": "Provided that / providing / as long as",
+      "explanation": "Use these for conditions that must be met.",
+      "examples": [
+        {
+          "text": "Provided that you agree, we proceed.",
+          "meaning": "Miễn là bạn đồng ý, chúng ta tiếp tục."
+        },
+        {
+          "text": "As long as it is binding, we accept.",
+          "meaning": "Miễn là nó có tính ràng buộc, chúng tôi chấp nhận."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'đòn bẩy, lợi thế'?",
+      "options": [
+        "leverage",
+        "stalemate",
+        "compromise"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'thế bế tắc'?",
+      "options": [
+        "compromise",
+        "stalemate",
+        "walk away"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'thỏa hiệp'?",
+      "options": [
+        "walk away",
+        "stipulate",
+        "compromise"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'bỏ đi (khỏi đàm phán)'?",
+      "options": [
+        "walk away",
+        "stipulate",
+        "binding"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'quy định, nêu rõ'?",
+      "options": [
+        "binding",
+        "stipulate",
+        "leverage"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'có tính ràng buộc'?",
+      "options": [
+        "leverage",
+        "stalemate",
+        "binding"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: It was not until Monday ___ he called.",
+      "options": [
+        "when",
+        "that",
+        "did"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: ___ that you agree, we proceed.",
+      "options": [
+        "Unless",
+        "Although",
+        "Provided"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: Under no circumstances ___ we accept.",
+      "options": [
+        "should",
+        "we should",
+        "do to"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'The agreement is legally binding.' mean?",
+      "options": [
+        "Thỏa thuận có thể bỏ qua.",
+        "Thỏa thuận có tính ràng buộc pháp lý.",
+        "Thỏa thuận chưa được ký."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

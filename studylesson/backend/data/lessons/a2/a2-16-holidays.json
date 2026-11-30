@@ -1,0 +1,58 @@
+{
+  "id": "a2-16-holidays",
+  "level": "A2",
+  "order": 16,
+  "title": "Holidays and Festivals",
+  "description": "Talk about holidays and celebrations",
+  "vocabulary": [
+    { "word": "holiday", "phonetic": "/ˈhɒlədeɪ/", "meaning": "kỳ nghỉ, ngày lễ", "example": "We go to the beach on holiday." },
+    { "word": "celebrate", "phonetic": "/ˈselɪbreɪt/", "meaning": "ăn mừng", "example": "We celebrate Tet with our family." },
+    { "word": "gift", "phonetic": "/ɡɪft/", "meaning": "món quà", "example": "She gave me a nice gift." },
+    { "word": "fireworks", "phonetic": "/ˈfaɪəwɜːks/", "meaning": "pháo hoa", "example": "We watched the fireworks at midnight." },
+    { "word": "tradition", "phonetic": "/trəˈdɪʃn/", "meaning": "truyền thống", "example": "It is a family tradition." },
+    { "word": "decorate", "phonetic": "/ˈdekəreɪt/", "meaning": "trang trí", "example": "We decorate the house before Tet." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "How do you celebrate Tet?" },
+    { "speaker": "B", "text": "We decorate the house and visit our relatives." },
+    { "speaker": "A", "text": "Do you give gifts?" },
+    { "speaker": "B", "text": "Yes, we give lucky money to children." }
+  ],
+  "sentences": [
+    { "text": "We celebrate Tet with our family.", "meaning": "Chúng tôi đón Tết cùng gia đình." },
+    { "text": "We watched the fireworks at midnight.", "meaning": "Chúng tôi đã xem pháo hoa lúc nửa đêm." },
+    { "text": "It is a family tradition.", "meaning": "Đó là một truyền thống gia đình." }
+  ],
+  "grammar": [
+    {
+      "title": "Time prepositions: in, on, at",
+      "explanation": "Use 'in' with months and seasons, 'on' with days and dates, 'at' with clock times and 'at night'.",
+      "examples": [
+        { "text": "We celebrate Tet in February.", "meaning": "Chúng tôi đón Tết vào tháng Hai." },
+        { "text": "The party is on Saturday.", "meaning": "Bữa tiệc vào thứ Bảy." },
+        { "text": "The fireworks start at midnight.", "meaning": "Pháo hoa bắt đầu lúc nửa đêm." }
+      ]
+    },
+    {
+      "title": "Present simple for traditions",
+      "explanation": "Use the present simple to talk about things that happen every year.",
+      "examples": [
+        { "text": "We visit our grandparents every year.", "meaning": "Mỗi năm chúng tôi thăm ông bà." },
+        { "text": "People give gifts at Christmas.", "meaning": "Mọi người tặng quà vào dịp Giáng sinh." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'kỳ nghỉ, ngày lễ'?", "options": ["Holiday", "Gift", "Tradition"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'ăn mừng'?", "options": ["Decorate", "Celebrate", "Gift"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'món quà'?", "options": ["Fireworks", "Holiday", "Gift"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'pháo hoa'?", "options": ["Fireworks", "Tradition", "Gift"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'trang trí'?", "options": ["Celebrate", "Decorate", "Invite"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct word: We celebrate Tet ___ February.", "options": ["on", "at", "in"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct word: The party is ___ Saturday.", "options": ["on", "in", "at"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct word: The fireworks start ___ midnight.", "options": ["in", "at", "on"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'How do you celebrate Tet?' A good answer is:", "options": ["It is blue.", "I am ten.", "We decorate the house and visit our relatives."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'It is a family tradition.' mean?", "options": ["Đó là một truyền thống gia đình.", "Đó là một bữa tiệc gia đình.", "Đó là một món quà gia đình."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

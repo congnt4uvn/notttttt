@@ -1,0 +1,57 @@
+{
+  "id": "b1-06-health-lifestyle",
+  "level": "B1",
+  "order": 6,
+  "title": "Health and Lifestyle",
+  "description": "Talk about healthy habits and how they changed",
+  "vocabulary": [
+    { "word": "exercise", "phonetic": "/ˈeksəsaɪz/", "meaning": "tập thể dục", "example": "I exercise three times a week." },
+    { "word": "diet", "phonetic": "/ˈdaɪət/", "meaning": "chế độ ăn", "example": "A healthy diet includes vegetables." },
+    { "word": "stress", "phonetic": "/stres/", "meaning": "căng thẳng", "example": "Exercise reduces stress." },
+    { "word": "habit", "phonetic": "/ˈhæbɪt/", "meaning": "thói quen", "example": "Reading is a good habit." },
+    { "word": "give up", "phonetic": "/ɡɪv ʌp/", "meaning": "từ bỏ, bỏ (thói quen)", "example": "He gave up smoking last year." },
+    { "word": "used to", "phonetic": "/ˈjuːst tuː/", "meaning": "đã từng", "example": "I used to eat a lot of sugar." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "You look healthier than before. What changed?" },
+    { "speaker": "B", "text": "I used to stay up late, but now I sleep eight hours." },
+    { "speaker": "A", "text": "Do you exercise too?" },
+    { "speaker": "B", "text": "Yes, I go running three times a week. It helps me reduce stress." }
+  ],
+  "sentences": [
+    { "text": "I used to eat a lot of sugar.", "meaning": "Tôi đã từng ăn rất nhiều đường." },
+    { "text": "He gave up smoking last year.", "meaning": "Năm ngoái anh ấy đã bỏ thuốc lá." },
+    { "text": "Exercise helps you reduce stress.", "meaning": "Tập thể dục giúp bạn giảm căng thẳng." }
+  ],
+  "grammar": [
+    {
+      "title": "Used to + verb",
+      "explanation": "Use 'used to' for past habits or states that are no longer true. The verb after it is in the base form.\nDùng 'used to' cho thói quen trong quá khứ không còn nữa.",
+      "examples": [
+        { "text": "I used to play football every day.", "meaning": "Tôi đã từng chơi bóng đá mỗi ngày." },
+        { "text": "She didn't use to like vegetables.", "meaning": "Cô ấy đã từng không thích rau." }
+      ]
+    },
+    {
+      "title": "Verb + -ing after give up, enjoy, avoid",
+      "explanation": "Some verbs are followed by the -ing form: give up, enjoy, avoid, keep.",
+      "examples": [
+        { "text": "He gave up smoking.", "meaning": "Anh ấy đã bỏ hút thuốc." },
+        { "text": "I enjoy running in the park.", "meaning": "Tôi thích chạy bộ trong công viên." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'tập thể dục'?", "options": ["Exercise", "Diet", "Habit"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'chế độ ăn'?", "options": ["Stress", "Diet", "Habit"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'căng thẳng'?", "options": ["Diet", "Habit", "Stress"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'thói quen'?", "options": ["Habit", "Exercise", "Stress"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which phrase means 'từ bỏ'?", "options": ["Used to", "Give up", "Look like"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct word: I used to ___ a lot of sugar.", "options": ["eating", "ate", "eat"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct word: He gave up ___.", "options": ["smoking", "smoke", "to smoked"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which sentence is about a past habit?", "options": ["I run every day now.", "I used to run every day.", "I will run tomorrow."], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'What changed?' A good answer is:", "options": ["It is blue.", "I am ten.", "I used to stay up late, but now I sleep eight hours."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'Exercise helps you reduce stress.' mean?", "options": ["Tập thể dục giúp bạn giảm căng thẳng.", "Tập thể dục làm bạn căng thẳng.", "Căng thẳng giúp bạn tập thể dục."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

@@ -1,0 +1,210 @@
+{
+  "id": "b2-17-travel-writing",
+  "level": "B2",
+  "order": 17,
+  "title": "Travel Writing",
+  "description": "Describe places vividly in writing",
+  "vocabulary": [
+    {
+      "word": "picturesque",
+      "phonetic": "/ˌpɪktʃəˈresk/",
+      "meaning": "đẹp như tranh",
+      "example": "A picturesque village."
+    },
+    {
+      "word": "bustling",
+      "phonetic": "/ˈbʌslɪŋ/",
+      "meaning": "nhộn nhịp",
+      "example": "The bustling market was full of life."
+    },
+    {
+      "word": "off the beaten track",
+      "phonetic": "/ɒf ðə ˈbiːtn træk/",
+      "meaning": "nơi ít người biết đến",
+      "example": "We explored places off the beaten track."
+    },
+    {
+      "word": "breathtaking",
+      "phonetic": "/ˈbreθteɪkɪŋ/",
+      "meaning": "ngoạn mục",
+      "example": "The view was breathtaking."
+    },
+    {
+      "word": "itinerary",
+      "phonetic": "/aɪˈtɪnərəri/",
+      "meaning": "lịch trình",
+      "example": "Our itinerary was flexible."
+    },
+    {
+      "word": "souvenir",
+      "phonetic": "/ˌsuːvəˈnɪə/",
+      "meaning": "quà lưu niệm",
+      "example": "I bought a souvenir."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "Our trip, which lasted two weeks, took us to places off the beaten track."
+    },
+    {
+      "speaker": "B",
+      "text": "The village where we stayed was picturesque."
+    },
+    {
+      "speaker": "A",
+      "text": "What impressed me most was the breathtaking view from the hills."
+    },
+    {
+      "speaker": "B",
+      "text": "It's a place I'd recommend to anyone who loves quiet landscapes."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "The village where we stayed was picturesque.",
+      "meaning": "Ngôi làng nơi chúng tôi ở đẹp như tranh."
+    },
+    {
+      "text": "What impressed me most was the breathtaking view.",
+      "meaning": "Điều gây ấn tượng nhất với tôi là khung cảnh ngoạn mục."
+    },
+    {
+      "text": "It's a place I'd recommend to anyone who loves quiet landscapes.",
+      "meaning": "Đó là nơi tôi sẽ giới thiệu cho bất kỳ ai yêu phong cảnh yên tĩnh."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Non-defining relative clauses with where / which",
+      "explanation": "Add extra information with commas: The hotel, which was old, was charming.",
+      "examples": [
+        {
+          "text": "The market, which opens at dawn, is bustling.",
+          "meaning": "Khu chợ, mở cửa từ rạng sáng, rất nhộn nhịp."
+        },
+        {
+          "text": "Hue, where we stayed, is beautiful.",
+          "meaning": "Huế, nơi chúng tôi ở, rất đẹp."
+        }
+      ]
+    },
+    {
+      "title": "Cleft sentences with what",
+      "explanation": "Use 'What + clause + is / was ...' for emphasis.",
+      "examples": [
+        {
+          "text": "What I loved was the food.",
+          "meaning": "Điều tôi yêu thích là đồ ăn."
+        },
+        {
+          "text": "What surprised us was the silence.",
+          "meaning": "Điều làm chúng tôi ngạc nhiên là sự yên tĩnh."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'đẹp như tranh'?",
+      "options": [
+        "picturesque",
+        "bustling",
+        "off the beaten track"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'nhộn nhịp'?",
+      "options": [
+        "off the beaten track",
+        "bustling",
+        "breathtaking"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'nơi ít người biết đến'?",
+      "options": [
+        "breathtaking",
+        "itinerary",
+        "off the beaten track"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'ngoạn mục'?",
+      "options": [
+        "breathtaking",
+        "itinerary",
+        "souvenir"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'lịch trình'?",
+      "options": [
+        "souvenir",
+        "itinerary",
+        "picturesque"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'quà lưu niệm'?",
+      "options": [
+        "picturesque",
+        "bustling",
+        "souvenir"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: Hue, ___ we stayed, is beautiful.",
+      "options": [
+        "which in",
+        "where",
+        "when"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: ___ I loved was the food.",
+      "options": [
+        "Which",
+        "That",
+        "What"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: The market, ___ opens at dawn, is bustling.",
+      "options": [
+        "which",
+        "who",
+        "what"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'It is off the beaten track.' mean?",
+      "options": [
+        "Nó nằm trên đường chính.",
+        "Nó ở nơi ít người biết đến.",
+        "Nó rất đông khách."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

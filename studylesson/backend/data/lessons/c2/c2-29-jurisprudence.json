@@ -1,0 +1,210 @@
+{
+  "id": "c2-29-jurisprudence",
+  "level": "C2",
+  "order": 29,
+  "title": "Jurisprudence",
+  "description": "Discuss the philosophy of law and legal interpretation",
+  "vocabulary": [
+    {
+      "word": "jurisprudence",
+      "phonetic": "/ˌdʒʊərɪsˈpruːdns/",
+      "meaning": "luật học, triết học pháp luật",
+      "example": "Jurisprudence studies the nature of law."
+    },
+    {
+      "word": "positivism",
+      "phonetic": "/ˈpɒzɪtɪvɪzəm/",
+      "meaning": "chủ nghĩa thực chứng",
+      "example": "Legal positivism separates law from morality."
+    },
+    {
+      "word": "natural law",
+      "phonetic": "/ˈnætʃrəl lɔː/",
+      "meaning": "luật tự nhiên",
+      "example": "Natural law theory ties law to morality."
+    },
+    {
+      "word": "adjudicate",
+      "phonetic": "/əˈdʒuːdɪkeɪt/",
+      "meaning": "xét xử",
+      "example": "Courts adjudicate disputes."
+    },
+    {
+      "word": "discretion",
+      "phonetic": "/dɪˈskreʃn/",
+      "meaning": "quyền tự quyết",
+      "example": "Judges exercise discretion."
+    },
+    {
+      "word": "canon of interpretation",
+      "phonetic": "/ˈkænən əv ɪnˌtɜːprɪˈteɪʃn/",
+      "meaning": "nguyên tắc diễn giải",
+      "example": "Textualism is a canon of interpretation."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "What positivists maintain is that the validity of law does not depend on its morality."
+    },
+    {
+      "speaker": "B",
+      "text": "Were judges to exercise unlimited discretion, legal certainty would erode."
+    },
+    {
+      "speaker": "A",
+      "text": "It is not the letter but the spirit of the law that natural law theorists emphasize."
+    },
+    {
+      "speaker": "B",
+      "text": "Seldom has a single question divided jurists so deeply."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "What positivists maintain is that the validity of law does not depend on morality.",
+      "meaning": "Điều những người thực chứng khẳng định là hiệu lực của luật không phụ thuộc vào đạo đức."
+    },
+    {
+      "text": "Were judges to exercise unlimited discretion, legal certainty would erode.",
+      "meaning": "Nếu thẩm phán có quyền tự quyết vô hạn, sự chắc chắn pháp lý sẽ xói mòn."
+    },
+    {
+      "text": "It is not the letter but the spirit of the law that matters.",
+      "meaning": "Không phải câu chữ mà tinh thần của luật mới quan trọng."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "What-clauses with maintain / hold / contend",
+      "explanation": "'What X maintain is that ...' structures a position.",
+      "examples": [
+        {
+          "text": "What he holds is that law needs morality.",
+          "meaning": "Điều ông ấy cho rằng là luật cần có đạo đức."
+        },
+        {
+          "text": "What they contend is that rules are fixed.",
+          "meaning": "Điều họ cho rằng là các quy tắc bất biến."
+        }
+      ]
+    },
+    {
+      "title": "Not the X but the Y",
+      "explanation": "Contrast two ideas for emphasis.",
+      "examples": [
+        {
+          "text": "It is not the form but the substance.",
+          "meaning": "Không phải hình thức mà là nội dung."
+        },
+        {
+          "text": "Not the rule but its purpose matters.",
+          "meaning": "Không phải quy tắc mà mục đích của nó quan trọng."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'luật học, triết học pháp luật'?",
+      "options": [
+        "jurisprudence",
+        "positivism",
+        "natural law"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'chủ nghĩa thực chứng'?",
+      "options": [
+        "natural law",
+        "positivism",
+        "adjudicate"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'luật tự nhiên'?",
+      "options": [
+        "adjudicate",
+        "discretion",
+        "natural law"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'xét xử'?",
+      "options": [
+        "adjudicate",
+        "discretion",
+        "canon of interpretation"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'quyền tự quyết'?",
+      "options": [
+        "canon of interpretation",
+        "discretion",
+        "jurisprudence"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'nguyên tắc diễn giải'?",
+      "options": [
+        "jurisprudence",
+        "positivism",
+        "canon of interpretation"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: What positivists maintain ___ that law is separate from morality.",
+      "options": [
+        "are",
+        "is",
+        "was being"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: ___ judges to exercise unlimited discretion, certainty would erode.",
+      "options": [
+        "Was",
+        "Had",
+        "Were"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: Seldom ___ a question divided jurists so deeply.",
+      "options": [
+        "has",
+        "a question has",
+        "did"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Courts adjudicate disputes.' mean?",
+      "options": [
+        "Tòa án tạo ra tranh chấp.",
+        "Tòa án xét xử các tranh chấp.",
+        "Tòa án bỏ qua tranh chấp."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

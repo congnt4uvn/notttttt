@@ -1,0 +1,57 @@
+{
+  "id": "a2-15-present-perfect",
+  "level": "A2",
+  "order": 15,
+  "title": "Life Experiences",
+  "description": "Talk about things you have done in your life",
+  "vocabulary": [
+    { "word": "ever", "phonetic": "/ˈevər/", "meaning": "đã từng", "example": "Have you ever been to Paris?" },
+    { "word": "never", "phonetic": "/ˈnevər/", "meaning": "chưa bao giờ", "example": "I have never eaten sushi." },
+    { "word": "already", "phonetic": "/ɔːlˈredi/", "meaning": "đã (rồi)", "example": "I have already finished." },
+    { "word": "yet", "phonetic": "/jet/", "meaning": "chưa", "example": "I haven't finished yet." },
+    { "word": "just", "phonetic": "/dʒʌst/", "meaning": "vừa mới", "example": "I have just arrived." },
+    { "word": "experience", "phonetic": "/ɪkˈspɪəriəns/", "meaning": "trải nghiệm", "example": "It was a great experience." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "Have you ever been to Japan?" },
+    { "speaker": "B", "text": "No, I have never been there. Have you?" },
+    { "speaker": "A", "text": "Yes, I have. I went there last year." },
+    { "speaker": "B", "text": "That sounds like a great experience." }
+  ],
+  "sentences": [
+    { "text": "I have never eaten sushi.", "meaning": "Tôi chưa bao giờ ăn sushi." },
+    { "text": "She has already finished her homework.", "meaning": "Cô ấy đã làm xong bài tập." },
+    { "text": "I haven't seen that film yet.", "meaning": "Tôi chưa xem bộ phim đó." }
+  ],
+  "grammar": [
+    {
+      "title": "Present perfect: have / has + past participle",
+      "explanation": "Use the present perfect for life experiences and for recent actions with a result now.\nDùng hiện tại hoàn thành cho trải nghiệm trong đời.",
+      "examples": [
+        { "text": "I have visited Hanoi.", "meaning": "Tôi đã từng đến Hà Nội." },
+        { "text": "She has lost her keys.", "meaning": "Cô ấy đã làm mất chìa khóa." }
+      ]
+    },
+    {
+      "title": "Ever, never, already, yet, just",
+      "explanation": "'Ever' is used in questions. 'Never' means 'not at any time'. 'Already' and 'just' are used in positive sentences. 'Yet' is used in negatives and questions.",
+      "examples": [
+        { "text": "Have you ever tried sushi?", "meaning": "Bạn đã từng thử sushi chưa?" },
+        { "text": "I haven't finished yet.", "meaning": "Tôi vẫn chưa làm xong." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'đã từng'?", "options": ["Ever", "Never", "Just"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'chưa bao giờ'?", "options": ["Ever", "Never", "Yet"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'vừa mới'?", "options": ["Already", "Ever", "Just"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word is used in a negative sentence to mean 'chưa'?", "options": ["Yet", "Already", "Just"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct word: I have ___ visited Hanoi.", "options": ["went", "visit", "visited"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct word: She ___ lost her keys.", "options": ["have", "has", "is"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct word: Have you ___ tried sushi?", "options": ["ever", "yet", "already"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct word: I haven't finished ___.", "options": ["already", "yet", "ever"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'Have you ever been to Japan?' The best answer is:", "options": ["It is blue.", "I am ten.", "No, I have never been there."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'I have never eaten sushi.' mean?", "options": ["Tôi chưa bao giờ ăn sushi.", "Tôi đã ăn sushi.", "Tôi thích sushi."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

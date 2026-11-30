@@ -1,0 +1,210 @@
+{
+  "id": "a2-50-my-life-story",
+  "level": "A2",
+  "order": 50,
+  "title": "My Life Story",
+  "description": "Review: talk about past, present and future",
+  "vocabulary": [
+    {
+      "word": "past",
+      "phonetic": "/pɑːst/",
+      "meaning": "quá khứ",
+      "example": "In the past I lived in a village."
+    },
+    {
+      "word": "present",
+      "phonetic": "/ˈpreznt/",
+      "meaning": "hiện tại",
+      "example": "At present I live in the city."
+    },
+    {
+      "word": "future",
+      "phonetic": "/ˈfjuːtʃə/",
+      "meaning": "tương lai",
+      "example": "In the future I will travel."
+    },
+    {
+      "word": "grow up",
+      "phonetic": "/ɡrəʊ ʌp/",
+      "meaning": "lớn lên",
+      "example": "I grew up in Da Nang."
+    },
+    {
+      "word": "plan",
+      "phonetic": "/plæn/",
+      "meaning": "dự định",
+      "example": "My plan is to study abroad."
+    },
+    {
+      "word": "achieve",
+      "phonetic": "/əˈtʃiːv/",
+      "meaning": "đạt được",
+      "example": "I want to achieve my goals."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "Can you tell me about your life?"
+    },
+    {
+      "speaker": "B",
+      "text": "I grew up in Da Nang. Now I live in Hanoi and I study English."
+    },
+    {
+      "speaker": "A",
+      "text": "What are your plans for the future?"
+    },
+    {
+      "speaker": "B",
+      "text": "I am going to study abroad and I will become a teacher."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "I grew up in Da Nang.",
+      "meaning": "Tôi lớn lên ở Đà Nẵng."
+    },
+    {
+      "text": "Now I live in Hanoi.",
+      "meaning": "Bây giờ tôi sống ở Hà Nội."
+    },
+    {
+      "text": "I am going to study abroad.",
+      "meaning": "Tôi sẽ đi du học."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Past, present and future tenses",
+      "explanation": "Past simple: I lived. Present simple/continuous: I live / I am studying. Future: I am going to / I will study.",
+      "examples": [
+        {
+          "text": "I lived in a village.",
+          "meaning": "Tôi đã sống ở một ngôi làng."
+        },
+        {
+          "text": "I am going to study abroad.",
+          "meaning": "Tôi sẽ đi du học."
+        }
+      ]
+    },
+    {
+      "title": "Time expressions",
+      "explanation": "Use time expressions: in the past, now, at present, in the future, next year.",
+      "examples": [
+        {
+          "text": "Next year I will travel.",
+          "meaning": "Năm sau tôi sẽ đi du lịch."
+        },
+        {
+          "text": "At present I live in Hanoi.",
+          "meaning": "Hiện tại tôi sống ở Hà Nội."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'quá khứ'?",
+      "options": [
+        "past",
+        "present",
+        "future"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'hiện tại'?",
+      "options": [
+        "future",
+        "present",
+        "grow up"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'tương lai'?",
+      "options": [
+        "grow up",
+        "plan",
+        "future"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'lớn lên'?",
+      "options": [
+        "grow up",
+        "plan",
+        "achieve"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'dự định'?",
+      "options": [
+        "achieve",
+        "plan",
+        "past"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'đạt được'?",
+      "options": [
+        "past",
+        "present",
+        "achieve"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: I ___ up in Da Nang. (past)",
+      "options": [
+        "grow",
+        "grew",
+        "am growing"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: I am ___ to study abroad. (plan)",
+      "options": [
+        "go",
+        "went",
+        "going"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Someone asks: 'What are your plans?' A good answer is:",
+      "options": [
+        "I am going to study abroad.",
+        "It is blue.",
+        "I am ten."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Next year I will travel.' mean?",
+      "options": [
+        "Năm ngoái tôi đã đi du lịch.",
+        "Năm sau tôi sẽ đi du lịch.",
+        "Tôi đang đi du lịch."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

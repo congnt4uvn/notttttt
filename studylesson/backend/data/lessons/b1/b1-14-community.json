@@ -1,0 +1,57 @@
+{
+  "id": "b1-14-community",
+  "level": "B1",
+  "order": 14,
+  "title": "Community and Neighborhood",
+  "description": "Talk about problems in your neighborhood and how to solve them",
+  "vocabulary": [
+    { "word": "neighbor", "phonetic": "/ˈneɪbər/", "meaning": "hàng xóm", "example": "My neighbor is very friendly." },
+    { "word": "community", "phonetic": "/kəˈmjuːnəti/", "meaning": "cộng đồng", "example": "Our community is very active." },
+    { "word": "volunteer", "phonetic": "/ˌvɒlənˈtɪər/", "meaning": "tình nguyện viên; làm tình nguyện", "example": "She volunteers at the animal shelter." },
+    { "word": "noise", "phonetic": "/nɔɪz/", "meaning": "tiếng ồn", "example": "The noise from the street is terrible." },
+    { "word": "litter", "phonetic": "/ˈlɪtər/", "meaning": "rác (vứt bừa bãi)", "example": "There is a lot of litter in the park." },
+    { "word": "improve", "phonetic": "/ɪmˈpruːv/", "meaning": "cải thiện", "example": "We want to improve our neighborhood." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "There is too much litter in our street." },
+    { "speaker": "B", "text": "We ought to organize a clean-up day." },
+    { "speaker": "A", "text": "Good idea. We had better ask the neighbors to help." },
+    { "speaker": "B", "text": "I'm sure many people will volunteer." }
+  ],
+  "sentences": [
+    { "text": "We ought to organize a clean-up day.", "meaning": "Chúng ta nên tổ chức một ngày dọn dẹp." },
+    { "text": "We had better ask the neighbors to help.", "meaning": "Tốt hơn hết chúng ta nên nhờ hàng xóm giúp." },
+    { "text": "There is too much noise at night.", "meaning": "Ban đêm có quá nhiều tiếng ồn." }
+  ],
+  "grammar": [
+    {
+      "title": "Ought to / had better",
+      "explanation": "'Ought to' is like 'should'. 'Had better' is stronger and means there will be a problem if you don't do it.\n'Had better' mạnh hơn 'should', hàm ý có hậu quả nếu không làm.",
+      "examples": [
+        { "text": "You ought to talk to your neighbor.", "meaning": "Bạn nên nói chuyện với hàng xóm." },
+        { "text": "You had better call the police.", "meaning": "Tốt hơn hết bạn nên gọi cảnh sát." }
+      ]
+    },
+    {
+      "title": "Too much / too many / not enough",
+      "explanation": "Use 'too much' with uncountable nouns, 'too many' with countable nouns and 'not enough' for something less than needed.",
+      "examples": [
+        { "text": "There are too many cars on the road.", "meaning": "Có quá nhiều xe trên đường." },
+        { "text": "There aren't enough parks in the city.", "meaning": "Không có đủ công viên trong thành phố." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'hàng xóm'?", "options": ["Neighbor", "Community", "Volunteer"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'cộng đồng'?", "options": ["Noise", "Community", "Litter"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'tiếng ồn'?", "options": ["Litter", "Volunteer", "Noise"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'rác (vứt bừa bãi)'?", "options": ["Litter", "Noise", "Neighbor"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct form: We ought ___ organize a clean-up day.", "options": ["-", "to", "for"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct form: We had better ___ the neighbors.", "options": ["to ask", "asking", "ask"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct word: There are too ___ cars on the road.", "options": ["many", "much", "enough"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct word: There is too ___ noise at night.", "options": ["many", "much", "few"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone says: 'There is too much litter in our street.' A good reply is:", "options": ["It is blue.", "I am ten.", "We ought to organize a clean-up day."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'There aren't enough parks in the city.' mean?", "options": ["Không có đủ công viên trong thành phố.", "Có quá nhiều công viên trong thành phố.", "Thành phố không có người."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

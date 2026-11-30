@@ -1,0 +1,57 @@
+{
+  "id": "b1-18-housing",
+  "level": "B1",
+  "order": 18,
+  "title": "Renting a Home",
+  "description": "Talk about renting, living arrangements and permission",
+  "vocabulary": [
+    { "word": "rent", "phonetic": "/rent/", "meaning": "tiền thuê; thuê", "example": "The rent is $300 a month." },
+    { "word": "landlord", "phonetic": "/ˈlændlɔːd/", "meaning": "chủ nhà", "example": "My landlord is very kind." },
+    { "word": "tenant", "phonetic": "/ˈtenənt/", "meaning": "người thuê nhà", "example": "The tenants pay on the first day of the month." },
+    { "word": "furnished", "phonetic": "/ˈfɜːnɪʃt/", "meaning": "có sẵn đồ đạc", "example": "It is a furnished apartment." },
+    { "word": "deposit", "phonetic": "/dɪˈpɒzɪt/", "meaning": "tiền đặt cọc", "example": "You must pay a deposit." },
+    { "word": "contract", "phonetic": "/ˈkɒntrækt/", "meaning": "hợp đồng", "example": "Please read the contract carefully." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "Is the apartment furnished?" },
+    { "speaker": "B", "text": "Yes, it is. You don't have to buy any furniture." },
+    { "speaker": "A", "text": "Are we allowed to keep a pet?" },
+    { "speaker": "B", "text": "I'm afraid you aren't allowed to, but you can have fish." }
+  ],
+  "sentences": [
+    { "text": "You don't have to buy any furniture.", "meaning": "Bạn không cần phải mua đồ nội thất." },
+    { "text": "We aren't allowed to keep pets.", "meaning": "Chúng tôi không được phép nuôi thú cưng." },
+    { "text": "You have to pay a deposit.", "meaning": "Bạn phải đặt cọc." }
+  ],
+  "grammar": [
+    {
+      "title": "Have to / don't have to / must not",
+      "explanation": "'Have to' means it is necessary. 'Don't have to' means it is not necessary. 'Must not' means it is forbidden.",
+      "examples": [
+        { "text": "You have to sign the contract.", "meaning": "Bạn phải ký hợp đồng." },
+        { "text": "You mustn't smoke in the apartment.", "meaning": "Bạn không được hút thuốc trong căn hộ." }
+      ]
+    },
+    {
+      "title": "Be allowed to",
+      "explanation": "Use 'be allowed to + verb' to talk about permission. Question: Are we allowed to ...? Negative: aren't allowed to.",
+      "examples": [
+        { "text": "Are we allowed to paint the walls?", "meaning": "Chúng tôi có được sơn tường không?" },
+        { "text": "Tenants are not allowed to make noise after 10 p.m.", "meaning": "Người thuê không được gây ồn sau 10 giờ tối." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'chủ nhà'?", "options": ["Landlord", "Tenant", "Contract"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'người thuê nhà'?", "options": ["Landlord", "Tenant", "Deposit"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'tiền đặt cọc'?", "options": ["Rent", "Contract", "Deposit"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'có sẵn đồ đạc'?", "options": ["Furnished", "Rent", "Tenant"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'hợp đồng'?", "options": ["Deposit", "Contract", "Landlord"], "answer": 1 },
+    { "type": "multiple_choice", "question": "'You don't have to buy furniture' means:", "options": ["You can't buy furniture.", "You must buy furniture.", "It is not necessary to buy furniture."], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct word: You ___ smoke in the apartment. It is forbidden.", "options": ["mustn't", "don't have to", "have to"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct form: Are we allowed ___ the walls?", "options": ["paint", "to paint", "painting"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'Is the apartment furnished?' A good answer is:", "options": ["It is blue.", "I am ten.", "Yes, it is."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'We aren't allowed to keep pets.' mean?", "options": ["Chúng tôi không được phép nuôi thú cưng.", "Chúng tôi phải nuôi thú cưng.", "Chúng tôi không muốn nuôi thú cưng."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

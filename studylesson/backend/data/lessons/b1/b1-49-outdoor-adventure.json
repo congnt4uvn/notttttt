@@ -1,0 +1,57 @@
+{
+  "id": "b1-49-outdoor-adventure",
+  "level": "B1",
+  "order": 49,
+  "title": "Outdoor Adventures",
+  "description": "Describe hiking and camping trips and describe places in detail",
+  "vocabulary": [
+    { "word": "hike", "phonetic": "/haɪk/", "meaning": "đi bộ đường dài", "example": "We went for a hike in the mountains." },
+    { "word": "camp", "phonetic": "/kæmp/", "meaning": "cắm trại", "example": "We camped by the lake." },
+    { "word": "summit", "phonetic": "/ˈsʌmɪt/", "meaning": "đỉnh núi", "example": "We reached the summit at noon." },
+    { "word": "trail", "phonetic": "/treɪl/", "meaning": "đường mòn", "example": "The trail was steep." },
+    { "word": "view", "phonetic": "/vjuː/", "meaning": "cảnh quan", "example": "The view was breathtaking." },
+    { "word": "equipment", "phonetic": "/ɪˈkwɪpmənt/", "meaning": "dụng cụ, trang thiết bị", "example": "Bring the right equipment." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "How was your hiking trip?" },
+    { "speaker": "B", "text": "It was amazing. We climbed along a narrow trail up to the summit." },
+    { "speaker": "A", "text": "What was the view like?" },
+    { "speaker": "B", "text": "Breathtaking. We could see a beautiful green valley below us." }
+  ],
+  "sentences": [
+    { "text": "We climbed along a narrow trail up to the summit.", "meaning": "Chúng tôi leo theo một con đường mòn hẹp lên đỉnh núi." },
+    { "text": "We could see a beautiful green valley below us.", "meaning": "Chúng tôi có thể nhìn thấy một thung lũng xanh tuyệt đẹp bên dưới." },
+    { "text": "The view was breathtaking.", "meaning": "Khung cảnh thật ngoạn mục." }
+  ],
+  "grammar": [
+    {
+      "title": "Order of adjectives",
+      "explanation": "When you use several adjectives, the usual order is: opinion → size → age → shape → color → origin → material → noun.\nThứ tự tính từ: ý kiến, kích thước, tuổi, hình dạng, màu sắc, nguồn gốc, chất liệu.",
+      "examples": [
+        { "text": "a beautiful small wooden cabin", "meaning": "một căn nhà gỗ nhỏ xinh đẹp" },
+        { "text": "a lovely old stone bridge", "meaning": "một cây cầu đá cổ đáng yêu" }
+      ]
+    },
+    {
+      "title": "Prepositions of movement: along, up, down, across, through",
+      "explanation": "Use 'along' (the length of), 'up/down' (a slope), 'across' (from one side to the other) and 'through' (inside something).",
+      "examples": [
+        { "text": "We walked along the river.", "meaning": "Chúng tôi đi dọc theo con sông." },
+        { "text": "We walked through the forest and across a bridge.", "meaning": "Chúng tôi đi qua khu rừng và băng qua một cây cầu." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'đi bộ đường dài'?", "options": ["Hike", "Camp", "Trail"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'đỉnh núi'?", "options": ["Trail", "Summit", "View"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'đường mòn'?", "options": ["Hike", "Summit", "Trail"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'trang thiết bị'?", "options": ["Equipment", "View", "Camp"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct order: a ___ cabin.", "options": ["wooden small beautiful", "beautiful small wooden", "small wooden beautiful"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct order: a ___ bridge.", "options": ["stone old lovely", "old lovely stone", "lovely old stone"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct word: We walked ___ the river.", "options": ["along", "through", "across the length"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct word: We walked ___ the forest.", "options": ["along", "through", "up"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'What was the view like?' A good answer is:", "options": ["It is blue.", "I am ten.", "Breathtaking."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'The view was breathtaking.' mean?", "options": ["Khung cảnh thật ngoạn mục.", "Khung cảnh thật tối tăm.", "Khung cảnh thật nhàm chán."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

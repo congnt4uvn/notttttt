@@ -1,0 +1,57 @@
+{
+  "id": "b1-02-technology",
+  "level": "B1",
+  "order": 2,
+  "title": "Technology in Daily Life",
+  "description": "Discuss how technology helps and affects us",
+  "vocabulary": [
+    { "word": "device", "phonetic": "/dɪˈvaɪs/", "meaning": "thiết bị", "example": "I use many devices every day." },
+    { "word": "download", "phonetic": "/ˌdaʊnˈləʊd/", "meaning": "tải xuống", "example": "Download the app for free." },
+    { "word": "password", "phonetic": "/ˈpɑːswɜːd/", "meaning": "mật khẩu", "example": "Do not share your password." },
+    { "word": "online", "phonetic": "/ˌɒnˈlaɪn/", "meaning": "trực tuyến", "example": "I study English online." },
+    { "word": "useful", "phonetic": "/ˈjuːsfl/", "meaning": "hữu ích", "example": "This app is very useful." },
+    { "word": "addicted", "phonetic": "/əˈdɪktɪd/", "meaning": "nghiện", "example": "Many people are addicted to their phones." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "How much time do you spend on your phone every day?" },
+    { "speaker": "B", "text": "About four hours. I think I use it too much." },
+    { "speaker": "A", "text": "If you turn off the notifications, you will use it less." },
+    { "speaker": "B", "text": "That is a good idea. I will try it." }
+  ],
+  "sentences": [
+    { "text": "I study English online.", "meaning": "Tôi học tiếng Anh trực tuyến." },
+    { "text": "If I have time, I will download the app.", "meaning": "Nếu có thời gian, tôi sẽ tải ứng dụng." },
+    { "text": "Technology makes our lives easier.", "meaning": "Công nghệ làm cuộc sống của chúng ta dễ dàng hơn." }
+  ],
+  "grammar": [
+    {
+      "title": "First conditional: if + present, will + verb",
+      "explanation": "Use the first conditional for real or possible situations in the future.\nDùng câu điều kiện loại 1 cho tình huống có thể xảy ra trong tương lai.",
+      "examples": [
+        { "text": "If it rains, I will stay at home.", "meaning": "Nếu trời mưa, tôi sẽ ở nhà." },
+        { "text": "If you use your phone less, you will sleep better.", "meaning": "Nếu dùng điện thoại ít hơn, bạn sẽ ngủ ngon hơn." }
+      ]
+    },
+    {
+      "title": "Make + object + adjective",
+      "explanation": "Use 'make' to say that something changes a person or thing.",
+      "examples": [
+        { "text": "Technology makes life easier.", "meaning": "Công nghệ làm cuộc sống dễ dàng hơn." },
+        { "text": "This app makes learning fun.", "meaning": "Ứng dụng này làm việc học thú vị." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'thiết bị'?", "options": ["Device", "Password", "Online"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'tải xuống'?", "options": ["Apply", "Download", "Believe"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'mật khẩu'?", "options": ["Device", "Online", "Password"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'hữu ích'?", "options": ["Useful", "Addicted", "Online"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'nghiện'?", "options": ["Useful", "Addicted", "Responsible"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct word: If it rains, I ___ stay at home.", "options": ["am", "would", "will"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct word: If you ___ less, you will sleep better.", "options": ["use", "will use", "used to"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct word: This app makes learning ___.", "options": ["fun", "funnily", "to fun"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Someone says: 'I use my phone too much.' A helpful reply is:", "options": ["It is blue.", "If you turn off notifications, you will use it less.", "I am ten."], "answer": 1 },
+    { "type": "multiple_choice", "question": "What does 'Technology makes our lives easier.' mean?", "options": ["Công nghệ làm cuộc sống khó hơn.", "Công nghệ làm cuộc sống đắt hơn.", "Công nghệ làm cuộc sống dễ dàng hơn."], "answer": 2 }
+  ],
+  "pass_score": 70
+}

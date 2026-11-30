@@ -1,0 +1,210 @@
+{
+  "id": "b2-28-art-museums",
+  "level": "B2",
+  "order": 28,
+  "title": "Art and Museums",
+  "description": "Discuss art, exhibitions and cultural value",
+  "vocabulary": [
+    {
+      "word": "exhibition",
+      "phonetic": "/ˌeksɪˈbɪʃn/",
+      "meaning": "triển lãm",
+      "example": "The exhibition opens next week."
+    },
+    {
+      "word": "masterpiece",
+      "phonetic": "/ˈmɑːstəpiːs/",
+      "meaning": "kiệt tác",
+      "example": "It is a masterpiece."
+    },
+    {
+      "word": "curator",
+      "phonetic": "/kjʊˈreɪtə/",
+      "meaning": "người phụ trách bảo tàng",
+      "example": "The curator selected the works."
+    },
+    {
+      "word": "sculpture",
+      "phonetic": "/ˈskʌlptʃə/",
+      "meaning": "tác phẩm điêu khắc",
+      "example": "The sculpture is made of bronze."
+    },
+    {
+      "word": "abstract",
+      "phonetic": "/ˈæbstrækt/",
+      "meaning": "trừu tượng",
+      "example": "I don't understand abstract art."
+    },
+    {
+      "word": "masterful",
+      "phonetic": "/ˈmɑːstəfl/",
+      "meaning": "điêu luyện",
+      "example": "A masterful use of color."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "The exhibition, which was curated by a famous artist, opens next week."
+    },
+    {
+      "speaker": "B",
+      "text": "I've heard that the sculptures are made of recycled materials."
+    },
+    {
+      "speaker": "A",
+      "text": "Abstract art leaves some people cold, whereas others find it deeply moving."
+    },
+    {
+      "speaker": "B",
+      "text": "What I find striking is the masterful use of color."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "The exhibition, which was curated by a famous artist, opens next week.",
+      "meaning": "Triển lãm, do một nghệ sĩ nổi tiếng phụ trách, sẽ mở cửa vào tuần sau."
+    },
+    {
+      "text": "The sculptures are made of recycled materials.",
+      "meaning": "Các tác phẩm điêu khắc được làm từ vật liệu tái chế."
+    },
+    {
+      "text": "What I find striking is the masterful use of color.",
+      "meaning": "Điều tôi thấy ấn tượng là cách dùng màu điêu luyện."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Whereas / while for contrast",
+      "explanation": "Use 'whereas' or 'while' to contrast two ideas in one sentence.",
+      "examples": [
+        {
+          "text": "Some love abstract art, whereas others dislike it.",
+          "meaning": "Một số yêu nghệ thuật trừu tượng, trong khi số khác không thích."
+        },
+        {
+          "text": "He paints, while she sculpts.",
+          "meaning": "Anh ấy vẽ tranh, còn cô ấy điêu khắc."
+        }
+      ]
+    },
+    {
+      "title": "Cleft sentences",
+      "explanation": "Use 'What I find ... is ...' or 'It is ... that ...' for emphasis.",
+      "examples": [
+        {
+          "text": "What I admire is her technique.",
+          "meaning": "Điều tôi ngưỡng mộ là kỹ thuật của cô ấy."
+        },
+        {
+          "text": "It was the color that impressed me.",
+          "meaning": "Chính màu sắc đã gây ấn tượng với tôi."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'triển lãm'?",
+      "options": [
+        "exhibition",
+        "masterpiece",
+        "curator"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'kiệt tác'?",
+      "options": [
+        "curator",
+        "masterpiece",
+        "sculpture"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'người phụ trách bảo tàng'?",
+      "options": [
+        "sculpture",
+        "abstract",
+        "curator"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'tác phẩm điêu khắc'?",
+      "options": [
+        "sculpture",
+        "abstract",
+        "masterful"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'trừu tượng'?",
+      "options": [
+        "masterful",
+        "abstract",
+        "exhibition"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'điêu luyện'?",
+      "options": [
+        "exhibition",
+        "masterpiece",
+        "masterful"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the best word: Some love it, ___ others dislike it.",
+      "options": [
+        "because",
+        "whereas",
+        "so"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: ___ I admire is her technique.",
+      "options": [
+        "That",
+        "Whom",
+        "What"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: It was the color ___ impressed me.",
+      "options": [
+        "that",
+        "what",
+        "who is"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'It is a masterpiece.' mean?",
+      "options": [
+        "Đó là một bản sao.",
+        "Đó là một kiệt tác.",
+        "Đó là một tác phẩm bình thường."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

@@ -1,0 +1,58 @@
+{
+  "id": "a2-23-movies",
+  "level": "A2",
+  "order": 23,
+  "title": "Movies and Entertainment",
+  "description": "Talk about films and say what you thought of them",
+  "vocabulary": [
+    { "word": "film", "phonetic": "/fɪlm/", "meaning": "bộ phim", "example": "Have you seen that film?" },
+    { "word": "actor", "phonetic": "/ˈæktər/", "meaning": "diễn viên", "example": "He is my favorite actor." },
+    { "word": "boring", "phonetic": "/ˈbɔːrɪŋ/", "meaning": "chán", "example": "The film was boring." },
+    { "word": "exciting", "phonetic": "/ɪkˈsaɪtɪŋ/", "meaning": "thú vị, hào hứng", "example": "It was an exciting story." },
+    { "word": "comedy", "phonetic": "/ˈkɒmədi/", "meaning": "phim hài", "example": "I like comedies." },
+    { "word": "scary", "phonetic": "/ˈskeəri/", "meaning": "đáng sợ", "example": "The horror film was scary." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "What kind of films do you like?" },
+    { "speaker": "B", "text": "I like comedies. What about you?" },
+    { "speaker": "A", "text": "I prefer action films. I saw one last night. It was exciting." },
+    { "speaker": "B", "text": "I am interested in seeing it." }
+  ],
+  "sentences": [
+    { "text": "The film was boring.", "meaning": "Bộ phim chán." },
+    { "text": "I am interested in action films.", "meaning": "Tôi quan tâm đến phim hành động." },
+    { "text": "The horror film was scary.", "meaning": "Phim kinh dị rất đáng sợ." }
+  ],
+  "grammar": [
+    {
+      "title": "-ed and -ing adjectives",
+      "explanation": "Use -ing adjectives for the thing that causes the feeling (the film was boring). Use -ed adjectives for how a person feels (I was bored).\n-ing mô tả sự vật, -ed mô tả cảm xúc của người.",
+      "examples": [
+        { "text": "The film was boring.", "meaning": "Bộ phim chán." },
+        { "text": "I was bored.", "meaning": "Tôi cảm thấy chán." },
+        { "text": "She is interested in music.", "meaning": "Cô ấy quan tâm đến âm nhạc." }
+      ]
+    },
+    {
+      "title": "Asking about preferences",
+      "explanation": "Use 'What kind of ... do you like?' and 'Which do you prefer?' to ask about tastes.",
+      "examples": [
+        { "text": "What kind of films do you like?", "meaning": "Bạn thích thể loại phim nào?" },
+        { "text": "I prefer comedies.", "meaning": "Tôi thích phim hài hơn." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'bộ phim'?", "options": ["Film", "Actor", "Comedy"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'diễn viên'?", "options": ["Film", "Actor", "Scary"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'chán'?", "options": ["Exciting", "Scary", "Boring"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'đáng sợ'?", "options": ["Scary", "Boring", "Comedy"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct word: The film was ___. (the film causes the feeling)", "options": ["bored", "boring", "bore"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct word: I was ___ because the film was long. (my feeling)", "options": ["boring", "bore", "bored"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct word: She is ___ in music.", "options": ["interested", "interesting", "interest"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which question asks about film preferences?", "options": ["Where do you live?", "What kind of films do you like?", "How old are you?"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'What kind of films do you like?' The best answer is:", "options": ["It is blue.", "I am ten.", "I like comedies."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'The horror film was scary.' mean?", "options": ["Phim kinh dị rất đáng sợ.", "Phim kinh dị rất chán.", "Phim kinh dị rất vui."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

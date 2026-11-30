@@ -1,0 +1,210 @@
+{
+  "id": "b2-30-gender-equality",
+  "level": "B2",
+  "order": 30,
+  "title": "Gender Equality",
+  "description": "Discuss equal opportunities in work and society",
+  "vocabulary": [
+    {
+      "word": "equality",
+      "phonetic": "/ɪˈkwɒləti/",
+      "meaning": "sự bình đẳng",
+      "example": "Equality is a basic right."
+    },
+    {
+      "word": "discrimination",
+      "phonetic": "/dɪˌskrɪmɪˈneɪʃn/",
+      "meaning": "sự phân biệt đối xử",
+      "example": "Discrimination is illegal."
+    },
+    {
+      "word": "pay gap",
+      "phonetic": "/peɪ ɡæp/",
+      "meaning": "chênh lệch lương",
+      "example": "The gender pay gap still exists."
+    },
+    {
+      "word": "stereotype",
+      "phonetic": "/ˈsteriətaɪp/",
+      "meaning": "định kiến",
+      "example": "Break the stereotype."
+    },
+    {
+      "word": "opportunity",
+      "phonetic": "/ˌɒpəˈtjuːnəti/",
+      "meaning": "cơ hội",
+      "example": "Everyone deserves equal opportunities."
+    },
+    {
+      "word": "empower",
+      "phonetic": "/ɪmˈpaʊə/",
+      "meaning": "trao quyền",
+      "example": "Education empowers girls."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "Women are still paid less than men for the same work."
+    },
+    {
+      "speaker": "B",
+      "text": "It is high time something was done about it."
+    },
+    {
+      "speaker": "A",
+      "text": "If women had been given equal opportunities earlier, the gap would be smaller today."
+    },
+    {
+      "speaker": "B",
+      "text": "Education is what empowers girls and changes attitudes."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "It is high time something was done about it.",
+      "meaning": "Đã đến lúc phải làm gì đó về việc này."
+    },
+    {
+      "text": "If women had been given equal opportunities, the gap would be smaller today.",
+      "meaning": "Nếu phụ nữ được trao cơ hội bình đẳng sớm hơn, khoảng cách ngày nay đã nhỏ hơn."
+    },
+    {
+      "text": "Education empowers girls.",
+      "meaning": "Giáo dục trao quyền cho các cô gái."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "It's (high) time + past simple",
+      "explanation": "Use 'It's time / It's high time + subject + past simple' for something that should be done now.",
+      "examples": [
+        {
+          "text": "It's high time we acted.",
+          "meaning": "Đã đến lúc chúng ta hành động."
+        },
+        {
+          "text": "It's time you went to bed.",
+          "meaning": "Đã đến lúc bạn đi ngủ."
+        }
+      ]
+    },
+    {
+      "title": "Mixed conditionals",
+      "explanation": "Mix past and present: If A had happened, B would be true now.",
+      "examples": [
+        {
+          "text": "If she had been promoted, she would be a manager now.",
+          "meaning": "Nếu cô ấy được thăng chức, giờ cô ấy đã là quản lý."
+        },
+        {
+          "text": "If I were braver, I would have spoken up.",
+          "meaning": "Nếu tôi dũng cảm hơn, tôi đã lên tiếng."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự bình đẳng'?",
+      "options": [
+        "equality",
+        "discrimination",
+        "pay gap"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự phân biệt đối xử'?",
+      "options": [
+        "pay gap",
+        "discrimination",
+        "stereotype"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'chênh lệch lương'?",
+      "options": [
+        "stereotype",
+        "opportunity",
+        "pay gap"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'định kiến'?",
+      "options": [
+        "stereotype",
+        "opportunity",
+        "empower"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'cơ hội'?",
+      "options": [
+        "empower",
+        "opportunity",
+        "equality"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'trao quyền'?",
+      "options": [
+        "equality",
+        "discrimination",
+        "empower"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: It's high time we ___.",
+      "options": [
+        "act",
+        "acted",
+        "will act"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: If she had been promoted, she ___ a manager now.",
+      "options": [
+        "would have been",
+        "will be",
+        "would be"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: It's time you ___ to bed.",
+      "options": [
+        "went",
+        "go",
+        "going"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'The gender pay gap still exists.' mean?",
+      "options": [
+        "Khoảng cách lương đã biến mất.",
+        "Khoảng cách lương theo giới vẫn tồn tại.",
+        "Phụ nữ được trả lương cao hơn."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

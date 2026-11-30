@@ -1,0 +1,57 @@
+{
+  "id": "a2-21-arrangements",
+  "level": "A2",
+  "order": 21,
+  "title": "Making Arrangements",
+  "description": "Arrange to meet friends and talk about plans",
+  "vocabulary": [
+    { "word": "meet", "phonetic": "/miːt/", "meaning": "gặp", "example": "Let's meet at the cafe." },
+    { "word": "free", "phonetic": "/friː/", "meaning": "rảnh rỗi", "example": "Are you free on Saturday?" },
+    { "word": "arrange", "phonetic": "/əˈreɪndʒ/", "meaning": "sắp xếp", "example": "We arranged a meeting for Monday." },
+    { "word": "cinema", "phonetic": "/ˈsɪnəmə/", "meaning": "rạp chiếu phim", "example": "We are going to the cinema tonight." },
+    { "word": "later", "phonetic": "/ˈleɪtər/", "meaning": "sau đó", "example": "See you later." },
+    { "word": "how about", "phonetic": "/haʊ əˈbaʊt/", "meaning": "thế còn ... thì sao", "example": "How about Friday evening?" }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "Are you free this weekend?" },
+    { "speaker": "B", "text": "I am meeting my cousin on Saturday. How about Sunday?" },
+    { "speaker": "A", "text": "Sunday is fine. Let's go to the cinema." },
+    { "speaker": "B", "text": "Great. I'm meeting you outside at six." }
+  ],
+  "sentences": [
+    { "text": "Are you free on Saturday?", "meaning": "Bạn có rảnh vào thứ Bảy không?" },
+    { "text": "I am meeting my cousin on Saturday.", "meaning": "Tôi sẽ gặp anh/chị họ vào thứ Bảy." },
+    { "text": "How about Sunday?", "meaning": "Chủ nhật thì sao?" }
+  ],
+  "grammar": [
+    {
+      "title": "Present continuous for future arrangements",
+      "explanation": "Use am / is / are + verb-ing for plans that are already arranged, often with a future time.\nDùng hiện tại tiếp diễn cho kế hoạch đã được sắp xếp.",
+      "examples": [
+        { "text": "I am meeting Anna at six.", "meaning": "Tôi sẽ gặp Anna lúc sáu giờ." },
+        { "text": "We are going to the cinema tonight.", "meaning": "Tối nay chúng tôi sẽ đi xem phim." }
+      ]
+    },
+    {
+      "title": "Suggestions: Let's / How about / Shall we",
+      "explanation": "Use 'Let's + verb', 'How about + noun / -ing' and 'Shall we + verb?' to make suggestions.",
+      "examples": [
+        { "text": "Let's go to the park.", "meaning": "Chúng ta đi công viên nhé." },
+        { "text": "How about having dinner together?", "meaning": "Ăn tối cùng nhau thì sao?" }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'gặp'?", "options": ["Meet", "Free", "Arrange"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'rảnh rỗi'?", "options": ["Later", "Free", "Meet"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'sắp xếp'?", "options": ["Meet", "Free", "Arrange"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'rạp chiếu phim'?", "options": ["Cinema", "Party", "Hotel"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct form: I ___ meeting Anna at six.", "options": ["is", "am", "are"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct form: We ___ going to the cinema tonight.", "options": ["am", "is", "are"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which sentence makes a suggestion?", "options": ["Let's go to the park.", "I went to the park.", "I am at the park."], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct form: How about ___ dinner together?", "options": ["have", "having", "to have"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'Are you free this weekend?' A good answer is:", "options": ["It is blue.", "I am ten.", "Yes, I am free on Sunday."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'I am meeting my cousin on Saturday.' mean?", "options": ["Tôi sẽ gặp anh/chị họ vào thứ Bảy.", "Tôi đã gặp anh/chị họ vào thứ Bảy.", "Tôi không gặp anh/chị họ."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

@@ -1,0 +1,57 @@
+{
+  "id": "b1-21-books-reading",
+  "level": "B1",
+  "order": 21,
+  "title": "Books and Reading",
+  "description": "Talk about books you have read and recommend them",
+  "vocabulary": [
+    { "word": "novel", "phonetic": "/ˈnɒvl/", "meaning": "tiểu thuyết", "example": "I am reading a novel." },
+    { "word": "author", "phonetic": "/ˈɔːθər/", "meaning": "tác giả", "example": "Who is the author of this book?" },
+    { "word": "plot", "phonetic": "/plɒt/", "meaning": "cốt truyện", "example": "The plot was easy to follow." },
+    { "word": "character", "phonetic": "/ˈkærəktər/", "meaning": "nhân vật", "example": "My favorite character is the detective." },
+    { "word": "recommend", "phonetic": "/ˌrekəˈmend/", "meaning": "giới thiệu, đề xuất", "example": "I recommend this book." },
+    { "word": "bestseller", "phonetic": "/ˌbestˈselər/", "meaning": "sách bán chạy", "example": "It was a bestseller last year." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "Have you read any good books lately?" },
+    { "speaker": "B", "text": "Yes, I have just finished a novel which was written by a famous author." },
+    { "speaker": "A", "text": "What was it about?" },
+    { "speaker": "B", "text": "It is about a detective, whose job is to solve difficult cases. I really recommend it." }
+  ],
+  "sentences": [
+    { "text": "I have just finished a novel.", "meaning": "Tôi vừa đọc xong một cuốn tiểu thuyết." },
+    { "text": "The book was written by a famous author.", "meaning": "Cuốn sách được viết bởi một tác giả nổi tiếng." },
+    { "text": "I really recommend it.", "meaning": "Tôi thực sự giới thiệu nó." }
+  ],
+  "grammar": [
+    {
+      "title": "Non-defining relative clauses",
+      "explanation": "Non-defining relative clauses give extra information. Use commas and use 'who', 'which' or 'whose' (not 'that').\nMệnh đề quan hệ không xác định cung cấp thêm thông tin, có dấu phẩy.",
+      "examples": [
+        { "text": "Anna, who lives next door, loves reading.", "meaning": "Anna, người sống bên cạnh, rất thích đọc sách." },
+        { "text": "The book, which I bought yesterday, is great.", "meaning": "Cuốn sách, cái mà tôi mua hôm qua, rất hay." }
+      ]
+    },
+    {
+      "title": "Present perfect with just",
+      "explanation": "Use 'have/has just + past participle' for something that happened a short time ago.",
+      "examples": [
+        { "text": "I have just finished the book.", "meaning": "Tôi vừa đọc xong cuốn sách." },
+        { "text": "She has just arrived.", "meaning": "Cô ấy vừa mới đến." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'tiểu thuyết'?", "options": ["Novel", "Author", "Plot"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'tác giả'?", "options": ["Character", "Author", "Plot"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'cốt truyện'?", "options": ["Novel", "Character", "Plot"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'nhân vật'?", "options": ["Character", "Author", "Novel"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'giới thiệu, đề xuất'?", "options": ["Plot", "Recommend", "Author"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct word: Anna, ___ lives next door, loves reading.", "options": ["which", "that", "who"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct word: The book, ___ I bought yesterday, is great.", "options": ["which", "who", "whom is"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct form: I have just ___ the book.", "options": ["finish", "finished", "finishing"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'Have you read any good books lately?' A good answer is:", "options": ["It is blue.", "I am ten.", "Yes, I have just finished a novel."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'I really recommend it.' mean?", "options": ["Tôi thực sự giới thiệu nó.", "Tôi không thích nó.", "Tôi đã đọc nó rồi."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

@@ -1,0 +1,210 @@
+{
+  "id": "b2-31-language-learning",
+  "level": "B2",
+  "order": 31,
+  "title": "Language Learning Strategies",
+  "description": "Discuss effective ways to learn languages",
+  "vocabulary": [
+    {
+      "word": "immersion",
+      "phonetic": "/ɪˈmɜːʃn/",
+      "meaning": "học bằng cách hòa mình",
+      "example": "Immersion helps you learn fast."
+    },
+    {
+      "word": "bilingual",
+      "phonetic": "/baɪˈlɪŋɡwəl/",
+      "meaning": "song ngữ",
+      "example": "She is bilingual."
+    },
+    {
+      "word": "accent",
+      "phonetic": "/ˈæksnt/",
+      "meaning": "giọng nói",
+      "example": "He has a strong accent."
+    },
+    {
+      "word": "pronunciation",
+      "phonetic": "/prəˌnʌnsiˈeɪʃn/",
+      "meaning": "cách phát âm",
+      "example": "Pronunciation takes practice."
+    },
+    {
+      "word": "fluency",
+      "phonetic": "/ˈfluːənsi/",
+      "meaning": "sự trôi chảy",
+      "example": "Fluency comes with practice."
+    },
+    {
+      "word": "idiom",
+      "phonetic": "/ˈɪdiəm/",
+      "meaning": "thành ngữ",
+      "example": "Idioms are hard to translate."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "Having lived abroad, she speaks the language fluently."
+    },
+    {
+      "speaker": "B",
+      "text": "It took her years to get used to speaking without hesitating."
+    },
+    {
+      "speaker": "A",
+      "text": "The more she practiced, the more confident she became."
+    },
+    {
+      "speaker": "B",
+      "text": "Rather than memorizing lists, she learned words in context."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "Having lived abroad, she speaks fluently.",
+      "meaning": "Vì đã sống ở nước ngoài, cô ấy nói rất trôi chảy."
+    },
+    {
+      "text": "The more she practiced, the more confident she became.",
+      "meaning": "Càng luyện tập, cô ấy càng tự tin."
+    },
+    {
+      "text": "Rather than memorizing lists, she learned words in context.",
+      "meaning": "Thay vì học thuộc danh sách, cô ấy học từ trong ngữ cảnh."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Rather than + -ing / noun",
+      "explanation": "Use 'rather than' to show what you chose not to do.",
+      "examples": [
+        {
+          "text": "Rather than complain, he acted.",
+          "meaning": "Thay vì phàn nàn, anh ấy hành động."
+        },
+        {
+          "text": "I'd walk rather than drive.",
+          "meaning": "Tôi thà đi bộ còn hơn lái xe."
+        }
+      ]
+    },
+    {
+      "title": "Perfect participle",
+      "explanation": "Use 'having + past participle' for something that happened before the main action.",
+      "examples": [
+        {
+          "text": "Having studied hard, she passed.",
+          "meaning": "Vì đã học chăm, cô ấy đã đậu."
+        },
+        {
+          "text": "Having finished, we left.",
+          "meaning": "Sau khi hoàn thành, chúng tôi rời đi."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'học bằng cách hòa mình'?",
+      "options": [
+        "immersion",
+        "bilingual",
+        "accent"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'song ngữ'?",
+      "options": [
+        "accent",
+        "bilingual",
+        "pronunciation"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'giọng nói'?",
+      "options": [
+        "pronunciation",
+        "fluency",
+        "accent"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'cách phát âm'?",
+      "options": [
+        "pronunciation",
+        "fluency",
+        "idiom"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự trôi chảy'?",
+      "options": [
+        "idiom",
+        "fluency",
+        "immersion"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'thành ngữ'?",
+      "options": [
+        "immersion",
+        "bilingual",
+        "idiom"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: ___ studied hard, she passed.",
+      "options": [
+        "Had",
+        "Having",
+        "To have"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: ___ than complain, he acted.",
+      "options": [
+        "Better",
+        "More",
+        "Rather"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: The ___ she practiced, the more confident she became.",
+      "options": [
+        "more",
+        "most",
+        "much"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Fluency comes with practice.' mean?",
+      "options": [
+        "Luyện tập làm mất sự trôi chảy.",
+        "Sự trôi chảy đến từ luyện tập.",
+        "Sự trôi chảy là bẩm sinh."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

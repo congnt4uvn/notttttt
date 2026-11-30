@@ -1,0 +1,57 @@
+{
+  "id": "a1-43-feeling-sick",
+  "level": "A1",
+  "order": 43,
+  "title": "Feeling Sick",
+  "description": "Say what is wrong and ask for help",
+  "vocabulary": [
+    { "word": "sick", "phonetic": "/sɪk/", "meaning": "ốm", "example": "I am sick today." },
+    { "word": "headache", "phonetic": "/ˈhedeɪk/", "meaning": "đau đầu", "example": "I have a headache." },
+    { "word": "stomachache", "phonetic": "/ˈstʌməkeɪk/", "meaning": "đau bụng", "example": "He has a stomachache." },
+    { "word": "cold", "phonetic": "/kəʊld/", "meaning": "cảm lạnh", "example": "She has a cold." },
+    { "word": "doctor", "phonetic": "/ˈdɒktər/", "meaning": "bác sĩ", "example": "I see a doctor." },
+    { "word": "medicine", "phonetic": "/ˈmedsn/", "meaning": "thuốc", "example": "Take the medicine." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "What is the matter?" },
+    { "speaker": "B", "text": "I have a headache." },
+    { "speaker": "A", "text": "Go home and rest. Take some medicine." },
+    { "speaker": "B", "text": "Thank you." }
+  ],
+  "sentences": [
+    { "text": "I have a headache.", "meaning": "Tôi bị đau đầu." },
+    { "text": "She has a cold.", "meaning": "Cô ấy bị cảm lạnh." },
+    { "text": "Go to the doctor.", "meaning": "Hãy đi gặp bác sĩ." }
+  ],
+  "grammar": [
+    {
+      "title": "Have / has with illnesses",
+      "explanation": "Use 'have' with I / you / we / they and 'has' with he / she / it: I have a cold. She has a headache.",
+      "examples": [
+        { "text": "I have a cold.", "meaning": "Tôi bị cảm lạnh." },
+        { "text": "He has a stomachache.", "meaning": "Anh ấy bị đau bụng." }
+      ]
+    },
+    {
+      "title": "What is the matter?",
+      "explanation": "Ask 'What is the matter?' when someone looks sick or sad.",
+      "examples": [
+        { "text": "What is the matter?", "meaning": "Bạn bị sao vậy?" },
+        { "text": "I feel sick.", "meaning": "Tôi thấy mệt, buồn nôn." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'ốm'?", "options": ["Sick", "Doctor", "Medicine"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'đau đầu'?", "options": ["Stomachache", "Headache", "Cold"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'đau bụng'?", "options": ["Headache", "Cold", "Stomachache"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'bác sĩ'?", "options": ["Doctor", "Medicine", "Sick"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'thuốc'?", "options": ["Doctor", "Medicine", "Cold"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct word: She ___ a cold.", "options": ["have", "are", "has"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct word: I ___ a headache.", "options": ["have", "has", "am"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Someone looks sick. You ask:", "options": ["Where are you?", "What is the matter?", "How old are you?"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'What is the matter?' A good answer is:", "options": ["It is blue.", "I am ten.", "I have a headache."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'She has a cold.' mean?", "options": ["Cô ấy bị cảm lạnh.", "Cô ấy bị đau đầu.", "Cô ấy thấy lạnh."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

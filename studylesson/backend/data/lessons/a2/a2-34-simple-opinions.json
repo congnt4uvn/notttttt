@@ -1,0 +1,210 @@
+{
+  "id": "a2-34-simple-opinions",
+  "level": "A2",
+  "order": 34,
+  "title": "Giving Your Opinion",
+  "description": "Say what you think and agree or disagree",
+  "vocabulary": [
+    {
+      "word": "opinion",
+      "phonetic": "/əˈpɪnjən/",
+      "meaning": "ý kiến",
+      "example": "What is your opinion?"
+    },
+    {
+      "word": "agree",
+      "phonetic": "/əˈɡriː/",
+      "meaning": "đồng ý",
+      "example": "I agree with you."
+    },
+    {
+      "word": "disagree",
+      "phonetic": "/ˌdɪsəˈɡriː/",
+      "meaning": "không đồng ý",
+      "example": "I disagree with him."
+    },
+    {
+      "word": "maybe",
+      "phonetic": "/ˈmeɪbi/",
+      "meaning": "có lẽ",
+      "example": "Maybe you are right."
+    },
+    {
+      "word": "exactly",
+      "phonetic": "/ɪɡˈzæktli/",
+      "meaning": "chính xác",
+      "example": "Exactly! That is true."
+    },
+    {
+      "word": "I think",
+      "phonetic": "/aɪ θɪŋk/",
+      "meaning": "tôi nghĩ",
+      "example": "I think it is a good idea."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "I think English is easy."
+    },
+    {
+      "speaker": "B",
+      "text": "I disagree. I think it is difficult."
+    },
+    {
+      "speaker": "A",
+      "text": "Why do you think so?"
+    },
+    {
+      "speaker": "B",
+      "text": "Because the grammar is complicated. But maybe you are right about speaking."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "I think it is a good idea.",
+      "meaning": "Tôi nghĩ đó là một ý hay."
+    },
+    {
+      "text": "I agree with you.",
+      "meaning": "Tôi đồng ý với bạn."
+    },
+    {
+      "text": "I don't agree with him.",
+      "meaning": "Tôi không đồng ý với anh ấy."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "I think / I don't think",
+      "explanation": "Use 'I think + clause' to give an opinion. For a negative opinion say 'I don't think + clause'.",
+      "examples": [
+        {
+          "text": "I think the film is good.",
+          "meaning": "Tôi nghĩ bộ phim hay."
+        },
+        {
+          "text": "I don't think it is expensive.",
+          "meaning": "Tôi không nghĩ nó đắt."
+        }
+      ]
+    },
+    {
+      "title": "Agreeing and disagreeing",
+      "explanation": "Agree: I agree. / Exactly. Disagree: I don't agree. / I'm not sure.",
+      "examples": [
+        {
+          "text": "I agree with you.",
+          "meaning": "Tôi đồng ý với bạn."
+        },
+        {
+          "text": "I'm not sure about that.",
+          "meaning": "Tôi không chắc về điều đó."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'ý kiến'?",
+      "options": [
+        "opinion",
+        "agree",
+        "disagree"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'đồng ý'?",
+      "options": [
+        "disagree",
+        "agree",
+        "maybe"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'không đồng ý'?",
+      "options": [
+        "maybe",
+        "exactly",
+        "disagree"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'có lẽ'?",
+      "options": [
+        "maybe",
+        "exactly",
+        "I think"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'chính xác'?",
+      "options": [
+        "I think",
+        "exactly",
+        "opinion"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'tôi nghĩ'?",
+      "options": [
+        "opinion",
+        "agree",
+        "I think"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: I ___ it is a good idea.",
+      "options": [
+        "thinks to",
+        "think",
+        "am think"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: I ___ with you. (same opinion)",
+      "options": [
+        "am agree",
+        "agrees",
+        "agree"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Someone says: 'English is easy.' To disagree you say:",
+      "options": [
+        "I don't agree. I think it is difficult.",
+        "I agree.",
+        "I am ten."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'I'm not sure about that.' mean?",
+      "options": [
+        "Tôi chắc chắn về điều đó.",
+        "Tôi không chắc về điều đó.",
+        "Tôi không biết bạn."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

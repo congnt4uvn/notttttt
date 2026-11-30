@@ -1,0 +1,210 @@
+{
+  "id": "b2-43-film-analysis",
+  "level": "B2",
+  "order": 43,
+  "title": "Film Analysis",
+  "description": "Analyze plot, characters and techniques in a film",
+  "vocabulary": [
+    {
+      "word": "plot",
+      "phonetic": "/plɒt/",
+      "meaning": "cốt truyện",
+      "example": "The plot was gripping."
+    },
+    {
+      "word": "screenplay",
+      "phonetic": "/ˈskriːnpleɪ/",
+      "meaning": "kịch bản phim",
+      "example": "The screenplay won an award."
+    },
+    {
+      "word": "cinematography",
+      "phonetic": "/ˌsɪnɪməˈtɒɡrəfi/",
+      "meaning": "kỹ thuật quay phim",
+      "example": "The cinematography was stunning."
+    },
+    {
+      "word": "director",
+      "phonetic": "/dəˈrektə/",
+      "meaning": "đạo diễn",
+      "example": "The director has a unique style."
+    },
+    {
+      "word": "portray",
+      "phonetic": "/pɔːˈtreɪ/",
+      "meaning": "thể hiện, khắc họa",
+      "example": "She portrays a lawyer."
+    },
+    {
+      "word": "critically acclaimed",
+      "phonetic": "/ˈkrɪtɪkli əˈkleɪmd/",
+      "meaning": "được giới phê bình đánh giá cao",
+      "example": "The film was critically acclaimed."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "The film, which was directed by a newcomer, was critically acclaimed."
+    },
+    {
+      "speaker": "B",
+      "text": "What stood out was the cinematography, which was nothing short of stunning."
+    },
+    {
+      "speaker": "A",
+      "text": "The lead actor, whose performance won an award, portrays a lawyer."
+    },
+    {
+      "speaker": "B",
+      "text": "I'd have enjoyed it more had the plot been less predictable."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "The film, which was directed by a newcomer, was acclaimed.",
+      "meaning": "Bộ phim, do một đạo diễn mới đạo diễn, được đánh giá cao."
+    },
+    {
+      "text": "The lead actor, whose performance won an award, portrays a lawyer.",
+      "meaning": "Nam diễn viên chính, người có màn trình diễn đoạt giải, vào vai một luật sư."
+    },
+    {
+      "text": "I'd have enjoyed it more had the plot been less predictable.",
+      "meaning": "Tôi sẽ thích nó hơn nếu cốt truyện ít đoán trước được hơn."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Whose in relative clauses",
+      "explanation": "Use 'whose' for possession: The actor, whose performance won an award, ...",
+      "examples": [
+        {
+          "text": "The director, whose film won, spoke.",
+          "meaning": "Đạo diễn, người có bộ phim thắng giải, đã phát biểu."
+        },
+        {
+          "text": "A film whose plot is weak fails.",
+          "meaning": "Một bộ phim có cốt truyện yếu sẽ thất bại."
+        }
+      ]
+    },
+    {
+      "title": "Had + subject + participle (inverted conditional)",
+      "explanation": "Use 'Had + subject + past participle' for an unreal past condition.",
+      "examples": [
+        {
+          "text": "Had the plot been stronger, I'd have loved it.",
+          "meaning": "Nếu cốt truyện hay hơn, tôi đã yêu nó."
+        },
+        {
+          "text": "Had I known, I'd have gone.",
+          "meaning": "Nếu tôi biết, tôi đã đi."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'cốt truyện'?",
+      "options": [
+        "plot",
+        "screenplay",
+        "cinematography"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'kịch bản phim'?",
+      "options": [
+        "cinematography",
+        "screenplay",
+        "director"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'kỹ thuật quay phim'?",
+      "options": [
+        "director",
+        "portray",
+        "cinematography"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'đạo diễn'?",
+      "options": [
+        "director",
+        "portray",
+        "critically acclaimed"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'thể hiện, khắc họa'?",
+      "options": [
+        "critically acclaimed",
+        "portray",
+        "plot"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'được giới phê bình đánh giá cao'?",
+      "options": [
+        "plot",
+        "screenplay",
+        "critically acclaimed"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: The actor, ___ performance won an award, spoke.",
+      "options": [
+        "who",
+        "whose",
+        "which"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: ___ the plot been stronger, I'd have loved it.",
+      "options": [
+        "Has",
+        "If had",
+        "Had"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: The film, ___ was critically acclaimed, is on TV.",
+      "options": [
+        "which",
+        "who",
+        "whom"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'The cinematography was stunning.' mean?",
+      "options": [
+        "Kỹ thuật quay phim kém.",
+        "Kỹ thuật quay phim thật tuyệt vời.",
+        "Cốt truyện nhàm chán."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

@@ -1,0 +1,57 @@
+{
+  "id": "b1-31-crime-safety",
+  "level": "B1",
+  "order": 31,
+  "title": "Crime and Safety",
+  "description": "Report incidents and talk about staying safe",
+  "vocabulary": [
+    { "word": "steal", "phonetic": "/stiːl/", "meaning": "ăn cắp", "example": "Someone stole my bag." },
+    { "word": "thief", "phonetic": "/θiːf/", "meaning": "tên trộm", "example": "The thief ran away." },
+    { "word": "witness", "phonetic": "/ˈwɪtnəs/", "meaning": "nhân chứng", "example": "She was a witness to the accident." },
+    { "word": "report", "phonetic": "/rɪˈpɔːt/", "meaning": "trình báo", "example": "I reported the theft to the police." },
+    { "word": "safe", "phonetic": "/seɪf/", "meaning": "an toàn", "example": "This area is safe at night." },
+    { "word": "arrest", "phonetic": "/əˈrest/", "meaning": "bắt giữ", "example": "The police arrested the thief." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "I'd like to report a theft. My phone was stolen this morning." },
+    { "speaker": "B", "text": "Where was it stolen?" },
+    { "speaker": "A", "text": "At the bus station. A man took it while I was waiting." },
+    { "speaker": "B", "text": "Did anyone see what happened?" }
+  ],
+  "sentences": [
+    { "text": "My phone was stolen this morning.", "meaning": "Điện thoại của tôi bị đánh cắp sáng nay." },
+    { "text": "The police arrested the thief.", "meaning": "Cảnh sát đã bắt tên trộm." },
+    { "text": "A man took my bag while I was waiting.", "meaning": "Một người đàn ông lấy túi của tôi khi tôi đang chờ." }
+  ],
+  "grammar": [
+    {
+      "title": "Past simple passive",
+      "explanation": "Use 'was / were + past participle' to say what happened to someone or something. Add 'by + doer' when it matters.",
+      "examples": [
+        { "text": "My bag was stolen.", "meaning": "Túi của tôi bị đánh cắp." },
+        { "text": "The thief was arrested by the police.", "meaning": "Tên trộm bị cảnh sát bắt." }
+      ]
+    },
+    {
+      "title": "Past continuous with while",
+      "explanation": "Use the past continuous for the longer background action and the past simple for the short event.",
+      "examples": [
+        { "text": "My phone was stolen while I was waiting for the bus.", "meaning": "Điện thoại bị đánh cắp khi tôi đang chờ xe buýt." },
+        { "text": "While she was walking home, she saw an accident.", "meaning": "Khi đang đi bộ về nhà, cô ấy chứng kiến một vụ tai nạn." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'ăn cắp'?", "options": ["Steal", "Arrest", "Report"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'tên trộm'?", "options": ["Witness", "Thief", "Safe"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'nhân chứng'?", "options": ["Thief", "Safe", "Witness"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'bắt giữ'?", "options": ["Arrest", "Steal", "Report"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'trình báo'?", "options": ["Steal", "Report", "Safe"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct passive: My bag ___ stolen.", "options": ["is", "were", "was"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct passive: The thief ___ arrested by the police.", "options": ["was", "were", "has"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct form: My phone was stolen while I ___ for the bus.", "options": ["waited", "was waiting", "wait"], "answer": 1 },
+    { "type": "multiple_choice", "question": "A police officer asks: 'Did anyone see what happened?' A good answer is:", "options": ["It is blue.", "I am ten.", "Yes, there was a witness."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'The police arrested the thief.' mean?", "options": ["Cảnh sát đã bắt tên trộm.", "Tên trộm đã bỏ trốn.", "Cảnh sát đã mất điện thoại."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

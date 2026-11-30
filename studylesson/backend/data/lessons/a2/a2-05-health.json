@@ -1,0 +1,57 @@
+{
+  "id": "a2-05-health",
+  "level": "A2",
+  "order": 5,
+  "title": "Health and Advice",
+  "description": "Talk about illness and give simple advice",
+  "vocabulary": [
+    { "word": "headache", "phonetic": "/ˈhedeɪk/", "meaning": "đau đầu", "example": "I have a headache." },
+    { "word": "fever", "phonetic": "/ˈfiːvər/", "meaning": "sốt", "example": "He has a fever." },
+    { "word": "medicine", "phonetic": "/ˈmedsn/", "meaning": "thuốc", "example": "Take this medicine twice a day." },
+    { "word": "rest", "phonetic": "/rest/", "meaning": "nghỉ ngơi", "example": "You should rest at home." },
+    { "word": "healthy", "phonetic": "/ˈhelθi/", "meaning": "khỏe mạnh", "example": "Fruit is healthy." },
+    { "word": "sick", "phonetic": "/sɪk/", "meaning": "ốm, bệnh", "example": "She is sick today." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "You look sick. What is the matter?" },
+    { "speaker": "B", "text": "I have a headache and a fever." },
+    { "speaker": "A", "text": "You should take some medicine and rest." },
+    { "speaker": "B", "text": "Thanks, I will go home now." }
+  ],
+  "sentences": [
+    { "text": "I have a headache.", "meaning": "Tôi bị đau đầu." },
+    { "text": "You should drink more water.", "meaning": "Bạn nên uống nhiều nước hơn." },
+    { "text": "You shouldn't stay up late.", "meaning": "Bạn không nên thức khuya." }
+  ],
+  "grammar": [
+    {
+      "title": "Should / shouldn't",
+      "explanation": "Use 'should' to give advice. Use 'shouldn't' for things that are not a good idea. The verb after 'should' does not change.\nDùng 'should' để khuyên nhủ.",
+      "examples": [
+        { "text": "You should rest.", "meaning": "Bạn nên nghỉ ngơi." },
+        { "text": "He shouldn't eat too much sugar.", "meaning": "Anh ấy không nên ăn quá nhiều đường." }
+      ]
+    },
+    {
+      "title": "What's the matter?",
+      "explanation": "Ask 'What's the matter?' or 'What's wrong?' when someone looks ill or unhappy.",
+      "examples": [
+        { "text": "What's the matter?", "meaning": "Bạn bị làm sao vậy?" },
+        { "text": "I have a fever.", "meaning": "Tôi bị sốt." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'đau đầu'?", "options": ["Headache", "Fever", "Medicine"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'sốt'?", "options": ["Rest", "Fever", "Sick"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'thuốc'?", "options": ["Healthy", "Fever", "Medicine"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'khỏe mạnh'?", "options": ["Healthy", "Sick", "Rest"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'ốm, bệnh'?", "options": ["Healthy", "Sick", "Medicine"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'nghỉ ngơi'?", "options": ["Fever", "Sick", "Rest"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct word: You ___ rest at home.", "options": ["should", "shoulds", "shouldn't to"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the best advice for a person with a fever:", "options": ["You should run.", "You should rest and drink water.", "You should stay up late."], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'What's the matter?' The best answer is:", "options": ["It is blue.", "I am ten.", "I have a headache."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'You shouldn't stay up late.' mean?", "options": ["Bạn không nên thức khuya.", "Bạn nên thức khuya.", "Bạn không thể ngủ."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

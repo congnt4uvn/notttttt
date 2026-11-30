@@ -1,0 +1,210 @@
+{
+  "id": "c2-38-science-fiction",
+  "level": "C2",
+  "order": 38,
+  "title": "Science Fiction",
+  "description": "Discuss speculative fiction and its social commentary",
+  "vocabulary": [
+    {
+      "word": "dystopia",
+      "phonetic": "/dɪsˈtəʊpiə/",
+      "meaning": "xã hội phản địa đàng",
+      "example": "The novel depicts a bleak dystopia."
+    },
+    {
+      "word": "speculative",
+      "phonetic": "/ˈspekjələtɪv/",
+      "meaning": "mang tính suy đoán",
+      "example": "Speculative fiction imagines the future."
+    },
+    {
+      "word": "allegory",
+      "phonetic": "/ˈæləɡəri/",
+      "meaning": "ngụ ngôn",
+      "example": "The story is an allegory of surveillance."
+    },
+    {
+      "word": "cautionary tale",
+      "phonetic": "/ˈkɔːʃənəri teɪl/",
+      "meaning": "câu chuyện cảnh tỉnh",
+      "example": "It serves as a cautionary tale."
+    },
+    {
+      "word": "extrapolate",
+      "phonetic": "/ɪkˈstræpəleɪt/",
+      "meaning": "ngoại suy",
+      "example": "The author extrapolates from current trends."
+    },
+    {
+      "word": "prescient",
+      "phonetic": "/ˈpresiənt/",
+      "meaning": "nhìn xa trông rộng",
+      "example": "The book was prescient."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "What science fiction does best is extrapolate present trends to their logical, often disturbing, conclusions."
+    },
+    {
+      "speaker": "B",
+      "text": "So prescient was the novel that readers now treat it as prophecy."
+    },
+    {
+      "speaker": "A",
+      "text": "Not only does the dystopia entertain, but it also warns."
+    },
+    {
+      "speaker": "B",
+      "text": "Were it not for such cautionary tales, we might drift unwittingly into the futures they portray."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "What science fiction does best is extrapolate present trends.",
+      "meaning": "Điều khoa học viễn tưởng làm tốt nhất là ngoại suy các xu hướng hiện tại."
+    },
+    {
+      "text": "So prescient was the novel that readers treat it as prophecy.",
+      "meaning": "Cuốn tiểu thuyết tiên đoán đúng đến mức độc giả coi nó như lời tiên tri."
+    },
+    {
+      "text": "Were it not for such cautionary tales, we might drift into the futures they portray.",
+      "meaning": "Nếu không có những câu chuyện cảnh tỉnh như vậy, chúng ta có thể vô tình trôi vào những tương lai chúng miêu tả."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Were it not for ...",
+      "explanation": "Formal 'if it weren't for': Were it not for X, Y would ...",
+      "examples": [
+        {
+          "text": "Were it not for hope, we would despair.",
+          "meaning": "Nếu không có hy vọng, chúng ta sẽ tuyệt vọng."
+        },
+        {
+          "text": "Were it not for him, we'd be lost.",
+          "meaning": "Nếu không có ông ấy, chúng tôi đã lạc."
+        }
+      ]
+    },
+    {
+      "title": "Not only does ... but also",
+      "explanation": "Inversion with 'Not only does'.",
+      "examples": [
+        {
+          "text": "Not only does it entertain, but it warns.",
+          "meaning": "Nó không chỉ giải trí mà còn cảnh báo."
+        },
+        {
+          "text": "Not only does it predict, but it provokes.",
+          "meaning": "Nó không chỉ dự đoán mà còn khơi gợi."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'xã hội phản địa đàng'?",
+      "options": [
+        "dystopia",
+        "speculative",
+        "allegory"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'mang tính suy đoán'?",
+      "options": [
+        "allegory",
+        "speculative",
+        "cautionary tale"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'ngụ ngôn'?",
+      "options": [
+        "cautionary tale",
+        "extrapolate",
+        "allegory"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'câu chuyện cảnh tỉnh'?",
+      "options": [
+        "cautionary tale",
+        "extrapolate",
+        "prescient"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'ngoại suy'?",
+      "options": [
+        "prescient",
+        "extrapolate",
+        "dystopia"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'nhìn xa trông rộng'?",
+      "options": [
+        "dystopia",
+        "speculative",
+        "prescient"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: ___ it not for hope, we would despair.",
+      "options": [
+        "Was",
+        "Were",
+        "Had"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: Not only ___ it entertain, but it warns.",
+      "options": [
+        "it does",
+        "is",
+        "does"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: So prescient ___ the novel that it is seen as prophecy.",
+      "options": [
+        "was",
+        "the novel was",
+        "did"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'The book was prescient.' mean?",
+      "options": [
+        "Cuốn sách lỗi thời.",
+        "Cuốn sách tiên đoán đúng.",
+        "Cuốn sách nhàm chán."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

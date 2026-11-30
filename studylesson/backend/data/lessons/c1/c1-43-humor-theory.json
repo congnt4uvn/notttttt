@@ -1,0 +1,210 @@
+{
+  "id": "c1-43-humor-theory",
+  "level": "C1",
+  "order": 43,
+  "title": "The Theory of Humor",
+  "description": "Discuss what makes something funny and why",
+  "vocabulary": [
+    {
+      "word": "incongruity",
+      "phonetic": "/ˌɪnkɒŋˈɡruːəti/",
+      "meaning": "sự bất hòa hợp",
+      "example": "Humor often arises from incongruity."
+    },
+    {
+      "word": "satire",
+      "phonetic": "/ˈsætaɪə/",
+      "meaning": "châm biếm",
+      "example": "The show is political satire."
+    },
+    {
+      "word": "irony",
+      "phonetic": "/ˈaɪrəni/",
+      "meaning": "sự mỉa mai",
+      "example": "Irony adds depth."
+    },
+    {
+      "word": "subvert",
+      "phonetic": "/səbˈvɜːt/",
+      "meaning": "đảo lộn, lật ngược",
+      "example": "The joke subverts expectations."
+    },
+    {
+      "word": "punchline",
+      "phonetic": "/ˈpʌntʃlaɪn/",
+      "meaning": "câu chốt gây cười",
+      "example": "The punchline was perfect."
+    },
+    {
+      "word": "timing",
+      "phonetic": "/ˈtaɪmɪŋ/",
+      "meaning": "cách canh thời điểm",
+      "example": "Timing is everything."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "What makes a joke funny is often the way it subverts expectation."
+    },
+    {
+      "speaker": "B",
+      "text": "Rarely does humor work when it has to be explained."
+    },
+    {
+      "speaker": "A",
+      "text": "So dependent on timing is comedy that a pause can make or break a joke."
+    },
+    {
+      "speaker": "B",
+      "text": "Were satire to lose its edge, it would cease to challenge power."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "What makes a joke funny is the way it subverts expectation.",
+      "meaning": "Điều làm câu đùa buồn cười là cách nó đảo lộn kỳ vọng."
+    },
+    {
+      "text": "Rarely does humor work when it has to be explained.",
+      "meaning": "Hiếm khi hài hước hiệu quả khi phải giải thích."
+    },
+    {
+      "text": "So dependent on timing is comedy that a pause can make or break a joke.",
+      "meaning": "Hài kịch phụ thuộc vào thời điểm đến mức một khoảng lặng có thể quyết định thành bại."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "So + adjective + be + subject + that",
+      "explanation": "Use this inverted structure for emphasis of degree.",
+      "examples": [
+        {
+          "text": "So brief was the pause that nobody noticed.",
+          "meaning": "Khoảng lặng ngắn đến mức không ai để ý."
+        },
+        {
+          "text": "So sharp is her wit that all fear it.",
+          "meaning": "Sự dí dỏm của cô ấy sắc bén đến mức ai cũng ngại."
+        }
+      ]
+    },
+    {
+      "title": "Nominal what-clause",
+      "explanation": "'What + clause' as the subject: What matters is timing.",
+      "examples": [
+        {
+          "text": "What makes it funny is surprise.",
+          "meaning": "Điều làm nó buồn cười là sự bất ngờ."
+        },
+        {
+          "text": "What he said shocked us.",
+          "meaning": "Điều anh ấy nói khiến chúng tôi sốc."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự bất hòa hợp'?",
+      "options": [
+        "incongruity",
+        "satire",
+        "irony"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'châm biếm'?",
+      "options": [
+        "irony",
+        "satire",
+        "subvert"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự mỉa mai'?",
+      "options": [
+        "subvert",
+        "punchline",
+        "irony"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'đảo lộn, lật ngược'?",
+      "options": [
+        "subvert",
+        "punchline",
+        "timing"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'câu chốt gây cười'?",
+      "options": [
+        "timing",
+        "punchline",
+        "incongruity"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'cách canh thời điểm'?",
+      "options": [
+        "incongruity",
+        "satire",
+        "timing"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: So brief ___ the pause that nobody noticed.",
+      "options": [
+        "the pause was",
+        "was",
+        "did"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: ___ makes it funny is surprise.",
+      "options": [
+        "That",
+        "Which",
+        "What"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: Rarely ___ humor work when explained.",
+      "options": [
+        "does",
+        "humor does",
+        "is"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Timing is everything.' mean?",
+      "options": [
+        "Thời điểm không quan trọng.",
+        "Thời điểm là tất cả.",
+        "Mọi thứ đều chậm."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

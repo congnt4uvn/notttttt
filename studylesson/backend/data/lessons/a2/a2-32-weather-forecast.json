@@ -1,0 +1,210 @@
+{
+  "id": "a2-32-weather-forecast",
+  "level": "A2",
+  "order": 32,
+  "title": "Weather Forecast",
+  "description": "Talk about the weather and make predictions",
+  "vocabulary": [
+    {
+      "word": "forecast",
+      "phonetic": "/ˈfɔːkɑːst/",
+      "meaning": "dự báo",
+      "example": "The forecast says it will rain."
+    },
+    {
+      "word": "temperature",
+      "phonetic": "/ˈtemprətʃə/",
+      "meaning": "nhiệt độ",
+      "example": "The temperature is 30 degrees."
+    },
+    {
+      "word": "windy",
+      "phonetic": "/ˈwɪndi/",
+      "meaning": "có gió",
+      "example": "It is windy today."
+    },
+    {
+      "word": "storm",
+      "phonetic": "/stɔːm/",
+      "meaning": "cơn bão",
+      "example": "A storm is coming."
+    },
+    {
+      "word": "umbrella",
+      "phonetic": "/ʌmˈbrelə/",
+      "meaning": "cái ô",
+      "example": "Take an umbrella."
+    },
+    {
+      "word": "degree",
+      "phonetic": "/dɪˈɡriː/",
+      "meaning": "độ",
+      "example": "It is 25 degrees."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "What is the weather forecast for tomorrow?"
+    },
+    {
+      "speaker": "B",
+      "text": "It will be cloudy and it might rain in the afternoon."
+    },
+    {
+      "speaker": "A",
+      "text": "Then I will take an umbrella."
+    },
+    {
+      "speaker": "B",
+      "text": "Good idea. The temperature will be about 24 degrees."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "It will rain tomorrow.",
+      "meaning": "Ngày mai trời sẽ mưa."
+    },
+    {
+      "text": "The temperature will be 24 degrees.",
+      "meaning": "Nhiệt độ sẽ là 24 độ."
+    },
+    {
+      "text": "It might be windy.",
+      "meaning": "Có thể trời sẽ có gió."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Will for predictions",
+      "explanation": "Use 'will + verb' to predict the weather: It will rain. It won't be hot.",
+      "examples": [
+        {
+          "text": "It will be sunny on Sunday.",
+          "meaning": "Chủ nhật trời sẽ nắng."
+        },
+        {
+          "text": "It won't snow here.",
+          "meaning": "Ở đây sẽ không có tuyết."
+        }
+      ]
+    },
+    {
+      "title": "Might for possibility",
+      "explanation": "Use 'might + verb' when you are not sure: It might rain.",
+      "examples": [
+        {
+          "text": "It might rain this afternoon.",
+          "meaning": "Chiều nay có thể trời sẽ mưa."
+        },
+        {
+          "text": "We might stay at home.",
+          "meaning": "Chúng tôi có thể ở nhà."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'dự báo'?",
+      "options": [
+        "forecast",
+        "temperature",
+        "windy"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'nhiệt độ'?",
+      "options": [
+        "windy",
+        "temperature",
+        "storm"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'có gió'?",
+      "options": [
+        "storm",
+        "umbrella",
+        "windy"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'cơn bão'?",
+      "options": [
+        "storm",
+        "umbrella",
+        "degree"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'cái ô'?",
+      "options": [
+        "degree",
+        "umbrella",
+        "forecast"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'độ'?",
+      "options": [
+        "forecast",
+        "temperature",
+        "degree"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: It ___ be sunny on Sunday. (prediction)",
+      "options": [
+        "is",
+        "will",
+        "was"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: It ___ rain later. (not sure)",
+      "options": [
+        "does",
+        "is",
+        "might"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Someone asks: 'What is the forecast for tomorrow?' A good answer is:",
+      "options": [
+        "It will be cloudy.",
+        "It is a book.",
+        "I am ten."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'The temperature will be 24 degrees.' mean?",
+      "options": [
+        "Nhiệt độ đang là 24 độ.",
+        "Nhiệt độ sẽ là 24 độ.",
+        "Trời sẽ lạnh."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

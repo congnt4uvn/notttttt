@@ -1,0 +1,210 @@
+{
+  "id": "c1-46-global-health",
+  "level": "C1",
+  "order": 46,
+  "title": "Global Health",
+  "description": "Discuss pandemics, inequality and cooperation",
+  "vocabulary": [
+    {
+      "word": "pandemic",
+      "phonetic": "/pænˈdemɪk/",
+      "meaning": "đại dịch",
+      "example": "The pandemic changed society."
+    },
+    {
+      "word": "vaccine equity",
+      "phonetic": "/ˈvæksiːn ˈekwəti/",
+      "meaning": "công bằng vắc-xin",
+      "example": "Vaccine equity remains unresolved."
+    },
+    {
+      "word": "surveillance",
+      "phonetic": "/səˈveɪləns/",
+      "meaning": "sự giám sát",
+      "example": "Disease surveillance saves lives."
+    },
+    {
+      "word": "pathogen",
+      "phonetic": "/ˈpæθədʒən/",
+      "meaning": "mầm bệnh",
+      "example": "A new pathogen emerged."
+    },
+    {
+      "word": "preparedness",
+      "phonetic": "/prɪˈpeədnəs/",
+      "meaning": "sự sẵn sàng",
+      "example": "Preparedness is crucial."
+    },
+    {
+      "word": "outbreak",
+      "phonetic": "/ˈaʊtbreɪk/",
+      "meaning": "đợt bùng phát",
+      "example": "The outbreak was contained."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "Hardly had the pathogen been identified when it had spread across borders."
+    },
+    {
+      "speaker": "B",
+      "text": "Not only did the pandemic expose inequalities, but it also exposed weaknesses in preparedness."
+    },
+    {
+      "speaker": "A",
+      "text": "Were vaccines distributed equitably, outbreaks could be contained sooner."
+    },
+    {
+      "speaker": "B",
+      "text": "What global health demands is cooperation that transcends borders."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "Hardly had the pathogen been identified when it had spread across borders.",
+      "meaning": "Mầm bệnh vừa được xác định thì đã lan qua biên giới."
+    },
+    {
+      "text": "Not only did the pandemic expose inequalities, but it also exposed weaknesses.",
+      "meaning": "Đại dịch không chỉ phơi bày bất bình đẳng mà còn lộ điểm yếu."
+    },
+    {
+      "text": "What global health demands is cooperation that transcends borders.",
+      "meaning": "Điều sức khỏe toàn cầu đòi hỏi là sự hợp tác vượt biên giới."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Hardly ... when with past perfect",
+      "explanation": "Use 'Hardly had + subject + participle ... when + past simple'.",
+      "examples": [
+        {
+          "text": "Hardly had we arrived when it began.",
+          "meaning": "Chúng tôi vừa đến thì nó bắt đầu."
+        },
+        {
+          "text": "Hardly had she spoken when he left.",
+          "meaning": "Cô ấy vừa nói thì anh ấy rời đi."
+        }
+      ]
+    },
+    {
+      "title": "Were + subject + passive (conditional)",
+      "explanation": "Use 'Were + subject + past participle' for a formal conditional.",
+      "examples": [
+        {
+          "text": "Were vaccines distributed fairly, outbreaks would end.",
+          "meaning": "Nếu vắc-xin được phân phối công bằng, dịch sẽ chấm dứt."
+        },
+        {
+          "text": "Were funds allocated, progress would follow.",
+          "meaning": "Nếu quỹ được phân bổ, tiến triển sẽ đến."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'đại dịch'?",
+      "options": [
+        "pandemic",
+        "vaccine equity",
+        "surveillance"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'công bằng vắc-xin'?",
+      "options": [
+        "surveillance",
+        "vaccine equity",
+        "pathogen"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự giám sát'?",
+      "options": [
+        "pathogen",
+        "preparedness",
+        "surveillance"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'mầm bệnh'?",
+      "options": [
+        "pathogen",
+        "preparedness",
+        "outbreak"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự sẵn sàng'?",
+      "options": [
+        "outbreak",
+        "preparedness",
+        "pandemic"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'đợt bùng phát'?",
+      "options": [
+        "pandemic",
+        "vaccine equity",
+        "outbreak"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: Hardly ___ we arrived when it began.",
+      "options": [
+        "we had",
+        "had",
+        "did"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: ___ vaccines distributed fairly, outbreaks would end.",
+      "options": [
+        "Was",
+        "Had",
+        "Were"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: Hardly had she spoken ___ he left.",
+      "options": [
+        "when",
+        "than",
+        "that"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Preparedness is crucial.' mean?",
+      "options": [
+        "Sự sẵn sàng là vô ích.",
+        "Sự sẵn sàng là then chốt.",
+        "Sự sẵn sàng đã quá muộn."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

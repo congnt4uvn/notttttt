@@ -1,0 +1,210 @@
+{
+  "id": "b2-19-space-exploration",
+  "level": "B2",
+  "order": 19,
+  "title": "Space Exploration",
+  "description": "Discuss space missions and their value",
+  "vocabulary": [
+    {
+      "word": "astronaut",
+      "phonetic": "/ˈæstrənɔːt/",
+      "meaning": "phi hành gia",
+      "example": "The astronaut walked on the moon."
+    },
+    {
+      "word": "orbit",
+      "phonetic": "/ˈɔːbɪt/",
+      "meaning": "quỹ đạo",
+      "example": "The satellite is in orbit."
+    },
+    {
+      "word": "mission",
+      "phonetic": "/ˈmɪʃn/",
+      "meaning": "sứ mệnh",
+      "example": "The mission was a success."
+    },
+    {
+      "word": "launch",
+      "phonetic": "/lɔːntʃ/",
+      "meaning": "phóng",
+      "example": "The rocket was launched at dawn."
+    },
+    {
+      "word": "spacecraft",
+      "phonetic": "/ˈspeɪskrɑːft/",
+      "meaning": "tàu vũ trụ",
+      "example": "The spacecraft landed safely."
+    },
+    {
+      "word": "funding",
+      "phonetic": "/ˈfʌndɪŋ/",
+      "meaning": "nguồn tài trợ",
+      "example": "Space research needs funding."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "A mission to Mars is expected to be launched within ten years."
+    },
+    {
+      "speaker": "B",
+      "text": "It is said to cost billions, which many people consider a waste."
+    },
+    {
+      "speaker": "A",
+      "text": "Were it not for space research, we wouldn't have satellites or GPS."
+    },
+    {
+      "speaker": "B",
+      "text": "Granted, the funding is huge, but the benefits are considerable."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "A mission to Mars is expected to be launched.",
+      "meaning": "Một sứ mệnh lên sao Hỏa dự kiến sẽ được phóng."
+    },
+    {
+      "text": "Were it not for space research, we wouldn't have GPS.",
+      "meaning": "Nếu không có nghiên cứu không gian, chúng ta sẽ không có GPS."
+    },
+    {
+      "text": "Granted, the funding is huge.",
+      "meaning": "Đành thừa nhận, kinh phí là rất lớn."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Were it not for / If it weren't for",
+      "explanation": "Use 'Were it not for + noun' to say what would have been different without something.",
+      "examples": [
+        {
+          "text": "Were it not for you, I would have failed.",
+          "meaning": "Nếu không có bạn, tôi đã thất bại."
+        },
+        {
+          "text": "If it weren't for the rain, we would go out.",
+          "meaning": "Nếu không có mưa, chúng tôi sẽ ra ngoài."
+        }
+      ]
+    },
+    {
+      "title": "Is expected / said to + infinitive",
+      "explanation": "Use 'be expected / said / believed + to-infinitive' for general expectations.",
+      "examples": [
+        {
+          "text": "The rocket is expected to land tomorrow.",
+          "meaning": "Tên lửa dự kiến sẽ hạ cánh ngày mai."
+        },
+        {
+          "text": "It is said to be dangerous.",
+          "meaning": "Người ta nói nó nguy hiểm."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'phi hành gia'?",
+      "options": [
+        "astronaut",
+        "orbit",
+        "mission"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'quỹ đạo'?",
+      "options": [
+        "mission",
+        "orbit",
+        "launch"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sứ mệnh'?",
+      "options": [
+        "launch",
+        "spacecraft",
+        "mission"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'phóng'?",
+      "options": [
+        "launch",
+        "spacecraft",
+        "funding"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'tàu vũ trụ'?",
+      "options": [
+        "funding",
+        "spacecraft",
+        "astronaut"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'nguồn tài trợ'?",
+      "options": [
+        "astronaut",
+        "orbit",
+        "funding"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: ___ it not for you, I would have failed.",
+      "options": [
+        "Was",
+        "Were",
+        "Had"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: The rocket is expected ___ land tomorrow.",
+      "options": [
+        "-",
+        "for",
+        "to"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: If it ___ for the rain, we would go out.",
+      "options": [
+        "weren't",
+        "isn't",
+        "wasn't being"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Space research needs funding.' mean?",
+      "options": [
+        "Nghiên cứu không gian đã hoàn thành.",
+        "Nghiên cứu không gian cần có nguồn tài trợ.",
+        "Nghiên cứu không gian miễn phí."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

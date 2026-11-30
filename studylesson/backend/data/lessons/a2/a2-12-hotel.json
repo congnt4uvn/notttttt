@@ -1,0 +1,57 @@
+{
+  "id": "a2-12-hotel",
+  "level": "A2",
+  "order": 12,
+  "title": "At the Hotel",
+  "description": "Book a room and ask for hotel services",
+  "vocabulary": [
+    { "word": "reservation", "phonetic": "/ˌrezəˈveɪʃn/", "meaning": "việc đặt phòng", "example": "I have a reservation for tonight." },
+    { "word": "single room", "phonetic": "/ˈsɪŋɡl ruːm/", "meaning": "phòng đơn", "example": "I would like a single room." },
+    { "word": "check in", "phonetic": "/tʃek ɪn/", "meaning": "nhận phòng", "example": "You can check in after two o'clock." },
+    { "word": "check out", "phonetic": "/tʃek aʊt/", "meaning": "trả phòng", "example": "We check out at noon." },
+    { "word": "key", "phonetic": "/kiː/", "meaning": "chìa khóa", "example": "Here is your room key." },
+    { "word": "breakfast included", "phonetic": "/ˈbrekfəst ɪnˈkluːdɪd/", "meaning": "đã bao gồm bữa sáng", "example": "The price is breakfast included." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "Good afternoon. Do you have a reservation?" },
+    { "speaker": "B", "text": "Yes, I booked a single room for two nights." },
+    { "speaker": "A", "text": "Here is your key. Breakfast is included." },
+    { "speaker": "B", "text": "What time do I need to check out?" }
+  ],
+  "sentences": [
+    { "text": "I have a reservation for tonight.", "meaning": "Tôi có đặt phòng cho tối nay." },
+    { "text": "What time do I need to check out?", "meaning": "Tôi cần trả phòng lúc mấy giờ?" },
+    { "text": "Is breakfast included?", "meaning": "Có bao gồm bữa sáng không?" }
+  ],
+  "grammar": [
+    {
+      "title": "Need to + verb",
+      "explanation": "Use 'need to' to say that something is necessary.\nDùng 'need to' để nói điều cần thiết.",
+      "examples": [
+        { "text": "You need to show your passport.", "meaning": "Bạn cần xuất trình hộ chiếu." },
+        { "text": "Do I need to pay now?", "meaning": "Tôi có cần thanh toán bây giờ không?" }
+      ]
+    },
+    {
+      "title": "How long / How many nights",
+      "explanation": "Use 'How long' for time and 'How many' for countable things.",
+      "examples": [
+        { "text": "How long are you going to stay?", "meaning": "Bạn định ở bao lâu?" },
+        { "text": "How many nights do you need?", "meaning": "Bạn cần bao nhiêu đêm?" }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'việc đặt phòng'?", "options": ["Reservation", "Key", "Check in"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which phrase means 'phòng đơn'?", "options": ["Double room", "Single room", "Key"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which phrase means 'nhận phòng'?", "options": ["Check out", "Reservation", "Check in"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which phrase means 'trả phòng'?", "options": ["Check out", "Check in", "Key"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'chìa khóa'?", "options": ["Room", "Key", "Bill"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct form: You need ___ show your passport.", "options": ["-", "-ing", "to"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct word: How ___ nights do you need?", "options": ["many", "much", "long"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct word: How ___ are you going to stay?", "options": ["many", "long", "much people"], "answer": 1 },
+    { "type": "multiple_choice", "question": "A receptionist asks: 'Do you have a reservation?' The best answer is:", "options": ["It is blue.", "I am ten.", "Yes, I booked a single room."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'Is breakfast included?' mean?", "options": ["Có bao gồm bữa sáng không?", "Bữa sáng lúc mấy giờ?", "Bữa sáng có ngon không?"], "answer": 0 }
+  ],
+  "pass_score": 70
+}

@@ -1,0 +1,57 @@
+{
+  "id": "b1-43-smartphones-apps",
+  "level": "B1",
+  "order": 43,
+  "title": "Smartphones and Apps",
+  "description": "Talk about phone habits and useful apps",
+  "vocabulary": [
+    { "word": "app", "phonetic": "/æp/", "meaning": "ứng dụng", "example": "This app is free." },
+    { "word": "notification", "phonetic": "/ˌnəʊtɪfɪˈkeɪʃn/", "meaning": "thông báo", "example": "I turned off all notifications." },
+    { "word": "battery", "phonetic": "/ˈbætri/", "meaning": "pin", "example": "My battery is low." },
+    { "word": "update", "phonetic": "/ʌpˈdeɪt/", "meaning": "cập nhật", "example": "Please update the app." },
+    { "word": "screen time", "phonetic": "/skriːn taɪm/", "meaning": "thời gian dùng màn hình", "example": "I'm trying to reduce my screen time." },
+    { "word": "log in", "phonetic": "/lɒɡ ɪn/", "meaning": "đăng nhập", "example": "I can't log in to my account." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "My phone is so slow. I don't remember to update it." },
+    { "speaker": "B", "text": "Try updating the system. And stop checking notifications all day." },
+    { "speaker": "A", "text": "You're right. I forgot to charge it last night too." },
+    { "speaker": "B", "text": "Remember to turn on battery saver mode." }
+  ],
+  "sentences": [
+    { "text": "Try updating the system.", "meaning": "Hãy thử cập nhật hệ thống." },
+    { "text": "Stop checking notifications all day.", "meaning": "Đừng kiểm tra thông báo cả ngày nữa." },
+    { "text": "Remember to charge your phone.", "meaning": "Nhớ sạc điện thoại." }
+  ],
+  "grammar": [
+    {
+      "title": "Remember / forget / stop + to-infinitive or -ing",
+      "explanation": "'Remember / forget + to + verb' = the action is still to do. 'Remember / forget + -ing' = a memory of the past. 'Stop + to' = stop in order to do; 'stop + -ing' = end the action.",
+      "examples": [
+        { "text": "Remember to lock the door.", "meaning": "Nhớ khóa cửa." },
+        { "text": "I remember locking the door.", "meaning": "Tôi nhớ là đã khóa cửa." }
+      ]
+    },
+    {
+      "title": "Try + -ing / try + to",
+      "explanation": "'Try + -ing' means to experiment. 'Try + to + verb' means to make an effort.",
+      "examples": [
+        { "text": "Try restarting your phone.", "meaning": "Hãy thử khởi động lại điện thoại." },
+        { "text": "I'm trying to reduce my screen time.", "meaning": "Tôi đang cố gắng giảm thời gian dùng màn hình." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'ứng dụng'?", "options": ["App", "Battery", "Update"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'thông báo'?", "options": ["Update", "Notification", "App"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'pin'?", "options": ["Update", "App", "Battery"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which phrase means 'đăng nhập'?", "options": ["Log in", "Screen time", "Update"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct form: Remember ___ the door. (still to do)", "options": ["locking", "to lock", "lock"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct form: I remember ___ the door. (a memory)", "options": ["to lock", "lock", "locking"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct form: Try ___ your phone. (an experiment)", "options": ["restarting", "to restart", "restarted"], "answer": 0 },
+    { "type": "multiple_choice", "question": "'Stop checking notifications' means:", "options": ["Stop in order to check.", "End the action of checking.", "Start checking."], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone says: 'My phone is so slow.' A helpful reply is:", "options": ["It is blue.", "I am ten.", "Try updating the system."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'Remember to charge your phone.' mean?", "options": ["Nhớ sạc điện thoại.", "Tôi nhớ đã sạc điện thoại.", "Đừng sạc điện thoại."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

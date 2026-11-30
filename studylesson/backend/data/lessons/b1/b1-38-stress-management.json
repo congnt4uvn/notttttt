@@ -1,0 +1,57 @@
+{
+  "id": "b1-38-stress-management",
+  "level": "B1",
+  "order": 38,
+  "title": "Managing Stress",
+  "description": "Talk about stress and describe how strongly you feel",
+  "vocabulary": [
+    { "word": "stressed", "phonetic": "/strest/", "meaning": "căng thẳng", "example": "I feel stressed at work." },
+    { "word": "overwhelmed", "phonetic": "/ˌəʊvəˈwelmd/", "meaning": "choáng ngợp", "example": "She felt overwhelmed by homework." },
+    { "word": "deadline", "phonetic": "/ˈdedlaɪn/", "meaning": "hạn chót", "example": "I have three deadlines this week." },
+    { "word": "take a break", "phonetic": "/teɪk ə breɪk/", "meaning": "nghỉ giải lao", "example": "Take a break every hour." },
+    { "word": "meditate", "phonetic": "/ˈmedɪteɪt/", "meaning": "thiền", "example": "I meditate for ten minutes every morning." },
+    { "word": "cope with", "phonetic": "/kəʊp wɪð/", "meaning": "đối phó với", "example": "How do you cope with stress?" }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "I'm extremely stressed. I have three deadlines this week." },
+    { "speaker": "B", "text": "That sounds quite overwhelming. How are you coping?" },
+    { "speaker": "A", "text": "Not very well. I'm absolutely exhausted." },
+    { "speaker": "B", "text": "Try taking a short break and meditating. It's really helpful." }
+  ],
+  "sentences": [
+    { "text": "I'm extremely stressed this week.", "meaning": "Tuần này tôi cực kỳ căng thẳng." },
+    { "text": "That sounds quite overwhelming.", "meaning": "Nghe có vẻ khá choáng ngợp." },
+    { "text": "Meditation is really helpful.", "meaning": "Thiền thực sự hữu ích." }
+  ],
+  "grammar": [
+    {
+      "title": "Adverbs of degree: quite, very, extremely, a bit",
+      "explanation": "Use adverbs of degree before adjectives to show how strong a feeling is: a bit < quite < very < extremely.\nTrạng từ chỉ mức độ đứng trước tính từ.",
+      "examples": [
+        { "text": "I'm a bit tired.", "meaning": "Tôi hơi mệt." },
+        { "text": "She is extremely busy.", "meaning": "Cô ấy cực kỳ bận." }
+      ]
+    },
+    {
+      "title": "Absolutely / completely with extreme adjectives",
+      "explanation": "Use 'absolutely' or 'completely' with extreme adjectives (exhausted, terrible, fantastic). Do not say 'very exhausted'.",
+      "examples": [
+        { "text": "I'm absolutely exhausted.", "meaning": "Tôi hoàn toàn kiệt sức." },
+        { "text": "The film was absolutely fantastic.", "meaning": "Bộ phim thật tuyệt vời." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'căng thẳng'?", "options": ["Stressed", "Overwhelmed", "Meditate"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'choáng ngợp'?", "options": ["Stressed", "Overwhelmed", "Deadline"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which phrase means 'nghỉ giải lao'?", "options": ["Cope with", "Meditate", "Take a break"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'thiền'?", "options": ["Meditate", "Cope with", "Stressed"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which phrase means 'đối phó với'?", "options": ["Take a break", "Cope with", "Overwhelmed"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct word: I'm ___ exhausted.", "options": ["very", "quite", "absolutely"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct word: She is ___ busy this week.", "options": ["extremely", "absolutely", "completely"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which sentence is correct?", "options": ["I'm very exhausted.", "I'm absolutely exhausted.", "I'm a bit exhausted very."], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone says: 'I'm extremely stressed.' A helpful reply is:", "options": ["It is blue.", "I am ten.", "Try taking a short break."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'I'm a bit tired.' mean?", "options": ["Tôi hơi mệt.", "Tôi cực kỳ mệt.", "Tôi không mệt."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

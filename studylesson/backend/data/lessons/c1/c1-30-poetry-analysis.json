@@ -1,0 +1,210 @@
+{
+  "id": "c1-30-poetry-analysis",
+  "level": "C1",
+  "order": 30,
+  "title": "Poetry Analysis",
+  "description": "Analyze imagery, tone and structure in poems",
+  "vocabulary": [
+    {
+      "word": "imagery",
+      "phonetic": "/ˈɪmɪdʒri/",
+      "meaning": "hình ảnh (trong thơ)",
+      "example": "The poem is rich in imagery."
+    },
+    {
+      "word": "metaphor",
+      "phonetic": "/ˈmetəfɔː/",
+      "meaning": "ẩn dụ",
+      "example": "Time is a river is a metaphor."
+    },
+    {
+      "word": "stanza",
+      "phonetic": "/ˈstænzə/",
+      "meaning": "khổ thơ",
+      "example": "The poem has four stanzas."
+    },
+    {
+      "word": "tone",
+      "phonetic": "/təʊn/",
+      "meaning": "giọng điệu",
+      "example": "The tone is melancholic."
+    },
+    {
+      "word": "rhyme",
+      "phonetic": "/raɪm/",
+      "meaning": "vần",
+      "example": "The poem uses rhyme."
+    },
+    {
+      "word": "allusion",
+      "phonetic": "/əˈluːʒn/",
+      "meaning": "sự ám chỉ",
+      "example": "There is a biblical allusion."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "The poem, which is composed of four stanzas, evokes a melancholic tone."
+    },
+    {
+      "speaker": "B",
+      "text": "What the poet conveys through imagery is the fragility of memory."
+    },
+    {
+      "speaker": "A",
+      "text": "Rarely does a single metaphor carry such emotional weight."
+    },
+    {
+      "speaker": "B",
+      "text": "Were the final stanza omitted, the poem would lose much of its force."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "The poem, composed of four stanzas, evokes a melancholic tone.",
+      "meaning": "Bài thơ, gồm bốn khổ, gợi lên giọng điệu u sầu."
+    },
+    {
+      "text": "What the poet conveys through imagery is the fragility of memory.",
+      "meaning": "Điều nhà thơ truyền tải qua hình ảnh là sự mong manh của ký ức."
+    },
+    {
+      "text": "Rarely does a single metaphor carry such emotional weight.",
+      "meaning": "Hiếm khi một ẩn dụ đơn lẻ mang sức nặng cảm xúc như vậy."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Participle phrases for description",
+      "explanation": "Use past/present participles to add description: Written in 1850, the poem remains popular.",
+      "examples": [
+        {
+          "text": "Written in 1850, the poem is famous.",
+          "meaning": "Được viết năm 1850, bài thơ nổi tiếng."
+        },
+        {
+          "text": "Using vivid imagery, the poet depicts loss.",
+          "meaning": "Dùng hình ảnh sống động, nhà thơ khắc họa mất mát."
+        }
+      ]
+    },
+    {
+      "title": "Seldom / rarely + inversion",
+      "explanation": "Use inversion after 'Rarely' for emphasis.",
+      "examples": [
+        {
+          "text": "Rarely does a poem move me so much.",
+          "meaning": "Hiếm khi một bài thơ khiến tôi xúc động đến vậy."
+        },
+        {
+          "text": "Seldom is the tone so bleak.",
+          "meaning": "Hiếm khi giọng điệu lại ảm đạm đến vậy."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'hình ảnh (trong thơ)'?",
+      "options": [
+        "imagery",
+        "metaphor",
+        "stanza"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'ẩn dụ'?",
+      "options": [
+        "stanza",
+        "metaphor",
+        "tone"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'khổ thơ'?",
+      "options": [
+        "tone",
+        "rhyme",
+        "stanza"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'giọng điệu'?",
+      "options": [
+        "tone",
+        "rhyme",
+        "allusion"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'vần'?",
+      "options": [
+        "allusion",
+        "rhyme",
+        "imagery"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự ám chỉ'?",
+      "options": [
+        "imagery",
+        "metaphor",
+        "allusion"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: ___ in 1850, the poem is famous.",
+      "options": [
+        "Writing",
+        "Written",
+        "Wrote"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: ___ vivid imagery, the poet depicts loss.",
+      "options": [
+        "Used",
+        "Use",
+        "Using"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: Rarely ___ a poem move me so much.",
+      "options": [
+        "does",
+        "a poem does",
+        "is"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'The tone is melancholic.' mean?",
+      "options": [
+        "Giọng điệu vui vẻ.",
+        "Giọng điệu u sầu.",
+        "Giọng điệu giận dữ."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

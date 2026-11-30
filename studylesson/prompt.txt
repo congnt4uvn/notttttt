@@ -1,0 +1,4 @@
+create script python and try run script
+
+1. merge all files text code (include files in subfolders) to file merge.txt 
+2. split file  merge.txt into files save to folder

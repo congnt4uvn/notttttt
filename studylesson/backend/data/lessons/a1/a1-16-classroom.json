@@ -1,0 +1,57 @@
+{
+  "id": "a1-16-classroom",
+  "level": "A1",
+  "order": 16,
+  "title": "In the Classroom",
+  "description": "Name things in a classroom and follow simple instructions",
+  "vocabulary": [
+    { "word": "book", "phonetic": "/bʊk/", "meaning": "quyển sách", "example": "Open your book." },
+    { "word": "pen", "phonetic": "/pen/", "meaning": "cây bút", "example": "I have a blue pen." },
+    { "word": "board", "phonetic": "/bɔːd/", "meaning": "cái bảng", "example": "Look at the board." },
+    { "word": "desk", "phonetic": "/desk/", "meaning": "bàn học", "example": "My bag is on the desk." },
+    { "word": "teacher", "phonetic": "/ˈtiːtʃər/", "meaning": "giáo viên", "example": "The teacher is kind." },
+    { "word": "listen", "phonetic": "/ˈlɪsn/", "meaning": "lắng nghe", "example": "Listen to the teacher." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "Open your book, please." },
+    { "speaker": "B", "text": "Which page?" },
+    { "speaker": "A", "text": "Page ten. Look at the board." },
+    { "speaker": "B", "text": "OK, I can see it." }
+  ],
+  "sentences": [
+    { "text": "Open your book.", "meaning": "Hãy mở sách ra." },
+    { "text": "Listen to the teacher.", "meaning": "Hãy lắng nghe giáo viên." },
+    { "text": "My pen is on the desk.", "meaning": "Cây bút của tôi ở trên bàn." }
+  ],
+  "grammar": [
+    {
+      "title": "Classroom commands (imperatives)",
+      "explanation": "Use the base verb to give a command. Add 'please' to be polite. Negative: Don't + verb.\nDùng động từ nguyên mẫu để ra lệnh, thêm 'please' cho lịch sự.",
+      "examples": [
+        { "text": "Sit down, please.", "meaning": "Làm ơn ngồi xuống." },
+        { "text": "Don't talk.", "meaning": "Đừng nói chuyện." }
+      ]
+    },
+    {
+      "title": "This is / These are",
+      "explanation": "Use 'This is' for one thing and 'These are' for many things.",
+      "examples": [
+        { "text": "This is a pen.", "meaning": "Đây là một cây bút." },
+        { "text": "These are books.", "meaning": "Đây là những quyển sách." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'quyển sách'?", "options": ["Book", "Pen", "Desk"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'cây bút'?", "options": ["Board", "Pen", "Book"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'cái bảng'?", "options": ["Desk", "Pen", "Board"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'bàn học'?", "options": ["Desk", "Board", "Teacher"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'lắng nghe'?", "options": ["Look", "Listen", "Open"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct word: ___ is a pen.", "options": ["These", "That are", "This"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct word: ___ are books.", "options": ["These", "This", "It"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which sentence is a polite command?", "options": ["Sit down.", "Sit down, please.", "You sit now."], "answer": 1 },
+    { "type": "multiple_choice", "question": "The teacher says: 'Open your book.' You should:", "options": ["Close the door.", "Go home.", "Open your book."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'Listen to the teacher.' mean?", "options": ["Hãy lắng nghe giáo viên.", "Hãy nhìn giáo viên.", "Hãy nói với giáo viên."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

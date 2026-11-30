@@ -1,0 +1,57 @@
+{
+  "id": "b1-17-communication",
+  "level": "B1",
+  "order": 17,
+  "title": "Communication Skills",
+  "description": "Ask polite questions and report what people said",
+  "vocabulary": [
+    { "word": "message", "phonetic": "/ˈmesɪdʒ/", "meaning": "lời nhắn, tin nhắn", "example": "She left a message for you." },
+    { "word": "explain", "phonetic": "/ɪkˈspleɪn/", "meaning": "giải thích", "example": "Could you explain it again?" },
+    { "word": "misunderstand", "phonetic": "/ˌmɪsʌndəˈstænd/", "meaning": "hiểu lầm", "example": "I think you misunderstood me." },
+    { "word": "mention", "phonetic": "/ˈmenʃn/", "meaning": "đề cập", "example": "He mentioned the meeting." },
+    { "word": "discuss", "phonetic": "/dɪˈskʌs/", "meaning": "thảo luận", "example": "We discussed the plan." },
+    { "word": "clear", "phonetic": "/klɪər/", "meaning": "rõ ràng", "example": "Please be clear." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "Did you talk to the manager?" },
+    { "speaker": "B", "text": "Yes. She said that she would send the report tomorrow." },
+    { "speaker": "A", "text": "Did she say whether the meeting was cancelled?" },
+    { "speaker": "B", "text": "She told me that it was moved to Friday." }
+  ],
+  "sentences": [
+    { "text": "She said that she would send the report tomorrow.", "meaning": "Cô ấy nói rằng cô ấy sẽ gửi báo cáo vào ngày mai." },
+    { "text": "He told me that the meeting was moved to Friday.", "meaning": "Anh ấy nói với tôi rằng cuộc họp được dời sang thứ Sáu." },
+    { "text": "Could you explain it again, please?", "meaning": "Bạn có thể giải thích lại không?" }
+  ],
+  "grammar": [
+    {
+      "title": "Reported statements: say vs tell",
+      "explanation": "Use 'said (that)' without an object. Use 'told + person + (that)'. The tense usually moves one step back.\nSay không có tân ngữ, tell có tân ngữ người.",
+      "examples": [
+        { "text": "She said that she was busy.", "meaning": "Cô ấy nói rằng cô ấy bận." },
+        { "text": "She told me that she was busy.", "meaning": "Cô ấy nói với tôi rằng cô ấy bận." }
+      ]
+    },
+    {
+      "title": "Reported questions",
+      "explanation": "Use 'asked + if / whether' for yes/no questions and keep statement word order.",
+      "examples": [
+        { "text": "He asked if I was ready.", "meaning": "Anh ấy hỏi tôi đã sẵn sàng chưa." },
+        { "text": "She asked where I lived.", "meaning": "Cô ấy hỏi tôi sống ở đâu." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'giải thích'?", "options": ["Explain", "Mention", "Discuss"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'đề cập'?", "options": ["Explain", "Mention", "Clear"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'thảo luận'?", "options": ["Mention", "Clear", "Discuss"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'hiểu lầm'?", "options": ["Misunderstand", "Explain", "Message"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct word: She ___ me that she was busy.", "options": ["said", "told", "speak"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct word: She ___ that she was busy.", "options": ["told me", "told", "said"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Reported speech: 'Are you ready?' → He asked ___.", "options": ["if I was ready", "was I ready", "that am I ready"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Reported speech: 'Where do you live?' → She asked ___.", "options": ["where do I live", "where I lived", "where I live to"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'Did you talk to the manager?' A good answer is:", "options": ["It is blue.", "I am ten.", "Yes. She said that she would send the report tomorrow."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'Could you explain it again, please?' mean?", "options": ["Bạn có thể giải thích lại không?", "Bạn đã giải thích chưa?", "Bạn đừng giải thích nữa."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

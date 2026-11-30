@@ -1,0 +1,210 @@
+{
+  "id": "c1-49-critical-thinking",
+  "level": "C1",
+  "order": 49,
+  "title": "Critical Thinking",
+  "description": "Evaluate arguments and spot logical fallacies",
+  "vocabulary": [
+    {
+      "word": "fallacy",
+      "phonetic": "/ˈfæləsi/",
+      "meaning": "ngụy biện",
+      "example": "That argument is a fallacy."
+    },
+    {
+      "word": "premise",
+      "phonetic": "/ˈpremɪs/",
+      "meaning": "tiền đề",
+      "example": "The premise is false."
+    },
+    {
+      "word": "inference",
+      "phonetic": "/ˈɪnfərəns/",
+      "meaning": "suy luận",
+      "example": "Make a logical inference."
+    },
+    {
+      "word": "bias",
+      "phonetic": "/ˈbaɪəs/",
+      "meaning": "thiên kiến",
+      "example": "Confirmation bias affects judgment."
+    },
+    {
+      "word": "sound",
+      "phonetic": "/saʊnd/",
+      "meaning": "chặt chẽ, hợp lý (lập luận)",
+      "example": "The argument is sound."
+    },
+    {
+      "word": "scrutinize",
+      "phonetic": "/ˈskruːtənaɪz/",
+      "meaning": "xem xét kỹ",
+      "example": "Scrutinize the evidence."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "It is argued that confirmation bias distorts our judgment."
+    },
+    {
+      "speaker": "B",
+      "text": "Only by scrutinizing premises can we determine whether an argument is sound."
+    },
+    {
+      "speaker": "A",
+      "text": "Hardly ever do people question beliefs they already hold."
+    },
+    {
+      "speaker": "B",
+      "text": "What distinguishes a critical thinker is a willingness to revise views."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "Confirmation bias distorts our judgment.",
+      "meaning": "Thiên kiến xác nhận bóp méo phán đoán của chúng ta."
+    },
+    {
+      "text": "Only by scrutinizing premises can we decide whether an argument is sound.",
+      "meaning": "Chỉ bằng cách xem xét kỹ tiền đề chúng ta mới biết lập luận có chặt chẽ."
+    },
+    {
+      "text": "What distinguishes a critical thinker is a willingness to revise views.",
+      "meaning": "Điều phân biệt người tư duy phản biện là sẵn sàng điều chỉnh quan điểm."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Only by + -ing + inversion",
+      "explanation": "Invert the main clause after 'Only by + -ing'.",
+      "examples": [
+        {
+          "text": "Only by checking can we be sure.",
+          "meaning": "Chỉ bằng cách kiểm tra chúng ta mới chắc chắn."
+        },
+        {
+          "text": "Only by questioning do we learn.",
+          "meaning": "Chỉ bằng cách đặt câu hỏi chúng ta mới học."
+        }
+      ]
+    },
+    {
+      "title": "Hardly ever + inversion",
+      "explanation": "Hardly ever / Scarcely ever take inversion.",
+      "examples": [
+        {
+          "text": "Hardly ever do they agree.",
+          "meaning": "Hầu như không bao giờ họ đồng ý."
+        },
+        {
+          "text": "Scarcely ever does he complain.",
+          "meaning": "Gần như không bao giờ anh ấy phàn nàn."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'ngụy biện'?",
+      "options": [
+        "fallacy",
+        "premise",
+        "inference"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'tiền đề'?",
+      "options": [
+        "inference",
+        "premise",
+        "bias"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'suy luận'?",
+      "options": [
+        "bias",
+        "sound",
+        "inference"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'thiên kiến'?",
+      "options": [
+        "bias",
+        "sound",
+        "scrutinize"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'chặt chẽ, hợp lý (lập luận)'?",
+      "options": [
+        "scrutinize",
+        "sound",
+        "fallacy"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'xem xét kỹ'?",
+      "options": [
+        "fallacy",
+        "premise",
+        "scrutinize"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: Only by checking ___ we be sure.",
+      "options": [
+        "we can",
+        "can",
+        "do"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: Hardly ever ___ they agree.",
+      "options": [
+        "they do",
+        "are",
+        "do"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: What distinguishes a critical thinker ___ willingness to revise.",
+      "options": [
+        "is",
+        "are",
+        "be"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Scrutinize the evidence.' mean?",
+      "options": [
+        "Hãy phớt lờ bằng chứng.",
+        "Hãy xem xét kỹ bằng chứng.",
+        "Hãy tạo ra bằng chứng."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

@@ -1,0 +1,210 @@
+{
+  "id": "c1-33-journalism-ethics",
+  "level": "C1",
+  "order": 33,
+  "title": "Journalism Ethics",
+  "description": "Discuss responsibility, accuracy and public interest",
+  "vocabulary": [
+    {
+      "word": "integrity",
+      "phonetic": "/ɪnˈteɡrəti/",
+      "meaning": "sự liêm chính",
+      "example": "Journalistic integrity matters."
+    },
+    {
+      "word": "libel",
+      "phonetic": "/ˈlaɪbl/",
+      "meaning": "sự phỉ báng",
+      "example": "The paper was sued for libel."
+    },
+    {
+      "word": "anonymity",
+      "phonetic": "/ˌænəˈnɪməti/",
+      "meaning": "sự ẩn danh",
+      "example": "Sources are granted anonymity."
+    },
+    {
+      "word": "retract",
+      "phonetic": "/rɪˈtrækt/",
+      "meaning": "rút lại",
+      "example": "They retracted the story."
+    },
+    {
+      "word": "public interest",
+      "phonetic": "/ˈpʌblɪk ˈɪntrəst/",
+      "meaning": "lợi ích công chúng",
+      "example": "It was in the public interest."
+    },
+    {
+      "word": "verify",
+      "phonetic": "/ˈverɪfaɪ/",
+      "meaning": "xác minh",
+      "example": "Always verify your sources."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "It is imperative that journalists verify their sources."
+    },
+    {
+      "speaker": "B",
+      "text": "Only when a story is in the public interest can its publication be justified."
+    },
+    {
+      "speaker": "A",
+      "text": "Had the paper checked its facts, it would not have had to retract the story."
+    },
+    {
+      "speaker": "B",
+      "text": "What distinguishes responsible reporting is accuracy."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "It is imperative that journalists verify their sources.",
+      "meaning": "Điều bắt buộc là nhà báo phải xác minh nguồn tin."
+    },
+    {
+      "text": "Only when a story is in the public interest can it be justified.",
+      "meaning": "Chỉ khi câu chuyện vì lợi ích công chúng thì việc đăng tải mới chính đáng."
+    },
+    {
+      "text": "Had the paper checked its facts, it would not have had to retract the story.",
+      "meaning": "Nếu tờ báo đã kiểm tra sự kiện, họ đã không phải rút lại bài viết."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Subjunctive after imperative",
+      "explanation": "Use the base verb after 'It is imperative that + subject'.",
+      "examples": [
+        {
+          "text": "It is imperative that he verify it.",
+          "meaning": "Điều bắt buộc là anh ấy phải xác minh."
+        },
+        {
+          "text": "It is essential that sources be protected.",
+          "meaning": "Điều thiết yếu là nguồn tin phải được bảo vệ."
+        }
+      ]
+    },
+    {
+      "title": "Only when + inversion",
+      "explanation": "Invert after 'Only when'.",
+      "examples": [
+        {
+          "text": "Only when asked did she answer.",
+          "meaning": "Chỉ khi được hỏi cô ấy mới trả lời."
+        },
+        {
+          "text": "Only then can we publish.",
+          "meaning": "Chỉ khi đó chúng ta mới có thể đăng."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự liêm chính'?",
+      "options": [
+        "integrity",
+        "libel",
+        "anonymity"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự phỉ báng'?",
+      "options": [
+        "anonymity",
+        "libel",
+        "retract"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự ẩn danh'?",
+      "options": [
+        "retract",
+        "public interest",
+        "anonymity"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'rút lại'?",
+      "options": [
+        "retract",
+        "public interest",
+        "verify"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'lợi ích công chúng'?",
+      "options": [
+        "verify",
+        "public interest",
+        "integrity"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'xác minh'?",
+      "options": [
+        "integrity",
+        "libel",
+        "verify"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: It is imperative that he ___ it.",
+      "options": [
+        "verifies",
+        "verify",
+        "verified"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: Only when asked ___ she answer.",
+      "options": [
+        "she did",
+        "was",
+        "did"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: It is essential that sources ___ protected.",
+      "options": [
+        "be",
+        "are",
+        "being"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Always verify your sources.' mean?",
+      "options": [
+        "Đừng bao giờ xác minh nguồn.",
+        "Luôn xác minh nguồn tin của bạn.",
+        "Hãy giấu nguồn tin."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

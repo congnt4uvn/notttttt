@@ -1,0 +1,57 @@
+{
+  "id": "c1-04-law-justice",
+  "level": "C1",
+  "order": 4,
+  "title": "Law and Justice",
+  "description": "Discuss legal issues and use the subjunctive in formal contexts",
+  "vocabulary": [
+    { "word": "legislation", "phonetic": "/ˌledʒɪˈsleɪʃn/", "meaning": "pháp luật, luật pháp", "example": "New legislation was introduced." },
+    { "word": "defendant", "phonetic": "/dɪˈfendənt/", "meaning": "bị cáo", "example": "The defendant pleaded not guilty." },
+    { "word": "verdict", "phonetic": "/ˈvɜːdɪkt/", "meaning": "phán quyết", "example": "The jury reached a verdict." },
+    { "word": "sentence", "phonetic": "/ˈsentəns/", "meaning": "bản án; tuyên án", "example": "He received a two-year sentence." },
+    { "word": "plead", "phonetic": "/pliːd/", "meaning": "bào chữa, khai", "example": "She pleaded guilty." },
+    { "word": "uphold", "phonetic": "/ʌpˈhəʊld/", "meaning": "giữ nguyên, duy trì", "example": "The court upheld the decision." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "The judge insisted that the defendant be present at the hearing." },
+    { "speaker": "B", "text": "It is essential that everyone be treated equally under the law." },
+    { "speaker": "A", "text": "Some lawyers recommend that he plead guilty." },
+    { "speaker": "B", "text": "If I were in his position, I would listen to them." }
+  ],
+  "sentences": [
+    { "text": "The judge insisted that the defendant be present.", "meaning": "Thẩm phán khăng khăng yêu cầu bị cáo phải có mặt." },
+    { "text": "It is essential that everyone be treated equally.", "meaning": "Điều thiết yếu là mọi người phải được đối xử bình đẳng." },
+    { "text": "Lawyers recommend that he plead guilty.", "meaning": "Các luật sư khuyên anh ta nhận tội." }
+  ],
+  "grammar": [
+    {
+      "title": "Present subjunctive after suggest, insist, recommend, demand",
+      "explanation": "After verbs like suggest, insist, recommend, demand, propose and adjectives like essential, vital, important, use that + subject + base verb (no -s, no 'to').\nDùng dạng nguyên mẫu sau các động từ yêu cầu, đề nghị.",
+      "examples": [
+        { "text": "I suggest that he leave immediately.", "meaning": "Tôi đề nghị anh ấy rời đi ngay." },
+        { "text": "It is vital that she be informed.", "meaning": "Điều quan trọng là cô ấy phải được thông báo." }
+      ]
+    },
+    {
+      "title": "Were subjunctive for hypothetical situations",
+      "explanation": "Use 'were' for all subjects in formal hypothetical clauses: If I were you, ... / If she were here, ...",
+      "examples": [
+        { "text": "If he were guilty, he would be punished.", "meaning": "Nếu anh ta có tội, anh ta sẽ bị trừng phạt." },
+        { "text": "I wish it were that simple.", "meaning": "Ước gì nó đơn giản như vậy." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'bị cáo'?", "options": ["Defendant", "Verdict", "Sentence"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'phán quyết'?", "options": ["Legislation", "Verdict", "Defendant"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'pháp luật, luật pháp'?", "options": ["Verdict", "Sentence", "Legislation"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'giữ nguyên, duy trì'?", "options": ["Uphold", "Plead", "Sentence"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct form: I suggest that he ___ immediately.", "options": ["leaves", "leave", "to leave"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct form: It is vital that she ___ informed.", "options": ["is", "was", "be"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct form: The judge insisted that the defendant ___ present.", "options": ["be", "is", "was being"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct form: If he ___ guilty, he would be punished.", "options": ["was being", "were", "is"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which sentence uses the subjunctive?", "options": ["He suggests that I go.", "He suggested me to go.", "He suggests that I goes."], "answer": 0 },
+    { "type": "multiple_choice", "question": "What does 'It is essential that everyone be treated equally.' mean?", "options": ["Điều thiết yếu là mọi người phải được đối xử bình đẳng.", "Mọi người không cần bình đẳng.", "Mọi người đã được đối xử bình đẳng."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

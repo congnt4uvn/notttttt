@@ -1,0 +1,57 @@
+{
+  "id": "a2-11-phone-calls",
+  "level": "A2",
+  "order": 11,
+  "title": "Phone Calls",
+  "description": "Make phone calls and leave messages",
+  "vocabulary": [
+    { "word": "call", "phonetic": "/kɔːl/", "meaning": "gọi điện", "example": "I will call you tonight." },
+    { "word": "message", "phonetic": "/ˈmesɪdʒ/", "meaning": "tin nhắn", "example": "Can I leave a message?" },
+    { "word": "busy", "phonetic": "/ˈbɪzi/", "meaning": "bận", "example": "He is busy right now." },
+    { "word": "hold on", "phonetic": "/həʊld ɒn/", "meaning": "chờ một chút", "example": "Hold on, please." },
+    { "word": "speak to", "phonetic": "/spiːk tuː/", "meaning": "nói chuyện với", "example": "Can I speak to Mr. Brown?" },
+    { "word": "call back", "phonetic": "/kɔːl bæk/", "meaning": "gọi lại", "example": "Please call me back later." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "Hello, can I speak to Anna, please?" },
+    { "speaker": "B", "text": "I am sorry, she is busy at the moment. Can I take a message?" },
+    { "speaker": "A", "text": "Yes. Please tell her to call me back." },
+    { "speaker": "B", "text": "Of course. I will tell her." }
+  ],
+  "sentences": [
+    { "text": "Can I speak to Anna, please?", "meaning": "Cho tôi nói chuyện với Anna được không?" },
+    { "text": "Can I take a message?", "meaning": "Tôi có thể nhận lời nhắn không?" },
+    { "text": "I will call you back later.", "meaning": "Tôi sẽ gọi lại cho bạn sau." }
+  ],
+  "grammar": [
+    {
+      "title": "Can I / Could I ... ?",
+      "explanation": "Use 'Can I' or 'Could I' to ask for permission or to make a polite request on the phone.",
+      "examples": [
+        { "text": "Could I speak to the manager?", "meaning": "Tôi có thể nói chuyện với quản lý không?" },
+        { "text": "Can I leave a message?", "meaning": "Tôi có thể để lại lời nhắn không?" }
+      ]
+    },
+    {
+      "title": "Tell someone to + verb",
+      "explanation": "Use 'tell + person + to + verb' to pass on a request in a message.",
+      "examples": [
+        { "text": "Please tell her to call me.", "meaning": "Làm ơn bảo cô ấy gọi cho tôi." },
+        { "text": "He told me to wait.", "meaning": "Anh ấy bảo tôi chờ." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'tin nhắn'?", "options": ["Message", "Call", "Busy"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'bận'?", "options": ["Call", "Busy", "Message"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which phrase means 'chờ một chút'?", "options": ["Call back", "Speak to", "Hold on"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which phrase means 'gọi lại'?", "options": ["Call back", "Hold on", "Speak to"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which is a polite way to ask for someone on the phone?", "options": ["Give me Anna.", "Can I speak to Anna, please?", "Anna now."], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct form: Please tell her ___ me.", "options": ["call", "calling", "to call"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct form: He told me ___.", "options": ["to wait", "wait", "waiting"], "answer": 0 },
+    { "type": "multiple_choice", "question": "The person you want is busy. What can the other person say?", "options": ["It is blue.", "Can I take a message?", "I am ten."], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone says: 'Hold on, please.' You should:", "options": ["Hang up.", "Shout.", "Wait."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'I will call you back later.' mean?", "options": ["Tôi sẽ gọi lại cho bạn sau.", "Tôi đã gọi cho bạn.", "Bạn hãy gọi cho tôi."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

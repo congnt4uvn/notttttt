@@ -1,0 +1,57 @@
+{
+  "id": "a1-45-music",
+  "level": "A1",
+  "order": 45,
+  "title": "Music",
+  "description": "Talk about music and instruments",
+  "vocabulary": [
+    { "word": "music", "phonetic": "/ˈmjuːzɪk/", "meaning": "âm nhạc", "example": "I love music." },
+    { "word": "song", "phonetic": "/sɒŋ/", "meaning": "bài hát", "example": "This is a nice song." },
+    { "word": "guitar", "phonetic": "/ɡɪˈtɑːr/", "meaning": "đàn ghi-ta", "example": "He plays the guitar." },
+    { "word": "piano", "phonetic": "/piˈænəʊ/", "meaning": "đàn dương cầm", "example": "She plays the piano." },
+    { "word": "dance", "phonetic": "/dɑːns/", "meaning": "nhảy múa", "example": "We dance at the party." },
+    { "word": "listen", "phonetic": "/ˈlɪsn/", "meaning": "nghe", "example": "I listen to music." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "Do you like music?" },
+    { "speaker": "B", "text": "Yes, I love music. I listen to songs every day." },
+    { "speaker": "A", "text": "Can you play the guitar?" },
+    { "speaker": "B", "text": "Yes, I can. I play it on Sundays." }
+  ],
+  "sentences": [
+    { "text": "I listen to music every day.", "meaning": "Tôi nghe nhạc mỗi ngày." },
+    { "text": "I can play the guitar.", "meaning": "Tôi biết chơi ghi-ta." },
+    { "text": "She plays the piano.", "meaning": "Cô ấy chơi đàn piano." }
+  ],
+  "grammar": [
+    {
+      "title": "Play the + instrument",
+      "explanation": "Use 'play the + instrument': play the guitar, play the piano.",
+      "examples": [
+        { "text": "He plays the guitar.", "meaning": "Anh ấy chơi ghi-ta." },
+        { "text": "I play the piano.", "meaning": "Tôi chơi đàn piano." }
+      ]
+    },
+    {
+      "title": "Like / love / hate",
+      "explanation": "Use 'like', 'love' or 'hate' + noun to say how you feel about something.",
+      "examples": [
+        { "text": "I love music.", "meaning": "Tôi yêu âm nhạc." },
+        { "text": "I don't like loud music.", "meaning": "Tôi không thích nhạc ồn ào." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'âm nhạc'?", "options": ["Music", "Song", "Dance"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'bài hát'?", "options": ["Music", "Song", "Piano"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'đàn ghi-ta'?", "options": ["Piano", "Dance", "Guitar"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'đàn dương cầm'?", "options": ["Piano", "Guitar", "Song"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'nhảy múa'?", "options": ["Listen", "Dance", "Music"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct word: He plays ___ guitar.", "options": ["a", "-", "the"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct word: I ___ to music every day.", "options": ["listen", "listens", "hear"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which is the strongest feeling?", "options": ["like", "love", "don't like"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'Do you like music?' A good answer is:", "options": ["It is blue.", "I am ten.", "Yes, I love music."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'I can play the guitar.' mean?", "options": ["Tôi biết chơi ghi-ta.", "Tôi muốn mua ghi-ta.", "Tôi thích nghe ghi-ta."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

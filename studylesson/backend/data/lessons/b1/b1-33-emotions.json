@@ -1,0 +1,57 @@
+{
+  "id": "b1-33-emotions",
+  "level": "B1",
+  "order": 33,
+  "title": "Emotions and Feelings",
+  "description": "Describe how you feel and what makes you feel that way",
+  "vocabulary": [
+    { "word": "anxious", "phonetic": "/ˈæŋkʃəs/", "meaning": "lo lắng", "example": "I feel anxious before exams." },
+    { "word": "relieved", "phonetic": "/rɪˈliːvd/", "meaning": "nhẹ nhõm", "example": "I was relieved when it was over." },
+    { "word": "disappointed", "phonetic": "/ˌdɪsəˈpɔɪntɪd/", "meaning": "thất vọng", "example": "She felt disappointed with the result." },
+    { "word": "embarrassed", "phonetic": "/ɪmˈbærəst/", "meaning": "xấu hổ, ngượng", "example": "He was embarrassed to speak." },
+    { "word": "grateful", "phonetic": "/ˈɡreɪtfl/", "meaning": "biết ơn", "example": "I'm grateful for your help." },
+    { "word": "cheer up", "phonetic": "/tʃɪər ʌp/", "meaning": "vui lên", "example": "Cheer up! Everything will be fine." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "You look disappointed. What happened?" },
+    { "speaker": "B", "text": "I failed my driving test. I feel really embarrassed." },
+    { "speaker": "A", "text": "Cheer up! It makes me feel better to remember that everyone fails sometimes." },
+    { "speaker": "B", "text": "Thanks. I'm grateful to have a friend like you." }
+  ],
+  "sentences": [
+    { "text": "You look disappointed. What happened?", "meaning": "Trông bạn thất vọng. Chuyện gì đã xảy ra vậy?" },
+    { "text": "I feel anxious before exams.", "meaning": "Tôi cảm thấy lo lắng trước các kỳ thi." },
+    { "text": "I'm grateful to have a friend like you.", "meaning": "Tôi biết ơn vì có một người bạn như bạn." }
+  ],
+  "grammar": [
+    {
+      "title": "Feel + adjective / make + object + adjective",
+      "explanation": "Use 'feel + adjective' to say how you feel. Use 'make + person + feel + adjective' to say what causes a feeling.",
+      "examples": [
+        { "text": "I feel nervous.", "meaning": "Tôi cảm thấy hồi hộp." },
+        { "text": "The news made me feel happy.", "meaning": "Tin đó làm tôi cảm thấy vui." }
+      ]
+    },
+    {
+      "title": "-ed vs -ing adjectives for emotions",
+      "explanation": "Use -ed for how a person feels (bored, excited) and -ing for what causes the feeling (boring, exciting).",
+      "examples": [
+        { "text": "I was surprised by the news.", "meaning": "Tôi ngạc nhiên vì tin đó." },
+        { "text": "The news was surprising.", "meaning": "Tin đó thật đáng ngạc nhiên." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'lo lắng'?", "options": ["Anxious", "Relieved", "Grateful"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'nhẹ nhõm'?", "options": ["Embarrassed", "Relieved", "Anxious"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'thất vọng'?", "options": ["Grateful", "Relieved", "Disappointed"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'xấu hổ, ngượng'?", "options": ["Embarrassed", "Grateful", "Anxious"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'biết ơn'?", "options": ["Relieved", "Grateful", "Disappointed"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct word: The news was ___. (it causes the feeling)", "options": ["surprised", "surprise", "surprising"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct word: I was ___ by the news. (my feeling)", "options": ["surprised", "surprising", "surprise"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct form: The news made me ___ happy.", "options": ["felt", "feel", "feeling"], "answer": 1 },
+    { "type": "multiple_choice", "question": "A friend says: 'I failed my driving test.' A kind reply is:", "options": ["It is blue.", "I am ten.", "Cheer up! You can try again."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'I feel anxious before exams.' mean?", "options": ["Tôi cảm thấy lo lắng trước các kỳ thi.", "Tôi thích các kỳ thi.", "Tôi đã thi xong."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

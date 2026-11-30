@@ -1,0 +1,57 @@
+{
+  "id": "a2-07-describing-people",
+  "level": "A2",
+  "order": 7,
+  "title": "Describing People",
+  "description": "Describe how people look and what they are like",
+  "vocabulary": [
+    { "word": "tall", "phonetic": "/tɔːl/", "meaning": "cao", "example": "My brother is very tall." },
+    { "word": "short", "phonetic": "/ʃɔːt/", "meaning": "thấp, ngắn", "example": "She has short hair." },
+    { "word": "friendly", "phonetic": "/ˈfrendli/", "meaning": "thân thiện", "example": "Our teacher is friendly." },
+    { "word": "funny", "phonetic": "/ˈfʌni/", "meaning": "hài hước", "example": "He is a funny man." },
+    { "word": "hair", "phonetic": "/heər/", "meaning": "tóc", "example": "She has long black hair." },
+    { "word": "look like", "phonetic": "/lʊk laɪk/", "meaning": "trông giống", "example": "You look like your mother." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "What does your sister look like?" },
+    { "speaker": "B", "text": "She is tall and she has long black hair." },
+    { "speaker": "A", "text": "What is she like?" },
+    { "speaker": "B", "text": "She is friendly and funny." }
+  ],
+  "sentences": [
+    { "text": "My brother is tall.", "meaning": "Anh trai tôi cao." },
+    { "text": "She has long black hair.", "meaning": "Cô ấy có mái tóc đen dài." },
+    { "text": "He is friendly and funny.", "meaning": "Anh ấy thân thiện và hài hước." }
+  ],
+  "grammar": [
+    {
+      "title": "Be + adjective / have + hair",
+      "explanation": "Use 'be' for general looks and personality: She is tall. Use 'have' for hair and eyes: She has black hair.\nDùng 'be' cho vẻ ngoài, tính cách; 'have' cho tóc, mắt.",
+      "examples": [
+        { "text": "He is tall.", "meaning": "Anh ấy cao." },
+        { "text": "She has short hair.", "meaning": "Cô ấy có tóc ngắn." }
+      ]
+    },
+    {
+      "title": "What ... look like? / What ... like?",
+      "explanation": "'What does she look like?' asks about appearance. 'What is she like?' asks about personality.",
+      "examples": [
+        { "text": "What does he look like?", "meaning": "Anh ấy trông như thế nào?" },
+        { "text": "What is he like?", "meaning": "Anh ấy là người như thế nào?" }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'cao'?", "options": ["Tall", "Short", "Funny"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'thân thiện'?", "options": ["Funny", "Friendly", "Tall"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'hài hước'?", "options": ["Friendly", "Hair", "Funny"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'tóc'?", "options": ["Hair", "Short", "Tall"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct word: She ___ long black hair.", "options": ["is", "has", "have"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct word: He ___ tall.", "options": ["has", "have", "is"], "answer": 2 },
+    { "type": "multiple_choice", "question": "'What does she look like?' asks about her ___.", "options": ["appearance", "job", "age"], "answer": 0 },
+    { "type": "multiple_choice", "question": "'What is she like?' asks about her ___.", "options": ["clothes", "personality", "address"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'What does your sister look like?' The best answer is:", "options": ["She is a doctor.", "She likes music.", "She is tall and has long black hair."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'He is friendly and funny.' mean?", "options": ["Anh ấy thân thiện và hài hước.", "Anh ấy cao và thân thiện.", "Anh ấy hài hước và thấp."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

@@ -1,0 +1,57 @@
+{
+  "id": "a1-13-clothes",
+  "level": "A1",
+  "order": 13,
+  "title": "Clothes",
+  "description": "Name common clothes and say what you wear",
+  "vocabulary": [
+    { "word": "shirt", "phonetic": "/ʃɜːt/", "meaning": "áo sơ mi", "example": "He wears a white shirt." },
+    { "word": "dress", "phonetic": "/dres/", "meaning": "cái váy liền", "example": "She has a red dress." },
+    { "word": "shoes", "phonetic": "/ʃuːz/", "meaning": "giày", "example": "My shoes are new." },
+    { "word": "hat", "phonetic": "/hæt/", "meaning": "cái mũ", "example": "I wear a hat in the sun." },
+    { "word": "jacket", "phonetic": "/ˈdʒækɪt/", "meaning": "áo khoác", "example": "Take your jacket. It is cold." },
+    { "word": "wear", "phonetic": "/weər/", "meaning": "mặc, đội, đeo", "example": "I wear a uniform to school." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "What are you wearing today?" },
+    { "speaker": "B", "text": "I am wearing a blue shirt and black shoes." },
+    { "speaker": "A", "text": "I like your shirt." },
+    { "speaker": "B", "text": "Thank you!" }
+  ],
+  "sentences": [
+    { "text": "I wear a hat in the sun.", "meaning": "Tôi đội mũ khi trời nắng." },
+    { "text": "She has a red dress.", "meaning": "Cô ấy có một chiếc váy đỏ." },
+    { "text": "These shoes are new.", "meaning": "Đôi giày này mới." }
+  ],
+  "grammar": [
+    {
+      "title": "This / that / these / those",
+      "explanation": "Use 'this' and 'these' for things near you. Use 'that' and 'those' for things far from you. 'This/that' = one, 'these/those' = many.",
+      "examples": [
+        { "text": "This shirt is blue.", "meaning": "Cái áo này màu xanh." },
+        { "text": "Those shoes are black.", "meaning": "Đôi giày kia màu đen." }
+      ]
+    },
+    {
+      "title": "Present continuous: I am wearing",
+      "explanation": "Use am / is / are + verb-ing to talk about what is happening now.\nDùng am / is / are + V-ing cho hành động đang diễn ra.",
+      "examples": [
+        { "text": "I am wearing a jacket.", "meaning": "Tôi đang mặc áo khoác." },
+        { "text": "She is wearing a hat.", "meaning": "Cô ấy đang đội mũ." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'áo sơ mi'?", "options": ["Shirt", "Dress", "Hat"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'cái váy liền'?", "options": ["Jacket", "Dress", "Shoes"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'giày'?", "options": ["Hat", "Shirt", "Shoes"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'cái mũ'?", "options": ["Hat", "Dress", "Jacket"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'áo khoác'?", "options": ["Shirt", "Jacket", "Shoes"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'mặc, đội, đeo'?", "options": ["Cook", "Visit", "Wear"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct word: ___ shoes are new. (near you, many)", "options": ["These", "This", "That"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct word: She ___ wearing a hat.", "options": ["am", "is", "are"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'What are you wearing today?' The best answer is:", "options": ["It is sunny.", "I am ten.", "I am wearing a blue shirt."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'These shoes are new.' mean?", "options": ["Đôi giày này mới.", "Cái áo này mới.", "Đôi giày kia cũ."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

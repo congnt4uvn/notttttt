@@ -1,0 +1,210 @@
+{
+  "id": "a2-40-healthy-lifestyle",
+  "level": "A2",
+  "order": 40,
+  "title": "A Healthy Lifestyle",
+  "description": "Talk about healthy habits",
+  "vocabulary": [
+    {
+      "word": "healthy",
+      "phonetic": "/ˈhelθi/",
+      "meaning": "khỏe mạnh",
+      "example": "Fruit is healthy."
+    },
+    {
+      "word": "exercise",
+      "phonetic": "/ˈeksəsaɪz/",
+      "meaning": "tập thể dục",
+      "example": "I exercise three times a week."
+    },
+    {
+      "word": "vegetables",
+      "phonetic": "/ˈvedʒtəblz/",
+      "meaning": "rau củ",
+      "example": "Eat more vegetables."
+    },
+    {
+      "word": "sleep",
+      "phonetic": "/sliːp/",
+      "meaning": "ngủ",
+      "example": "I sleep eight hours."
+    },
+    {
+      "word": "junk food",
+      "phonetic": "/dʒʌŋk fuːd/",
+      "meaning": "đồ ăn vặt",
+      "example": "Don't eat too much junk food."
+    },
+    {
+      "word": "habit",
+      "phonetic": "/ˈhæbɪt/",
+      "meaning": "thói quen",
+      "example": "Exercise is a good habit."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "How do you stay healthy?"
+    },
+    {
+      "speaker": "B",
+      "text": "I exercise three times a week and eat a lot of vegetables."
+    },
+    {
+      "speaker": "A",
+      "text": "Do you eat junk food?"
+    },
+    {
+      "speaker": "B",
+      "text": "Sometimes, but not very often. I sleep eight hours every night."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "I exercise three times a week.",
+      "meaning": "Tôi tập thể dục ba lần một tuần."
+    },
+    {
+      "text": "You should eat more vegetables.",
+      "meaning": "Bạn nên ăn nhiều rau hơn."
+    },
+    {
+      "text": "I never eat junk food at night.",
+      "meaning": "Tôi không bao giờ ăn đồ ăn vặt vào ban đêm."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "How often ...? Frequency expressions",
+      "explanation": "Use 'once / twice / three times a week' to say how often you do something.",
+      "examples": [
+        {
+          "text": "I swim twice a week.",
+          "meaning": "Tôi bơi hai lần một tuần."
+        },
+        {
+          "text": "He runs every morning.",
+          "meaning": "Anh ấy chạy bộ mỗi sáng."
+        }
+      ]
+    },
+    {
+      "title": "Should / shouldn't",
+      "explanation": "Use 'should' for good advice and 'shouldn't' for things to avoid.",
+      "examples": [
+        {
+          "text": "You should sleep more.",
+          "meaning": "Bạn nên ngủ nhiều hơn."
+        },
+        {
+          "text": "You shouldn't eat too much sugar.",
+          "meaning": "Bạn không nên ăn quá nhiều đường."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'khỏe mạnh'?",
+      "options": [
+        "healthy",
+        "exercise",
+        "vegetables"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'tập thể dục'?",
+      "options": [
+        "vegetables",
+        "exercise",
+        "sleep"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'rau củ'?",
+      "options": [
+        "sleep",
+        "junk food",
+        "vegetables"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'ngủ'?",
+      "options": [
+        "sleep",
+        "junk food",
+        "habit"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'đồ ăn vặt'?",
+      "options": [
+        "habit",
+        "junk food",
+        "healthy"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'thói quen'?",
+      "options": [
+        "healthy",
+        "exercise",
+        "habit"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: I exercise three ___ a week.",
+      "options": [
+        "time",
+        "times",
+        "timing"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: You ___ eat too much sugar.",
+      "options": [
+        "should to",
+        "don't should",
+        "shouldn't"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Someone asks: 'How do you stay healthy?' A good answer is:",
+      "options": [
+        "I exercise three times a week.",
+        "It is blue.",
+        "I am ten."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Exercise is a good habit.' mean?",
+      "options": [
+        "Tập thể dục rất mệt.",
+        "Tập thể dục là một thói quen tốt.",
+        "Tôi không thích tập thể dục."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

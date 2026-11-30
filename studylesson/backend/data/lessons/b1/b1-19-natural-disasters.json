@@ -1,0 +1,57 @@
+{
+  "id": "b1-19-natural-disasters",
+  "level": "B1",
+  "order": 19,
+  "title": "Natural Disasters",
+  "description": "Describe natural events and tell stories about the past",
+  "vocabulary": [
+    { "word": "flood", "phonetic": "/flʌd/", "meaning": "lũ lụt", "example": "The flood destroyed many houses." },
+    { "word": "storm", "phonetic": "/stɔːm/", "meaning": "cơn bão", "example": "A big storm hit the coast." },
+    { "word": "earthquake", "phonetic": "/ˈɜːθkweɪk/", "meaning": "động đất", "example": "The earthquake happened at night." },
+    { "word": "rescue", "phonetic": "/ˈreskjuː/", "meaning": "cứu hộ", "example": "Rescue teams arrived quickly." },
+    { "word": "damage", "phonetic": "/ˈdæmɪdʒ/", "meaning": "thiệt hại", "example": "The storm caused serious damage." },
+    { "word": "evacuate", "phonetic": "/ɪˈvækjueɪt/", "meaning": "sơ tán", "example": "People were evacuated from the area." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "Were you at home when the storm hit?" },
+    { "speaker": "B", "text": "Yes. We had already heard the warning, so we had left the house." },
+    { "speaker": "A", "text": "Was your house damaged?" },
+    { "speaker": "B", "text": "The roof was damaged, but nobody was hurt." }
+  ],
+  "sentences": [
+    { "text": "People were evacuated from the area.", "meaning": "Người dân đã được sơ tán khỏi khu vực." },
+    { "text": "We had already left when the storm hit.", "meaning": "Chúng tôi đã rời đi khi cơn bão đổ bộ." },
+    { "text": "The roof was damaged by the wind.", "meaning": "Mái nhà bị gió làm hư hại." }
+  ],
+  "grammar": [
+    {
+      "title": "Past passive: was / were + past participle",
+      "explanation": "Use the past passive to describe what happened to people or things, often when we don't know or don't need to say who did it.\nDùng bị động quá khứ để nói điều gì đã xảy ra với người/vật.",
+      "examples": [
+        { "text": "Many houses were destroyed.", "meaning": "Nhiều ngôi nhà đã bị phá hủy." },
+        { "text": "The village was flooded.", "meaning": "Ngôi làng đã bị ngập lụt." }
+      ]
+    },
+    {
+      "title": "Past perfect for an earlier action",
+      "explanation": "Use 'had + past participle' for an action that happened before another past action.",
+      "examples": [
+        { "text": "When we arrived, the rescue team had left.", "meaning": "Khi chúng tôi đến, đội cứu hộ đã rời đi." },
+        { "text": "We had left before the storm hit.", "meaning": "Chúng tôi đã rời đi trước khi cơn bão đổ bộ." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'lũ lụt'?", "options": ["Flood", "Storm", "Earthquake"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'động đất'?", "options": ["Storm", "Earthquake", "Rescue"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'cứu hộ'?", "options": ["Damage", "Flood", "Rescue"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'sơ tán'?", "options": ["Evacuate", "Rescue", "Damage"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'thiệt hại'?", "options": ["Storm", "Damage", "Flood"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct passive: Many houses ___ destroyed.", "options": ["was", "is", "were"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct passive: The village ___ flooded.", "options": ["was", "were", "has"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct form: When we arrived, the rescue team ___ left.", "options": ["has", "had", "was"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'Was your house damaged?' A good answer is:", "options": ["It is blue.", "I am ten.", "The roof was damaged, but nobody was hurt."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'People were evacuated from the area.' mean?", "options": ["Người dân đã được sơ tán khỏi khu vực.", "Người dân đã đến khu vực.", "Người dân đã xây nhà trong khu vực."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

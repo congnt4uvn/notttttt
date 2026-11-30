@@ -1,0 +1,210 @@
+{
+  "id": "c1-38-migration-policy",
+  "level": "C1",
+  "order": 38,
+  "title": "Migration Policy",
+  "description": "Discuss immigration systems and integration",
+  "vocabulary": [
+    {
+      "word": "asylum",
+      "phonetic": "/əˈsaɪləm/",
+      "meaning": "tị nạn",
+      "example": "He applied for asylum."
+    },
+    {
+      "word": "quota",
+      "phonetic": "/ˈkwəʊtə/",
+      "meaning": "hạn ngạch",
+      "example": "A quota was introduced."
+    },
+    {
+      "word": "integration",
+      "phonetic": "/ˌɪntɪˈɡreɪʃn/",
+      "meaning": "sự hội nhập",
+      "example": "Integration takes time."
+    },
+    {
+      "word": "border control",
+      "phonetic": "/ˈbɔːdə kənˈtrəʊl/",
+      "meaning": "kiểm soát biên giới",
+      "example": "Border control was tightened."
+    },
+    {
+      "word": "naturalization",
+      "phonetic": "/ˌnætʃrəlaɪˈzeɪʃn/",
+      "meaning": "nhập quốc tịch",
+      "example": "Naturalization requires residency."
+    },
+    {
+      "word": "remittance",
+      "phonetic": "/rɪˈmɪtns/",
+      "meaning": "tiền gửi về quê",
+      "example": "Remittances support families."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "It is vital that asylum seekers be treated fairly."
+    },
+    {
+      "speaker": "B",
+      "text": "Only by addressing root causes can the government reduce forced migration."
+    },
+    {
+      "speaker": "A",
+      "text": "Were quotas to be lifted, the labor market would adapt."
+    },
+    {
+      "speaker": "B",
+      "text": "What matters is not the number of arrivals but the quality of integration."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "It is vital that asylum seekers be treated fairly.",
+      "meaning": "Điều thiết yếu là người xin tị nạn phải được đối xử công bằng."
+    },
+    {
+      "text": "Only by addressing root causes can the government reduce forced migration.",
+      "meaning": "Chỉ bằng cách giải quyết nguyên nhân gốc rễ chính phủ mới giảm được di cư cưỡng bức."
+    },
+    {
+      "text": "What matters is the quality of integration.",
+      "meaning": "Điều quan trọng là chất lượng của sự hội nhập."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Subjunctive with vital / essential",
+      "explanation": "Use the base verb: It is vital that he be heard.",
+      "examples": [
+        {
+          "text": "It is vital that she be informed.",
+          "meaning": "Điều thiết yếu là cô ấy phải được thông báo."
+        },
+        {
+          "text": "It is essential that laws be applied equally.",
+          "meaning": "Điều thiết yếu là luật được áp dụng bình đẳng."
+        }
+      ]
+    },
+    {
+      "title": "Not ... but (contrast)",
+      "explanation": "Use 'not X but Y' to correct or contrast ideas.",
+      "examples": [
+        {
+          "text": "It is not the number but the quality.",
+          "meaning": "Không phải số lượng mà là chất lượng."
+        },
+        {
+          "text": "He wanted not money but respect.",
+          "meaning": "Anh ấy muốn không phải tiền mà là sự tôn trọng."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'tị nạn'?",
+      "options": [
+        "asylum",
+        "quota",
+        "integration"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'hạn ngạch'?",
+      "options": [
+        "integration",
+        "quota",
+        "border control"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự hội nhập'?",
+      "options": [
+        "border control",
+        "naturalization",
+        "integration"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'kiểm soát biên giới'?",
+      "options": [
+        "border control",
+        "naturalization",
+        "remittance"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'nhập quốc tịch'?",
+      "options": [
+        "remittance",
+        "naturalization",
+        "asylum"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'tiền gửi về quê'?",
+      "options": [
+        "asylum",
+        "quota",
+        "remittance"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: It is vital that she ___ informed.",
+      "options": [
+        "is",
+        "be",
+        "was"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: It is not the number ___ the quality.",
+      "options": [
+        "or",
+        "and",
+        "but"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: Only by addressing causes ___ it reduce migration.",
+      "options": [
+        "can",
+        "it can",
+        "does"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Integration takes time.' mean?",
+      "options": [
+        "Hội nhập diễn ra ngay lập tức.",
+        "Hội nhập cần có thời gian.",
+        "Hội nhập là không thể."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

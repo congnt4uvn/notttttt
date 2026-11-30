@@ -1,0 +1,57 @@
+{
+  "id": "b2-01-news-media",
+  "level": "B2",
+  "order": 1,
+  "title": "News and Media",
+  "description": "Discuss news, reports and how media shapes opinions",
+  "vocabulary": [
+    { "word": "headline", "phonetic": "/ˈhedlaɪn/", "meaning": "tiêu đề báo", "example": "The headline caught my attention." },
+    { "word": "reliable", "phonetic": "/rɪˈlaɪəbl/", "meaning": "đáng tin cậy", "example": "Is this source reliable?" },
+    { "word": "bias", "phonetic": "/ˈbaɪəs/", "meaning": "thiên vị, thành kiến", "example": "Some news has a political bias." },
+    { "word": "report", "phonetic": "/rɪˈpɔːt/", "meaning": "đưa tin; bản tin", "example": "The report was published yesterday." },
+    { "word": "claim", "phonetic": "/kleɪm/", "meaning": "tuyên bố, khẳng định", "example": "He claims that the story is false." },
+    { "word": "influence", "phonetic": "/ˈɪnfluəns/", "meaning": "ảnh hưởng", "example": "Media has a strong influence on people." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "Did you see the headline about the new law?" },
+    { "speaker": "B", "text": "Yes, but I am not sure the source is reliable." },
+    { "speaker": "A", "text": "Why do you say that?" },
+    { "speaker": "B", "text": "The article was written as if it had a clear bias." }
+  ],
+  "sentences": [
+    { "text": "It is said that the new law will be introduced next year.", "meaning": "Người ta nói rằng luật mới sẽ được áp dụng vào năm tới." },
+    { "text": "The minister said that he would resign.", "meaning": "Bộ trưởng nói rằng ông ấy sẽ từ chức." },
+    { "text": "We should check whether the source is reliable.", "meaning": "Chúng ta nên kiểm tra xem nguồn tin có đáng tin cậy không." }
+  ],
+  "grammar": [
+    {
+      "title": "Reported speech",
+      "explanation": "When we report what someone said, the verb usually moves one tense back: will → would, is → was, can → could.\nKhi tường thuật, động từ lùi một thì.",
+      "examples": [
+        { "text": "'I will resign.' → He said that he would resign.", "meaning": "Ông ấy nói rằng ông sẽ từ chức." },
+        { "text": "'I am tired.' → She said that she was tired.", "meaning": "Cô ấy nói rằng cô ấy mệt." }
+      ]
+    },
+    {
+      "title": "Reporting verbs: claim, admit, deny, suggest",
+      "explanation": "Use reporting verbs to show the speaker's attitude. 'Claim' shows we are not sure it is true.",
+      "examples": [
+        { "text": "He claimed that the story was false.", "meaning": "Anh ta khẳng định câu chuyện là sai." },
+        { "text": "She denied taking the money.", "meaning": "Cô ấy phủ nhận việc lấy tiền." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'tiêu đề báo'?", "options": ["Headline", "Report", "Bias"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'đáng tin cậy'?", "options": ["Claim", "Reliable", "Influence"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'thiên vị, thành kiến'?", "options": ["Report", "Headline", "Bias"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'ảnh hưởng'?", "options": ["Influence", "Claim", "Reliable"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Reported speech: 'I will resign.' → He said that he ___ resign.", "options": ["will", "would", "is"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Reported speech: 'I am tired.' → She said that she ___ tired.", "options": ["is", "will be", "was"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Reported speech: 'I can swim.' → He said that he ___ swim.", "options": ["could", "can", "will"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which verb shows that we are not sure something is true?", "options": ["prove", "claim", "know"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone says: 'I am not sure the source is reliable.' A good reply is:", "options": ["It is blue.", "I am ten.", "Why do you say that?"], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'She denied taking the money.' mean?", "options": ["Cô ấy phủ nhận việc lấy tiền.", "Cô ấy thừa nhận lấy tiền.", "Cô ấy đã trả tiền."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

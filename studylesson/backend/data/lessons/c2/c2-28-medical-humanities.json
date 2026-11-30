@@ -1,0 +1,210 @@
+{
+  "id": "c2-28-medical-humanities",
+  "level": "C2",
+  "order": 28,
+  "title": "Medical Humanities",
+  "description": "Discuss illness, narrative and the doctor-patient relationship",
+  "vocabulary": [
+    {
+      "word": "narrative medicine",
+      "phonetic": "/ˈnærətɪv ˈmedsn/",
+      "meaning": "y học tự sự",
+      "example": "Narrative medicine values patients' stories."
+    },
+    {
+      "word": "bedside manner",
+      "phonetic": "/ˈbedsaɪd ˈmænə/",
+      "meaning": "cách ứng xử với bệnh nhân",
+      "example": "A doctor with a good bedside manner."
+    },
+    {
+      "word": "palliative",
+      "phonetic": "/ˈpæliətɪv/",
+      "meaning": "giảm nhẹ",
+      "example": "Palliative care eases suffering."
+    },
+    {
+      "word": "prognosis",
+      "phonetic": "/prɒɡˈnəʊsɪs/",
+      "meaning": "tiên lượng",
+      "example": "The prognosis is uncertain."
+    },
+    {
+      "word": "autonomy",
+      "phonetic": "/ɔːˈtɒnəmi/",
+      "meaning": "quyền tự quyết",
+      "example": "Respect patient autonomy."
+    },
+    {
+      "word": "empathy",
+      "phonetic": "/ˈempəθi/",
+      "meaning": "sự đồng cảm",
+      "example": "Empathy improves care."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "It is by listening to patients' stories that physicians often reach the correct diagnosis."
+    },
+    {
+      "speaker": "B",
+      "text": "Were empathy valued as highly as technical skill, medicine would be more humane."
+    },
+    {
+      "speaker": "A",
+      "text": "What patients crave is not merely a cure but recognition of their suffering."
+    },
+    {
+      "speaker": "B",
+      "text": "So uncertain was the prognosis that the family struggled to plan."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "It is by listening to patients' stories that physicians reach the correct diagnosis.",
+      "meaning": "Chính nhờ lắng nghe câu chuyện của bệnh nhân mà bác sĩ thường chẩn đoán đúng."
+    },
+    {
+      "text": "What patients crave is not merely a cure but recognition of suffering.",
+      "meaning": "Điều bệnh nhân khao khát không chỉ là chữa lành mà còn là sự ghi nhận nỗi đau."
+    },
+    {
+      "text": "So uncertain was the prognosis that the family struggled to plan.",
+      "meaning": "Tiên lượng không chắc chắn đến mức gia đình khó lập kế hoạch."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "It is by + -ing that ...",
+      "explanation": "Use 'It is by + -ing + that ...' to highlight means.",
+      "examples": [
+        {
+          "text": "It is by listening that we learn.",
+          "meaning": "Chính nhờ lắng nghe chúng ta học."
+        },
+        {
+          "text": "It is by practicing that one improves.",
+          "meaning": "Chính nhờ luyện tập người ta tiến bộ."
+        }
+      ]
+    },
+    {
+      "title": "Not merely ... but ...",
+      "explanation": "Use 'not merely X but Y' to add emphasis.",
+      "examples": [
+        {
+          "text": "It is not merely a job but a calling.",
+          "meaning": "Đó không chỉ là một công việc mà là thiên chức."
+        },
+        {
+          "text": "She offered not merely care but compassion.",
+          "meaning": "Cô ấy đem lại không chỉ sự chăm sóc mà cả lòng trắc ẩn."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'y học tự sự'?",
+      "options": [
+        "narrative medicine",
+        "bedside manner",
+        "palliative"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'cách ứng xử với bệnh nhân'?",
+      "options": [
+        "palliative",
+        "bedside manner",
+        "prognosis"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'giảm nhẹ'?",
+      "options": [
+        "prognosis",
+        "autonomy",
+        "palliative"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'tiên lượng'?",
+      "options": [
+        "prognosis",
+        "autonomy",
+        "empathy"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'quyền tự quyết'?",
+      "options": [
+        "empathy",
+        "autonomy",
+        "narrative medicine"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự đồng cảm'?",
+      "options": [
+        "narrative medicine",
+        "bedside manner",
+        "empathy"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: It is by ___ that we learn.",
+      "options": [
+        "to listen",
+        "listening",
+        "listen"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: It is not merely a job ___ a calling.",
+      "options": [
+        "and",
+        "or",
+        "but"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: So uncertain ___ the prognosis that the family struggled.",
+      "options": [
+        "was",
+        "the prognosis was",
+        "did"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Respect patient autonomy.' mean?",
+      "options": [
+        "Hãy phớt lờ ý kiến bệnh nhân.",
+        "Hãy tôn trọng quyền tự quyết của bệnh nhân.",
+        "Hãy quyết định thay bệnh nhân."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

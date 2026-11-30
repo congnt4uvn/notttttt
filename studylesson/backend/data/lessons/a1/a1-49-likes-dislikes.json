@@ -1,0 +1,57 @@
+{
+  "id": "a1-49-likes-dislikes",
+  "level": "A1",
+  "order": 49,
+  "title": "Likes and Dislikes",
+  "description": "Say what you like, love and don't like",
+  "vocabulary": [
+    { "word": "like", "phonetic": "/laɪk/", "meaning": "thích", "example": "I like pizza." },
+    { "word": "love", "phonetic": "/lʌv/", "meaning": "yêu thích", "example": "I love my dog." },
+    { "word": "hate", "phonetic": "/heɪt/", "meaning": "ghét", "example": "I hate noise." },
+    { "word": "favorite", "phonetic": "/ˈfeɪvərɪt/", "meaning": "yêu thích nhất", "example": "Blue is my favorite color." },
+    { "word": "pizza", "phonetic": "/ˈpiːtsə/", "meaning": "bánh pizza", "example": "I like pizza." },
+    { "word": "because", "phonetic": "/bɪˈkɒz/", "meaning": "bởi vì", "example": "I like it because it is tasty." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "Do you like pizza?" },
+    { "speaker": "B", "text": "Yes, I love pizza. It is my favorite food." },
+    { "speaker": "A", "text": "Why do you like it?" },
+    { "speaker": "B", "text": "Because it is tasty." }
+  ],
+  "sentences": [
+    { "text": "I love pizza.", "meaning": "Tôi rất thích bánh pizza." },
+    { "text": "I don't like noise.", "meaning": "Tôi không thích tiếng ồn." },
+    { "text": "I like it because it is tasty.", "meaning": "Tôi thích nó vì nó ngon." }
+  ],
+  "grammar": [
+    {
+      "title": "Like / love / don't like / hate",
+      "explanation": "From weak to strong: don't like < like < love. For a very strong negative feeling use 'hate'.",
+      "examples": [
+        { "text": "I like tea.", "meaning": "Tôi thích trà." },
+        { "text": "I hate spiders.", "meaning": "Tôi ghét nhện." }
+      ]
+    },
+    {
+      "title": "Why ...? / Because ...",
+      "explanation": "Use 'Why' to ask for a reason and 'Because' to give it.",
+      "examples": [
+        { "text": "Why do you like it?", "meaning": "Tại sao bạn thích nó?" },
+        { "text": "Because it is fun.", "meaning": "Bởi vì nó vui." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'thích'?", "options": ["Like", "Hate", "Love"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'yêu thích'?", "options": ["Hate", "Love", "Favorite"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'ghét'?", "options": ["Love", "Like", "Hate"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'yêu thích nhất'?", "options": ["Favorite", "Like", "Because"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'bởi vì'?", "options": ["Why", "Because", "Love"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct word: ___ do you like it?", "options": ["Who", "Where", "Why"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct word: I like it ___ it is tasty.", "options": ["because", "why", "so"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which is the strongest negative feeling?", "options": ["don't like", "hate", "like"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'Do you like pizza?' A good answer is:", "options": ["It is blue.", "I am ten.", "Yes, I love pizza."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'I don't like noise.' mean?", "options": ["Tôi không thích tiếng ồn.", "Tôi thích tiếng ồn.", "Tôi ghét âm nhạc."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

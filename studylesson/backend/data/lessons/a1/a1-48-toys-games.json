@@ -1,0 +1,57 @@
+{
+  "id": "a1-48-toys-games",
+  "level": "A1",
+  "order": 48,
+  "title": "Toys and Games",
+  "description": "Talk about toys and games you play",
+  "vocabulary": [
+    { "word": "toy", "phonetic": "/tɔɪ/", "meaning": "đồ chơi", "example": "I have many toys." },
+    { "word": "doll", "phonetic": "/dɒl/", "meaning": "búp bê", "example": "She has a doll." },
+    { "word": "robot", "phonetic": "/ˈrəʊbɒt/", "meaning": "người máy", "example": "I have a toy robot." },
+    { "word": "puzzle", "phonetic": "/ˈpʌzl/", "meaning": "trò xếp hình", "example": "We do a puzzle." },
+    { "word": "kite", "phonetic": "/kaɪt/", "meaning": "con diều", "example": "The kite is red." },
+    { "word": "share", "phonetic": "/ʃeər/", "meaning": "chia sẻ", "example": "I share my toys." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "What toys do you have?" },
+    { "speaker": "B", "text": "I have a robot and a kite." },
+    { "speaker": "A", "text": "Can I play with your robot?" },
+    { "speaker": "B", "text": "Yes, you can. Let's share." }
+  ],
+  "sentences": [
+    { "text": "I have a robot and a kite.", "meaning": "Tôi có một con robot và một con diều." },
+    { "text": "Can I play with your robot?", "meaning": "Tôi chơi với robot của bạn được không?" },
+    { "text": "Let's share the toys.", "meaning": "Chúng ta hãy cùng chia sẻ đồ chơi." }
+  ],
+  "grammar": [
+    {
+      "title": "Possessive adjectives: my, your, his, her, our, their",
+      "explanation": "Use possessive adjectives before a noun to show ownership.",
+      "examples": [
+        { "text": "This is my robot.", "meaning": "Đây là con robot của tôi." },
+        { "text": "Their toys are new.", "meaning": "Đồ chơi của họ mới." }
+      ]
+    },
+    {
+      "title": "Let's + verb",
+      "explanation": "Use 'Let's + verb' to make a suggestion: Let's play. Let's share.",
+      "examples": [
+        { "text": "Let's play a game.", "meaning": "Chúng ta hãy chơi một trò chơi." },
+        { "text": "Let's do a puzzle.", "meaning": "Chúng ta hãy cùng xếp hình." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'đồ chơi'?", "options": ["Toy", "Doll", "Kite"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'búp bê'?", "options": ["Robot", "Doll", "Puzzle"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'con diều'?", "options": ["Doll", "Puzzle", "Kite"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'trò xếp hình'?", "options": ["Puzzle", "Toy", "Kite"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'chia sẻ'?", "options": ["Draw", "Share", "Play"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct word: This is ___ robot. (belongs to me)", "options": ["your", "his", "my"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct word: ___ toys are new. (they own them)", "options": ["Their", "Her", "My"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which sentence makes a suggestion?", "options": ["I play a game.", "Let's play a game.", "He plays a game."], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'Can I play with your robot?' A good answer is:", "options": ["It is blue.", "I am ten.", "Yes, you can."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'Let's share the toys.' mean?", "options": ["Chúng ta hãy cùng chia sẻ đồ chơi.", "Tôi mua đồ chơi.", "Đồ chơi của tôi mới."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

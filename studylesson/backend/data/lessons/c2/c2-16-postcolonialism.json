@@ -1,0 +1,210 @@
+{
+  "id": "c2-16-postcolonialism",
+  "level": "C2",
+  "order": 16,
+  "title": "Postcolonial Perspectives",
+  "description": "Discuss legacies of colonialism in culture and language",
+  "vocabulary": [
+    {
+      "word": "colonialism",
+      "phonetic": "/kəˈləʊniəlɪzəm/",
+      "meaning": "chủ nghĩa thực dân",
+      "example": "Colonialism reshaped continents."
+    },
+    {
+      "word": "hegemony",
+      "phonetic": "/hɪˈɡeməni/",
+      "meaning": "quyền bá chủ",
+      "example": "Cultural hegemony is subtle."
+    },
+    {
+      "word": "decolonize",
+      "phonetic": "/diːˈkɒlənaɪz/",
+      "meaning": "phi thực dân hóa",
+      "example": "Universities seek to decolonize curricula."
+    },
+    {
+      "word": "legacy",
+      "phonetic": "/ˈleɡəsi/",
+      "meaning": "di sản",
+      "example": "The legacy of empire persists."
+    },
+    {
+      "word": "marginalized",
+      "phonetic": "/ˈmɑːdʒɪnəlaɪzd/",
+      "meaning": "bị gạt ra bên lề",
+      "example": "Marginalized voices are heard."
+    },
+    {
+      "word": "hybridity",
+      "phonetic": "/haɪˈbrɪdəti/",
+      "meaning": "tính lai ghép",
+      "example": "Hybridity characterizes postcolonial cultures."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "Hardly had independence been declared when new forms of dependence emerged."
+    },
+    {
+      "speaker": "B",
+      "text": "What postcolonial scholars emphasize is the persistence of colonial structures in language and thought."
+    },
+    {
+      "speaker": "A",
+      "text": "It is the marginalized who are most often denied a voice."
+    },
+    {
+      "speaker": "B",
+      "text": "Were curricula to be decolonized, whole canons would be re-evaluated."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "Hardly had independence been declared when new forms of dependence emerged.",
+      "meaning": "Độc lập vừa được tuyên bố thì những hình thức phụ thuộc mới đã xuất hiện."
+    },
+    {
+      "text": "What postcolonial scholars emphasize is the persistence of colonial structures.",
+      "meaning": "Điều các học giả hậu thực dân nhấn mạnh là sự tồn tại dai dẳng của cấu trúc thực dân."
+    },
+    {
+      "text": "Were curricula to be decolonized, whole canons would be re-evaluated.",
+      "meaning": "Nếu chương trình học được phi thực dân hóa, cả quy điển sẽ được đánh giá lại."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Past perfect + when for sequence",
+      "explanation": "Hardly had X happened when Y. Emphasizes immediacy.",
+      "examples": [
+        {
+          "text": "Hardly had they left when it rained.",
+          "meaning": "Họ vừa đi thì trời mưa."
+        },
+        {
+          "text": "Hardly had it begun when it ended.",
+          "meaning": "Nó vừa bắt đầu thì đã kết thúc."
+        }
+      ]
+    },
+    {
+      "title": "It is ... who (cleft for people)",
+      "explanation": "Use 'It is + noun + who + verb' to emphasize the group.",
+      "examples": [
+        {
+          "text": "It is the weak who suffer.",
+          "meaning": "Chính những người yếu thế chịu thiệt."
+        },
+        {
+          "text": "It is women who lead the movement.",
+          "meaning": "Chính phụ nữ dẫn dắt phong trào."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'chủ nghĩa thực dân'?",
+      "options": [
+        "colonialism",
+        "hegemony",
+        "decolonize"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'quyền bá chủ'?",
+      "options": [
+        "decolonize",
+        "hegemony",
+        "legacy"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'phi thực dân hóa'?",
+      "options": [
+        "legacy",
+        "marginalized",
+        "decolonize"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'di sản'?",
+      "options": [
+        "legacy",
+        "marginalized",
+        "hybridity"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'bị gạt ra bên lề'?",
+      "options": [
+        "hybridity",
+        "marginalized",
+        "colonialism"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'tính lai ghép'?",
+      "options": [
+        "colonialism",
+        "hegemony",
+        "hybridity"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: Hardly ___ they left when it rained.",
+      "options": [
+        "they had",
+        "had",
+        "did"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: It is the weak ___ suffer.",
+      "options": [
+        "which",
+        "what",
+        "who"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: ___ curricula to be decolonized, canons would be re-evaluated.",
+      "options": [
+        "Were",
+        "Was",
+        "Had"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'The legacy of empire persists.' mean?",
+      "options": [
+        "Di sản của đế chế đã biến mất.",
+        "Di sản của đế chế vẫn tồn tại.",
+        "Đế chế chưa từng tồn tại."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

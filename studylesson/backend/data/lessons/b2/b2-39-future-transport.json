@@ -1,0 +1,210 @@
+{
+  "id": "b2-39-future-transport",
+  "level": "B2",
+  "order": 39,
+  "title": "The Future of Transport",
+  "description": "Predict and discuss new transport technologies",
+  "vocabulary": [
+    {
+      "word": "autonomous",
+      "phonetic": "/ɔːˈtɒnəməs/",
+      "meaning": "tự lái, tự động",
+      "example": "Autonomous cars are being tested."
+    },
+    {
+      "word": "electric vehicle",
+      "phonetic": "/ɪˈlektrɪk ˈviːəkl/",
+      "meaning": "xe điện",
+      "example": "Electric vehicles are growing."
+    },
+    {
+      "word": "congestion",
+      "phonetic": "/kənˈdʒestʃən/",
+      "meaning": "tình trạng tắc nghẽn",
+      "example": "Congestion costs billions."
+    },
+    {
+      "word": "emission",
+      "phonetic": "/ɪˈmɪʃn/",
+      "meaning": "khí thải",
+      "example": "Emissions are falling."
+    },
+    {
+      "word": "high-speed rail",
+      "phonetic": "/ˌhaɪ spiːd ˈreɪl/",
+      "meaning": "đường sắt cao tốc",
+      "example": "High-speed rail connects cities."
+    },
+    {
+      "word": "commute",
+      "phonetic": "/kəˈmjuːt/",
+      "meaning": "đi làm hằng ngày",
+      "example": "My commute takes an hour."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "By 2050, most cars will have been replaced by electric vehicles."
+    },
+    {
+      "speaker": "B",
+      "text": "Autonomous vehicles are likely to be common within twenty years."
+    },
+    {
+      "speaker": "A",
+      "text": "Provided that charging networks are expanded, congestion might fall."
+    },
+    {
+      "speaker": "B",
+      "text": "Were people to use public transport more, emissions would drop sharply."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "By 2050, most cars will have been replaced by electric vehicles.",
+      "meaning": "Đến năm 2050, hầu hết ô tô sẽ được thay bằng xe điện."
+    },
+    {
+      "text": "Autonomous vehicles are likely to be common.",
+      "meaning": "Xe tự lái có khả năng trở nên phổ biến."
+    },
+    {
+      "text": "Were people to use public transport more, emissions would drop.",
+      "meaning": "Nếu mọi người dùng phương tiện công cộng nhiều hơn, khí thải sẽ giảm mạnh."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Likely / unlikely / bound to",
+      "explanation": "Use 'be likely to', 'be unlikely to' and 'be bound to' to talk about probability.",
+      "examples": [
+        {
+          "text": "It is likely to rain.",
+          "meaning": "Có khả năng sẽ mưa."
+        },
+        {
+          "text": "Prices are bound to rise.",
+          "meaning": "Giá chắc chắn sẽ tăng."
+        }
+      ]
+    },
+    {
+      "title": "Future perfect passive",
+      "explanation": "Use 'will have been + past participle' for completed future actions.",
+      "examples": [
+        {
+          "text": "It will have been done by then.",
+          "meaning": "Đến lúc đó nó sẽ được hoàn thành."
+        },
+        {
+          "text": "Roads will have been rebuilt.",
+          "meaning": "Các con đường sẽ được xây lại."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'tự lái, tự động'?",
+      "options": [
+        "autonomous",
+        "electric vehicle",
+        "congestion"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'xe điện'?",
+      "options": [
+        "congestion",
+        "electric vehicle",
+        "emission"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'tình trạng tắc nghẽn'?",
+      "options": [
+        "emission",
+        "high-speed rail",
+        "congestion"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'khí thải'?",
+      "options": [
+        "emission",
+        "high-speed rail",
+        "commute"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'đường sắt cao tốc'?",
+      "options": [
+        "commute",
+        "high-speed rail",
+        "autonomous"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'đi làm hằng ngày'?",
+      "options": [
+        "autonomous",
+        "electric vehicle",
+        "commute"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: It is ___ to rain. (probable)",
+      "options": [
+        "likelier",
+        "likely",
+        "liking"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: Prices are ___ to rise. (certain)",
+      "options": [
+        "binding",
+        "bind",
+        "bound"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: It will have been ___ by then.",
+      "options": [
+        "done",
+        "do",
+        "doing"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Autonomous cars are being tested.' mean?",
+      "options": [
+        "Xe tự lái đã bị cấm.",
+        "Xe tự lái đang được thử nghiệm.",
+        "Xe tự lái đã bán rộng rãi."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

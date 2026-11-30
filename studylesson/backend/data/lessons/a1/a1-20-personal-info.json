@@ -1,0 +1,57 @@
+{
+  "id": "a1-20-personal-info",
+  "level": "A1",
+  "order": 20,
+  "title": "Personal Information",
+  "description": "Give your name, age, address and phone number",
+  "vocabulary": [
+    { "word": "name", "phonetic": "/neɪm/", "meaning": "tên", "example": "My name is Lan." },
+    { "word": "address", "phonetic": "/əˈdres/", "meaning": "địa chỉ", "example": "What is your address?" },
+    { "word": "phone number", "phonetic": "/fəʊn ˈnʌmbər/", "meaning": "số điện thoại", "example": "My phone number is 0123." },
+    { "word": "country", "phonetic": "/ˈkʌntri/", "meaning": "đất nước", "example": "I am from a small country." },
+    { "word": "city", "phonetic": "/ˈsɪti/", "meaning": "thành phố", "example": "I live in a big city." },
+    { "word": "spell", "phonetic": "/spel/", "meaning": "đánh vần", "example": "Can you spell your name?" }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "What is your name?" },
+    { "speaker": "B", "text": "My name is Lan." },
+    { "speaker": "A", "text": "Where are you from?" },
+    { "speaker": "B", "text": "I am from Vietnam. I live in Hanoi." }
+  ],
+  "sentences": [
+    { "text": "My name is Lan.", "meaning": "Tên tôi là Lan." },
+    { "text": "I am from Vietnam.", "meaning": "Tôi đến từ Việt Nam." },
+    { "text": "Can you spell your name?", "meaning": "Bạn có thể đánh vần tên của bạn không?" }
+  ],
+  "grammar": [
+    {
+      "title": "Question words: What, Where, How old",
+      "explanation": "Use 'What' for names and things, 'Where' for places and 'How old' for age.\nWhat = gì, Where = ở đâu, How old = bao nhiêu tuổi.",
+      "examples": [
+        { "text": "What is your name?", "meaning": "Tên bạn là gì?" },
+        { "text": "Where do you live?", "meaning": "Bạn sống ở đâu?" }
+      ]
+    },
+    {
+      "title": "I am from / I live in",
+      "explanation": "Use 'from' for your country or home town and 'live in' for where you stay now.",
+      "examples": [
+        { "text": "I am from Vietnam.", "meaning": "Tôi đến từ Việt Nam." },
+        { "text": "I live in Hanoi.", "meaning": "Tôi sống ở Hà Nội." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'tên'?", "options": ["Name", "Address", "Country"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'địa chỉ'?", "options": ["Name", "Address", "City"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which phrase means 'số điện thoại'?", "options": ["Address", "Country", "Phone number"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'đất nước'?", "options": ["Country", "City", "Name"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'thành phố'?", "options": ["Country", "City", "Address"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct word: ___ is your name?", "options": ["Where", "How old", "What"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct word: ___ do you live?", "options": ["Where", "What", "How old"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct word: I am ___ Vietnam.", "options": ["in", "from", "at"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'What is your name?' The best answer is:", "options": ["It is blue.", "I am ten.", "My name is Lan."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'Can you spell your name?' mean?", "options": ["Bạn có thể đánh vần tên của bạn không?", "Bạn tên là gì?", "Bạn sống ở đâu?"], "answer": 0 }
+  ],
+  "pass_score": 70
+}

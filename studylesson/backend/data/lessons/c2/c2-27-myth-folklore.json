@@ -1,0 +1,210 @@
+{
+  "id": "c2-27-myth-folklore",
+  "level": "C2",
+  "order": 27,
+  "title": "Myth and Folklore",
+  "description": "Discuss the function of myth in culture",
+  "vocabulary": [
+    {
+      "word": "myth",
+      "phonetic": "/mɪθ/",
+      "meaning": "thần thoại",
+      "example": "Myths explain the unexplained."
+    },
+    {
+      "word": "folklore",
+      "phonetic": "/ˈfəʊklɔː/",
+      "meaning": "văn hóa dân gian",
+      "example": "Folklore is passed down orally."
+    },
+    {
+      "word": "archetype",
+      "phonetic": "/ˈɑːkɪtaɪp/",
+      "meaning": "nguyên mẫu",
+      "example": "The hero is a universal archetype."
+    },
+    {
+      "word": "allegory",
+      "phonetic": "/ˈæləɡəri/",
+      "meaning": "ngụ ngôn",
+      "example": "The tale is an allegory."
+    },
+    {
+      "word": "oral tradition",
+      "phonetic": "/ˈɔːrəl trəˈdɪʃn/",
+      "meaning": "truyền khẩu",
+      "example": "Oral tradition preserved the epic."
+    },
+    {
+      "word": "cosmology",
+      "phonetic": "/kɒzˈmɒlədʒi/",
+      "meaning": "vũ trụ quan",
+      "example": "Each culture has its own cosmology."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "It is through myth that cultures articulate their deepest fears and hopes."
+    },
+    {
+      "speaker": "B",
+      "text": "Not only do myths explain the world, but they also reinforce social values."
+    },
+    {
+      "speaker": "A",
+      "text": "What Jung termed archetypes recur across unrelated cultures."
+    },
+    {
+      "speaker": "B",
+      "text": "So enduring is the hero narrative that it surfaces in every age."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "It is through myth that cultures articulate their deepest fears and hopes.",
+      "meaning": "Chính qua thần thoại mà các nền văn hóa bày tỏ nỗi sợ và hy vọng sâu thẳm."
+    },
+    {
+      "text": "Not only do myths explain the world, but they also reinforce social values.",
+      "meaning": "Thần thoại không chỉ giải thích thế giới mà còn củng cố giá trị xã hội."
+    },
+    {
+      "text": "So enduring is the hero narrative that it surfaces in every age.",
+      "meaning": "Câu chuyện anh hùng bền vững đến mức xuất hiện ở mọi thời đại."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "It is through / by ... that (cleft with means)",
+      "explanation": "Use 'It is through + noun + that ...' to focus on means.",
+      "examples": [
+        {
+          "text": "It is through stories that we learn.",
+          "meaning": "Chính qua câu chuyện chúng ta học."
+        },
+        {
+          "text": "It is through ritual that identity is shaped.",
+          "meaning": "Chính qua nghi lễ bản sắc được định hình."
+        }
+      ]
+    },
+    {
+      "title": "Not only do + inversion",
+      "explanation": "Not only do / does + subject + verb, but also ...",
+      "examples": [
+        {
+          "text": "Not only do they entertain, but they teach.",
+          "meaning": "Chúng không chỉ giải trí mà còn dạy dỗ."
+        },
+        {
+          "text": "Not only does it explain, but it unites.",
+          "meaning": "Nó không chỉ giải thích mà còn gắn kết."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'thần thoại'?",
+      "options": [
+        "myth",
+        "folklore",
+        "archetype"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'văn hóa dân gian'?",
+      "options": [
+        "archetype",
+        "folklore",
+        "allegory"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'nguyên mẫu'?",
+      "options": [
+        "allegory",
+        "oral tradition",
+        "archetype"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'ngụ ngôn'?",
+      "options": [
+        "allegory",
+        "oral tradition",
+        "cosmology"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'truyền khẩu'?",
+      "options": [
+        "cosmology",
+        "oral tradition",
+        "myth"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'vũ trụ quan'?",
+      "options": [
+        "myth",
+        "folklore",
+        "cosmology"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: It is through stories ___ we learn.",
+      "options": [
+        "what",
+        "that",
+        "which"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: Not only ___ they entertain, but they teach.",
+      "options": [
+        "they do",
+        "are",
+        "do"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: So enduring ___ the narrative that it surfaces in every age.",
+      "options": [
+        "is",
+        "the narrative is",
+        "does"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Myths explain the unexplained.' mean?",
+      "options": [
+        "Thần thoại không giải thích gì.",
+        "Thần thoại giải thích điều chưa giải thích được.",
+        "Thần thoại chỉ là sự thật khoa học."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

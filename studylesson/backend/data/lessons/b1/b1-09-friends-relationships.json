@@ -1,0 +1,57 @@
+{
+  "id": "b1-09-friends-relationships",
+  "level": "B1",
+  "order": 9,
+  "title": "Friends and Relationships",
+  "description": "Describe people and relationships using relative clauses",
+  "vocabulary": [
+    { "word": "trust", "phonetic": "/trʌst/", "meaning": "tin tưởng", "example": "I trust my best friend." },
+    { "word": "get along with", "phonetic": "/ɡet əˈlɒŋ wɪð/", "meaning": "hòa thuận với", "example": "I get along with my colleagues." },
+    { "word": "argue", "phonetic": "/ˈɑːɡjuː/", "meaning": "cãi nhau", "example": "They sometimes argue about money." },
+    { "word": "support", "phonetic": "/səˈpɔːt/", "meaning": "ủng hộ, hỗ trợ", "example": "Friends support each other." },
+    { "word": "reliable", "phonetic": "/rɪˈlaɪəbl/", "meaning": "đáng tin cậy", "example": "She is a reliable friend." },
+    { "word": "lose touch", "phonetic": "/luːz tʌtʃ/", "meaning": "mất liên lạc", "example": "We lost touch after school." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "Tell me about your best friend." },
+    { "speaker": "B", "text": "She is a person who always supports me." },
+    { "speaker": "A", "text": "How did you meet?" },
+    { "speaker": "B", "text": "We met at a school which we both attended in Hanoi." }
+  ],
+  "sentences": [
+    { "text": "She is a person who always supports me.", "meaning": "Cô ấy là người luôn ủng hộ tôi." },
+    { "text": "This is the book that I told you about.", "meaning": "Đây là quyển sách mà tôi đã kể bạn nghe." },
+    { "text": "I get along with everyone who works here.", "meaning": "Tôi hòa thuận với tất cả mọi người làm việc ở đây." }
+  ],
+  "grammar": [
+    {
+      "title": "Defining relative clauses: who, which, that",
+      "explanation": "Use 'who' for people, 'which' for things and 'that' for people or things. The clause tells us exactly which person or thing we mean.\nMệnh đề quan hệ xác định giúp nói rõ người/vật nào.",
+      "examples": [
+        { "text": "He is the man who lives next door.", "meaning": "Ông ấy là người sống bên cạnh." },
+        { "text": "This is the phone which I bought yesterday.", "meaning": "Đây là chiếc điện thoại mà tôi mua hôm qua." }
+      ]
+    },
+    {
+      "title": "Phrasal verb: get along with",
+      "explanation": "Use 'get along with + person' to say two people have a good relationship.",
+      "examples": [
+        { "text": "I get along with my sister.", "meaning": "Tôi hòa thuận với chị gái." },
+        { "text": "Do you get along with your boss?", "meaning": "Bạn có hòa thuận với sếp không?" }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'tin tưởng'?", "options": ["Trust", "Argue", "Support"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which phrase means 'hòa thuận với'?", "options": ["Lose touch", "Get along with", "Argue"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'cãi nhau'?", "options": ["Trust", "Support", "Argue"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which phrase means 'mất liên lạc'?", "options": ["Lose touch", "Get along with", "Trust"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct word: She is a person ___ always supports me.", "options": ["which", "who", "whose of"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct word: This is the book ___ I told you about.", "options": ["who", "where", "that"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct word: This is the phone ___ I bought yesterday.", "options": ["which", "who", "whom is"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which sentence uses a relative clause correctly?", "options": ["He is the man who lives next door.", "He is the man who he lives next door.", "He is the man lives next door who."], "answer": 0 },
+    { "type": "multiple_choice", "question": "Someone asks: 'Tell me about your best friend.' A good answer is:", "options": ["It is blue.", "I am ten.", "She is a person who always supports me."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'I get along with everyone who works here.' mean?", "options": ["Tôi hòa thuận với tất cả mọi người làm việc ở đây.", "Tôi không thích ai làm ở đây.", "Tôi làm việc một mình ở đây."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

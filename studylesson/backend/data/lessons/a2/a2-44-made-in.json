@@ -1,0 +1,210 @@
+{
+  "id": "a2-44-made-in",
+  "level": "A2",
+  "order": 44,
+  "title": "Made In...",
+  "description": "Talk about where things are made using the passive",
+  "vocabulary": [
+    {
+      "word": "made of",
+      "phonetic": "/meɪd ɒv/",
+      "meaning": "làm từ",
+      "example": "The table is made of wood."
+    },
+    {
+      "word": "made in",
+      "phonetic": "/meɪd ɪn/",
+      "meaning": "sản xuất tại",
+      "example": "This shirt is made in Vietnam."
+    },
+    {
+      "word": "wood",
+      "phonetic": "/wʊd/",
+      "meaning": "gỗ",
+      "example": "The chair is wood."
+    },
+    {
+      "word": "plastic",
+      "phonetic": "/ˈplæstɪk/",
+      "meaning": "nhựa",
+      "example": "The bottle is plastic."
+    },
+    {
+      "word": "metal",
+      "phonetic": "/ˈmetl/",
+      "meaning": "kim loại",
+      "example": "The key is metal."
+    },
+    {
+      "word": "invent",
+      "phonetic": "/ɪnˈvent/",
+      "meaning": "phát minh",
+      "example": "Who invented the telephone?"
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "Where is this shirt made?"
+    },
+    {
+      "speaker": "B",
+      "text": "It is made in Vietnam."
+    },
+    {
+      "speaker": "A",
+      "text": "What is it made of?"
+    },
+    {
+      "speaker": "B",
+      "text": "It is made of cotton. The buttons are made of plastic."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "This shirt is made in Vietnam.",
+      "meaning": "Chiếc áo này được sản xuất tại Việt Nam."
+    },
+    {
+      "text": "The table is made of wood.",
+      "meaning": "Cái bàn được làm từ gỗ."
+    },
+    {
+      "text": "The telephone was invented by Bell.",
+      "meaning": "Điện thoại được Bell phát minh."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Present passive: is / are + past participle",
+      "explanation": "Use the passive when the thing is more important than the person who does it.",
+      "examples": [
+        {
+          "text": "Rice is grown in Vietnam.",
+          "meaning": "Lúa gạo được trồng ở Việt Nam."
+        },
+        {
+          "text": "These phones are made in China.",
+          "meaning": "Những chiếc điện thoại này được sản xuất ở Trung Quốc."
+        }
+      ]
+    },
+    {
+      "title": "Past passive: was / were + past participle",
+      "explanation": "Use 'was / were + past participle' for past events.",
+      "examples": [
+        {
+          "text": "The bridge was built in 1990.",
+          "meaning": "Cây cầu được xây năm 1990."
+        },
+        {
+          "text": "The book was written by a teacher.",
+          "meaning": "Quyển sách được một giáo viên viết."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'làm từ'?",
+      "options": [
+        "made of",
+        "made in",
+        "wood"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sản xuất tại'?",
+      "options": [
+        "wood",
+        "made in",
+        "plastic"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'gỗ'?",
+      "options": [
+        "plastic",
+        "metal",
+        "wood"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'nhựa'?",
+      "options": [
+        "plastic",
+        "metal",
+        "invent"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'kim loại'?",
+      "options": [
+        "invent",
+        "metal",
+        "made of"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'phát minh'?",
+      "options": [
+        "made of",
+        "made in",
+        "invent"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: This shirt ___ made in Vietnam.",
+      "options": [
+        "are",
+        "is",
+        "does"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: These phones ___ made in China.",
+      "options": [
+        "is",
+        "was",
+        "are"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: The bridge ___ built in 1990.",
+      "options": [
+        "was",
+        "were",
+        "is"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'The table is made of wood.' mean?",
+      "options": [
+        "Cái bàn được bán ở chợ.",
+        "Cái bàn được làm từ gỗ.",
+        "Cái bàn rất nặng."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

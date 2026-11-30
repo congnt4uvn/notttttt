@@ -1,0 +1,210 @@
+{
+  "id": "a2-45-simple-complaints",
+  "level": "A2",
+  "order": 45,
+  "title": "Making a Simple Complaint",
+  "description": "Say politely that something is wrong",
+  "vocabulary": [
+    {
+      "word": "complain",
+      "phonetic": "/kəmˈpleɪn/",
+      "meaning": "phàn nàn",
+      "example": "I want to complain."
+    },
+    {
+      "word": "wrong",
+      "phonetic": "/rɒŋ/",
+      "meaning": "sai, có vấn đề",
+      "example": "Something is wrong."
+    },
+    {
+      "word": "cold",
+      "phonetic": "/kəʊld/",
+      "meaning": "nguội, lạnh",
+      "example": "My soup is cold."
+    },
+    {
+      "word": "change",
+      "phonetic": "/tʃeɪndʒ/",
+      "meaning": "đổi",
+      "example": "Can I change it?"
+    },
+    {
+      "word": "manager",
+      "phonetic": "/ˈmænɪdʒə/",
+      "meaning": "quản lý",
+      "example": "I want to talk to the manager."
+    },
+    {
+      "word": "sorry about that",
+      "phonetic": "/ˈsɒri əˈbaʊt ðæt/",
+      "meaning": "xin lỗi về điều đó",
+      "example": "Sorry about that."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "Excuse me, there is a problem with my soup."
+    },
+    {
+      "speaker": "B",
+      "text": "I am sorry about that. What is wrong?"
+    },
+    {
+      "speaker": "A",
+      "text": "It is cold. Could you change it, please?"
+    },
+    {
+      "speaker": "B",
+      "text": "Of course. I will bring you a hot one."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "There is a problem with my soup.",
+      "meaning": "Có vấn đề với món súp của tôi."
+    },
+    {
+      "text": "Could you change it, please?",
+      "meaning": "Bạn có thể đổi nó giúp tôi không?"
+    },
+    {
+      "text": "I want to talk to the manager.",
+      "meaning": "Tôi muốn nói chuyện với quản lý."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "There is a problem with ...",
+      "explanation": "Use 'There is a problem with + noun' to start a complaint politely.",
+      "examples": [
+        {
+          "text": "There is a problem with my room.",
+          "meaning": "Có vấn đề với phòng của tôi."
+        },
+        {
+          "text": "There is a problem with the bill.",
+          "meaning": "Có vấn đề với hóa đơn."
+        }
+      ]
+    },
+    {
+      "title": "Could you ...? for polite requests",
+      "explanation": "Use 'Could you + verb ...?' to ask someone to do something politely.",
+      "examples": [
+        {
+          "text": "Could you bring me a new one?",
+          "meaning": "Bạn có thể mang cho tôi cái mới không?"
+        },
+        {
+          "text": "Could you check the bill, please?",
+          "meaning": "Bạn có thể kiểm tra hóa đơn giúp tôi không?"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'phàn nàn'?",
+      "options": [
+        "complain",
+        "wrong",
+        "cold"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sai, có vấn đề'?",
+      "options": [
+        "cold",
+        "wrong",
+        "change"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'nguội, lạnh'?",
+      "options": [
+        "change",
+        "manager",
+        "cold"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'đổi'?",
+      "options": [
+        "change",
+        "manager",
+        "sorry about that"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'quản lý'?",
+      "options": [
+        "sorry about that",
+        "manager",
+        "complain"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'xin lỗi về điều đó'?",
+      "options": [
+        "complain",
+        "wrong",
+        "sorry about that"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: There is a problem ___ my soup.",
+      "options": [
+        "on",
+        "with",
+        "at"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: Could you ___ it, please?",
+      "options": [
+        "changing",
+        "to change",
+        "change"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "A waiter says: 'I am sorry about that.' A polite reply is:",
+      "options": [
+        "That's OK. Could you bring me a hot one?",
+        "It is blue.",
+        "I am ten."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'I want to talk to the manager.' mean?",
+      "options": [
+        "Tôi là quản lý.",
+        "Tôi muốn nói chuyện với quản lý.",
+        "Tôi không muốn nói chuyện."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

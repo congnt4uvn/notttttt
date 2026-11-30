@@ -1,0 +1,57 @@
+{
+  "id": "a1-19-fruits-vegetables",
+  "level": "A1",
+  "order": 19,
+  "title": "Fruits and Vegetables",
+  "description": "Name fruits and vegetables and talk about what you like",
+  "vocabulary": [
+    { "word": "banana", "phonetic": "/bəˈnɑːnə/", "meaning": "quả chuối", "example": "I eat a banana every day." },
+    { "word": "orange", "phonetic": "/ˈɒrɪndʒ/", "meaning": "quả cam", "example": "The orange is sweet." },
+    { "word": "tomato", "phonetic": "/təˈmɑːtəʊ/", "meaning": "cà chua", "example": "I like tomato soup." },
+    { "word": "carrot", "phonetic": "/ˈkærət/", "meaning": "cà rốt", "example": "Rabbits eat carrots." },
+    { "word": "potato", "phonetic": "/pəˈteɪtəʊ/", "meaning": "khoai tây", "example": "We have potatoes for dinner." },
+    { "word": "vegetable", "phonetic": "/ˈvedʒtəbl/", "meaning": "rau củ", "example": "Eat more vegetables." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "Do you like oranges?" },
+    { "speaker": "B", "text": "Yes, I do. I like bananas too." },
+    { "speaker": "A", "text": "Do you like carrots?" },
+    { "speaker": "B", "text": "No, I don't. But I like tomatoes." }
+  ],
+  "sentences": [
+    { "text": "I like bananas.", "meaning": "Tôi thích chuối." },
+    { "text": "Do you like carrots?", "meaning": "Bạn có thích cà rốt không?" },
+    { "text": "I don't like potatoes.", "meaning": "Tôi không thích khoai tây." }
+  ],
+  "grammar": [
+    {
+      "title": "Do you like ...? / I like ... / I don't like ...",
+      "explanation": "Use 'Do you like + noun?' to ask. Short answers: Yes, I do. / No, I don't.\nDùng 'Do you like ...?' để hỏi sở thích.",
+      "examples": [
+        { "text": "Do you like tomatoes?", "meaning": "Bạn có thích cà chua không?" },
+        { "text": "No, I don't.", "meaning": "Không, tôi không thích." }
+      ]
+    },
+    {
+      "title": "Singular and plural nouns",
+      "explanation": "Add -s to make most nouns plural: banana → bananas, carrot → carrots. Add -es after -o: tomato → tomatoes, potato → potatoes.",
+      "examples": [
+        { "text": "one orange, two oranges", "meaning": "một quả cam, hai quả cam" },
+        { "text": "one tomato, three tomatoes", "meaning": "một quả cà chua, ba quả cà chua" }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'quả chuối'?", "options": ["Banana", "Orange", "Carrot"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'quả cam'?", "options": ["Banana", "Orange", "Tomato"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'cà chua'?", "options": ["Potato", "Carrot", "Tomato"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'cà rốt'?", "options": ["Carrot", "Potato", "Vegetable"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'khoai tây'?", "options": ["Tomato", "Potato", "Carrot"], "answer": 1 },
+    { "type": "multiple_choice", "question": "The plural of 'tomato' is ___.", "options": ["tomatos", "tomatoe", "tomatoes"], "answer": 2 },
+    { "type": "multiple_choice", "question": "The plural of 'banana' is ___.", "options": ["bananas", "bananaes", "bananae"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Someone asks: 'Do you like carrots?' To say no, you answer:", "options": ["Yes, I do.", "No, I don't.", "I am a carrot."], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'Do you like oranges?' To say yes, you answer:", "options": ["It is blue.", "I am ten.", "Yes, I do."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'I don't like potatoes.' mean?", "options": ["Tôi không thích khoai tây.", "Tôi thích khoai tây.", "Tôi có khoai tây."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

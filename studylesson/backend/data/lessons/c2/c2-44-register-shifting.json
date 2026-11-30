@@ -1,0 +1,210 @@
+{
+  "id": "c2-44-register-shifting",
+  "level": "C2",
+  "order": 44,
+  "title": "Shifting Register",
+  "description": "Move between formal and informal language with ease",
+  "vocabulary": [
+    {
+      "word": "register",
+      "phonetic": "/ˈredʒɪstə/",
+      "meaning": "văn phong, mức độ trang trọng",
+      "example": "Choose the appropriate register."
+    },
+    {
+      "word": "colloquial",
+      "phonetic": "/kəˈləʊkwiəl/",
+      "meaning": "thông tục",
+      "example": "The phrase is colloquial."
+    },
+    {
+      "word": "formal",
+      "phonetic": "/ˈfɔːml/",
+      "meaning": "trang trọng",
+      "example": "A formal tone is required."
+    },
+    {
+      "word": "idiomatic",
+      "phonetic": "/ˌɪdiəˈmætɪk/",
+      "meaning": "mang tính thành ngữ",
+      "example": "Idiomatic English sounds natural."
+    },
+    {
+      "word": "tone",
+      "phonetic": "/təʊn/",
+      "meaning": "giọng điệu",
+      "example": "The email's tone was curt."
+    },
+    {
+      "word": "deference",
+      "phonetic": "/ˈdefərəns/",
+      "meaning": "sự tôn trọng, nhún nhường",
+      "example": "He spoke with deference."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "I would be most grateful if you could look into the matter at your earliest convenience."
+    },
+    {
+      "speaker": "B",
+      "text": "Could you sort this out as soon as you can?"
+    },
+    {
+      "speaker": "A",
+      "text": "What distinguishes the two requests is not content but register."
+    },
+    {
+      "speaker": "B",
+      "text": "So finely attuned to register are fluent speakers that they shift effortlessly between the two."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "I would be most grateful if you could look into the matter.",
+      "meaning": "Tôi sẽ vô cùng biết ơn nếu bạn có thể xem xét vấn đề."
+    },
+    {
+      "text": "Could you sort this out as soon as you can?",
+      "meaning": "Bạn có thể giải quyết việc này sớm nhất có thể không?"
+    },
+    {
+      "text": "What distinguishes the two requests is not content but register.",
+      "meaning": "Điều phân biệt hai yêu cầu không phải nội dung mà là văn phong."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Formal vs informal equivalents",
+      "explanation": "Formal: commence, request, purchase, inquire. Informal: start, ask for, buy, ask.",
+      "examples": [
+        {
+          "text": "We commence at nine. / We start at nine.",
+          "meaning": "Chúng tôi bắt đầu lúc chín giờ."
+        },
+        {
+          "text": "I wish to inquire. / I want to ask.",
+          "meaning": "Tôi muốn hỏi."
+        }
+      ]
+    },
+    {
+      "title": "Softening with modals and hedges",
+      "explanation": "Formal requests use modals and hedges: I wonder whether you might ...",
+      "examples": [
+        {
+          "text": "I wonder whether you might assist.",
+          "meaning": "Tôi tự hỏi liệu bạn có thể giúp không."
+        },
+        {
+          "text": "Would you be so kind as to reply?",
+          "meaning": "Bạn có vui lòng trả lời không?"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'văn phong, mức độ trang trọng'?",
+      "options": [
+        "register",
+        "colloquial",
+        "formal"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'thông tục'?",
+      "options": [
+        "formal",
+        "colloquial",
+        "idiomatic"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'trang trọng'?",
+      "options": [
+        "idiomatic",
+        "tone",
+        "formal"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'mang tính thành ngữ'?",
+      "options": [
+        "idiomatic",
+        "tone",
+        "deference"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'giọng điệu'?",
+      "options": [
+        "deference",
+        "tone",
+        "register"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự tôn trọng, nhún nhường'?",
+      "options": [
+        "register",
+        "colloquial",
+        "deference"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which is more formal?",
+      "options": [
+        "Sorry, but ...",
+        "We regret to inform you ...",
+        "Bad news:"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the more formal verb:",
+      "options": [
+        "start",
+        "kick off",
+        "commence"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the more tactful request:",
+      "options": [
+        "I wonder whether you might assist.",
+        "Help me now.",
+        "You must help."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'He spoke with deference.' mean?",
+      "options": [
+        "Anh ấy nói thô lỗ.",
+        "Anh ấy nói với sự tôn trọng.",
+        "Anh ấy không nói."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

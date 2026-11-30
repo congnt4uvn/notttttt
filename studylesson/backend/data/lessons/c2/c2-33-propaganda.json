@@ -1,0 +1,210 @@
+{
+  "id": "c2-33-propaganda",
+  "level": "C2",
+  "order": 33,
+  "title": "Propaganda and Persuasion",
+  "description": "Analyze manipulative language and persuasive techniques",
+  "vocabulary": [
+    {
+      "word": "propaganda",
+      "phonetic": "/ˌprɒpəˈɡændə/",
+      "meaning": "tuyên truyền",
+      "example": "State propaganda shaped opinion."
+    },
+    {
+      "word": "euphemism",
+      "phonetic": "/ˈjuːfəmɪzəm/",
+      "meaning": "uyển ngữ",
+      "example": "'Collateral damage' is a euphemism."
+    },
+    {
+      "word": "loaded language",
+      "phonetic": "/ˈləʊdɪd ˈlæŋɡwɪdʒ/",
+      "meaning": "ngôn ngữ mang thiên kiến",
+      "example": "Loaded language sways emotions."
+    },
+    {
+      "word": "dog whistle",
+      "phonetic": "/dɒɡ ˈwɪsl/",
+      "meaning": "ám hiệu ngầm",
+      "example": "A political dog whistle."
+    },
+    {
+      "word": "disinformation",
+      "phonetic": "/ˌdɪsɪnfəˈmeɪʃn/",
+      "meaning": "thông tin sai lệch có chủ ý",
+      "example": "Disinformation spreads rapidly."
+    },
+    {
+      "word": "manufacture consent",
+      "phonetic": "/ˈmænjufæktʃə kənˈsent/",
+      "meaning": "tạo ra sự đồng thuận",
+      "example": "Media may manufacture consent."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "It is through euphemism that unpleasant realities are made palatable."
+    },
+    {
+      "speaker": "B",
+      "text": "So subtly does loaded language operate that audiences rarely notice it."
+    },
+    {
+      "speaker": "A",
+      "text": "What distinguishes propaganda from persuasion is its disregard for truth."
+    },
+    {
+      "speaker": "B",
+      "text": "Hardly had the false claim been refuted when it resurfaced elsewhere."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "It is through euphemism that unpleasant realities are made palatable.",
+      "meaning": "Chính qua uyển ngữ mà những thực tế khó chịu được làm cho dễ chấp nhận."
+    },
+    {
+      "text": "So subtly does loaded language operate that audiences rarely notice it.",
+      "meaning": "Ngôn ngữ mang thiên kiến hoạt động tinh vi đến mức khán giả hiếm khi nhận ra."
+    },
+    {
+      "text": "What distinguishes propaganda from persuasion is its disregard for truth.",
+      "meaning": "Điều phân biệt tuyên truyền với thuyết phục là sự coi thường sự thật."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Euphemism and dysphemism",
+      "explanation": "Euphemism softens (passed away); dysphemism makes harsher (kicked the bucket).",
+      "examples": [
+        {
+          "text": "'Passed away' is a euphemism for 'died'.",
+          "meaning": "'Passed away' là uyển ngữ của 'died'."
+        },
+        {
+          "text": "'Downsizing' hides job losses.",
+          "meaning": "'Downsizing' che giấu việc mất việc."
+        }
+      ]
+    },
+    {
+      "title": "Hardly ... when with inversion",
+      "explanation": "Hardly had + subject + participle + when ...",
+      "examples": [
+        {
+          "text": "Hardly had it been denied when it reappeared.",
+          "meaning": "Nó vừa bị phủ nhận thì lại xuất hiện."
+        },
+        {
+          "text": "Hardly had he spoken when they reacted.",
+          "meaning": "Ông ấy vừa nói thì họ phản ứng."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'tuyên truyền'?",
+      "options": [
+        "propaganda",
+        "euphemism",
+        "loaded language"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'uyển ngữ'?",
+      "options": [
+        "loaded language",
+        "euphemism",
+        "dog whistle"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'ngôn ngữ mang thiên kiến'?",
+      "options": [
+        "dog whistle",
+        "disinformation",
+        "loaded language"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'ám hiệu ngầm'?",
+      "options": [
+        "dog whistle",
+        "disinformation",
+        "manufacture consent"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'thông tin sai lệch có chủ ý'?",
+      "options": [
+        "manufacture consent",
+        "disinformation",
+        "propaganda"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'tạo ra sự đồng thuận'?",
+      "options": [
+        "propaganda",
+        "euphemism",
+        "manufacture consent"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "'Downsizing' is a euphemism for:",
+      "options": [
+        "growth",
+        "job cuts",
+        "hiring"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: Hardly ___ it been denied when it reappeared.",
+      "options": [
+        "it had",
+        "did",
+        "had"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: So subtly ___ loaded language operate that none notice.",
+      "options": [
+        "does",
+        "loaded language does",
+        "is"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Disinformation spreads rapidly.' mean?",
+      "options": [
+        "Thông tin sai lệch biến mất nhanh.",
+        "Thông tin sai lệch lan nhanh.",
+        "Thông tin sai lệch bị chặn ngay."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

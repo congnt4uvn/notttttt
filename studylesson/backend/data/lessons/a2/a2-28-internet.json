@@ -1,0 +1,57 @@
+{
+  "id": "a2-28-internet",
+  "level": "A2",
+  "order": 28,
+  "title": "The Internet and Social Media",
+  "description": "Talk about how you use the internet and social media",
+  "vocabulary": [
+    { "word": "internet", "phonetic": "/ˈɪntənet/", "meaning": "mạng internet", "example": "I use the internet every day." },
+    { "word": "website", "phonetic": "/ˈwebsaɪt/", "meaning": "trang web", "example": "This website is useful." },
+    { "word": "post", "phonetic": "/pəʊst/", "meaning": "đăng bài", "example": "She posts photos every week." },
+    { "word": "share", "phonetic": "/ʃeər/", "meaning": "chia sẻ", "example": "He shared a video." },
+    { "word": "download", "phonetic": "/ˌdaʊnˈləʊd/", "meaning": "tải xuống", "example": "I downloaded a new app." },
+    { "word": "follow", "phonetic": "/ˈfɒləʊ/", "meaning": "theo dõi", "example": "I follow my favorite singer." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "How often do you use social media?" },
+    { "speaker": "B", "text": "I use it every day. I post photos and follow my friends." },
+    { "speaker": "A", "text": "I only check it once or twice a week." },
+    { "speaker": "B", "text": "You are lucky. I spend too much time on it." }
+  ],
+  "sentences": [
+    { "text": "I use the internet every day.", "meaning": "Tôi dùng internet mỗi ngày." },
+    { "text": "She posts photos every week.", "meaning": "Cô ấy đăng ảnh mỗi tuần." },
+    { "text": "I spend too much time on social media.", "meaning": "Tôi dành quá nhiều thời gian cho mạng xã hội." }
+  ],
+  "grammar": [
+    {
+      "title": "Spend time + -ing / on + noun",
+      "explanation": "Use 'spend + time + -ing' or 'spend + time + on + noun'.",
+      "examples": [
+        { "text": "I spend two hours watching videos.", "meaning": "Tôi dành hai tiếng để xem video." },
+        { "text": "She spends a lot of time on social media.", "meaning": "Cô ấy dành nhiều thời gian cho mạng xã hội." }
+      ]
+    },
+    {
+      "title": "Too much / too many / enough",
+      "explanation": "'Too much' (uncountable) and 'too many' (countable) mean more than needed. 'Enough' means as much as needed.",
+      "examples": [
+        { "text": "I spend too much time online.", "meaning": "Tôi dành quá nhiều thời gian trên mạng." },
+        { "text": "There are too many apps on my phone.", "meaning": "Có quá nhiều ứng dụng trên điện thoại của tôi." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'trang web'?", "options": ["Website", "Internet", "Post"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'đăng bài'?", "options": ["Share", "Post", "Follow"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'chia sẻ'?", "options": ["Post", "Follow", "Share"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'theo dõi'?", "options": ["Follow", "Download", "Share"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct word: I spend too ___ time online.", "options": ["many", "much", "few"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct word: There are too ___ apps on my phone.", "options": ["much", "little", "many"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct form: I spend two hours ___ videos.", "options": ["watching", "watch", "to watch"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct word: She spends a lot of time ___ social media.", "options": ["in", "on", "at"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'How often do you use social media?' The best answer is:", "options": ["It is blue.", "I am ten.", "I use it every day."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'She posts photos every week.' mean?", "options": ["Cô ấy đăng ảnh mỗi tuần.", "Cô ấy chụp ảnh mỗi ngày.", "Cô ấy xóa ảnh mỗi tuần."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

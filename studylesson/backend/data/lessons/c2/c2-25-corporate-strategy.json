@@ -1,0 +1,210 @@
+{
+  "id": "c2-25-corporate-strategy",
+  "level": "C2",
+  "order": 25,
+  "title": "Corporate Strategy",
+  "description": "Discuss competitive advantage and strategic decisions",
+  "vocabulary": [
+    {
+      "word": "competitive advantage",
+      "phonetic": "/kəmˈpetɪtɪv ədˈvɑːntɪdʒ/",
+      "meaning": "lợi thế cạnh tranh",
+      "example": "Innovation provides competitive advantage."
+    },
+    {
+      "word": "diversify",
+      "phonetic": "/daɪˈvɜːsɪfaɪ/",
+      "meaning": "đa dạng hóa",
+      "example": "The firm diversified into new markets."
+    },
+    {
+      "word": "merger",
+      "phonetic": "/ˈmɜːdʒə/",
+      "meaning": "sáp nhập",
+      "example": "The merger created a giant."
+    },
+    {
+      "word": "stakeholder",
+      "phonetic": "/ˈsteɪkhəʊldə/",
+      "meaning": "bên liên quan",
+      "example": "Stakeholders must be considered."
+    },
+    {
+      "word": "market share",
+      "phonetic": "/ˈmɑːkɪt ʃeə/",
+      "meaning": "thị phần",
+      "example": "It gained market share."
+    },
+    {
+      "word": "divest",
+      "phonetic": "/daɪˈvest/",
+      "meaning": "thoái vốn",
+      "example": "They divested non-core assets."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "Rarely does a firm sustain competitive advantage without constant innovation."
+    },
+    {
+      "speaker": "B",
+      "text": "What distinguishes visionary leaders is the willingness to divest what no longer fits."
+    },
+    {
+      "speaker": "A",
+      "text": "Had the merger been scrutinized more closely, its flaws would have emerged earlier."
+    },
+    {
+      "speaker": "B",
+      "text": "So rapidly did the market shift that incumbents were caught unprepared."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "Rarely does a firm sustain competitive advantage without constant innovation.",
+      "meaning": "Hiếm khi một công ty duy trì lợi thế cạnh tranh mà không đổi mới liên tục."
+    },
+    {
+      "text": "What distinguishes visionary leaders is the willingness to divest.",
+      "meaning": "Điều phân biệt các nhà lãnh đạo có tầm nhìn là sẵn sàng thoái vốn."
+    },
+    {
+      "text": "So rapidly did the market shift that incumbents were caught unprepared.",
+      "meaning": "Thị trường thay đổi nhanh đến mức các doanh nghiệp đương nhiệm bị bất ngờ."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "So + adverb + did + subject + that",
+      "explanation": "Inversion with 'so + adverb': So rapidly did it change that ...",
+      "examples": [
+        {
+          "text": "So swiftly did they act that none was hurt.",
+          "meaning": "Họ hành động nhanh đến mức không ai bị thương."
+        },
+        {
+          "text": "So deeply did it cut that morale fell.",
+          "meaning": "Nó cắt sâu đến mức tinh thần sa sút."
+        }
+      ]
+    },
+    {
+      "title": "Had + subject + past participle",
+      "explanation": "Inverted third conditional.",
+      "examples": [
+        {
+          "text": "Had they diversified, they would have survived.",
+          "meaning": "Nếu họ đa dạng hóa, họ đã sống sót."
+        },
+        {
+          "text": "Had it been scrutinized, flaws would have emerged.",
+          "meaning": "Nếu nó được xem xét kỹ, khiếm khuyết đã lộ ra."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'lợi thế cạnh tranh'?",
+      "options": [
+        "competitive advantage",
+        "diversify",
+        "merger"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'đa dạng hóa'?",
+      "options": [
+        "merger",
+        "diversify",
+        "stakeholder"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sáp nhập'?",
+      "options": [
+        "stakeholder",
+        "market share",
+        "merger"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'bên liên quan'?",
+      "options": [
+        "stakeholder",
+        "market share",
+        "divest"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'thị phần'?",
+      "options": [
+        "divest",
+        "market share",
+        "competitive advantage"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'thoái vốn'?",
+      "options": [
+        "competitive advantage",
+        "diversify",
+        "divest"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: So swiftly ___ they act that none was hurt.",
+      "options": [
+        "they did",
+        "did",
+        "had"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: ___ they diversified, they would have survived.",
+      "options": [
+        "Did",
+        "Have",
+        "Had"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: Rarely ___ a firm sustain advantage without innovation.",
+      "options": [
+        "does",
+        "a firm does",
+        "is"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'It gained market share.' mean?",
+      "options": [
+        "Nó mất thị phần.",
+        "Nó đã giành thêm thị phần.",
+        "Nó bị sáp nhập."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

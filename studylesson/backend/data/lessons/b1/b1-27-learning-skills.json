@@ -1,0 +1,57 @@
+{
+  "id": "b1-27-learning-skills",
+  "level": "B1",
+  "order": 27,
+  "title": "Learning New Skills",
+  "description": "Talk about learning something new and how long it takes",
+  "vocabulary": [
+    { "word": "skill", "phonetic": "/skɪl/", "meaning": "kỹ năng", "example": "Cooking is a useful skill." },
+    { "word": "practice", "phonetic": "/ˈpræktɪs/", "meaning": "luyện tập", "example": "You need to practice every day." },
+    { "word": "improve", "phonetic": "/ɪmˈpruːv/", "meaning": "cải thiện", "example": "My English has improved a lot." },
+    { "word": "beginner", "phonetic": "/bɪˈɡɪnər/", "meaning": "người mới bắt đầu", "example": "I am a beginner at guitar." },
+    { "word": "progress", "phonetic": "/ˈprəʊɡres/", "meaning": "tiến bộ", "example": "She is making good progress." },
+    { "word": "give up", "phonetic": "/ɡɪv ʌp/", "meaning": "bỏ cuộc", "example": "Don't give up!" }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "How long have you been learning the guitar?" },
+    { "speaker": "B", "text": "For about six months. I'm still a beginner." },
+    { "speaker": "A", "text": "How long does it take to play well?" },
+    { "speaker": "B", "text": "It takes about two years if you practice every day." }
+  ],
+  "sentences": [
+    { "text": "I have been learning the guitar for six months.", "meaning": "Tôi đã học guitar được sáu tháng." },
+    { "text": "It takes about two years to play well.", "meaning": "Mất khoảng hai năm để chơi giỏi." },
+    { "text": "The more you practice, the better you become.", "meaning": "Càng luyện tập nhiều, bạn càng giỏi." }
+  ],
+  "grammar": [
+    {
+      "title": "How long does it take to ...?",
+      "explanation": "Use 'It takes + time + to + verb' to say how much time something needs.",
+      "examples": [
+        { "text": "It takes three hours to get there.", "meaning": "Mất ba tiếng để đến đó." },
+        { "text": "How long does it take to learn Spanish?", "meaning": "Mất bao lâu để học tiếng Tây Ban Nha?" }
+      ]
+    },
+    {
+      "title": "The more ..., the better ...",
+      "explanation": "Use 'the + comparative ..., the + comparative ...' to show that two things change together.",
+      "examples": [
+        { "text": "The more you practice, the better you become.", "meaning": "Càng luyện tập nhiều, bạn càng giỏi." },
+        { "text": "The earlier you start, the easier it is.", "meaning": "Bắt đầu càng sớm, càng dễ." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'luyện tập'?", "options": ["Practice", "Progress", "Skill"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'người mới bắt đầu'?", "options": ["Skill", "Beginner", "Progress"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'tiến bộ'?", "options": ["Practice", "Beginner", "Progress"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which phrase means 'bỏ cuộc'?", "options": ["Give up", "Improve", "Practice"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct form: It takes three hours ___ get there.", "options": ["-", "to", "for"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct form: The more you practice, the ___ you become.", "options": ["good", "best", "better"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct form: The ___ you start, the easier it is.", "options": ["earlier", "early", "earliest"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which question asks about time needed?", "options": ["Where is it?", "How long does it take?", "Who is she?"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'How long have you been learning the guitar?' A good answer is:", "options": ["It is blue.", "I am ten.", "For about six months."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'The more you practice, the better you become.' mean?", "options": ["Càng luyện tập nhiều, bạn càng giỏi.", "Bạn luyện tập ít hơn nên giỏi hơn.", "Bạn không cần luyện tập."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

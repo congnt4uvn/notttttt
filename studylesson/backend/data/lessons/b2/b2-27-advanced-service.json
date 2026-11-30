@@ -1,0 +1,210 @@
+{
+  "id": "b2-27-advanced-service",
+  "level": "B2",
+  "order": 27,
+  "title": "Customer Service Skills",
+  "description": "Handle customers professionally",
+  "vocabulary": [
+    {
+      "word": "inquiry",
+      "phonetic": "/ɪnˈkwaɪəri/",
+      "meaning": "yêu cầu, thắc mắc",
+      "example": "I have an inquiry about my order."
+    },
+    {
+      "word": "assure",
+      "phonetic": "/əˈʃʊə/",
+      "meaning": "đảm bảo",
+      "example": "I can assure you it will be fixed."
+    },
+    {
+      "word": "escalate",
+      "phonetic": "/ˈeskəleɪt/",
+      "meaning": "chuyển lên cấp trên",
+      "example": "I will escalate the issue."
+    },
+    {
+      "word": "resolve",
+      "phonetic": "/rɪˈzɒlv/",
+      "meaning": "giải quyết",
+      "example": "We resolved the problem."
+    },
+    {
+      "word": "follow up",
+      "phonetic": "/ˈfɒləʊ ʌp/",
+      "meaning": "theo dõi, liên hệ lại",
+      "example": "I will follow up tomorrow."
+    },
+    {
+      "word": "apologize for",
+      "phonetic": "/əˈpɒlədʒaɪz fɔː/",
+      "meaning": "xin lỗi vì",
+      "example": "We apologize for the delay."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "Thank you for calling. How may I assist you?"
+    },
+    {
+      "speaker": "B",
+      "text": "I'd like to know where my order is. It was supposed to arrive last week."
+    },
+    {
+      "speaker": "A",
+      "text": "I do apologize for the delay. I can assure you that we'll resolve it today."
+    },
+    {
+      "speaker": "B",
+      "text": "If it's not resolved by Friday, I will have it escalated to my manager."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "How may I assist you?",
+      "meaning": "Tôi có thể giúp gì cho bạn?"
+    },
+    {
+      "text": "I do apologize for the delay.",
+      "meaning": "Tôi thực sự xin lỗi vì sự chậm trễ."
+    },
+    {
+      "text": "I will have it escalated to my manager.",
+      "meaning": "Tôi sẽ chuyển vấn đề lên quản lý của tôi."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Emphatic 'do / does / did'",
+      "explanation": "Add 'do / does / did' before the base verb for emphasis: I do apologize.",
+      "examples": [
+        {
+          "text": "We do value your feedback.",
+          "meaning": "Chúng tôi thực sự coi trọng phản hồi của bạn."
+        },
+        {
+          "text": "She did call you.",
+          "meaning": "Cô ấy thực sự đã gọi cho bạn."
+        }
+      ]
+    },
+    {
+      "title": "Was supposed to + infinitive",
+      "explanation": "Use 'was / were supposed to' for something that was planned or expected but didn't happen.",
+      "examples": [
+        {
+          "text": "It was supposed to arrive last week.",
+          "meaning": "Nó lẽ ra phải đến vào tuần trước."
+        },
+        {
+          "text": "They were supposed to call.",
+          "meaning": "Họ lẽ ra phải gọi điện."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'yêu cầu, thắc mắc'?",
+      "options": [
+        "inquiry",
+        "assure",
+        "escalate"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'đảm bảo'?",
+      "options": [
+        "escalate",
+        "assure",
+        "resolve"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'chuyển lên cấp trên'?",
+      "options": [
+        "resolve",
+        "follow up",
+        "escalate"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'giải quyết'?",
+      "options": [
+        "resolve",
+        "follow up",
+        "apologize for"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'theo dõi, liên hệ lại'?",
+      "options": [
+        "apologize for",
+        "follow up",
+        "inquiry"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'xin lỗi vì'?",
+      "options": [
+        "inquiry",
+        "assure",
+        "apologize for"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: We ___ value your feedback. (emphasis)",
+      "options": [
+        "does",
+        "do",
+        "are"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: It was ___ to arrive last week.",
+      "options": [
+        "suppose",
+        "supposing",
+        "supposed"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the best phrase: I ___ assure you it will be fixed.",
+      "options": [
+        "can",
+        "am can",
+        "do can"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'I will follow up tomorrow.' mean?",
+      "options": [
+        "Hôm qua tôi đã liên hệ.",
+        "Ngày mai tôi sẽ liên hệ lại.",
+        "Tôi sẽ không liên hệ lại."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

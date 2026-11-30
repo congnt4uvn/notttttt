@@ -1,0 +1,57 @@
+{
+  "id": "a2-22-money",
+  "level": "A2",
+  "order": 22,
+  "title": "Money and Banking",
+  "description": "Talk about money, saving and spending",
+  "vocabulary": [
+    { "word": "save", "phonetic": "/seɪv/", "meaning": "tiết kiệm", "example": "I save ten dollars a week." },
+    { "word": "spend", "phonetic": "/spend/", "meaning": "tiêu (tiền)", "example": "He spends too much on clothes." },
+    { "word": "bank account", "phonetic": "/bæŋk əˈkaʊnt/", "meaning": "tài khoản ngân hàng", "example": "I opened a bank account." },
+    { "word": "cash", "phonetic": "/kæʃ/", "meaning": "tiền mặt", "example": "Do you pay by cash or card?" },
+    { "word": "borrow", "phonetic": "/ˈbɒrəʊ/", "meaning": "mượn", "example": "Can I borrow some money?" },
+    { "word": "lend", "phonetic": "/lend/", "meaning": "cho mượn", "example": "Can you lend me ten dollars?" }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "Can I borrow ten dollars? I forgot my wallet." },
+    { "speaker": "B", "text": "Of course. I can lend you the money." },
+    { "speaker": "A", "text": "Thanks. I will pay you back tomorrow." },
+    { "speaker": "B", "text": "No problem. Do you save any money each month?" }
+  ],
+  "sentences": [
+    { "text": "I save ten dollars a week.", "meaning": "Tôi tiết kiệm mười đô la mỗi tuần." },
+    { "text": "Do you pay by cash or by card?", "meaning": "Bạn trả bằng tiền mặt hay thẻ?" },
+    { "text": "Can I borrow some money?", "meaning": "Tôi mượn một ít tiền được không?" }
+  ],
+  "grammar": [
+    {
+      "title": "Borrow vs lend",
+      "explanation": "You borrow something FROM someone. You lend something TO someone.\n'Borrow' là mượn, 'lend' là cho mượn.",
+      "examples": [
+        { "text": "Can I borrow your pen?", "meaning": "Tôi mượn bút của bạn được không?" },
+        { "text": "Can you lend me your pen?", "meaning": "Bạn cho tôi mượn bút được không?" }
+      ]
+    },
+    {
+      "title": "Countable and uncountable: money",
+      "explanation": "'Money' is uncountable. Use 'some money' or 'a lot of money', not 'a money' or 'moneys'.",
+      "examples": [
+        { "text": "I don't have much money.", "meaning": "Tôi không có nhiều tiền." },
+        { "text": "She saves a lot of money.", "meaning": "Cô ấy tiết kiệm được nhiều tiền." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'tiết kiệm'?", "options": ["Save", "Spend", "Lend"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'tiêu (tiền)'?", "options": ["Save", "Spend", "Cash"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'tiền mặt'?", "options": ["Borrow", "Save", "Cash"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'mượn'?", "options": ["Borrow", "Lend", "Spend"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'cho mượn'?", "options": ["Borrow", "Lend", "Save"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct word: Can I ___ your pen?", "options": ["lend", "lent", "borrow"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct word: Can you ___ me your pen?", "options": ["lend", "borrow", "borrowing"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which sentence is correct?", "options": ["I have many money.", "I don't have much money.", "I have a money."], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'Do you pay by cash or by card?' The best answer is:", "options": ["It is blue.", "I am ten.", "By card, please."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'I save ten dollars a week.' mean?", "options": ["Tôi tiết kiệm mười đô la mỗi tuần.", "Tôi tiêu mười đô la mỗi tuần.", "Tôi mượn mười đô la."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

@@ -1,0 +1,210 @@
+{
+  "id": "c2-48-modality-nuance",
+  "level": "C2",
+  "order": 48,
+  "title": "Modality and Nuance",
+  "description": "Express degrees of certainty, obligation and possibility precisely",
+  "vocabulary": [
+    {
+      "word": "modality",
+      "phonetic": "/məʊˈdæləti/",
+      "meaning": "tính tình thái",
+      "example": "Modality expresses degrees of certainty."
+    },
+    {
+      "word": "conceivably",
+      "phonetic": "/kənˈsiːvəbli/",
+      "meaning": "có thể hình dung được",
+      "example": "It could conceivably work."
+    },
+    {
+      "word": "undoubtedly",
+      "phonetic": "/ʌnˈdaʊtɪdli/",
+      "meaning": "không còn nghi ngờ",
+      "example": "It is undoubtedly true."
+    },
+    {
+      "word": "presumably",
+      "phonetic": "/prɪˈzjuːməbli/",
+      "meaning": "có lẽ, có thể cho là",
+      "example": "Presumably he knew."
+    },
+    {
+      "word": "tentatively",
+      "phonetic": "/ˈtentətɪvli/",
+      "meaning": "một cách dè dặt",
+      "example": "I tentatively suggest ..."
+    },
+    {
+      "word": "categorically",
+      "phonetic": "/ˌkætəˈɡɒrɪkli/",
+      "meaning": "một cách dứt khoát",
+      "example": "He categorically denied it."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "It could conceivably succeed, though I would hesitate to predict it."
+    },
+    {
+      "speaker": "B",
+      "text": "He categorically denied the allegations, which is presumably what one would expect."
+    },
+    {
+      "speaker": "A",
+      "text": "I would tentatively suggest that the data may point to a different conclusion."
+    },
+    {
+      "speaker": "B",
+      "text": "Undoubtedly, there are risks; whether they outweigh the benefits is another matter."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "It could conceivably succeed, though I would hesitate to predict it.",
+      "meaning": "Nó có thể thành công, dù tôi ngần ngại dự đoán."
+    },
+    {
+      "text": "He categorically denied the allegations.",
+      "meaning": "Ông ấy dứt khoát phủ nhận các cáo buộc."
+    },
+    {
+      "text": "I would tentatively suggest that the data may point elsewhere.",
+      "meaning": "Tôi xin dè dặt gợi ý rằng dữ liệu có thể chỉ ra điều khác."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Modal adverbs of certainty",
+      "explanation": "From strongest to weakest: certainly / undoubtedly > probably / presumably > possibly / conceivably.",
+      "examples": [
+        {
+          "text": "It will undoubtedly rain.",
+          "meaning": "Chắc chắn trời sẽ mưa."
+        },
+        {
+          "text": "It may conceivably work.",
+          "meaning": "Nó có thể hình dung là hiệu quả."
+        }
+      ]
+    },
+    {
+      "title": "Hedged suggestions",
+      "explanation": "Use 'I would tentatively suggest ...' / 'It might be argued ...' for cautious claims.",
+      "examples": [
+        {
+          "text": "I would tentatively suggest a link.",
+          "meaning": "Tôi xin dè dặt gợi ý có một mối liên hệ."
+        },
+        {
+          "text": "It might be argued that it is unfair.",
+          "meaning": "Có thể lập luận rằng điều đó không công bằng."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'tính tình thái'?",
+      "options": [
+        "modality",
+        "conceivably",
+        "undoubtedly"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'có thể hình dung được'?",
+      "options": [
+        "undoubtedly",
+        "conceivably",
+        "presumably"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'không còn nghi ngờ'?",
+      "options": [
+        "presumably",
+        "tentatively",
+        "undoubtedly"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'có lẽ, có thể cho là'?",
+      "options": [
+        "presumably",
+        "tentatively",
+        "categorically"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'một cách dè dặt'?",
+      "options": [
+        "categorically",
+        "tentatively",
+        "modality"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'một cách dứt khoát'?",
+      "options": [
+        "modality",
+        "conceivably",
+        "categorically"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which expresses the strongest certainty?",
+      "options": [
+        "conceivably",
+        "undoubtedly",
+        "possibly"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which expresses the weakest certainty?",
+      "options": [
+        "certainly",
+        "undoubtedly",
+        "conceivably"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the most cautious phrase:",
+      "options": [
+        "I would tentatively suggest",
+        "It is obvious that",
+        "There is no doubt that"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'He categorically denied it.' mean?",
+      "options": [
+        "Ông ấy mơ hồ thừa nhận.",
+        "Ông ấy dứt khoát phủ nhận.",
+        "Ông ấy im lặng."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

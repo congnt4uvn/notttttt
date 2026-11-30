@@ -1,0 +1,57 @@
+{
+  "id": "a1-25-at-the-cafe",
+  "level": "A1",
+  "order": 25,
+  "title": "At the Cafe",
+  "description": "Order drinks and snacks politely",
+  "vocabulary": [
+    { "word": "coffee", "phonetic": "/ˈkɒfi/", "meaning": "cà phê", "example": "I would like a coffee." },
+    { "word": "tea", "phonetic": "/tiː/", "meaning": "trà", "example": "She drinks green tea." },
+    { "word": "juice", "phonetic": "/dʒuːs/", "meaning": "nước ép", "example": "I like orange juice." },
+    { "word": "cake", "phonetic": "/keɪk/", "meaning": "bánh ngọt", "example": "The cake is sweet." },
+    { "word": "menu", "phonetic": "/ˈmenjuː/", "meaning": "thực đơn", "example": "Can I see the menu?" },
+    { "word": "please", "phonetic": "/pliːz/", "meaning": "làm ơn", "example": "A tea, please." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "Hello. What would you like?" },
+    { "speaker": "B", "text": "I would like a coffee, please." },
+    { "speaker": "A", "text": "Anything else?" },
+    { "speaker": "B", "text": "A piece of cake, please. Thank you." }
+  ],
+  "sentences": [
+    { "text": "I would like a coffee, please.", "meaning": "Làm ơn cho tôi một ly cà phê." },
+    { "text": "Can I see the menu?", "meaning": "Cho tôi xem thực đơn được không?" },
+    { "text": "A tea, please.", "meaning": "Làm ơn cho một ly trà." }
+  ],
+  "grammar": [
+    {
+      "title": "I would like ...",
+      "explanation": "'I would like' is a polite way to ask for something. It is more polite than 'I want'.\n'I would like' lịch sự hơn 'I want'.",
+      "examples": [
+        { "text": "I would like a juice.", "meaning": "Tôi muốn một ly nước ép." },
+        { "text": "I would like some tea.", "meaning": "Tôi muốn một ít trà." }
+      ]
+    },
+    {
+      "title": "A / some",
+      "explanation": "Use 'a' with one countable thing (a cake). Use 'some' with drinks and uncountable things (some tea).",
+      "examples": [
+        { "text": "I would like a cake.", "meaning": "Tôi muốn một cái bánh." },
+        { "text": "I would like some water.", "meaning": "Tôi muốn một ít nước." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'cà phê'?", "options": ["Coffee", "Tea", "Juice"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'trà'?", "options": ["Coffee", "Tea", "Cake"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'nước ép'?", "options": ["Tea", "Cake", "Juice"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'bánh ngọt'?", "options": ["Cake", "Menu", "Tea"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'thực đơn'?", "options": ["Juice", "Menu", "Coffee"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which is more polite?", "options": ["I want coffee.", "Give me coffee.", "I would like a coffee, please."], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct word: I would like ___ water.", "options": ["some", "a", "an"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct word: I would like ___ cake.", "options": ["some of", "a", "many"], "answer": 1 },
+    { "type": "multiple_choice", "question": "A waiter asks: 'What would you like?' The best answer is:", "options": ["It is blue.", "I am ten.", "A tea, please."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'Can I see the menu?' mean?", "options": ["Cho tôi xem thực đơn được không?", "Cho tôi thanh toán.", "Cho tôi một ly cà phê."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

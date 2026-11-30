@@ -1,0 +1,57 @@
+{
+  "id": "c1-03-ai-ethics",
+  "level": "C1",
+  "order": 3,
+  "title": "Ethics of Artificial Intelligence",
+  "description": "Present balanced arguments using hedging language",
+  "vocabulary": [
+    { "word": "algorithm", "phonetic": "/ˈælɡərɪðəm/", "meaning": "thuật toán", "example": "The algorithm makes decisions automatically." },
+    { "word": "accountability", "phonetic": "/əˌkaʊntəˈbɪləti/", "meaning": "trách nhiệm giải trình", "example": "Accountability is essential." },
+    { "word": "bias", "phonetic": "/ˈbaɪəs/", "meaning": "sự thiên lệch", "example": "Algorithms can reflect human bias." },
+    { "word": "transparency", "phonetic": "/trænsˈpærənsi/", "meaning": "tính minh bạch", "example": "We need more transparency." },
+    { "word": "surveillance", "phonetic": "/səˈveɪləns/", "meaning": "sự giám sát", "example": "Mass surveillance raises concerns." },
+    { "word": "implication", "phonetic": "/ˌɪmplɪˈkeɪʃn/", "meaning": "hàm ý, tác động", "example": "The implications are far-reaching." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "It could be argued that AI will make decisions fairer." },
+    { "speaker": "B", "text": "That may well be true, but algorithms tend to reflect existing bias." },
+    { "speaker": "A", "text": "To some extent, yes. Transparency would appear to be the key." },
+    { "speaker": "B", "text": "Broadly speaking, I agree, although accountability remains an open question." }
+  ],
+  "sentences": [
+    { "text": "It could be argued that AI will make decisions fairer.", "meaning": "Có thể lập luận rằng AI sẽ giúp các quyết định công bằng hơn." },
+    { "text": "Algorithms tend to reflect existing bias.", "meaning": "Các thuật toán có xu hướng phản ánh sự thiên lệch hiện có." },
+    { "text": "Transparency would appear to be the key.", "meaning": "Tính minh bạch dường như là chìa khóa." }
+  ],
+  "grammar": [
+    {
+      "title": "Hedging language",
+      "explanation": "Use hedging to avoid sounding too certain: It could be argued that... / tend to / seem to / appear to / to some extent / broadly speaking / may well.\nDùng từ giảm nhẹ để lập luận khách quan, không quá chắc chắn.",
+      "examples": [
+        { "text": "Social media appears to affect sleep.", "meaning": "Mạng xã hội dường như ảnh hưởng đến giấc ngủ." },
+        { "text": "To some extent, the claim is accurate.", "meaning": "Ở một mức độ nào đó, tuyên bố này chính xác." }
+      ]
+    },
+    {
+      "title": "Modal verbs of probability: may well, might, could",
+      "explanation": "'May well' shows a stronger probability than 'might' or 'could'.",
+      "examples": [
+        { "text": "This may well change the economy.", "meaning": "Điều này rất có thể sẽ thay đổi nền kinh tế." },
+        { "text": "It might take decades to regulate AI.", "meaning": "Có thể mất hàng thập kỷ để quản lý AI." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'thuật toán'?", "options": ["Algorithm", "Bias", "Surveillance"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'trách nhiệm giải trình'?", "options": ["Transparency", "Accountability", "Implication"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'tính minh bạch'?", "options": ["Accountability", "Bias", "Transparency"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'sự giám sát'?", "options": ["Surveillance", "Implication", "Algorithm"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which phrase is a hedge?", "options": ["It is certain that", "It could be argued that", "Without doubt"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the best hedge: Social media ___ to affect sleep.", "options": ["proves", "definitely", "appears"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the best hedge: Algorithms ___ to reflect existing bias.", "options": ["tend", "must", "always"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which expresses the strongest probability?", "options": ["might", "may well", "could"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone says: 'AI will fix everything.' A hedged reply is:", "options": ["That is totally false.", "I am ten.", "To some extent, but it may well create new problems."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'Transparency would appear to be the key.' mean?", "options": ["Tính minh bạch dường như là chìa khóa.", "Tính minh bạch chắc chắn không quan trọng.", "Tính minh bạch đã được giải quyết."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

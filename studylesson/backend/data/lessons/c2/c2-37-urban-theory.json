@@ -1,0 +1,210 @@
+{
+  "id": "c2-37-urban-theory",
+  "level": "C2",
+  "order": 37,
+  "title": "Urban Theory",
+  "description": "Discuss how cities are conceptualized and contested",
+  "vocabulary": [
+    {
+      "word": "urbanism",
+      "phonetic": "/ˈɜːbənɪzəm/",
+      "meaning": "chủ nghĩa đô thị",
+      "example": "Urbanism shapes lifestyles."
+    },
+    {
+      "word": "flâneur",
+      "phonetic": "/flɑːˈnɜː/",
+      "meaning": "người dạo bộ chiêm nghiệm",
+      "example": "The flâneur wanders the city."
+    },
+    {
+      "word": "zoning",
+      "phonetic": "/ˈzəʊnɪŋ/",
+      "meaning": "quy hoạch phân vùng",
+      "example": "Zoning separates uses."
+    },
+    {
+      "word": "right to the city",
+      "phonetic": "/raɪt tə ðə ˈsɪti/",
+      "meaning": "quyền đối với thành phố",
+      "example": "The right to the city is contested."
+    },
+    {
+      "word": "public realm",
+      "phonetic": "/ˈpʌblɪk relm/",
+      "meaning": "không gian công cộng",
+      "example": "The public realm fosters community."
+    },
+    {
+      "word": "sprawl",
+      "phonetic": "/sprɔːl/",
+      "meaning": "sự mở rộng lan tràn",
+      "example": "Urban sprawl consumes land."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "What Lefebvre argued was that the city is produced socially, not merely built physically."
+    },
+    {
+      "speaker": "B",
+      "text": "Were the public realm to be privatized, democratic life would suffer."
+    },
+    {
+      "speaker": "A",
+      "text": "So thoroughly has sprawl reshaped landscapes that alternatives seem unthinkable."
+    },
+    {
+      "speaker": "B",
+      "text": "It is the flâneur who reveals the city's hidden textures."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "What Lefebvre argued was that the city is produced socially.",
+      "meaning": "Điều Lefebvre lập luận là thành phố được tạo ra về mặt xã hội, không chỉ xây về vật lý."
+    },
+    {
+      "text": "Were the public realm to be privatized, democratic life would suffer.",
+      "meaning": "Nếu không gian công cộng bị tư nhân hóa, đời sống dân chủ sẽ chịu thiệt."
+    },
+    {
+      "text": "So thoroughly has sprawl reshaped landscapes that alternatives seem unthinkable.",
+      "meaning": "Sự lan tràn đô thị định hình lại cảnh quan đến mức các lựa chọn khác dường như không tưởng."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Passive of produce / construct",
+      "explanation": "Social constructs are described with passives: The city is socially produced.",
+      "examples": [
+        {
+          "text": "Space is socially produced.",
+          "meaning": "Không gian được tạo ra về mặt xã hội."
+        },
+        {
+          "text": "Meaning is constructed through use.",
+          "meaning": "Ý nghĩa được kiến tạo thông qua sử dụng."
+        }
+      ]
+    },
+    {
+      "title": "So thoroughly has ... that",
+      "explanation": "Inversion with so + adverb + has.",
+      "examples": [
+        {
+          "text": "So deeply has it changed that none recognize it.",
+          "meaning": "Nó thay đổi sâu đến mức không ai nhận ra."
+        },
+        {
+          "text": "So completely has it vanished that none remember.",
+          "meaning": "Nó biến mất hoàn toàn đến mức không ai nhớ."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'chủ nghĩa đô thị'?",
+      "options": [
+        "urbanism",
+        "flâneur",
+        "zoning"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'người dạo bộ chiêm nghiệm'?",
+      "options": [
+        "zoning",
+        "flâneur",
+        "right to the city"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'quy hoạch phân vùng'?",
+      "options": [
+        "right to the city",
+        "public realm",
+        "zoning"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'quyền đối với thành phố'?",
+      "options": [
+        "right to the city",
+        "public realm",
+        "sprawl"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'không gian công cộng'?",
+      "options": [
+        "sprawl",
+        "public realm",
+        "urbanism"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự mở rộng lan tràn'?",
+      "options": [
+        "urbanism",
+        "flâneur",
+        "sprawl"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: Space is socially ___.",
+      "options": [
+        "produce",
+        "produced",
+        "producing"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: So deeply ___ it changed that none recognize it.",
+      "options": [
+        "it has",
+        "did",
+        "has"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: ___ the public realm privatized, democracy would suffer.",
+      "options": [
+        "Were",
+        "Was",
+        "Had"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'The public realm fosters community.' mean?",
+      "options": [
+        "Không gian công cộng chia rẽ cộng đồng.",
+        "Không gian công cộng nuôi dưỡng cộng đồng.",
+        "Không gian công cộng đã biến mất."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

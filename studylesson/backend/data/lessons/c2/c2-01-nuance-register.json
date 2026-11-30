@@ -1,0 +1,57 @@
+{
+  "id": "c2-01-nuance-register",
+  "level": "C2",
+  "order": 1,
+  "title": "Nuance and Register",
+  "description": "Choose the right tone and understate or soften ideas with precision",
+  "vocabulary": [
+    { "word": "nuance", "phonetic": "/ˈnjuːɑːns/", "meaning": "sắc thái tinh tế", "example": "The nuance of her comment was lost." },
+    { "word": "understatement", "phonetic": "/ˌʌndəˈsteɪtmənt/", "meaning": "cách nói giảm nhẹ", "example": "'Not bad' was a typical understatement." },
+    { "word": "tactful", "phonetic": "/ˈtæktfl/", "meaning": "khéo léo, tế nhị", "example": "He gave a tactful reply." },
+    { "word": "blunt", "phonetic": "/blʌnt/", "meaning": "thẳng thừng", "example": "Her criticism was rather blunt." },
+    { "word": "connotation", "phonetic": "/ˌkɒnəˈteɪʃn/", "meaning": "hàm ý, nghĩa ngầm", "example": "The word has negative connotations." },
+    { "word": "diplomatic", "phonetic": "/ˌdɪpləˈmætɪk/", "meaning": "khéo léo trong ứng xử", "example": "Be diplomatic when you disagree." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "I'm not entirely convinced the proposal is as robust as it might be." },
+    { "speaker": "B", "text": "That is putting it mildly. It is, shall we say, somewhat flawed." },
+    { "speaker": "A", "text": "One might venture to suggest that the budget needs reconsidering." },
+    { "speaker": "B", "text": "Quite. I would hardly call it a triumph of planning." }
+  ],
+  "sentences": [
+    { "text": "I'm not entirely convinced the proposal is as robust as it might be.", "meaning": "Tôi chưa hoàn toàn tin rằng đề xuất này vững chắc như nó có thể." },
+    { "text": "One might venture to suggest that the budget needs reconsidering.", "meaning": "Có thể mạnh dạn gợi ý rằng ngân sách cần được xem xét lại." },
+    { "text": "I would hardly call it a triumph of planning.", "meaning": "Tôi khó có thể gọi đó là một thành công của việc lập kế hoạch." }
+  ],
+  "grammar": [
+    {
+      "title": "Understatement and litotes",
+      "explanation": "Litotes expresses an idea by negating its opposite: 'not bad' (= good), 'not uncommon' (= common), 'hardly ideal' (= poor). It creates a diplomatic, ironic tone.\nCách nói giảm bằng phủ định của điều ngược lại.",
+      "examples": [
+        { "text": "The results were not unimpressive.", "meaning": "Kết quả không phải là không ấn tượng." },
+        { "text": "It was hardly an ideal solution.", "meaning": "Đó khó có thể là giải pháp lý tưởng." }
+      ]
+    },
+    {
+      "title": "Formal vs informal register",
+      "explanation": "Formal English favors passives, nominalizations and longer Latinate words (obtain, require, commence). Informal English favors phrasal verbs and contractions (get, need, start).",
+      "examples": [
+        { "text": "We regret to inform you that your application has been unsuccessful.", "meaning": "Chúng tôi rất tiếc phải thông báo đơn của bạn không thành công." },
+        { "text": "Sorry, but we couldn't take you on.", "meaning": "Xin lỗi, nhưng chúng tôi không thể nhận bạn." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'sắc thái tinh tế'?", "options": ["Nuance", "Blunt", "Tactful"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'thẳng thừng'?", "options": ["Tactful", "Blunt", "Diplomatic"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'hàm ý, nghĩa ngầm'?", "options": ["Understatement", "Nuance", "Connotation"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'cách nói giảm nhẹ'?", "options": ["Understatement", "Blunt", "Connotation"], "answer": 0 },
+    { "type": "multiple_choice", "question": "'Not bad' is an example of:", "options": ["exaggeration", "litotes", "a question"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which is the most formal?", "options": ["We couldn't take you on.", "We turned you down.", "We regret to inform you that your application has been unsuccessful."], "answer": 2 },
+    { "type": "multiple_choice", "question": "'It was hardly an ideal solution' means the solution was:", "options": ["poor", "perfect", "average and cheap"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which reply is most diplomatic?", "options": ["That's terrible.", "I'm not entirely convinced it's as robust as it might be.", "You're wrong."], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone shares a weak plan. A tactful response is:", "options": ["It is blue.", "It's a mess.", "One might venture to suggest that it needs reconsidering."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'The results were not unimpressive.' mean?", "options": ["Kết quả khá ấn tượng.", "Kết quả rất tệ.", "Kết quả chưa được công bố."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

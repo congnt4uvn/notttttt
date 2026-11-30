@@ -1,0 +1,57 @@
+{
+  "id": "b1-32-tv-shows",
+  "level": "B1",
+  "order": 32,
+  "title": "TV Shows and Entertainment",
+  "description": "Talk about TV, agree and disagree with other people",
+  "vocabulary": [
+    { "word": "series", "phonetic": "/ˈsɪəriːz/", "meaning": "phim truyền hình nhiều tập", "example": "I'm watching a new series." },
+    { "word": "episode", "phonetic": "/ˈepɪsəʊd/", "meaning": "tập phim", "example": "I watched three episodes last night." },
+    { "word": "documentary", "phonetic": "/ˌdɒkjuˈmentri/", "meaning": "phim tài liệu", "example": "It's a documentary about nature." },
+    { "word": "channel", "phonetic": "/ˈtʃænl/", "meaning": "kênh truyền hình", "example": "Which channel is the match on?" },
+    { "word": "plot twist", "phonetic": "/plɒt twɪst/", "meaning": "tình tiết bất ngờ", "example": "The ending had a great plot twist." },
+    { "word": "addictive", "phonetic": "/əˈdɪktɪv/", "meaning": "gây nghiện, cuốn hút", "example": "This show is addictive." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "I love this series. The plot is really exciting." },
+    { "speaker": "B", "text": "So do I. I've watched every episode." },
+    { "speaker": "A", "text": "I don't like reality shows." },
+    { "speaker": "B", "text": "Neither do I. I prefer documentaries." }
+  ],
+  "sentences": [
+    { "text": "I love this series. So do I.", "meaning": "Tôi thích bộ phim này. Tôi cũng vậy." },
+    { "text": "I don't like reality shows. Neither do I.", "meaning": "Tôi không thích chương trình thực tế. Tôi cũng không." },
+    { "text": "I've watched every episode of the series.", "meaning": "Tôi đã xem mọi tập của bộ phim." }
+  ],
+  "grammar": [
+    {
+      "title": "So do I / Neither do I",
+      "explanation": "Use 'So + auxiliary + I' to agree with a positive statement and 'Neither + auxiliary + I' to agree with a negative statement. The auxiliary matches the tense.\nTrợ động từ phải khớp với thì của câu gốc.",
+      "examples": [
+        { "text": "I like comedies. — So do I.", "meaning": "Tôi thích phim hài. — Tôi cũng vậy." },
+        { "text": "I can't swim. — Neither can I.", "meaning": "Tôi không biết bơi. — Tôi cũng không." }
+      ]
+    },
+    {
+      "title": "Short answers to agree or disagree",
+      "explanation": "To disagree: 'I do.' (to a negative) / 'I don't.' (to a positive).",
+      "examples": [
+        { "text": "I don't like horror films. — I do!", "meaning": "Tôi không thích phim kinh dị. — Tôi thì thích!" },
+        { "text": "I love this show. — I don't.", "meaning": "Tôi thích chương trình này. — Tôi thì không." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'phim truyền hình nhiều tập'?", "options": ["Series", "Channel", "Episode"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'tập phim'?", "options": ["Series", "Episode", "Documentary"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'phim tài liệu'?", "options": ["Channel", "Series", "Documentary"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'gây nghiện, cuốn hút'?", "options": ["Addictive", "Channel", "Episode"], "answer": 0 },
+    { "type": "multiple_choice", "question": "I like comedies. — ___ do I.", "options": ["Neither", "So", "Too"], "answer": 1 },
+    { "type": "multiple_choice", "question": "I don't like reality shows. — ___ do I.", "options": ["So", "Too", "Neither"], "answer": 2 },
+    { "type": "multiple_choice", "question": "I can't swim. — Neither ___ I.", "options": ["can", "do", "am"], "answer": 0 },
+    { "type": "multiple_choice", "question": "I don't like horror films. You like them. You say:", "options": ["Neither do I.", "I do!", "So do I."], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone says: 'I love this series.' To agree you say:", "options": ["Neither do I.", "I am ten.", "So do I."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'I've watched every episode.' mean?", "options": ["Tôi đã xem mọi tập.", "Tôi chưa xem tập nào.", "Tôi sẽ xem tập mới."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

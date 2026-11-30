@@ -1,0 +1,210 @@
+{
+  "id": "c1-31-demography",
+  "level": "C1",
+  "order": 31,
+  "title": "Demography and Population",
+  "description": "Discuss population change and its consequences",
+  "vocabulary": [
+    {
+      "word": "birth rate",
+      "phonetic": "/bɜːθ reɪt/",
+      "meaning": "tỷ lệ sinh",
+      "example": "The birth rate is falling."
+    },
+    {
+      "word": "aging population",
+      "phonetic": "/ˈeɪdʒɪŋ ˌpɒpjuˈleɪʃn/",
+      "meaning": "dân số già hóa",
+      "example": "An aging population strains healthcare."
+    },
+    {
+      "word": "life expectancy",
+      "phonetic": "/laɪf ɪkˈspektənsi/",
+      "meaning": "tuổi thọ",
+      "example": "Life expectancy has increased."
+    },
+    {
+      "word": "workforce",
+      "phonetic": "/ˈwɜːkfɔːs/",
+      "meaning": "lực lượng lao động",
+      "example": "The workforce is shrinking."
+    },
+    {
+      "word": "urbanization",
+      "phonetic": "/ˌɜːbənaɪˈzeɪʃn/",
+      "meaning": "đô thị hóa",
+      "example": "Urbanization is accelerating."
+    },
+    {
+      "word": "dependency ratio",
+      "phonetic": "/dɪˈpendənsi ˈreɪʃiəʊ/",
+      "meaning": "tỷ lệ phụ thuộc",
+      "example": "The dependency ratio is rising."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "Life expectancy is projected to rise, which will place pressure on pensions."
+    },
+    {
+      "speaker": "B",
+      "text": "Not only is the birth rate falling, but the workforce is also shrinking."
+    },
+    {
+      "speaker": "A",
+      "text": "Were immigration to increase, the dependency ratio might stabilize."
+    },
+    {
+      "speaker": "B",
+      "text": "What worries economists is the burden on the younger generation."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "Life expectancy is projected to rise.",
+      "meaning": "Tuổi thọ được dự báo sẽ tăng."
+    },
+    {
+      "text": "Not only is the birth rate falling, but the workforce is also shrinking.",
+      "meaning": "Không chỉ tỷ lệ sinh giảm mà lực lượng lao động cũng thu hẹp."
+    },
+    {
+      "text": "What worries economists is the burden on the younger generation.",
+      "meaning": "Điều khiến các nhà kinh tế lo ngại là gánh nặng đặt lên thế hệ trẻ."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Passive with projected / expected / predicted",
+      "explanation": "Use 'is projected / expected / predicted to + verb'.",
+      "examples": [
+        {
+          "text": "The population is predicted to double.",
+          "meaning": "Dân số được dự đoán sẽ tăng gấp đôi."
+        },
+        {
+          "text": "Costs are expected to rise.",
+          "meaning": "Chi phí được dự kiến sẽ tăng."
+        }
+      ]
+    },
+    {
+      "title": "Not only ... but also (inversion)",
+      "explanation": "Invert auxiliary + subject after 'Not only'.",
+      "examples": [
+        {
+          "text": "Not only is it costly, but it is also slow.",
+          "meaning": "Không chỉ tốn kém mà còn chậm."
+        },
+        {
+          "text": "Not only did prices rise, but wages fell.",
+          "meaning": "Không chỉ giá tăng mà lương còn giảm."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'tỷ lệ sinh'?",
+      "options": [
+        "birth rate",
+        "aging population",
+        "life expectancy"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'dân số già hóa'?",
+      "options": [
+        "life expectancy",
+        "aging population",
+        "workforce"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'tuổi thọ'?",
+      "options": [
+        "workforce",
+        "urbanization",
+        "life expectancy"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'lực lượng lao động'?",
+      "options": [
+        "workforce",
+        "urbanization",
+        "dependency ratio"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'đô thị hóa'?",
+      "options": [
+        "dependency ratio",
+        "urbanization",
+        "birth rate"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'tỷ lệ phụ thuộc'?",
+      "options": [
+        "birth rate",
+        "aging population",
+        "dependency ratio"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: The population is predicted ___ double.",
+      "options": [
+        "-",
+        "to",
+        "for"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: Not only ___ prices rise, but wages fell.",
+      "options": [
+        "prices did",
+        "have",
+        "did"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: Were immigration ___ increase, the ratio might stabilize.",
+      "options": [
+        "to",
+        "-",
+        "for"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'The workforce is shrinking.' mean?",
+      "options": [
+        "Lực lượng lao động đang tăng.",
+        "Lực lượng lao động đang thu hẹp.",
+        "Lực lượng lao động ổn định."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

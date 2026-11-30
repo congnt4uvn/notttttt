@@ -1,0 +1,57 @@
+{
+  "id": "b1-47-presentations",
+  "level": "B1",
+  "order": 47,
+  "title": "Giving a Presentation",
+  "description": "Structure a short presentation and use signposting language",
+  "vocabulary": [
+    { "word": "presentation", "phonetic": "/ˌpreznˈteɪʃn/", "meaning": "bài thuyết trình", "example": "I'm giving a presentation tomorrow." },
+    { "word": "audience", "phonetic": "/ˈɔːdiəns/", "meaning": "khán giả", "example": "The audience was very quiet." },
+    { "word": "slide", "phonetic": "/slaɪd/", "meaning": "trang trình chiếu", "example": "Look at the next slide." },
+    { "word": "topic", "phonetic": "/ˈtɒpɪk/", "meaning": "chủ đề", "example": "Today's topic is recycling." },
+    { "word": "conclude", "phonetic": "/kənˈkluːd/", "meaning": "kết luận", "example": "To conclude, recycling helps the planet." },
+    { "word": "questions", "phonetic": "/ˈkwestʃənz/", "meaning": "câu hỏi", "example": "Are there any questions?" }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "Good morning, everyone. Today I'm going to talk about recycling." },
+    { "speaker": "A", "text": "First, I'll explain why it matters. Then I'll show you some simple ways to start." },
+    { "speaker": "A", "text": "To conclude, small actions can make a big difference." },
+    { "speaker": "A", "text": "Thank you for listening. Are there any questions?" }
+  ],
+  "sentences": [
+    { "text": "Today I'm going to talk about recycling.", "meaning": "Hôm nay tôi sẽ nói về việc tái chế." },
+    { "text": "First, I'll explain why it matters.", "meaning": "Đầu tiên, tôi sẽ giải thích tại sao nó quan trọng." },
+    { "text": "To conclude, small actions can make a big difference.", "meaning": "Kết luận, những hành động nhỏ có thể tạo ra khác biệt lớn." }
+  ],
+  "grammar": [
+    {
+      "title": "Signposting language",
+      "explanation": "Use signposting phrases to guide your audience: To begin with, ... / Next, ... / Moving on to ... / To sum up, ... / In conclusion, ...",
+      "examples": [
+        { "text": "To begin with, let me introduce myself.", "meaning": "Trước hết, để tôi giới thiệu bản thân." },
+        { "text": "Moving on to my next point, ...", "meaning": "Chuyển sang ý tiếp theo của tôi, ..." }
+      ]
+    },
+    {
+      "title": "Going to / will for the plan of a talk",
+      "explanation": "Use 'I'm going to + verb' to say what the talk is about and 'I'll + verb' to say what you'll do next.",
+      "examples": [
+        { "text": "I'm going to talk about three main points.", "meaning": "Tôi sẽ nói về ba ý chính." },
+        { "text": "I'll give you some examples.", "meaning": "Tôi sẽ đưa ra một vài ví dụ." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'bài thuyết trình'?", "options": ["Presentation", "Audience", "Slide"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'khán giả'?", "options": ["Topic", "Audience", "Slide"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'chủ đề'?", "options": ["Slide", "Audience", "Topic"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'kết luận'?", "options": ["Conclude", "Topic", "Slide"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which phrase starts a presentation?", "options": ["To conclude", "To begin with", "Any questions"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which phrase ends a presentation?", "options": ["To begin with", "Moving on to", "To sum up"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct form: I'm going ___ talk about three main points.", "options": ["to", "for", "-ing"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct form: I ___ give you some examples.", "options": ["am", "'ll", "do"], "answer": 1 },
+    { "type": "multiple_choice", "question": "At the end of a talk you say:", "options": ["It is blue.", "I am ten.", "Thank you. Are there any questions?"], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'To conclude, small actions can make a big difference.' mean?", "options": ["Kết luận, những hành động nhỏ có thể tạo ra khác biệt lớn.", "Đầu tiên, hành động nhỏ không quan trọng.", "Tôi sẽ bắt đầu bài thuyết trình."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

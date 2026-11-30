@@ -1,0 +1,210 @@
+{
+  "id": "c1-22-healthcare-policy",
+  "level": "C1",
+  "order": 22,
+  "title": "Healthcare Policy",
+  "description": "Discuss access, cost and quality of healthcare",
+  "vocabulary": [
+    {
+      "word": "universal healthcare",
+      "phonetic": "/ˌjuːnɪˈvɜːsl ˈhelθkeə/",
+      "meaning": "chăm sóc sức khỏe toàn dân",
+      "example": "Universal healthcare covers everyone."
+    },
+    {
+      "word": "premium",
+      "phonetic": "/ˈpriːmiəm/",
+      "meaning": "phí bảo hiểm",
+      "example": "Premiums have risen."
+    },
+    {
+      "word": "waiting list",
+      "phonetic": "/ˈweɪtɪŋ lɪst/",
+      "meaning": "danh sách chờ",
+      "example": "Waiting lists are long."
+    },
+    {
+      "word": "preventive",
+      "phonetic": "/prɪˈventɪv/",
+      "meaning": "mang tính phòng ngừa",
+      "example": "Preventive care saves money."
+    },
+    {
+      "word": "overburdened",
+      "phonetic": "/ˌəʊvəˈbɜːdnd/",
+      "meaning": "quá tải",
+      "example": "Hospitals are overburdened."
+    },
+    {
+      "word": "equitable",
+      "phonetic": "/ˈekwɪtəbl/",
+      "meaning": "công bằng",
+      "example": "Access should be equitable."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "Were healthcare to be made universal, millions would benefit."
+    },
+    {
+      "speaker": "B",
+      "text": "It is imperative that preventive care receive adequate funding."
+    },
+    {
+      "speaker": "A",
+      "text": "Only when access is equitable can a system be called fair."
+    },
+    {
+      "speaker": "B",
+      "text": "Not only are waiting lists long, but staff are also overburdened."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "Were healthcare to be made universal, millions would benefit.",
+      "meaning": "Nếu chăm sóc sức khỏe được phổ cập, hàng triệu người sẽ hưởng lợi."
+    },
+    {
+      "text": "It is imperative that preventive care receive adequate funding.",
+      "meaning": "Điều bắt buộc là chăm sóc phòng ngừa phải nhận đủ kinh phí."
+    },
+    {
+      "text": "Only when access is equitable can a system be called fair.",
+      "meaning": "Chỉ khi tiếp cận công bằng thì hệ thống mới có thể gọi là công bằng."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Passive with infinitive",
+      "explanation": "Use 'be made / be given + adjective/noun'.",
+      "examples": [
+        {
+          "text": "Care must be made affordable.",
+          "meaning": "Chăm sóc phải được làm cho phải chăng."
+        },
+        {
+          "text": "Staff should be given support.",
+          "meaning": "Nhân viên nên được hỗ trợ."
+        }
+      ]
+    },
+    {
+      "title": "Not only + inversion",
+      "explanation": "Not only are / do ... but also ...",
+      "examples": [
+        {
+          "text": "Not only is it costly, but it is also slow.",
+          "meaning": "Nó không chỉ tốn kém mà còn chậm."
+        },
+        {
+          "text": "Not only do they wait, but they also pay.",
+          "meaning": "Họ không chỉ chờ mà còn phải trả tiền."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'chăm sóc sức khỏe toàn dân'?",
+      "options": [
+        "universal healthcare",
+        "premium",
+        "waiting list"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'phí bảo hiểm'?",
+      "options": [
+        "waiting list",
+        "premium",
+        "preventive"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'danh sách chờ'?",
+      "options": [
+        "preventive",
+        "overburdened",
+        "waiting list"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'mang tính phòng ngừa'?",
+      "options": [
+        "preventive",
+        "overburdened",
+        "equitable"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'quá tải'?",
+      "options": [
+        "equitable",
+        "overburdened",
+        "universal healthcare"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'công bằng'?",
+      "options": [
+        "universal healthcare",
+        "premium",
+        "equitable"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: Care must be ___ affordable.",
+      "options": [
+        "make",
+        "made",
+        "making"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: Not only ___ it costly, but it is also slow.",
+      "options": [
+        "it is",
+        "does",
+        "is"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: ___ healthcare to be made universal, millions would benefit.",
+      "options": [
+        "Were",
+        "Was",
+        "Had"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Hospitals are overburdened.' mean?",
+      "options": [
+        "Bệnh viện đang trống.",
+        "Bệnh viện đang quá tải.",
+        "Bệnh viện đã đóng cửa."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

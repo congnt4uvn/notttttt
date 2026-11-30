@@ -1,0 +1,57 @@
+{
+  "id": "c1-06-literature-criticism",
+  "level": "C1",
+  "order": 6,
+  "title": "Literature and Criticism",
+  "description": "Analyze books and arts with precise, formal language",
+  "vocabulary": [
+    { "word": "narrative", "phonetic": "/ˈnærətɪv/", "meaning": "lối kể chuyện", "example": "The narrative is compelling." },
+    { "word": "theme", "phonetic": "/θiːm/", "meaning": "chủ đề", "example": "Loss is the central theme." },
+    { "word": "portray", "phonetic": "/pɔːˈtreɪ/", "meaning": "khắc họa", "example": "The novel portrays rural life." },
+    { "word": "acclaimed", "phonetic": "/əˈkleɪmd/", "meaning": "được ca ngợi", "example": "It's a critically acclaimed film." },
+    { "word": "profound", "phonetic": "/prəˈfaʊnd/", "meaning": "sâu sắc", "example": "The book has a profound message." },
+    { "word": "convey", "phonetic": "/kənˈveɪ/", "meaning": "truyền tải", "example": "The poem conveys deep sadness." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "The novel's portrayal of loss was profound." },
+    { "speaker": "B", "text": "Indeed. The author's use of narrative to convey grief was remarkable." },
+    { "speaker": "A", "text": "The acclaimed ending, though ambiguous, left a lasting impression." },
+    { "speaker": "B", "text": "What struck me was the subtlety of the characterization." }
+  ],
+  "sentences": [
+    { "text": "The novel's portrayal of loss was profound.", "meaning": "Cách khắc họa sự mất mát trong tiểu thuyết rất sâu sắc." },
+    { "text": "The author's use of narrative to convey grief was remarkable.", "meaning": "Việc tác giả dùng lối kể để truyền tải nỗi đau thật đáng chú ý." },
+    { "text": "What struck me was the subtlety of the characterization.", "meaning": "Điều gây ấn tượng với tôi là sự tinh tế trong xây dựng nhân vật." }
+  ],
+  "grammar": [
+    {
+      "title": "Nominalization",
+      "explanation": "Turn verbs and adjectives into nouns to sound more formal and academic: portray → portrayal, develop → development, subtle → subtlety.\nDanh từ hóa giúp văn phong trang trọng, học thuật.",
+      "examples": [
+        { "text": "The author portrays loss. → The author's portrayal of loss ...", "meaning": "Tác giả khắc họa sự mất mát. → Cách tác giả khắc họa sự mất mát ..." },
+        { "text": "The characters develop. → The development of the characters ...", "meaning": "Các nhân vật phát triển. → Sự phát triển của các nhân vật ..." }
+      ]
+    },
+    {
+      "title": "Reporting verbs for analysis: argue, suggest, illustrate, depict",
+      "explanation": "Use precise verbs when analyzing a text: The author argues that ... / The poem illustrates ... / The film depicts ...",
+      "examples": [
+        { "text": "The novel illustrates the cost of ambition.", "meaning": "Tiểu thuyết minh họa cái giá của tham vọng." },
+        { "text": "The film depicts life in the 1920s.", "meaning": "Bộ phim khắc họa cuộc sống những năm 1920." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'lối kể chuyện'?", "options": ["Narrative", "Theme", "Portray"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'chủ đề'?", "options": ["Narrative", "Theme", "Convey"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'khắc họa'?", "options": ["Convey", "Theme", "Portray"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'sâu sắc'?", "options": ["Profound", "Acclaimed", "Narrative"], "answer": 0 },
+    { "type": "multiple_choice", "question": "The noun form of 'portray' is ___.", "options": ["portraying", "portrayal", "portrayer"], "answer": 1 },
+    { "type": "multiple_choice", "question": "The noun form of 'develop' is ___.", "options": ["developer", "developed", "development"], "answer": 2 },
+    { "type": "multiple_choice", "question": "The noun form of 'subtle' is ___.", "options": ["subtlety", "subtleness", "subtle"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which sentence is more formal?", "options": ["The author portrays loss well.", "The author's portrayal of loss is effective.", "The author shows loss good."], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which verb is best for analyzing a text?", "options": ["like", "illustrate", "want"], "answer": 1 },
+    { "type": "multiple_choice", "question": "What does 'The film depicts life in the 1920s.' mean?", "options": ["Bộ phim khắc họa cuộc sống những năm 1920.", "Bộ phim được quay năm 1920.", "Bộ phim chê bai những năm 1920."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

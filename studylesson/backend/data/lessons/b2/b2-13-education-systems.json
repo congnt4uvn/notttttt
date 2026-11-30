@@ -1,0 +1,210 @@
+{
+  "id": "b2-13-education-systems",
+  "level": "B2",
+  "order": 13,
+  "title": "Education Systems",
+  "description": "Compare education systems and discuss reform",
+  "vocabulary": [
+    {
+      "word": "curriculum",
+      "phonetic": "/kəˈrɪkjələm/",
+      "meaning": "chương trình giảng dạy",
+      "example": "The curriculum was updated."
+    },
+    {
+      "word": "compulsory",
+      "phonetic": "/kəmˈpʌlsəri/",
+      "meaning": "bắt buộc",
+      "example": "Education is compulsory until sixteen."
+    },
+    {
+      "word": "tuition",
+      "phonetic": "/tjuˈɪʃn/",
+      "meaning": "học phí",
+      "example": "Tuition fees have risen."
+    },
+    {
+      "word": "assess",
+      "phonetic": "/əˈses/",
+      "meaning": "đánh giá",
+      "example": "Teachers assess students regularly."
+    },
+    {
+      "word": "rote learning",
+      "phonetic": "/rəʊt ˈlɜːnɪŋ/",
+      "meaning": "học thuộc lòng",
+      "example": "Rote learning is criticized."
+    },
+    {
+      "word": "vocational",
+      "phonetic": "/vəʊˈkeɪʃənl/",
+      "meaning": "thuộc dạy nghề",
+      "example": "She took a vocational course."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "Do you think students should be made to wear uniforms?"
+    },
+    {
+      "speaker": "B",
+      "text": "I'd rather students were allowed to choose, but it's not something I feel strongly about."
+    },
+    {
+      "speaker": "A",
+      "text": "What about the curriculum? Is rote learning still common?"
+    },
+    {
+      "speaker": "B",
+      "text": "Yes, though students are increasingly being encouraged to think critically."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "Students are made to wear uniforms.",
+      "meaning": "Học sinh bị bắt mặc đồng phục."
+    },
+    {
+      "text": "I'd rather students were allowed to choose.",
+      "meaning": "Tôi thích học sinh được phép lựa chọn hơn."
+    },
+    {
+      "text": "Students are being encouraged to think critically.",
+      "meaning": "Học sinh đang được khuyến khích tư duy phản biện."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Be made to / be allowed to + verb",
+      "explanation": "Use the passive of 'make' with 'to': They were made to study. 'Be allowed to' shows permission.",
+      "examples": [
+        {
+          "text": "Pupils are made to wear uniforms.",
+          "meaning": "Học sinh bị bắt mặc đồng phục."
+        },
+        {
+          "text": "Students are allowed to use phones.",
+          "meaning": "Học sinh được phép dùng điện thoại."
+        }
+      ]
+    },
+    {
+      "title": "Would rather + past simple",
+      "explanation": "Use 'would rather + subject + past simple' to express a preference about someone else's action.",
+      "examples": [
+        {
+          "text": "I'd rather you didn't smoke.",
+          "meaning": "Tôi thích bạn không hút thuốc hơn."
+        },
+        {
+          "text": "She'd rather we left early.",
+          "meaning": "Cô ấy thích chúng tôi đi sớm hơn."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'chương trình giảng dạy'?",
+      "options": [
+        "curriculum",
+        "compulsory",
+        "tuition"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'bắt buộc'?",
+      "options": [
+        "tuition",
+        "compulsory",
+        "assess"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'học phí'?",
+      "options": [
+        "assess",
+        "rote learning",
+        "tuition"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'đánh giá'?",
+      "options": [
+        "assess",
+        "rote learning",
+        "vocational"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'học thuộc lòng'?",
+      "options": [
+        "vocational",
+        "rote learning",
+        "curriculum"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'thuộc dạy nghề'?",
+      "options": [
+        "curriculum",
+        "compulsory",
+        "vocational"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: Students are ___ to wear uniforms.",
+      "options": [
+        "make",
+        "made",
+        "making"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: I'd rather you ___ smoke here.",
+      "options": [
+        "don't",
+        "won't",
+        "didn't"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: Students are ___ allowed to use phones.",
+      "options": [
+        "not",
+        "no",
+        "don't"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Education is compulsory until sixteen.' mean?",
+      "options": [
+        "Giáo dục miễn phí đến mười sáu tuổi.",
+        "Giáo dục là bắt buộc đến mười sáu tuổi.",
+        "Giáo dục bắt đầu từ mười sáu tuổi."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

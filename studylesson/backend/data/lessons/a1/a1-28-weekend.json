@@ -1,0 +1,57 @@
+{
+  "id": "a1-28-weekend",
+  "level": "A1",
+  "order": 28,
+  "title": "My Weekend",
+  "description": "Say what you do at the weekend",
+  "vocabulary": [
+    { "word": "weekend", "phonetic": "/ˌwiːkˈend/", "meaning": "cuối tuần", "example": "I relax at the weekend." },
+    { "word": "relax", "phonetic": "/rɪˈlæks/", "meaning": "thư giãn", "example": "I relax at home." },
+    { "word": "shopping", "phonetic": "/ˈʃɒpɪŋ/", "meaning": "mua sắm", "example": "We go shopping on Saturday." },
+    { "word": "visit", "phonetic": "/ˈvɪzɪt/", "meaning": "thăm", "example": "I visit my grandmother." },
+    { "word": "movie", "phonetic": "/ˈmuːvi/", "meaning": "bộ phim", "example": "We watch a movie." },
+    { "word": "friend", "phonetic": "/frend/", "meaning": "bạn bè", "example": "I meet my friends." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "What do you do at the weekend?" },
+    { "speaker": "B", "text": "I go shopping on Saturday." },
+    { "speaker": "A", "text": "And on Sunday?" },
+    { "speaker": "B", "text": "I visit my grandmother and relax." }
+  ],
+  "sentences": [
+    { "text": "I go shopping on Saturday.", "meaning": "Tôi đi mua sắm vào thứ Bảy." },
+    { "text": "I visit my grandmother on Sunday.", "meaning": "Tôi thăm bà vào Chủ nhật." },
+    { "text": "We watch a movie at the weekend.", "meaning": "Chúng tôi xem phim vào cuối tuần." }
+  ],
+  "grammar": [
+    {
+      "title": "On + day / at the weekend",
+      "explanation": "Use 'on' with days (on Saturday) and 'at the weekend' for Saturday and Sunday together.",
+      "examples": [
+        { "text": "I play football on Sunday.", "meaning": "Tôi chơi bóng đá vào Chủ nhật." },
+        { "text": "We relax at the weekend.", "meaning": "Chúng tôi thư giãn vào cuối tuần." }
+      ]
+    },
+    {
+      "title": "Go + -ing",
+      "explanation": "Use 'go + verb-ing' for many activities: go shopping, go swimming, go running.",
+      "examples": [
+        { "text": "We go swimming on Saturday.", "meaning": "Chúng tôi đi bơi vào thứ Bảy." },
+        { "text": "She goes shopping every week.", "meaning": "Cô ấy đi mua sắm mỗi tuần." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'cuối tuần'?", "options": ["Weekend", "Friend", "Movie"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'thư giãn'?", "options": ["Visit", "Relax", "Shopping"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'mua sắm'?", "options": ["Visit", "Relax", "Shopping"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'thăm'?", "options": ["Visit", "Movie", "Friend"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'bộ phim'?", "options": ["Friend", "Movie", "Weekend"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct word: I play football ___ Sunday.", "options": ["in", "at", "on"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct form: We go ___ on Saturday.", "options": ["swimming", "swim", "swims"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct word: She ___ shopping every week.", "options": ["go", "goes", "going"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'What do you do at the weekend?' The best answer is:", "options": ["It is blue.", "I am ten.", "I go shopping and visit my friends."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'We watch a movie at the weekend.' mean?", "options": ["Chúng tôi xem phim vào cuối tuần.", "Chúng tôi đi học vào cuối tuần.", "Chúng tôi đi mua sắm vào cuối tuần."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

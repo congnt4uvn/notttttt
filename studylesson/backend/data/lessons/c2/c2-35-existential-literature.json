@@ -1,0 +1,210 @@
+{
+  "id": "c2-35-existential-literature",
+  "level": "C2",
+  "order": 35,
+  "title": "Existential Literature",
+  "description": "Analyze alienation and absurdity in literature",
+  "vocabulary": [
+    {
+      "word": "absurd",
+      "phonetic": "/əbˈsɜːd/",
+      "meaning": "phi lý",
+      "example": "Camus saw life as absurd."
+    },
+    {
+      "word": "alienation",
+      "phonetic": "/ˌeɪliəˈneɪʃn/",
+      "meaning": "sự xa lạ",
+      "example": "Alienation pervades the novel."
+    },
+    {
+      "word": "bad faith",
+      "phonetic": "/bæd feɪθ/",
+      "meaning": "ngụy tín",
+      "example": "Sartre called self-deception bad faith."
+    },
+    {
+      "word": "anguish",
+      "phonetic": "/ˈæŋɡwɪʃ/",
+      "meaning": "nỗi thống khổ",
+      "example": "The protagonist feels anguish."
+    },
+    {
+      "word": "nihilism",
+      "phonetic": "/ˈnaɪɪlɪzəm/",
+      "meaning": "chủ nghĩa hư vô",
+      "example": "Nihilism denies meaning."
+    },
+    {
+      "word": "authentic",
+      "phonetic": "/ɔːˈθentɪk/",
+      "meaning": "chân thực",
+      "example": "He seeks an authentic existence."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "What the protagonist confronts is the absurdity of an indifferent universe."
+    },
+    {
+      "speaker": "B",
+      "text": "So pervasive is alienation in the novel that even the narrator is estranged from himself."
+    },
+    {
+      "speaker": "A",
+      "text": "Not for a moment does the author offer easy consolation."
+    },
+    {
+      "speaker": "B",
+      "text": "It is only by embracing freedom that the character achieves authenticity."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "What the protagonist confronts is the absurdity of an indifferent universe.",
+      "meaning": "Điều nhân vật chính đối mặt là sự phi lý của một vũ trụ thờ ơ."
+    },
+    {
+      "text": "So pervasive is alienation that even the narrator is estranged from himself.",
+      "meaning": "Sự xa lạ lan tràn đến mức ngay cả người kể chuyện cũng xa lạ với chính mình."
+    },
+    {
+      "text": "Not for a moment does the author offer easy consolation.",
+      "meaning": "Tác giả không một khoảnh khắc nào đưa ra sự an ủi dễ dãi."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "It is only by + -ing that ...",
+      "explanation": "Cleft with 'only by': It is only by acting that we are free.",
+      "examples": [
+        {
+          "text": "It is only by choosing that we become ourselves.",
+          "meaning": "Chỉ bằng cách lựa chọn chúng ta mới trở thành chính mình."
+        },
+        {
+          "text": "It is only by risking that we live.",
+          "meaning": "Chỉ bằng cách mạo hiểm chúng ta mới sống."
+        }
+      ]
+    },
+    {
+      "title": "Not for a moment + inversion",
+      "explanation": "Not for a moment + auxiliary + subject.",
+      "examples": [
+        {
+          "text": "Not for a moment did he hesitate.",
+          "meaning": "Anh ấy không một khoảnh khắc nào do dự."
+        },
+        {
+          "text": "Not for a moment does she relent.",
+          "meaning": "Cô ấy không một khoảnh khắc nào nhượng bộ."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'phi lý'?",
+      "options": [
+        "absurd",
+        "alienation",
+        "bad faith"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự xa lạ'?",
+      "options": [
+        "bad faith",
+        "alienation",
+        "anguish"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'ngụy tín'?",
+      "options": [
+        "anguish",
+        "nihilism",
+        "bad faith"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'nỗi thống khổ'?",
+      "options": [
+        "anguish",
+        "nihilism",
+        "authentic"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'chủ nghĩa hư vô'?",
+      "options": [
+        "authentic",
+        "nihilism",
+        "absurd"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'chân thực'?",
+      "options": [
+        "absurd",
+        "alienation",
+        "authentic"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: It is only by ___ that we become ourselves.",
+      "options": [
+        "to choose",
+        "choosing",
+        "choose"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: Not for a moment ___ he hesitate.",
+      "options": [
+        "he did",
+        "was",
+        "did"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: So pervasive ___ alienation that even the narrator is estranged.",
+      "options": [
+        "is",
+        "alienation is",
+        "does"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Nihilism denies meaning.' mean?",
+      "options": [
+        "Chủ nghĩa hư vô khẳng định ý nghĩa.",
+        "Chủ nghĩa hư vô phủ nhận ý nghĩa.",
+        "Chủ nghĩa hư vô tạo ra hy vọng."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

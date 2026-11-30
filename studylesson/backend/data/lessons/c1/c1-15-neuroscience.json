@@ -1,0 +1,210 @@
+{
+  "id": "c1-15-neuroscience",
+  "level": "C1",
+  "order": 15,
+  "title": "Neuroscience",
+  "description": "Discuss how the brain works and what research reveals",
+  "vocabulary": [
+    {
+      "word": "neuron",
+      "phonetic": "/ˈnjʊərɒn/",
+      "meaning": "tế bào thần kinh",
+      "example": "Neurons transmit signals."
+    },
+    {
+      "word": "cognitive",
+      "phonetic": "/ˈkɒɡnətɪv/",
+      "meaning": "thuộc nhận thức",
+      "example": "Cognitive skills decline with age."
+    },
+    {
+      "word": "plasticity",
+      "phonetic": "/plæˈstɪsəti/",
+      "meaning": "tính dẻo",
+      "example": "Brain plasticity allows learning."
+    },
+    {
+      "word": "stimulus",
+      "phonetic": "/ˈstɪmjələs/",
+      "meaning": "tác nhân kích thích",
+      "example": "The brain reacts to a stimulus."
+    },
+    {
+      "word": "correlation",
+      "phonetic": "/ˌkɒrəˈleɪʃn/",
+      "meaning": "mối tương quan",
+      "example": "Correlation does not imply causation."
+    },
+    {
+      "word": "neural pathway",
+      "phonetic": "/ˈnjʊərəl ˈpɑːθweɪ/",
+      "meaning": "đường dẫn truyền thần kinh",
+      "example": "Practice strengthens neural pathways."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "It is widely believed that the adult brain remains remarkably plastic."
+    },
+    {
+      "speaker": "B",
+      "text": "Not until recently was the extent of this plasticity fully appreciated."
+    },
+    {
+      "speaker": "A",
+      "text": "What the data suggest is a correlation, not necessarily a cause."
+    },
+    {
+      "speaker": "B",
+      "text": "The brain is thought to have evolved to detect threats rapidly."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "The adult brain remains remarkably plastic.",
+      "meaning": "Bộ não người lớn vẫn có tính dẻo đáng kể."
+    },
+    {
+      "text": "Not until recently was the extent of plasticity appreciated.",
+      "meaning": "Mãi đến gần đây mức độ dẻo mới được đánh giá đầy đủ."
+    },
+    {
+      "text": "The brain is thought to have evolved to detect threats rapidly.",
+      "meaning": "Người ta cho rằng não tiến hóa để phát hiện mối đe dọa nhanh chóng."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Passive reporting with perfect infinitive",
+      "explanation": "Use 'is thought / believed to have + past participle' for earlier events.",
+      "examples": [
+        {
+          "text": "He is said to have invented it.",
+          "meaning": "Người ta nói ông ấy đã phát minh ra nó."
+        },
+        {
+          "text": "It is believed to have started in Asia.",
+          "meaning": "Người ta tin nó bắt nguồn từ châu Á."
+        }
+      ]
+    },
+    {
+      "title": "Nominal clauses with what",
+      "explanation": "'What + clause' can be the subject: What the data suggest is a correlation.",
+      "examples": [
+        {
+          "text": "What the study shows is surprising.",
+          "meaning": "Điều nghiên cứu cho thấy thật bất ngờ."
+        },
+        {
+          "text": "What we know is limited.",
+          "meaning": "Điều chúng ta biết còn hạn chế."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'tế bào thần kinh'?",
+      "options": [
+        "neuron",
+        "cognitive",
+        "plasticity"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'thuộc nhận thức'?",
+      "options": [
+        "plasticity",
+        "cognitive",
+        "stimulus"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'tính dẻo'?",
+      "options": [
+        "stimulus",
+        "correlation",
+        "plasticity"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'tác nhân kích thích'?",
+      "options": [
+        "stimulus",
+        "correlation",
+        "neural pathway"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'mối tương quan'?",
+      "options": [
+        "neural pathway",
+        "correlation",
+        "neuron"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'đường dẫn truyền thần kinh'?",
+      "options": [
+        "neuron",
+        "cognitive",
+        "neural pathway"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: He is said to ___ invented it.",
+      "options": [
+        "has",
+        "have",
+        "had to"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: ___ the study shows is surprising.",
+      "options": [
+        "That",
+        "Which",
+        "What"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: Not until recently ___ the extent appreciated.",
+      "options": [
+        "was",
+        "it was",
+        "were"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Neurons transmit signals.' mean?",
+      "options": [
+        "Các tế bào thần kinh lưu trữ máu.",
+        "Các tế bào thần kinh truyền tín hiệu.",
+        "Các tế bào thần kinh bị hỏng."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

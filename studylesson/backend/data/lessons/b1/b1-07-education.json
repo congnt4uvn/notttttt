@@ -1,0 +1,57 @@
+{
+  "id": "b1-07-education",
+  "level": "B1",
+  "order": 7,
+  "title": "Education and Learning",
+  "description": "Talk about school, studying and learning goals",
+  "vocabulary": [
+    { "word": "course", "phonetic": "/kɔːs/", "meaning": "khóa học", "example": "I am taking an English course." },
+    { "word": "degree", "phonetic": "/dɪˈɡriː/", "meaning": "bằng cấp", "example": "She has a degree in biology." },
+    { "word": "subject", "phonetic": "/ˈsʌbdʒɪkt/", "meaning": "môn học", "example": "Math is my favorite subject." },
+    { "word": "improve", "phonetic": "/ɪmˈpruːv/", "meaning": "cải thiện", "example": "I want to improve my speaking." },
+    { "word": "deadline", "phonetic": "/ˈdedlaɪn/", "meaning": "hạn nộp bài", "example": "The deadline for the essay is Monday." },
+    { "word": "attend", "phonetic": "/əˈtend/", "meaning": "tham dự", "example": "I attend classes every morning." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "Why are you learning English?" },
+    { "speaker": "B", "text": "I want to improve my career. I have been studying for six months." },
+    { "speaker": "A", "text": "Has it been difficult?" },
+    { "speaker": "B", "text": "A little, but I have made a lot of progress." }
+  ],
+  "sentences": [
+    { "text": "I have been studying English for six months.", "meaning": "Tôi đã học tiếng Anh được sáu tháng." },
+    { "text": "I want to improve my speaking skills.", "meaning": "Tôi muốn cải thiện kỹ năng nói." },
+    { "text": "She has a degree in biology.", "meaning": "Cô ấy có bằng về sinh học." }
+  ],
+  "grammar": [
+    {
+      "title": "Present perfect continuous: have / has been + verb-ing",
+      "explanation": "Use it for actions that started in the past and are still continuing, or have just stopped with a visible result.\nDùng cho hành động bắt đầu trong quá khứ và vẫn đang tiếp tục.",
+      "examples": [
+        { "text": "I have been studying for two hours.", "meaning": "Tôi đã học được hai tiếng rồi." },
+        { "text": "She has been learning English since January.", "meaning": "Cô ấy học tiếng Anh từ tháng Một." }
+      ]
+    },
+    {
+      "title": "Want / need / plan + to + verb",
+      "explanation": "After want, need, plan, hope, decide use 'to + base verb'.",
+      "examples": [
+        { "text": "I want to improve my English.", "meaning": "Tôi muốn cải thiện tiếng Anh." },
+        { "text": "He plans to study abroad.", "meaning": "Anh ấy dự định đi du học." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'khóa học'?", "options": ["Course", "Degree", "Subject"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'bằng cấp'?", "options": ["Course", "Degree", "Subject"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'môn học'?", "options": ["Course", "Degree", "Subject"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'cải thiện'?", "options": ["Improve", "Attend", "Plan"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'tham dự'?", "options": ["Improve", "Attend", "Course"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct form: I have ___ studying for two hours.", "options": ["be", "was", "been"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct form: She ___ been learning English since January.", "options": ["has", "have", "is"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct form: I want ___ my English.", "options": ["improving", "to improve", "improve"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'Why are you learning English?' A good answer is:", "options": ["It is blue.", "I am ten.", "I want to improve my career."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'He plans to study abroad.' mean?", "options": ["Anh ấy dự định đi du học.", "Anh ấy đã du học.", "Anh ấy không muốn du học."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

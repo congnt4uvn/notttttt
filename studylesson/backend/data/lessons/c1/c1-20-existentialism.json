@@ -1,0 +1,210 @@
+{
+  "id": "c1-20-existentialism",
+  "level": "C1",
+  "order": 20,
+  "title": "Existentialism",
+  "description": "Discuss meaning, freedom and responsibility in philosophy",
+  "vocabulary": [
+    {
+      "word": "existence",
+      "phonetic": "/ɪɡˈzɪstəns/",
+      "meaning": "sự tồn tại",
+      "example": "Existence precedes essence."
+    },
+    {
+      "word": "authenticity",
+      "phonetic": "/ˌɔːθenˈtɪsəti/",
+      "meaning": "tính chân thực",
+      "example": "Authenticity matters."
+    },
+    {
+      "word": "absurd",
+      "phonetic": "/əbˈsɜːd/",
+      "meaning": "phi lý",
+      "example": "Life can seem absurd."
+    },
+    {
+      "word": "freedom",
+      "phonetic": "/ˈfriːdəm/",
+      "meaning": "sự tự do",
+      "example": "Freedom brings responsibility."
+    },
+    {
+      "word": "anguish",
+      "phonetic": "/ˈæŋɡwɪʃ/",
+      "meaning": "nỗi thống khổ",
+      "example": "He felt anguish."
+    },
+    {
+      "word": "meaning",
+      "phonetic": "/ˈmiːnɪŋ/",
+      "meaning": "ý nghĩa",
+      "example": "We create our own meaning."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "Existentialists maintain that individuals create their own meaning."
+    },
+    {
+      "speaker": "B",
+      "text": "Hardly had one question been answered when another arose."
+    },
+    {
+      "speaker": "A",
+      "text": "What troubles us most is the weight of freedom."
+    },
+    {
+      "speaker": "B",
+      "text": "Were life inherently meaningful, there would be no need to search for purpose."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "Existentialists maintain that individuals create their own meaning.",
+      "meaning": "Các nhà hiện sinh cho rằng cá nhân tự tạo ra ý nghĩa của mình."
+    },
+    {
+      "text": "What troubles us most is the weight of freedom.",
+      "meaning": "Điều làm chúng ta khó chịu nhất là gánh nặng của tự do."
+    },
+    {
+      "text": "Were life inherently meaningful, there would be no need to search for purpose.",
+      "meaning": "Nếu cuộc sống vốn có ý nghĩa, sẽ không cần tìm mục đích."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Hardly ... when / No sooner ... than",
+      "explanation": "Use these with inversion in the first clause for events happening one after another.",
+      "examples": [
+        {
+          "text": "Hardly had he sat when the phone rang.",
+          "meaning": "Anh ấy vừa ngồi thì điện thoại reo."
+        },
+        {
+          "text": "No sooner had she left than it rained.",
+          "meaning": "Cô ấy vừa đi thì trời mưa."
+        }
+      ]
+    },
+    {
+      "title": "Maintain / contend that + clause",
+      "explanation": "Use reporting verbs like 'maintain', 'contend', 'argue' to present a position.",
+      "examples": [
+        {
+          "text": "He contends that freedom is a burden.",
+          "meaning": "Ông ấy cho rằng tự do là gánh nặng."
+        },
+        {
+          "text": "They maintain that meaning is created.",
+          "meaning": "Họ cho rằng ý nghĩa được tạo ra."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự tồn tại'?",
+      "options": [
+        "existence",
+        "authenticity",
+        "absurd"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'tính chân thực'?",
+      "options": [
+        "absurd",
+        "authenticity",
+        "freedom"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'phi lý'?",
+      "options": [
+        "freedom",
+        "anguish",
+        "absurd"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự tự do'?",
+      "options": [
+        "freedom",
+        "anguish",
+        "meaning"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'nỗi thống khổ'?",
+      "options": [
+        "meaning",
+        "anguish",
+        "existence"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'ý nghĩa'?",
+      "options": [
+        "existence",
+        "authenticity",
+        "meaning"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: Hardly ___ he sat when the phone rang.",
+      "options": [
+        "he had",
+        "had",
+        "did"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: No sooner had she left ___ it rained.",
+      "options": [
+        "when",
+        "that",
+        "than"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: He ___ that freedom is a burden.",
+      "options": [
+        "contends",
+        "contend",
+        "contending to"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Freedom brings responsibility.' mean?",
+      "options": [
+        "Tự do loại bỏ trách nhiệm.",
+        "Tự do đi kèm trách nhiệm.",
+        "Tự do không có ý nghĩa."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

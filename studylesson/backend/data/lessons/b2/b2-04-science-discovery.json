@@ -1,0 +1,57 @@
+{
+  "id": "b2-04-science-discovery",
+  "level": "B2",
+  "order": 4,
+  "title": "Science and Discovery",
+  "description": "Describe discoveries and give reasons using advanced structures",
+  "vocabulary": [
+    { "word": "discover", "phonetic": "/dɪˈskʌvər/", "meaning": "khám phá", "example": "Scientists discovered a new planet." },
+    { "word": "research", "phonetic": "/rɪˈsɜːtʃ/", "meaning": "nghiên cứu", "example": "The research took five years." },
+    { "word": "evidence", "phonetic": "/ˈevɪdəns/", "meaning": "bằng chứng", "example": "There is no evidence for this theory." },
+    { "word": "invent", "phonetic": "/ɪnˈvent/", "meaning": "phát minh", "example": "Who invented the telephone?" },
+    { "word": "result", "phonetic": "/rɪˈzʌlt/", "meaning": "kết quả", "example": "The results were surprising." },
+    { "word": "breakthrough", "phonetic": "/ˈbreɪkθruː/", "meaning": "bước đột phá", "example": "This is a major breakthrough in medicine." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "Have you heard about the new discovery?" },
+    { "speaker": "B", "text": "Yes. A new medicine was developed by a team of scientists." },
+    { "speaker": "A", "text": "Had they been researching it for long?" },
+    { "speaker": "B", "text": "They had been working on it for ten years before they succeeded." }
+  ],
+  "sentences": [
+    { "text": "A new medicine was developed by a team of scientists.", "meaning": "Một loại thuốc mới đã được một nhóm nhà khoa học phát triển." },
+    { "text": "They had been working on it for ten years.", "meaning": "Họ đã nghiên cứu nó mười năm." },
+    { "text": "There is no evidence that the theory is true.", "meaning": "Không có bằng chứng cho thấy lý thuyết đó đúng." }
+  ],
+  "grammar": [
+    {
+      "title": "Passive voice (past simple)",
+      "explanation": "Use 'was / were + past participle' for past actions when the action matters more than the doer. Add 'by ...' to name the doer.\nDùng câu bị động quá khứ khi hành động quan trọng hơn người làm.",
+      "examples": [
+        { "text": "The telephone was invented by Bell.", "meaning": "Điện thoại được Bell phát minh." },
+        { "text": "The results were published last week.", "meaning": "Kết quả đã được công bố tuần trước." }
+      ]
+    },
+    {
+      "title": "Past perfect: had + past participle",
+      "explanation": "Use the past perfect for an action that happened before another past action.\nDùng quá khứ hoàn thành cho hành động xảy ra trước một hành động khác trong quá khứ.",
+      "examples": [
+        { "text": "They had worked for ten years before they succeeded.", "meaning": "Họ đã làm việc mười năm trước khi thành công." },
+        { "text": "When I arrived, the experiment had finished.", "meaning": "Khi tôi đến, thí nghiệm đã kết thúc." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'khám phá'?", "options": ["Discover", "Invent", "Research"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'bằng chứng'?", "options": ["Result", "Evidence", "Research"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'phát minh'?", "options": ["Discover", "Research", "Invent"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'bước đột phá'?", "options": ["Breakthrough", "Result", "Evidence"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct passive: The telephone ___ by Bell.", "options": ["invented", "was invented", "was invent"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct passive: The results ___ last week.", "options": ["published", "was published", "were published"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct form: When I arrived, the experiment ___ finished.", "options": ["had", "has", "was"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which sentence shows the earlier action with the past perfect?", "options": ["I ate and then I left.", "I had eaten before I left.", "I will eat before I leave."], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone says: 'Have you heard about the new discovery?' A good reply is:", "options": ["It is blue.", "I am ten.", "Yes. A new medicine was developed."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'There is no evidence that the theory is true.' mean?", "options": ["Không có bằng chứng cho thấy lý thuyết đó đúng.", "Có nhiều bằng chứng cho thấy lý thuyết đúng.", "Lý thuyết đó đã được chứng minh."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

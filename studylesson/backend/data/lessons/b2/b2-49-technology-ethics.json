@@ -1,0 +1,210 @@
+{
+  "id": "b2-49-technology-ethics",
+  "level": "B2",
+  "order": 49,
+  "title": "Technology and Ethics",
+  "description": "Discuss the moral questions raised by new technology",
+  "vocabulary": [
+    {
+      "word": "surveillance",
+      "phonetic": "/səˈveɪləns/",
+      "meaning": "sự giám sát",
+      "example": "Surveillance raises privacy concerns."
+    },
+    {
+      "word": "artificial intelligence",
+      "phonetic": "/ˌɑːtɪfɪʃl ɪnˈtelɪdʒəns/",
+      "meaning": "trí tuệ nhân tạo",
+      "example": "AI is transforming industries."
+    },
+    {
+      "word": "accountable",
+      "phonetic": "/əˈkaʊntəbl/",
+      "meaning": "chịu trách nhiệm",
+      "example": "Who is accountable?"
+    },
+    {
+      "word": "dilemma",
+      "phonetic": "/dɪˈlemə/",
+      "meaning": "tình thế tiến thoái lưỡng nan",
+      "example": "It poses an ethical dilemma."
+    },
+    {
+      "word": "regulate",
+      "phonetic": "/ˈreɡjuleɪt/",
+      "meaning": "quản lý bằng luật",
+      "example": "Governments must regulate AI."
+    },
+    {
+      "word": "bias",
+      "phonetic": "/ˈbaɪəs/",
+      "meaning": "sự thiên lệch",
+      "example": "Algorithms can show bias."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "It is argued that technology should be regulated more strictly."
+    },
+    {
+      "speaker": "B",
+      "text": "Not only can algorithms show bias, but they can also be hard to explain."
+    },
+    {
+      "speaker": "A",
+      "text": "Had developers considered ethics earlier, many problems might have been avoided."
+    },
+    {
+      "speaker": "B",
+      "text": "Whoever creates the technology should be held accountable for it."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "It is argued that technology should be regulated more strictly.",
+      "meaning": "Có ý kiến cho rằng công nghệ nên được quản lý chặt hơn."
+    },
+    {
+      "text": "Not only can algorithms show bias, but they can also be hard to explain.",
+      "meaning": "Thuật toán không chỉ có thể thiên lệch mà còn khó giải thích."
+    },
+    {
+      "text": "Whoever creates the technology should be held accountable.",
+      "meaning": "Ai tạo ra công nghệ thì phải chịu trách nhiệm."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Passive with modals: should be + past participle",
+      "explanation": "Use 'modal + be + past participle' for obligations.",
+      "examples": [
+        {
+          "text": "It should be regulated.",
+          "meaning": "Nó nên được quản lý."
+        },
+        {
+          "text": "Rules must be enforced.",
+          "meaning": "Các quy tắc phải được thực thi."
+        }
+      ]
+    },
+    {
+      "title": "Not only + can / do (inversion)",
+      "explanation": "After 'Not only' invert modal or auxiliary and subject.",
+      "examples": [
+        {
+          "text": "Not only can it learn, but it can also adapt.",
+          "meaning": "Nó không chỉ có thể học mà còn có thể thích nghi."
+        },
+        {
+          "text": "Not only did he lie, but he also cheated.",
+          "meaning": "Anh ta không chỉ nói dối mà còn gian lận."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự giám sát'?",
+      "options": [
+        "surveillance",
+        "artificial intelligence",
+        "accountable"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'trí tuệ nhân tạo'?",
+      "options": [
+        "accountable",
+        "artificial intelligence",
+        "dilemma"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'chịu trách nhiệm'?",
+      "options": [
+        "dilemma",
+        "regulate",
+        "accountable"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'tình thế tiến thoái lưỡng nan'?",
+      "options": [
+        "dilemma",
+        "regulate",
+        "bias"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'quản lý bằng luật'?",
+      "options": [
+        "bias",
+        "regulate",
+        "surveillance"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự thiên lệch'?",
+      "options": [
+        "surveillance",
+        "artificial intelligence",
+        "bias"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: It should ___ regulated.",
+      "options": [
+        "been",
+        "be",
+        "being"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: Not only ___ it learn, but it can also adapt.",
+      "options": [
+        "it can",
+        "does",
+        "can"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: ___ creates the technology should be accountable.",
+      "options": [
+        "Whoever",
+        "Whatever",
+        "However"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'It poses an ethical dilemma.' mean?",
+      "options": [
+        "Nó giải quyết vấn đề đạo đức.",
+        "Nó đặt ra một tình thế khó xử về đạo đức.",
+        "Nó không liên quan đạo đức."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

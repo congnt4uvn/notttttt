@@ -1,0 +1,57 @@
+{
+  "id": "c1-02-globalization",
+  "level": "C1",
+  "order": 2,
+  "title": "Globalization and Culture",
+  "description": "Discuss globalization and use inversion for emphasis",
+  "vocabulary": [
+    { "word": "globalization", "phonetic": "/ˌɡləʊbəlaɪˈzeɪʃn/", "meaning": "toàn cầu hóa", "example": "Globalization has transformed trade." },
+    { "word": "homogenize", "phonetic": "/həˈmɒdʒənaɪz/", "meaning": "đồng nhất hóa", "example": "Mass media may homogenize cultures." },
+    { "word": "heritage", "phonetic": "/ˈherɪtɪdʒ/", "meaning": "di sản", "example": "We must protect our cultural heritage." },
+    { "word": "multinational", "phonetic": "/ˌmʌltiˈnæʃnəl/", "meaning": "đa quốc gia", "example": "Multinational companies dominate the market." },
+    { "word": "erode", "phonetic": "/ɪˈrəʊd/", "meaning": "làm xói mòn", "example": "Tradition is being eroded." },
+    { "word": "interconnected", "phonetic": "/ˌɪntəkəˈnektɪd/", "meaning": "liên kết chặt chẽ", "example": "Economies are interconnected." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "Never before have economies been so interconnected." },
+    { "speaker": "B", "text": "True. Not only has trade expanded, but local traditions have also been eroded." },
+    { "speaker": "A", "text": "Rarely do multinationals consider cultural heritage when they expand." },
+    { "speaker": "B", "text": "Only when consumers protest do they change their approach." }
+  ],
+  "sentences": [
+    { "text": "Never before have economies been so interconnected.", "meaning": "Chưa bao giờ các nền kinh tế liên kết chặt chẽ đến thế." },
+    { "text": "Not only has trade expanded, but local traditions have also been eroded.", "meaning": "Không chỉ thương mại mở rộng mà truyền thống địa phương cũng bị xói mòn." },
+    { "text": "Rarely do multinationals consider cultural heritage.", "meaning": "Hiếm khi các tập đoàn đa quốc gia quan tâm đến di sản văn hóa." }
+  ],
+  "grammar": [
+    {
+      "title": "Inversion after negative adverbials",
+      "explanation": "When a sentence begins with a negative or restrictive adverbial (never, rarely, seldom, hardly, no sooner, not only, only when), use inversion: auxiliary + subject + verb.\nKhi câu bắt đầu bằng trạng từ phủ định, đảo trợ động từ lên trước chủ ngữ.",
+      "examples": [
+        { "text": "Seldom do we see such talent.", "meaning": "Hiếm khi chúng ta thấy tài năng như vậy." },
+        { "text": "No sooner had he arrived than it started to rain.", "meaning": "Anh ấy vừa đến thì trời đổ mưa." }
+      ]
+    },
+    {
+      "title": "Not only ... but also (with inversion)",
+      "explanation": "With 'Not only' at the start, invert the first clause: Not only did she win, but she also broke the record.",
+      "examples": [
+        { "text": "Not only did she win, but she also broke the record.", "meaning": "Cô ấy không những thắng mà còn phá kỷ lục." },
+        { "text": "Not only is it cheap, but it is also durable.", "meaning": "Nó không những rẻ mà còn bền." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'toàn cầu hóa'?", "options": ["Globalization", "Heritage", "Erode"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'di sản'?", "options": ["Homogenize", "Heritage", "Multinational"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'làm xói mòn'?", "options": ["Interconnected", "Heritage", "Erode"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'đa quốc gia'?", "options": ["Multinational", "Erode", "Heritage"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct inversion: Never before ___ economies been so interconnected.", "options": ["economies have", "have", "had been"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct inversion: Seldom ___ we see such talent.", "options": ["we do", "see", "do"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct inversion: No sooner ___ he arrived than it started to rain.", "options": ["had", "has", "did"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct inversion: Not only ___ she win, but she also broke the record.", "options": ["she did", "did", "does"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which sentence uses inversion correctly?", "options": ["Rarely they consider heritage.", "Rarely they do consider heritage.", "Rarely do they consider heritage."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'Never before have economies been so interconnected.' mean?", "options": ["Chưa bao giờ các nền kinh tế liên kết chặt chẽ đến thế.", "Các nền kinh tế luôn liên kết chặt chẽ.", "Các nền kinh tế không còn liên kết."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

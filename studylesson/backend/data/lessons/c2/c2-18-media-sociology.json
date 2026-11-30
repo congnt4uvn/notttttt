@@ -1,0 +1,210 @@
+{
+  "id": "c2-18-media-sociology",
+  "level": "C2",
+  "order": 18,
+  "title": "Sociology of Media",
+  "description": "Discuss how media shape culture and power",
+  "vocabulary": [
+    {
+      "word": "mass media",
+      "phonetic": "/mæs ˈmiːdiə/",
+      "meaning": "truyền thông đại chúng",
+      "example": "Mass media shapes opinion."
+    },
+    {
+      "word": "agenda",
+      "phonetic": "/əˈdʒendə/",
+      "meaning": "chương trình nghị sự",
+      "example": "The media sets the agenda."
+    },
+    {
+      "word": "commodification",
+      "phonetic": "/kəˌmɒdɪfɪˈkeɪʃn/",
+      "meaning": "sự hàng hóa hóa",
+      "example": "Commodification turns culture into product."
+    },
+    {
+      "word": "spectacle",
+      "phonetic": "/ˈspektəkl/",
+      "meaning": "cảnh tượng, màn trình diễn",
+      "example": "Politics has become spectacle."
+    },
+    {
+      "word": "surveillance",
+      "phonetic": "/səˈveɪləns/",
+      "meaning": "sự giám sát",
+      "example": "Surveillance is pervasive."
+    },
+    {
+      "word": "consent",
+      "phonetic": "/kənˈsent/",
+      "meaning": "sự đồng thuận",
+      "example": "Media can manufacture consent."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "Were mass media to cease setting the agenda, public debate would look very different."
+    },
+    {
+      "speaker": "B",
+      "text": "What critics lament is the commodification of culture."
+    },
+    {
+      "speaker": "A",
+      "text": "So thoroughly has politics become spectacle that substance is often overlooked."
+    },
+    {
+      "speaker": "B",
+      "text": "It is not what is reported but what is omitted that most distorts perception."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "What critics lament is the commodification of culture.",
+      "meaning": "Điều các nhà phê bình than phiền là sự hàng hóa hóa văn hóa."
+    },
+    {
+      "text": "So thoroughly has politics become spectacle that substance is overlooked.",
+      "meaning": "Chính trị trở thành màn trình diễn đến mức nội dung bị bỏ qua."
+    },
+    {
+      "text": "It is not what is reported but what is omitted that most distorts perception.",
+      "meaning": "Không phải điều được đưa tin mà điều bị bỏ qua mới bóp méo nhận thức nhiều nhất."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "It is not X but Y that ...",
+      "explanation": "Use this structure for strong contrastive emphasis.",
+      "examples": [
+        {
+          "text": "It is not money but time that matters.",
+          "meaning": "Không phải tiền mà thời gian mới quan trọng."
+        },
+        {
+          "text": "It is not what you say but how you say it.",
+          "meaning": "Không phải điều bạn nói mà cách bạn nói."
+        }
+      ]
+    },
+    {
+      "title": "So + adverb + have/has + subject + ...",
+      "explanation": "Inversion with 'so + adverb' for emphasis: So thoroughly has it changed that ...",
+      "examples": [
+        {
+          "text": "So rapidly has it spread that none can stop it.",
+          "meaning": "Nó lan nhanh đến mức không ai ngăn được."
+        },
+        {
+          "text": "So deeply has it changed that ...",
+          "meaning": "Nó thay đổi sâu sắc đến mức ..."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'truyền thông đại chúng'?",
+      "options": [
+        "mass media",
+        "agenda",
+        "commodification"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'chương trình nghị sự'?",
+      "options": [
+        "commodification",
+        "agenda",
+        "spectacle"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự hàng hóa hóa'?",
+      "options": [
+        "spectacle",
+        "surveillance",
+        "commodification"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'cảnh tượng, màn trình diễn'?",
+      "options": [
+        "spectacle",
+        "surveillance",
+        "consent"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự giám sát'?",
+      "options": [
+        "consent",
+        "surveillance",
+        "mass media"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự đồng thuận'?",
+      "options": [
+        "mass media",
+        "agenda",
+        "consent"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: It is not money ___ time that matters.",
+      "options": [
+        "or",
+        "but",
+        "than"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: So rapidly ___ it spread that none can stop it.",
+      "options": [
+        "it has",
+        "did",
+        "has"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: What critics lament ___ the commodification of culture.",
+      "options": [
+        "is",
+        "are",
+        "be"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Media can manufacture consent.' mean?",
+      "options": [
+        "Truyền thông không thể ảnh hưởng đến sự đồng thuận.",
+        "Truyền thông có thể tạo ra sự đồng thuận.",
+        "Sự đồng thuận không liên quan truyền thông."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

@@ -1,0 +1,210 @@
+{
+  "id": "b2-33-volunteering-abroad",
+  "level": "B2",
+  "order": 33,
+  "title": "Volunteering Abroad",
+  "description": "Discuss helping in other countries",
+  "vocabulary": [
+    {
+      "word": "volunteer",
+      "phonetic": "/ˌvɒlənˈtɪə/",
+      "meaning": "làm tình nguyện",
+      "example": "She volunteers abroad."
+    },
+    {
+      "word": "charity",
+      "phonetic": "/ˈtʃærəti/",
+      "meaning": "tổ chức từ thiện",
+      "example": "He works for a charity."
+    },
+    {
+      "word": "placement",
+      "phonetic": "/ˈpleɪsmənt/",
+      "meaning": "vị trí thực tập",
+      "example": "I got a placement in Nepal."
+    },
+    {
+      "word": "community",
+      "phonetic": "/kəˈmjuːnəti/",
+      "meaning": "cộng đồng",
+      "example": "The community welcomed us."
+    },
+    {
+      "word": "rewarding",
+      "phonetic": "/rɪˈwɔːdɪŋ/",
+      "meaning": "đáng giá",
+      "example": "It was a rewarding experience."
+    },
+    {
+      "word": "culture shock",
+      "phonetic": "/ˈkʌltʃə ʃɒk/",
+      "meaning": "cú sốc văn hóa",
+      "example": "I felt culture shock at first."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "I decided to volunteer in Nepal so as to broaden my horizons."
+    },
+    {
+      "speaker": "B",
+      "text": "I remember feeling culture shock on arrival, but I soon adapted."
+    },
+    {
+      "speaker": "A",
+      "text": "I'm glad to have been given such a rewarding opportunity."
+    },
+    {
+      "speaker": "B",
+      "text": "I'd recommend it to anyone who wants to make a difference."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "I volunteered so as to broaden my horizons.",
+      "meaning": "Tôi làm tình nguyện để mở rộng tầm nhìn."
+    },
+    {
+      "text": "I remember feeling culture shock.",
+      "meaning": "Tôi nhớ đã cảm thấy sốc văn hóa."
+    },
+    {
+      "text": "I'm glad to have been given such an opportunity.",
+      "meaning": "Tôi vui vì đã được trao cơ hội như vậy."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Purpose: to / in order to / so as to",
+      "explanation": "Use 'to', 'in order to' or 'so as to' + verb to express purpose.",
+      "examples": [
+        {
+          "text": "She went to help the community.",
+          "meaning": "Cô ấy đến để giúp cộng đồng."
+        },
+        {
+          "text": "He left early in order to catch the train.",
+          "meaning": "Anh ấy đi sớm để kịp tàu."
+        }
+      ]
+    },
+    {
+      "title": "Remember / forget + -ing vs to",
+      "explanation": "Remember + -ing = a memory. Remember + to = an obligation.",
+      "examples": [
+        {
+          "text": "I remember meeting her.",
+          "meaning": "Tôi nhớ đã gặp cô ấy."
+        },
+        {
+          "text": "Remember to call him.",
+          "meaning": "Nhớ gọi cho anh ấy."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'làm tình nguyện'?",
+      "options": [
+        "volunteer",
+        "charity",
+        "placement"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'tổ chức từ thiện'?",
+      "options": [
+        "placement",
+        "charity",
+        "community"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'vị trí thực tập'?",
+      "options": [
+        "community",
+        "rewarding",
+        "placement"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'cộng đồng'?",
+      "options": [
+        "community",
+        "rewarding",
+        "culture shock"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'đáng giá'?",
+      "options": [
+        "culture shock",
+        "rewarding",
+        "volunteer"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'cú sốc văn hóa'?",
+      "options": [
+        "volunteer",
+        "charity",
+        "culture shock"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: He left early ___ catch the train.",
+      "options": [
+        "for to",
+        "in order to",
+        "so that to"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: I remember ___ her. (a memory)",
+      "options": [
+        "to meet",
+        "meet",
+        "meeting"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: Remember ___ him. (an obligation)",
+      "options": [
+        "to call",
+        "calling",
+        "call"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'It was a rewarding experience.' mean?",
+      "options": [
+        "Đó là một trải nghiệm tệ.",
+        "Đó là một trải nghiệm đáng giá.",
+        "Đó là một trải nghiệm mệt mỏi."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

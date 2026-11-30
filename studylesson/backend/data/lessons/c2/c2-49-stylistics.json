@@ -1,0 +1,210 @@
+{
+  "id": "c2-49-stylistics",
+  "level": "C2",
+  "order": 49,
+  "title": "Stylistics",
+  "description": "Analyze literary style: syntax, diction and rhythm",
+  "vocabulary": [
+    {
+      "word": "diction",
+      "phonetic": "/ˈdɪkʃn/",
+      "meaning": "cách chọn từ",
+      "example": "The poet's diction is austere."
+    },
+    {
+      "word": "syntax",
+      "phonetic": "/ˈsɪntæks/",
+      "meaning": "cú pháp",
+      "example": "Complex syntax slows the reader."
+    },
+    {
+      "word": "parataxis",
+      "phonetic": "/ˌpærəˈtæksɪs/",
+      "meaning": "cú pháp song song",
+      "example": "Hemingway favors parataxis."
+    },
+    {
+      "word": "hypotaxis",
+      "phonetic": "/ˌhaɪpəˈtæksɪs/",
+      "meaning": "cú pháp phụ thuộc",
+      "example": "Hypotaxis builds complex sentences."
+    },
+    {
+      "word": "register",
+      "phonetic": "/ˈredʒɪstə/",
+      "meaning": "văn phong",
+      "example": "The register shifts mid-poem."
+    },
+    {
+      "word": "cadence",
+      "phonetic": "/ˈkeɪdns/",
+      "meaning": "nhịp điệu",
+      "example": "The prose has a measured cadence."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "What marks Hemingway's style is parataxis: short sentences joined by 'and'."
+    },
+    {
+      "speaker": "B",
+      "text": "So austere is the diction that every word seems to carry weight."
+    },
+    {
+      "speaker": "A",
+      "text": "Were the syntax less elaborate, the argument would lose its subtlety."
+    },
+    {
+      "speaker": "B",
+      "text": "It is the cadence of the prose, more than the plot, that lingers in the memory."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "What marks Hemingway's style is parataxis.",
+      "meaning": "Điều đặc trưng cho phong cách Hemingway là cú pháp song song."
+    },
+    {
+      "text": "So austere is the diction that every word carries weight.",
+      "meaning": "Cách chọn từ giản dị đến mức mỗi từ đều có sức nặng."
+    },
+    {
+      "text": "It is the cadence of the prose that lingers in the memory.",
+      "meaning": "Chính nhịp điệu của văn xuôi mới lưu lại trong ký ức."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Parataxis vs hypotaxis",
+      "explanation": "Parataxis places clauses side by side; hypotaxis subordinates one clause to another.",
+      "examples": [
+        {
+          "text": "He came, he saw, he left.",
+          "meaning": "Anh ấy đến, anh ấy thấy, anh ấy đi."
+        },
+        {
+          "text": "Although he came, he did not stay because he was tired.",
+          "meaning": "Dù anh ấy đến, anh ấy không ở lại vì mệt."
+        }
+      ]
+    },
+    {
+      "title": "Cleft emphasis in analysis",
+      "explanation": "'It is X that lingers' highlights a feature.",
+      "examples": [
+        {
+          "text": "It is the rhythm that lingers.",
+          "meaning": "Chính nhịp điệu còn lại."
+        },
+        {
+          "text": "It is the diction that surprises.",
+          "meaning": "Chính cách chọn từ gây bất ngờ."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'cách chọn từ'?",
+      "options": [
+        "diction",
+        "syntax",
+        "parataxis"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'cú pháp'?",
+      "options": [
+        "parataxis",
+        "syntax",
+        "hypotaxis"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'cú pháp song song'?",
+      "options": [
+        "hypotaxis",
+        "register",
+        "parataxis"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'cú pháp phụ thuộc'?",
+      "options": [
+        "hypotaxis",
+        "register",
+        "cadence"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'văn phong'?",
+      "options": [
+        "cadence",
+        "register",
+        "diction"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'nhịp điệu'?",
+      "options": [
+        "diction",
+        "syntax",
+        "cadence"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "'He came, he saw, he left' is an example of:",
+      "options": [
+        "hypotaxis",
+        "parataxis",
+        "inversion"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: So austere ___ the diction that every word counts.",
+      "options": [
+        "the diction is",
+        "does",
+        "is"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: It is the rhythm ___ lingers.",
+      "options": [
+        "that",
+        "what",
+        "which is"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Diction is the choice of words.' mean?",
+      "options": [
+        "Cách chọn từ là cú pháp.",
+        "Cách chọn từ là việc lựa chọn từ ngữ.",
+        "Cách chọn từ là giọng điệu."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

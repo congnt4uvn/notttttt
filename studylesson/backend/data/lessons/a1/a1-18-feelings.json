@@ -1,0 +1,57 @@
+{
+  "id": "a1-18-feelings",
+  "level": "A1",
+  "order": 18,
+  "title": "Feelings",
+  "description": "Say how you feel and ask how others feel",
+  "vocabulary": [
+    { "word": "happy", "phonetic": "/ˈhæpi/", "meaning": "vui, hạnh phúc", "example": "I am happy today." },
+    { "word": "sad", "phonetic": "/sæd/", "meaning": "buồn", "example": "She is sad." },
+    { "word": "tired", "phonetic": "/ˈtaɪəd/", "meaning": "mệt", "example": "I am tired after work." },
+    { "word": "angry", "phonetic": "/ˈæŋɡri/", "meaning": "tức giận", "example": "He is angry." },
+    { "word": "hungry", "phonetic": "/ˈhʌŋɡri/", "meaning": "đói", "example": "The children are hungry." },
+    { "word": "fine", "phonetic": "/faɪn/", "meaning": "khỏe, ổn", "example": "I am fine, thank you." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "How are you today?" },
+    { "speaker": "B", "text": "I am a little tired. And you?" },
+    { "speaker": "A", "text": "I am happy. It is Friday!" },
+    { "speaker": "B", "text": "Me too." }
+  ],
+  "sentences": [
+    { "text": "I am happy today.", "meaning": "Hôm nay tôi vui." },
+    { "text": "She is sad.", "meaning": "Cô ấy buồn." },
+    { "text": "They are hungry.", "meaning": "Họ đói." }
+  ],
+  "grammar": [
+    {
+      "title": "Be + adjective",
+      "explanation": "Use am / is / are + adjective to describe feelings: I am happy. He is sad. They are tired.\nI → am, he/she/it → is, you/we/they → are.",
+      "examples": [
+        { "text": "I am tired.", "meaning": "Tôi mệt." },
+        { "text": "He is angry.", "meaning": "Anh ấy tức giận." }
+      ]
+    },
+    {
+      "title": "How are you? / How is he?",
+      "explanation": "Use 'How are you?' to ask about feelings. Answer: I am fine / happy / tired.",
+      "examples": [
+        { "text": "How are you?", "meaning": "Bạn khỏe không?" },
+        { "text": "How is your mother?", "meaning": "Mẹ bạn khỏe không?" }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'vui, hạnh phúc'?", "options": ["Happy", "Sad", "Angry"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'buồn'?", "options": ["Happy", "Sad", "Tired"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'mệt'?", "options": ["Hungry", "Angry", "Tired"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'tức giận'?", "options": ["Angry", "Happy", "Fine"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'khỏe, ổn'?", "options": ["Sad", "Fine", "Hungry"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct word: I ___ happy.", "options": ["is", "are", "am"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct word: She ___ sad.", "options": ["is", "am", "are"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct word: They ___ hungry.", "options": ["is", "are", "am"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'How are you?' The best answer is:", "options": ["It is blue.", "I am ten.", "I am fine, thank you."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'She is sad.' mean?", "options": ["Cô ấy buồn.", "Cô ấy vui.", "Cô ấy đói."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

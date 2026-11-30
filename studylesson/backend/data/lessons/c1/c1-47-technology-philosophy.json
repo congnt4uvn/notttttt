@@ -1,0 +1,210 @@
+{
+  "id": "c1-47-technology-philosophy",
+  "level": "C1",
+  "order": 47,
+  "title": "Philosophy of Technology",
+  "description": "Discuss how technology shapes human life and thought",
+  "vocabulary": [
+    {
+      "word": "determinism",
+      "phonetic": "/dɪˈtɜːmɪnɪzəm/",
+      "meaning": "thuyết tất định",
+      "example": "Technological determinism is debated."
+    },
+    {
+      "word": "autonomy",
+      "phonetic": "/ɔːˈtɒnəmi/",
+      "meaning": "quyền tự chủ",
+      "example": "Technology may erode autonomy."
+    },
+    {
+      "word": "dependence",
+      "phonetic": "/dɪˈpendəns/",
+      "meaning": "sự phụ thuộc",
+      "example": "Dependence on devices is growing."
+    },
+    {
+      "word": "transform",
+      "phonetic": "/trænsˈfɔːm/",
+      "meaning": "biến đổi",
+      "example": "Technology transforms society."
+    },
+    {
+      "word": "implication",
+      "phonetic": "/ˌɪmplɪˈkeɪʃn/",
+      "meaning": "hàm ý",
+      "example": "The ethical implications are profound."
+    },
+    {
+      "word": "agency",
+      "phonetic": "/ˈeɪdʒənsi/",
+      "meaning": "năng lực hành động",
+      "example": "Human agency is at stake."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "So pervasive is technology that few of us can imagine life without it."
+    },
+    {
+      "speaker": "B",
+      "text": "What is at stake is nothing less than human agency."
+    },
+    {
+      "speaker": "A",
+      "text": "Were dependence on devices to deepen, autonomy might be compromised."
+    },
+    {
+      "speaker": "B",
+      "text": "Not until we reflect critically can we hope to shape technology rather than be shaped by it."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "So pervasive is technology that few can imagine life without it.",
+      "meaning": "Công nghệ phổ biến đến mức ít ai hình dung cuộc sống không có nó."
+    },
+    {
+      "text": "What is at stake is nothing less than human agency.",
+      "meaning": "Điều đang bị đe dọa không gì khác ngoài năng lực hành động của con người."
+    },
+    {
+      "text": "Not until we reflect critically can we hope to shape technology.",
+      "meaning": "Chỉ khi suy ngẫm nghiêm túc chúng ta mới hy vọng định hình được công nghệ."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Nothing less than / nothing short of",
+      "explanation": "Use these for emphasis: nothing less than a revolution.",
+      "examples": [
+        {
+          "text": "It was nothing short of a miracle.",
+          "meaning": "Đó không gì khác ngoài một phép màu."
+        },
+        {
+          "text": "The change is nothing less than radical.",
+          "meaning": "Sự thay đổi không gì khác ngoài triệt để."
+        }
+      ]
+    },
+    {
+      "title": "Rather than be shaped by",
+      "explanation": "Use 'rather than + base verb / -ing' to contrast.",
+      "examples": [
+        {
+          "text": "Shape technology rather than be shaped by it.",
+          "meaning": "Hãy định hình công nghệ thay vì bị nó định hình."
+        },
+        {
+          "text": "He acted rather than waited.",
+          "meaning": "Anh ấy hành động thay vì chờ đợi."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'thuyết tất định'?",
+      "options": [
+        "determinism",
+        "autonomy",
+        "dependence"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'quyền tự chủ'?",
+      "options": [
+        "dependence",
+        "autonomy",
+        "transform"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự phụ thuộc'?",
+      "options": [
+        "transform",
+        "implication",
+        "dependence"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'biến đổi'?",
+      "options": [
+        "transform",
+        "implication",
+        "agency"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'hàm ý'?",
+      "options": [
+        "agency",
+        "implication",
+        "determinism"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'năng lực hành động'?",
+      "options": [
+        "determinism",
+        "autonomy",
+        "agency"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct phrase: It was nothing ___ of a miracle.",
+      "options": [
+        "little",
+        "short",
+        "few"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: So pervasive ___ technology that few imagine life without it.",
+      "options": [
+        "it is",
+        "does",
+        "is"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: Not until we reflect ___ we hope to shape it.",
+      "options": [
+        "can",
+        "we can",
+        "do"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Human agency is at stake.' mean?",
+      "options": [
+        "Năng lực hành động đã được đảm bảo.",
+        "Năng lực hành động của con người đang bị đe dọa.",
+        "Con người không có năng lực."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

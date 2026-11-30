@@ -1,0 +1,210 @@
+{
+  "id": "c1-34-leadership",
+  "level": "C1",
+  "order": 34,
+  "title": "Leadership",
+  "description": "Discuss leadership styles and qualities",
+  "vocabulary": [
+    {
+      "word": "delegate",
+      "phonetic": "/ˈdelɪɡeɪt/",
+      "meaning": "ủy quyền",
+      "example": "Good leaders delegate."
+    },
+    {
+      "word": "inspire",
+      "phonetic": "/ɪnˈspaɪə/",
+      "meaning": "truyền cảm hứng",
+      "example": "She inspires her team."
+    },
+    {
+      "word": "vision",
+      "phonetic": "/ˈvɪʒn/",
+      "meaning": "tầm nhìn",
+      "example": "A leader needs vision."
+    },
+    {
+      "word": "accountable",
+      "phonetic": "/əˈkaʊntəbl/",
+      "meaning": "chịu trách nhiệm",
+      "example": "Leaders are accountable."
+    },
+    {
+      "word": "empathy",
+      "phonetic": "/ˈempəθi/",
+      "meaning": "sự đồng cảm",
+      "example": "Empathy builds trust."
+    },
+    {
+      "word": "authoritative",
+      "phonetic": "/ɔːˈθɒrɪtətɪv/",
+      "meaning": "có uy quyền",
+      "example": "He has an authoritative manner."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "Not only does she articulate a clear vision, but she also inspires others to pursue it."
+    },
+    {
+      "speaker": "B",
+      "text": "What distinguishes effective leaders is empathy as much as authority."
+    },
+    {
+      "speaker": "A",
+      "text": "Were leaders to delegate more, teams would feel more empowered."
+    },
+    {
+      "speaker": "B",
+      "text": "Seldom does one encounter a leader who is both decisive and humble."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "Not only does she articulate a clear vision, but she also inspires others.",
+      "meaning": "Cô ấy không chỉ nêu rõ tầm nhìn mà còn truyền cảm hứng cho người khác."
+    },
+    {
+      "text": "What distinguishes effective leaders is empathy as much as authority.",
+      "meaning": "Điều phân biệt nhà lãnh đạo hiệu quả là sự đồng cảm cũng như uy quyền."
+    },
+    {
+      "text": "Seldom does one encounter a leader who is both decisive and humble.",
+      "meaning": "Hiếm khi gặp một nhà lãnh đạo vừa quyết đoán vừa khiêm tốn."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "As much as / as well as",
+      "explanation": "Use 'as much as' to show equal importance.",
+      "examples": [
+        {
+          "text": "Trust matters as much as skill.",
+          "meaning": "Niềm tin quan trọng không kém kỹ năng."
+        },
+        {
+          "text": "He is firm as well as fair.",
+          "meaning": "Anh ấy vừa kiên quyết vừa công bằng."
+        }
+      ]
+    },
+    {
+      "title": "Not only ... but also",
+      "explanation": "Invert after 'Not only'.",
+      "examples": [
+        {
+          "text": "Not only is she smart, but she is kind.",
+          "meaning": "Cô ấy không chỉ thông minh mà còn tốt bụng."
+        },
+        {
+          "text": "Not only do they plan, but they act.",
+          "meaning": "Họ không chỉ lên kế hoạch mà còn hành động."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'ủy quyền'?",
+      "options": [
+        "delegate",
+        "inspire",
+        "vision"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'truyền cảm hứng'?",
+      "options": [
+        "vision",
+        "inspire",
+        "accountable"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'tầm nhìn'?",
+      "options": [
+        "accountable",
+        "empathy",
+        "vision"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'chịu trách nhiệm'?",
+      "options": [
+        "accountable",
+        "empathy",
+        "authoritative"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự đồng cảm'?",
+      "options": [
+        "authoritative",
+        "empathy",
+        "delegate"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'có uy quyền'?",
+      "options": [
+        "delegate",
+        "inspire",
+        "authoritative"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: Trust matters as ___ as skill.",
+      "options": [
+        "many",
+        "much",
+        "more"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: Not only ___ she smart, but she is kind.",
+      "options": [
+        "she is",
+        "does",
+        "is"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: Seldom ___ one encounter such a leader.",
+      "options": [
+        "does",
+        "one does",
+        "is"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Empathy builds trust.' mean?",
+      "options": [
+        "Sự đồng cảm phá hủy niềm tin.",
+        "Sự đồng cảm xây dựng niềm tin.",
+        "Niềm tin không liên quan."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

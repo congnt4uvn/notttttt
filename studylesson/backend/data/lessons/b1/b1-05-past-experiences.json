@@ -1,0 +1,57 @@
+{
+  "id": "b1-05-past-experiences",
+  "level": "B1",
+  "order": 5,
+  "title": "Past Experiences",
+  "description": "Tell stories about events in the past",
+  "vocabulary": [
+    { "word": "suddenly", "phonetic": "/ˈsʌdənli/", "meaning": "đột nhiên", "example": "Suddenly, the lights went out." },
+    { "word": "while", "phonetic": "/waɪl/", "meaning": "trong khi", "example": "I was cooking while he was reading." },
+    { "word": "finally", "phonetic": "/ˈfaɪnəli/", "meaning": "cuối cùng", "example": "Finally, we arrived home." },
+    { "word": "remember", "phonetic": "/rɪˈmembər/", "meaning": "nhớ", "example": "I remember my first day at school." },
+    { "word": "adventure", "phonetic": "/ədˈventʃər/", "meaning": "cuộc phiêu lưu", "example": "It was a great adventure." },
+    { "word": "lost", "phonetic": "/lɒst/", "meaning": "bị lạc; bị mất", "example": "We got lost in the forest." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "Tell me about your trip to the mountains." },
+    { "speaker": "B", "text": "While we were walking, it suddenly started to rain." },
+    { "speaker": "A", "text": "What did you do?" },
+    { "speaker": "B", "text": "We found a small house and waited there. Finally, the rain stopped." }
+  ],
+  "sentences": [
+    { "text": "While I was walking, it started to rain.", "meaning": "Trong khi tôi đang đi bộ thì trời bắt đầu mưa." },
+    { "text": "Suddenly, the lights went out.", "meaning": "Đột nhiên đèn tắt." },
+    { "text": "We got lost, but we finally found the way.", "meaning": "Chúng tôi bị lạc nhưng cuối cùng đã tìm thấy đường." }
+  ],
+  "grammar": [
+    {
+      "title": "Past continuous: was / were + verb-ing",
+      "explanation": "Use the past continuous for an action in progress at a time in the past.\nDùng quá khứ tiếp diễn cho hành động đang diễn ra tại một thời điểm trong quá khứ.",
+      "examples": [
+        { "text": "I was cooking at six o'clock.", "meaning": "Lúc sáu giờ tôi đang nấu ăn." },
+        { "text": "They were playing football.", "meaning": "Họ đang chơi bóng đá." }
+      ]
+    },
+    {
+      "title": "Past continuous and past simple",
+      "explanation": "Use the past continuous for the longer action and the past simple for the shorter action that interrupts it. Use 'while' with the longer action.",
+      "examples": [
+        { "text": "While I was walking, it started to rain.", "meaning": "Khi tôi đang đi bộ thì trời mưa." },
+        { "text": "I was sleeping when the phone rang.", "meaning": "Tôi đang ngủ thì điện thoại reo." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'đột nhiên'?", "options": ["Suddenly", "Finally", "While"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'cuối cùng'?", "options": ["Suddenly", "Finally", "Remember"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'nhớ'?", "options": ["Lost", "Adventure", "Remember"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'cuộc phiêu lưu'?", "options": ["Adventure", "Lost", "While"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct word: I ___ cooking at six o'clock.", "options": ["is", "was", "were"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct word: They ___ playing football.", "options": ["was", "are", "were"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct word: While I ___ walking, it started to rain.", "options": ["was", "am", "did"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct word: I was sleeping when the phone ___.", "options": ["ringing", "rang", "was ring"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'What did you do when it started to rain?' A good answer is:", "options": ["It is blue.", "I am ten.", "We found a small house and waited there."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'We got lost, but we finally found the way.' mean?", "options": ["Chúng tôi bị lạc nhưng cuối cùng đã tìm thấy đường.", "Chúng tôi không bị lạc.", "Chúng tôi đã tìm thấy đường ngay lập tức."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

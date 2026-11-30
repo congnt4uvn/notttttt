@@ -1,0 +1,57 @@
+{
+  "id": "b1-12-future-careers",
+  "level": "B1",
+  "order": 12,
+  "title": "Future Careers",
+  "description": "Talk about future plans and predictions about work",
+  "vocabulary": [
+    { "word": "career", "phonetic": "/kəˈrɪər/", "meaning": "sự nghiệp", "example": "She wants a career in medicine." },
+    { "word": "qualification", "phonetic": "/ˌkwɒlɪfɪˈkeɪʃn/", "meaning": "bằng cấp, trình độ", "example": "You need a qualification for this job." },
+    { "word": "promotion", "phonetic": "/prəˈməʊʃn/", "meaning": "sự thăng chức", "example": "He got a promotion last year." },
+    { "word": "skill", "phonetic": "/skɪl/", "meaning": "kỹ năng", "example": "Communication is an important skill." },
+    { "word": "freelance", "phonetic": "/ˈfriːlɑːns/", "meaning": "làm tự do", "example": "I work as a freelance designer." },
+    { "word": "profession", "phonetic": "/prəˈfeʃn/", "meaning": "nghề nghiệp", "example": "Teaching is a respected profession." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "What are you going to do after you graduate?" },
+    { "speaker": "B", "text": "I'm going to apply for jobs in marketing." },
+    { "speaker": "A", "text": "In ten years, I think you will be a manager." },
+    { "speaker": "B", "text": "I hope so. By then I will have gained a lot of experience." }
+  ],
+  "sentences": [
+    { "text": "I'm going to apply for jobs in marketing.", "meaning": "Tôi sẽ nộp đơn xin việc trong lĩnh vực marketing." },
+    { "text": "I think you will be a manager one day.", "meaning": "Tôi nghĩ một ngày nào đó bạn sẽ là quản lý." },
+    { "text": "By then I will have gained a lot of experience.", "meaning": "Lúc đó tôi sẽ có nhiều kinh nghiệm." }
+  ],
+  "grammar": [
+    {
+      "title": "Will vs going to",
+      "explanation": "Use 'going to' for plans already decided. Use 'will' for predictions and quick decisions.\n'Going to' cho kế hoạch đã quyết định, 'will' cho dự đoán.",
+      "examples": [
+        { "text": "I'm going to study law.", "meaning": "Tôi sẽ học luật." },
+        { "text": "I think robots will do many jobs in the future.", "meaning": "Tôi nghĩ robot sẽ làm nhiều công việc trong tương lai." }
+      ]
+    },
+    {
+      "title": "Future perfect: will have + past participle",
+      "explanation": "Use the future perfect for an action that will be finished before a certain time in the future.",
+      "examples": [
+        { "text": "By 2030, I will have finished my degree.", "meaning": "Đến năm 2030, tôi sẽ hoàn thành bằng cấp." },
+        { "text": "She will have saved enough money by next year.", "meaning": "Đến sang năm cô ấy sẽ tiết kiệm đủ tiền." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'sự nghiệp'?", "options": ["Career", "Skill", "Promotion"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'sự thăng chức'?", "options": ["Skill", "Promotion", "Profession"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'kỹ năng'?", "options": ["Career", "Profession", "Skill"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'làm tự do'?", "options": ["Freelance", "Qualification", "Career"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which is a plan already decided?", "options": ["I think it will rain.", "I'm going to study law.", "Maybe I'll go."], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the best form: I think robots ___ do many jobs in the future.", "options": ["are going to", "did", "will"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct form: By 2030, I will ___ finished my degree.", "options": ["have", "had", "be"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct form: She will have ___ enough money by next year.", "options": ["save", "saved", "saving"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'What are you going to do after you graduate?' A good answer is:", "options": ["It is blue.", "I am ten.", "I'm going to apply for jobs in marketing."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'By then I will have gained a lot of experience.' mean?", "options": ["Lúc đó tôi sẽ có nhiều kinh nghiệm.", "Bây giờ tôi đang có nhiều kinh nghiệm.", "Tôi không có kinh nghiệm."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

@@ -1,0 +1,210 @@
+{
+  "id": "b2-47-nutrition-science",
+  "level": "B2",
+  "order": 47,
+  "title": "Nutrition Science",
+  "description": "Discuss diets, nutrients and evidence for healthy eating",
+  "vocabulary": [
+    {
+      "word": "nutrient",
+      "phonetic": "/ˈnjuːtriənt/",
+      "meaning": "chất dinh dưỡng",
+      "example": "Vegetables are rich in nutrients."
+    },
+    {
+      "word": "processed food",
+      "phonetic": "/ˈprəʊsest fuːd/",
+      "meaning": "thực phẩm chế biến sẵn",
+      "example": "Avoid processed food."
+    },
+    {
+      "word": "obesity",
+      "phonetic": "/əʊˈbiːsəti/",
+      "meaning": "béo phì",
+      "example": "Obesity is a growing problem."
+    },
+    {
+      "word": "fiber",
+      "phonetic": "/ˈfaɪbə/",
+      "meaning": "chất xơ",
+      "example": "Fiber aids digestion."
+    },
+    {
+      "word": "moderation",
+      "phonetic": "/ˌmɒdəˈreɪʃn/",
+      "meaning": "sự điều độ",
+      "example": "Eat sweets in moderation."
+    },
+    {
+      "word": "balanced",
+      "phonetic": "/ˈbælənst/",
+      "meaning": "cân bằng",
+      "example": "A balanced diet is essential."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "It is recommended that adults eat at least five portions of vegetables a day."
+    },
+    {
+      "speaker": "B",
+      "text": "Were people to eat less processed food, obesity rates would fall."
+    },
+    {
+      "speaker": "A",
+      "text": "What matters is not any single food but the overall diet."
+    },
+    {
+      "speaker": "B",
+      "text": "Provided that you eat in moderation, there's no need to give up sweets."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "It is recommended that adults eat five portions a day.",
+      "meaning": "Người lớn được khuyến cáo ăn ít nhất năm phần rau mỗi ngày."
+    },
+    {
+      "text": "What matters is the overall diet.",
+      "meaning": "Điều quan trọng là chế độ ăn tổng thể."
+    },
+    {
+      "text": "Provided that you eat in moderation, there's no need to give up sweets.",
+      "meaning": "Miễn là bạn ăn điều độ, không cần bỏ đồ ngọt."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Subjunctive after recommend / suggest / insist",
+      "explanation": "Use 'It is recommended that + subject + base verb'.",
+      "examples": [
+        {
+          "text": "It is recommended that he rest.",
+          "meaning": "Người ta khuyên anh ấy nên nghỉ ngơi."
+        },
+        {
+          "text": "The doctor insists that she eat more.",
+          "meaning": "Bác sĩ nhấn mạnh cô ấy phải ăn nhiều hơn."
+        }
+      ]
+    },
+    {
+      "title": "Cleft sentence: What matters is ...",
+      "explanation": "Use 'What matters / counts / is important is ...' for emphasis.",
+      "examples": [
+        {
+          "text": "What matters is the overall diet.",
+          "meaning": "Điều quan trọng là chế độ ăn tổng thể."
+        },
+        {
+          "text": "What counts is consistency.",
+          "meaning": "Điều quan trọng là sự đều đặn."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'chất dinh dưỡng'?",
+      "options": [
+        "nutrient",
+        "processed food",
+        "obesity"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'thực phẩm chế biến sẵn'?",
+      "options": [
+        "obesity",
+        "processed food",
+        "fiber"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'béo phì'?",
+      "options": [
+        "fiber",
+        "moderation",
+        "obesity"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'chất xơ'?",
+      "options": [
+        "fiber",
+        "moderation",
+        "balanced"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự điều độ'?",
+      "options": [
+        "balanced",
+        "moderation",
+        "nutrient"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'cân bằng'?",
+      "options": [
+        "nutrient",
+        "processed food",
+        "balanced"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: It is recommended that he ___ more.",
+      "options": [
+        "eats",
+        "eat",
+        "ate"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: ___ matters is the overall diet.",
+      "options": [
+        "That",
+        "It",
+        "What"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: The doctor insists that she ___ more.",
+      "options": [
+        "rest",
+        "rests",
+        "resting"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Eat sweets in moderation.' mean?",
+      "options": [
+        "Đừng bao giờ ăn đồ ngọt.",
+        "Hãy ăn đồ ngọt điều độ.",
+        "Hãy ăn nhiều đồ ngọt."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

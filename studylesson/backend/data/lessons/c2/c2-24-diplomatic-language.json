@@ -1,0 +1,210 @@
+{
+  "id": "c2-24-diplomatic-language",
+  "level": "C2",
+  "order": 24,
+  "title": "Diplomatic Language",
+  "description": "Interpret and use the careful register of diplomacy",
+  "vocabulary": [
+    {
+      "word": "communiqué",
+      "phonetic": "/kəˈmjuːnɪkeɪ/",
+      "meaning": "thông cáo chung",
+      "example": "A joint communiqué was issued."
+    },
+    {
+      "word": "rapprochement",
+      "phonetic": "/ræˈprɒʃmɒ̃/",
+      "meaning": "sự xích lại gần nhau",
+      "example": "A rapprochement between the two states."
+    },
+    {
+      "word": "démarche",
+      "phonetic": "/deɪˈmɑːʃ/",
+      "meaning": "công hàm, bước đi ngoại giao",
+      "example": "The ambassador delivered a démarche."
+    },
+    {
+      "word": "equivocal",
+      "phonetic": "/ɪˈkwɪvəkl/",
+      "meaning": "mập mờ",
+      "example": "The statement was deliberately equivocal."
+    },
+    {
+      "word": "concerned",
+      "phonetic": "/kənˈsɜːnd/",
+      "meaning": "quan ngại",
+      "example": "We are deeply concerned."
+    },
+    {
+      "word": "de-escalation",
+      "phonetic": "/ˌdiː eskəˈleɪʃn/",
+      "meaning": "sự hạ nhiệt",
+      "example": "De-escalation was the priority."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "It was with considerable regret that the delegation noted the lack of progress."
+    },
+    {
+      "speaker": "B",
+      "text": "Should the situation deteriorate further, additional measures would be considered."
+    },
+    {
+      "speaker": "A",
+      "text": "What the communiqué conspicuously avoided was any mention of sanctions."
+    },
+    {
+      "speaker": "B",
+      "text": "So deliberately equivocal was the statement that each side claimed victory."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "It was with considerable regret that the delegation noted the lack of progress.",
+      "meaning": "Với sự tiếc nuối đáng kể, phái đoàn ghi nhận sự thiếu tiến triển."
+    },
+    {
+      "text": "Should the situation deteriorate further, additional measures would be considered.",
+      "meaning": "Nếu tình hình xấu đi thêm, các biện pháp bổ sung sẽ được xem xét."
+    },
+    {
+      "text": "So deliberately equivocal was the statement that each side claimed victory.",
+      "meaning": "Tuyên bố cố tình mập mờ đến mức mỗi bên đều tuyên bố chiến thắng."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Euphemism and understatement in diplomacy",
+      "explanation": "Diplomats use mild words: 'deeply concerned' (angry), 'frank exchange' (argument), 'full and frank discussion' (disagreement).",
+      "examples": [
+        {
+          "text": "We are deeply concerned.",
+          "meaning": "Chúng tôi vô cùng quan ngại."
+        },
+        {
+          "text": "It was a frank exchange of views.",
+          "meaning": "Đó là cuộc trao đổi thẳng thắn quan điểm."
+        }
+      ]
+    },
+    {
+      "title": "Formal conditional: Should + subject",
+      "explanation": "Should the situation worsen, ...",
+      "examples": [
+        {
+          "text": "Should talks fail, we will respond.",
+          "meaning": "Nếu đàm phán thất bại, chúng tôi sẽ đáp trả."
+        },
+        {
+          "text": "Should it persist, we will act.",
+          "meaning": "Nếu nó kéo dài, chúng tôi sẽ hành động."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'thông cáo chung'?",
+      "options": [
+        "communiqué",
+        "rapprochement",
+        "démarche"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự xích lại gần nhau'?",
+      "options": [
+        "démarche",
+        "rapprochement",
+        "equivocal"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'công hàm, bước đi ngoại giao'?",
+      "options": [
+        "equivocal",
+        "concerned",
+        "démarche"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'mập mờ'?",
+      "options": [
+        "equivocal",
+        "concerned",
+        "de-escalation"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'quan ngại'?",
+      "options": [
+        "de-escalation",
+        "concerned",
+        "communiqué"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự hạ nhiệt'?",
+      "options": [
+        "communiqué",
+        "rapprochement",
+        "de-escalation"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "'A frank exchange of views' in diplomacy usually means:",
+      "options": [
+        "full agreement",
+        "a disagreement",
+        "a friendly party"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: ___ talks fail, we will respond.",
+      "options": [
+        "Would",
+        "Did",
+        "Should"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: So equivocal ___ the statement that both claimed victory.",
+      "options": [
+        "was",
+        "the statement was",
+        "did"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'We are deeply concerned.' mean in diplomatic language?",
+      "options": [
+        "Chúng tôi hoàn toàn hài lòng.",
+        "Chúng tôi rất quan ngại (có thể là bất bình).",
+        "Chúng tôi không quan tâm."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

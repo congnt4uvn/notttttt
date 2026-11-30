@@ -1,0 +1,210 @@
+{
+  "id": "c1-17-corporate-governance",
+  "level": "C1",
+  "order": 17,
+  "title": "Corporate Governance",
+  "description": "Discuss how companies are managed and held accountable",
+  "vocabulary": [
+    {
+      "word": "shareholder",
+      "phonetic": "/ˈʃeəhəʊldə/",
+      "meaning": "cổ đông",
+      "example": "Shareholders vote on decisions."
+    },
+    {
+      "word": "board of directors",
+      "phonetic": "/bɔːd əv dəˈrektəz/",
+      "meaning": "hội đồng quản trị",
+      "example": "The board of directors met."
+    },
+    {
+      "word": "transparency",
+      "phonetic": "/trænsˈpærənsi/",
+      "meaning": "tính minh bạch",
+      "example": "Transparency builds trust."
+    },
+    {
+      "word": "conflict of interest",
+      "phonetic": "/ˈkɒnflɪkt əv ˈɪntrəst/",
+      "meaning": "xung đột lợi ích",
+      "example": "He declared a conflict of interest."
+    },
+    {
+      "word": "compliance",
+      "phonetic": "/kəmˈplaɪəns/",
+      "meaning": "sự tuân thủ",
+      "example": "Compliance with rules is mandatory."
+    },
+    {
+      "word": "audit",
+      "phonetic": "/ˈɔːdɪt/",
+      "meaning": "kiểm toán",
+      "example": "The company was audited."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "Were the board more transparent, shareholders would have greater confidence."
+    },
+    {
+      "speaker": "B",
+      "text": "Under no circumstances should a conflict of interest be concealed."
+    },
+    {
+      "speaker": "A",
+      "text": "Not only must companies comply with regulations, but they must also be seen to do so."
+    },
+    {
+      "speaker": "B",
+      "text": "What shareholders demand is accountability."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "Were the board more transparent, shareholders would have confidence.",
+      "meaning": "Nếu hội đồng quản trị minh bạch hơn, cổ đông sẽ tin tưởng hơn."
+    },
+    {
+      "text": "Under no circumstances should a conflict of interest be concealed.",
+      "meaning": "Trong mọi trường hợp không được che giấu xung đột lợi ích."
+    },
+    {
+      "text": "What shareholders demand is accountability.",
+      "meaning": "Điều cổ đông đòi hỏi là trách nhiệm giải trình."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Inversion with 'Under no circumstances / On no account'",
+      "explanation": "Use auxiliary + subject after these phrases.",
+      "examples": [
+        {
+          "text": "On no account should you sign.",
+          "meaning": "Tuyệt đối không được ký."
+        },
+        {
+          "text": "Under no circumstances can we accept.",
+          "meaning": "Trong mọi trường hợp chúng tôi không thể chấp nhận."
+        }
+      ]
+    },
+    {
+      "title": "Must be seen to + verb",
+      "explanation": "Use 'be seen to + verb' to stress appearance as well as reality.",
+      "examples": [
+        {
+          "text": "Justice must be seen to be done.",
+          "meaning": "Công lý phải được thấy là đang được thực thi."
+        },
+        {
+          "text": "Firms must be seen to comply.",
+          "meaning": "Các công ty phải được thấy là tuân thủ."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'cổ đông'?",
+      "options": [
+        "shareholder",
+        "board of directors",
+        "transparency"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'hội đồng quản trị'?",
+      "options": [
+        "transparency",
+        "board of directors",
+        "conflict of interest"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'tính minh bạch'?",
+      "options": [
+        "conflict of interest",
+        "compliance",
+        "transparency"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'xung đột lợi ích'?",
+      "options": [
+        "conflict of interest",
+        "compliance",
+        "audit"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự tuân thủ'?",
+      "options": [
+        "audit",
+        "compliance",
+        "shareholder"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'kiểm toán'?",
+      "options": [
+        "shareholder",
+        "board of directors",
+        "audit"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: On no account ___ you sign.",
+      "options": [
+        "you should",
+        "should",
+        "must to"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: Under no circumstances ___ we accept.",
+      "options": [
+        "we can",
+        "do",
+        "can"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: Justice must be ___ to be done.",
+      "options": [
+        "seen",
+        "see",
+        "seeing"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Transparency builds trust.' mean?",
+      "options": [
+        "Sự minh bạch phá hủy niềm tin.",
+        "Sự minh bạch xây dựng niềm tin.",
+        "Niềm tin không liên quan minh bạch."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

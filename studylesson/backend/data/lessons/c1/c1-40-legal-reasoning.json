@@ -1,0 +1,210 @@
+{
+  "id": "c1-40-legal-reasoning",
+  "level": "C1",
+  "order": 40,
+  "title": "Legal Reasoning",
+  "description": "Discuss precedent, interpretation and burden of proof",
+  "vocabulary": [
+    {
+      "word": "precedent",
+      "phonetic": "/ˈpresɪdənt/",
+      "meaning": "tiền lệ",
+      "example": "The ruling set a precedent."
+    },
+    {
+      "word": "burden of proof",
+      "phonetic": "/ˈbɜːdn əv pruːf/",
+      "meaning": "nghĩa vụ chứng minh",
+      "example": "The burden of proof lies with the prosecution."
+    },
+    {
+      "word": "plaintiff",
+      "phonetic": "/ˈpleɪntɪf/",
+      "meaning": "nguyên đơn",
+      "example": "The plaintiff sued for damages."
+    },
+    {
+      "word": "ruling",
+      "phonetic": "/ˈruːlɪŋ/",
+      "meaning": "phán quyết",
+      "example": "The court's ruling was unanimous."
+    },
+    {
+      "word": "statute",
+      "phonetic": "/ˈstætʃuːt/",
+      "meaning": "đạo luật",
+      "example": "The statute was amended."
+    },
+    {
+      "word": "liable",
+      "phonetic": "/ˈlaɪəbl/",
+      "meaning": "chịu trách nhiệm pháp lý",
+      "example": "He was held liable."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "Under no circumstances may the burden of proof be shifted to the defendant."
+    },
+    {
+      "speaker": "B",
+      "text": "The ruling, which set an important precedent, was unanimous."
+    },
+    {
+      "speaker": "A",
+      "text": "Were the statute amended, the plaintiff's case would be stronger."
+    },
+    {
+      "speaker": "B",
+      "text": "Not until the evidence was reviewed did the court reach a decision."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "Under no circumstances may the burden of proof be shifted to the defendant.",
+      "meaning": "Trong mọi trường hợp không được chuyển nghĩa vụ chứng minh sang bị cáo."
+    },
+    {
+      "text": "The ruling, which set an important precedent, was unanimous.",
+      "meaning": "Phán quyết, tạo ra một tiền lệ quan trọng, được nhất trí."
+    },
+    {
+      "text": "Not until the evidence was reviewed did the court reach a decision.",
+      "meaning": "Mãi đến khi bằng chứng được xem xét tòa mới ra quyết định."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Inversion with 'Under no circumstances / On no account'",
+      "explanation": "Use auxiliary + subject after these phrases.",
+      "examples": [
+        {
+          "text": "On no account may you sign.",
+          "meaning": "Tuyệt đối bạn không được ký."
+        },
+        {
+          "text": "Under no circumstances may it be disclosed.",
+          "meaning": "Trong mọi trường hợp không được tiết lộ."
+        }
+      ]
+    },
+    {
+      "title": "Passive with modals",
+      "explanation": "Use 'modal + be + past participle'.",
+      "examples": [
+        {
+          "text": "The law may be amended.",
+          "meaning": "Luật có thể được sửa đổi."
+        },
+        {
+          "text": "Evidence must be disclosed.",
+          "meaning": "Bằng chứng phải được công khai."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'tiền lệ'?",
+      "options": [
+        "precedent",
+        "burden of proof",
+        "plaintiff"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'nghĩa vụ chứng minh'?",
+      "options": [
+        "plaintiff",
+        "burden of proof",
+        "ruling"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'nguyên đơn'?",
+      "options": [
+        "ruling",
+        "statute",
+        "plaintiff"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'phán quyết'?",
+      "options": [
+        "ruling",
+        "statute",
+        "liable"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'đạo luật'?",
+      "options": [
+        "liable",
+        "statute",
+        "precedent"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'chịu trách nhiệm pháp lý'?",
+      "options": [
+        "precedent",
+        "burden of proof",
+        "liable"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: Under no circumstances ___ it be disclosed.",
+      "options": [
+        "it may",
+        "may",
+        "does"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: Evidence must ___ disclosed.",
+      "options": [
+        "been",
+        "being",
+        "be"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: Not until the evidence was reviewed ___ the court decide.",
+      "options": [
+        "did",
+        "the court did",
+        "was"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'The ruling set a precedent.' mean?",
+      "options": [
+        "Phán quyết bị bác bỏ.",
+        "Phán quyết tạo ra một tiền lệ.",
+        "Phán quyết chưa được đưa ra."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

@@ -1,0 +1,210 @@
+{
+  "id": "b2-44-sleep-science",
+  "level": "B2",
+  "order": 44,
+  "title": "The Science of Sleep",
+  "description": "Discuss why sleep matters and common sleep problems",
+  "vocabulary": [
+    {
+      "word": "insomnia",
+      "phonetic": "/ɪnˈsɒmniə/",
+      "meaning": "chứng mất ngủ",
+      "example": "She suffers from insomnia."
+    },
+    {
+      "word": "circadian rhythm",
+      "phonetic": "/sɜːˈkeɪdiən ˈrɪðəm/",
+      "meaning": "nhịp sinh học",
+      "example": "Light affects the circadian rhythm."
+    },
+    {
+      "word": "deprivation",
+      "phonetic": "/ˌdeprɪˈveɪʃn/",
+      "meaning": "sự thiếu hụt",
+      "example": "Sleep deprivation affects health."
+    },
+    {
+      "word": "rest",
+      "phonetic": "/rest/",
+      "meaning": "nghỉ ngơi",
+      "example": "Get some rest."
+    },
+    {
+      "word": "alert",
+      "phonetic": "/əˈlɜːt/",
+      "meaning": "tỉnh táo",
+      "example": "Caffeine keeps you alert."
+    },
+    {
+      "word": "consolidate",
+      "phonetic": "/kənˈsɒlɪdeɪt/",
+      "meaning": "củng cố",
+      "example": "Sleep consolidates memory."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "It is widely believed that adults need seven to nine hours of sleep."
+    },
+    {
+      "speaker": "B",
+      "text": "Were you to sleep less, your concentration would suffer."
+    },
+    {
+      "speaker": "A",
+      "text": "Had I known about sleep deprivation, I wouldn't have stayed up so late."
+    },
+    {
+      "speaker": "B",
+      "text": "Not only does sleep restore energy, but it also consolidates memories."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "It is widely believed that adults need seven to nine hours of sleep.",
+      "meaning": "Người ta tin rằng người lớn cần bảy đến chín giờ ngủ."
+    },
+    {
+      "text": "Were you to sleep less, your concentration would suffer.",
+      "meaning": "Nếu bạn ngủ ít hơn, sự tập trung sẽ giảm."
+    },
+    {
+      "text": "Not only does sleep restore energy, but it also consolidates memories.",
+      "meaning": "Giấc ngủ không chỉ phục hồi năng lượng mà còn củng cố trí nhớ."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Passive reporting: It is believed that ...",
+      "explanation": "Use 'It is believed / thought / said that ...' to report general opinions.",
+      "examples": [
+        {
+          "text": "It is thought that sleep helps memory.",
+          "meaning": "Người ta cho rằng giấc ngủ giúp trí nhớ."
+        },
+        {
+          "text": "It is said that sleep is vital.",
+          "meaning": "Người ta nói rằng giấc ngủ là thiết yếu."
+        }
+      ]
+    },
+    {
+      "title": "Not only + inversion",
+      "explanation": "After 'Not only' use auxiliary + subject.",
+      "examples": [
+        {
+          "text": "Not only does it help, but it is also free.",
+          "meaning": "Nó không chỉ có ích mà còn miễn phí."
+        },
+        {
+          "text": "Not only is it cheap, but it is safe.",
+          "meaning": "Nó không chỉ rẻ mà còn an toàn."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'chứng mất ngủ'?",
+      "options": [
+        "insomnia",
+        "circadian rhythm",
+        "deprivation"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'nhịp sinh học'?",
+      "options": [
+        "deprivation",
+        "circadian rhythm",
+        "rest"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự thiếu hụt'?",
+      "options": [
+        "rest",
+        "alert",
+        "deprivation"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'nghỉ ngơi'?",
+      "options": [
+        "rest",
+        "alert",
+        "consolidate"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'tỉnh táo'?",
+      "options": [
+        "consolidate",
+        "alert",
+        "insomnia"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'củng cố'?",
+      "options": [
+        "insomnia",
+        "circadian rhythm",
+        "consolidate"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: It ___ believed that adults need eight hours.",
+      "options": [
+        "are",
+        "is",
+        "does"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: Not only ___ it help, but it is also free.",
+      "options": [
+        "it does",
+        "is",
+        "does"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: ___ you to sleep less, you would suffer.",
+      "options": [
+        "Were",
+        "Was",
+        "Had"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Sleep consolidates memory.' mean?",
+      "options": [
+        "Giấc ngủ làm mất trí nhớ.",
+        "Giấc ngủ củng cố trí nhớ.",
+        "Trí nhớ không liên quan giấc ngủ."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

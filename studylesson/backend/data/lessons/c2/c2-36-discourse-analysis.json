@@ -1,0 +1,210 @@
+{
+  "id": "c2-36-discourse-analysis",
+  "level": "C2",
+  "order": 36,
+  "title": "Discourse Analysis",
+  "description": "Analyze how language constructs meaning in context",
+  "vocabulary": [
+    {
+      "word": "discourse",
+      "phonetic": "/ˈdɪskɔːs/",
+      "meaning": "diễn ngôn",
+      "example": "Discourse shapes social reality."
+    },
+    {
+      "word": "coherence",
+      "phonetic": "/kəʊˈhɪərəns/",
+      "meaning": "tính mạch lạc",
+      "example": "Coherence links ideas."
+    },
+    {
+      "word": "cohesion",
+      "phonetic": "/kəʊˈhiːʒn/",
+      "meaning": "tính liên kết",
+      "example": "Cohesion is achieved through linking words."
+    },
+    {
+      "word": "pragmatics",
+      "phonetic": "/præɡˈmætɪks/",
+      "meaning": "ngữ dụng học",
+      "example": "Pragmatics studies meaning in context."
+    },
+    {
+      "word": "implicature",
+      "phonetic": "/ɪmˈplɪkətʃə/",
+      "meaning": "hàm ý hội thoại",
+      "example": "An implicature is implied meaning."
+    },
+    {
+      "word": "turn-taking",
+      "phonetic": "/ˈtɜːn teɪkɪŋ/",
+      "meaning": "luân phiên lượt lời",
+      "example": "Turn-taking varies across cultures."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "What pragmatics examines is the gap between what is said and what is meant."
+    },
+    {
+      "speaker": "B",
+      "text": "So heavily does meaning depend on context that identical words can convey opposite messages."
+    },
+    {
+      "speaker": "A",
+      "text": "It is through cohesive devices that discourse acquires its flow."
+    },
+    {
+      "speaker": "B",
+      "text": "Seldom does a speaker mean exactly and only what the words literally state."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "What pragmatics examines is the gap between what is said and what is meant.",
+      "meaning": "Điều ngữ dụng học xem xét là khoảng cách giữa điều được nói và điều muốn nói."
+    },
+    {
+      "text": "So heavily does meaning depend on context that identical words can convey opposite messages.",
+      "meaning": "Nghĩa phụ thuộc ngữ cảnh nhiều đến mức cùng một từ có thể truyền thông điệp trái ngược."
+    },
+    {
+      "text": "Seldom does a speaker mean exactly what the words literally state.",
+      "meaning": "Hiếm khi người nói muốn nói chính xác điều từ ngữ mang nghĩa đen."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Conversational implicature",
+      "explanation": "A speaker implies more than is literally said: 'It's cold in here' (= close the window).",
+      "examples": [
+        {
+          "text": "'Can you pass the salt?' is a request.",
+          "meaning": "'Can you pass the salt?' là một lời yêu cầu."
+        },
+        {
+          "text": "'Nice weather' may be ironic.",
+          "meaning": "'Nice weather' có thể là mỉa mai."
+        }
+      ]
+    },
+    {
+      "title": "Cohesive devices: however, moreover, in contrast",
+      "explanation": "These link ideas across sentences and create cohesion.",
+      "examples": [
+        {
+          "text": "However, the results differed.",
+          "meaning": "Tuy nhiên kết quả khác nhau."
+        },
+        {
+          "text": "Moreover, it was cheaper.",
+          "meaning": "Hơn nữa, nó rẻ hơn."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'diễn ngôn'?",
+      "options": [
+        "discourse",
+        "coherence",
+        "cohesion"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'tính mạch lạc'?",
+      "options": [
+        "cohesion",
+        "coherence",
+        "pragmatics"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'tính liên kết'?",
+      "options": [
+        "pragmatics",
+        "implicature",
+        "cohesion"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'ngữ dụng học'?",
+      "options": [
+        "pragmatics",
+        "implicature",
+        "turn-taking"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'hàm ý hội thoại'?",
+      "options": [
+        "turn-taking",
+        "implicature",
+        "discourse"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'luân phiên lượt lời'?",
+      "options": [
+        "discourse",
+        "coherence",
+        "turn-taking"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "'Can you pass the salt?' is usually:",
+      "options": [
+        "a question about ability",
+        "a polite request",
+        "a complaint"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: Seldom ___ a speaker mean exactly what is said.",
+      "options": [
+        "a speaker does",
+        "is",
+        "does"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: So heavily ___ meaning depend on context.",
+      "options": [
+        "does",
+        "meaning does",
+        "is"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Pragmatics studies meaning in context.' mean?",
+      "options": [
+        "Ngữ dụng học nghiên cứu âm thanh.",
+        "Ngữ dụng học nghiên cứu nghĩa trong ngữ cảnh.",
+        "Ngữ dụng học nghiên cứu chữ viết."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

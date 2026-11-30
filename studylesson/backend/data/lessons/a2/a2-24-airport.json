@@ -1,0 +1,57 @@
+{
+  "id": "a2-24-airport",
+  "level": "A2",
+  "order": 24,
+  "title": "At the Airport",
+  "description": "Check in, go through security and board a flight",
+  "vocabulary": [
+    { "word": "passport", "phonetic": "/ˈpɑːspɔːt/", "meaning": "hộ chiếu", "example": "Please show your passport." },
+    { "word": "boarding pass", "phonetic": "/ˈbɔːdɪŋ pɑːs/", "meaning": "thẻ lên máy bay", "example": "Here is your boarding pass." },
+    { "word": "gate", "phonetic": "/ɡeɪt/", "meaning": "cổng ra máy bay", "example": "Your flight leaves from gate ten." },
+    { "word": "flight", "phonetic": "/flaɪt/", "meaning": "chuyến bay", "example": "My flight is at nine." },
+    { "word": "security", "phonetic": "/sɪˈkjʊərəti/", "meaning": "an ninh", "example": "You must go through security." },
+    { "word": "baggage", "phonetic": "/ˈbæɡɪdʒ/", "meaning": "hành lý", "example": "I have only one piece of baggage." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "Good morning. Can I see your passport, please?" },
+    { "speaker": "B", "text": "Here you are." },
+    { "speaker": "A", "text": "Here is your boarding pass. Your flight leaves from gate ten." },
+    { "speaker": "B", "text": "What time does the flight board?" }
+  ],
+  "sentences": [
+    { "text": "Can I see your passport, please?", "meaning": "Cho tôi xem hộ chiếu của bạn." },
+    { "text": "Your flight leaves from gate ten.", "meaning": "Chuyến bay của bạn khởi hành từ cổng mười." },
+    { "text": "What time does the flight board?", "meaning": "Mấy giờ chuyến bay bắt đầu lên máy bay?" }
+  ],
+  "grammar": [
+    {
+      "title": "Present simple for timetables",
+      "explanation": "Use the present simple for fixed schedules: flights, trains, classes.\nDùng hiện tại đơn cho lịch trình cố định.",
+      "examples": [
+        { "text": "The flight leaves at nine.", "meaning": "Chuyến bay khởi hành lúc chín giờ." },
+        { "text": "The plane arrives at noon.", "meaning": "Máy bay đến vào buổi trưa." }
+      ]
+    },
+    {
+      "title": "Polite requests at the airport",
+      "explanation": "Use 'Can I see ...?', 'Could you ...?', 'Would you mind ...-ing?' to be polite.",
+      "examples": [
+        { "text": "Could you put your bag here, please?", "meaning": "Bạn làm ơn đặt túi ở đây được không?" },
+        { "text": "Would you mind opening your bag?", "meaning": "Bạn có phiền mở túi ra không?" }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'hộ chiếu'?", "options": ["Passport", "Gate", "Flight"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which phrase means 'thẻ lên máy bay'?", "options": ["Baggage", "Boarding pass", "Security"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'cổng ra máy bay'?", "options": ["Passport", "Flight", "Gate"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'chuyến bay'?", "options": ["Flight", "Gate", "Security"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'an ninh'?", "options": ["Baggage", "Security", "Passport"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct form: The flight ___ at nine.", "options": ["leaving", "is leave", "leaves"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct form: Would you mind ___ your bag?", "options": ["opening", "open", "to open"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which is a polite request?", "options": ["Open your bag.", "Could you open your bag, please?", "Bag open."], "answer": 1 },
+    { "type": "multiple_choice", "question": "An officer says: 'Can I see your passport, please?' You say:", "options": ["It is blue.", "I am ten.", "Here you are."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'Your flight leaves from gate ten.' mean?", "options": ["Chuyến bay của bạn khởi hành từ cổng mười.", "Chuyến bay của bạn đến lúc mười giờ.", "Chuyến bay của bạn bị hủy."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

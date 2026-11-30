@@ -1,0 +1,210 @@
+{
+  "id": "b2-25-food-security",
+  "level": "B2",
+  "order": 25,
+  "title": "Food Security",
+  "description": "Discuss global hunger and sustainable agriculture",
+  "vocabulary": [
+    {
+      "word": "famine",
+      "phonetic": "/ˈfæmɪn/",
+      "meaning": "nạn đói",
+      "example": "The region suffered a famine."
+    },
+    {
+      "word": "crop",
+      "phonetic": "/krɒp/",
+      "meaning": "cây trồng",
+      "example": "Farmers grow crops."
+    },
+    {
+      "word": "harvest",
+      "phonetic": "/ˈhɑːvɪst/",
+      "meaning": "vụ thu hoạch",
+      "example": "The harvest was poor."
+    },
+    {
+      "word": "drought",
+      "phonetic": "/draʊt/",
+      "meaning": "hạn hán",
+      "example": "The drought damaged the crops."
+    },
+    {
+      "word": "yield",
+      "phonetic": "/jiːld/",
+      "meaning": "sản lượng",
+      "example": "The yield per hectare increased."
+    },
+    {
+      "word": "sustainable",
+      "phonetic": "/səˈsteɪnəbl/",
+      "meaning": "bền vững",
+      "example": "We need sustainable farming."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "The drought has reduced the harvest dramatically."
+    },
+    {
+      "speaker": "B",
+      "text": "If the rains had come earlier, the crops would have survived."
+    },
+    {
+      "speaker": "A",
+      "text": "Were farmers given better support, yields would be much higher."
+    },
+    {
+      "speaker": "B",
+      "text": "Unless action is taken, millions will go hungry."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "The drought has reduced the harvest dramatically.",
+      "meaning": "Hạn hán đã làm giảm mạnh vụ thu hoạch."
+    },
+    {
+      "text": "If the rains had come earlier, the crops would have survived.",
+      "meaning": "Nếu mưa đến sớm hơn, cây trồng đã sống sót."
+    },
+    {
+      "text": "Unless action is taken, millions will go hungry.",
+      "meaning": "Nếu không hành động, hàng triệu người sẽ chịu đói."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Mixed conditionals",
+      "explanation": "Mix past and present: If I had studied, I would have a better job now.",
+      "examples": [
+        {
+          "text": "If it had rained, the crops would be healthy now.",
+          "meaning": "Nếu trời đã mưa, cây trồng giờ đã khỏe mạnh."
+        },
+        {
+          "text": "If I were rich, I would have helped.",
+          "meaning": "Nếu tôi giàu, tôi đã giúp."
+        }
+      ]
+    },
+    {
+      "title": "Unless = if ... not",
+      "explanation": "Use 'unless + positive verb' to mean 'if not'.",
+      "examples": [
+        {
+          "text": "Unless it rains, the crops will die.",
+          "meaning": "Nếu trời không mưa, cây trồng sẽ chết."
+        },
+        {
+          "text": "We will fail unless we act.",
+          "meaning": "Chúng ta sẽ thất bại nếu không hành động."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'nạn đói'?",
+      "options": [
+        "famine",
+        "crop",
+        "harvest"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'cây trồng'?",
+      "options": [
+        "harvest",
+        "crop",
+        "drought"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'vụ thu hoạch'?",
+      "options": [
+        "drought",
+        "yield",
+        "harvest"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'hạn hán'?",
+      "options": [
+        "drought",
+        "yield",
+        "sustainable"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sản lượng'?",
+      "options": [
+        "sustainable",
+        "yield",
+        "famine"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'bền vững'?",
+      "options": [
+        "famine",
+        "crop",
+        "sustainable"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: If it had rained, the crops ___ healthy now.",
+      "options": [
+        "will be",
+        "would be",
+        "had been"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: ___ it rains, the crops will die.",
+      "options": [
+        "If not",
+        "Until if",
+        "Unless"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: We will fail ___ we act.",
+      "options": [
+        "unless",
+        "if",
+        "because"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'The drought damaged the crops.' mean?",
+      "options": [
+        "Hạn hán làm cây trồng phát triển.",
+        "Hạn hán đã làm hại cây trồng.",
+        "Hạn hán chưa xảy ra."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

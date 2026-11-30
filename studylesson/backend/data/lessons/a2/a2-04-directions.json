@@ -1,0 +1,57 @@
+{
+  "id": "a2-04-directions",
+  "level": "A2",
+  "order": 4,
+  "title": "Asking for Directions",
+  "description": "Ask and give directions in a city",
+  "vocabulary": [
+    { "word": "turn left", "phonetic": "/tɜːn left/", "meaning": "rẽ trái", "example": "Turn left at the corner." },
+    { "word": "turn right", "phonetic": "/tɜːn raɪt/", "meaning": "rẽ phải", "example": "Turn right after the bank." },
+    { "word": "straight", "phonetic": "/streɪt/", "meaning": "thẳng", "example": "Go straight for two blocks." },
+    { "word": "corner", "phonetic": "/ˈkɔːnər/", "meaning": "góc đường", "example": "The shop is on the corner." },
+    { "word": "near", "phonetic": "/nɪər/", "meaning": "gần", "example": "The station is near here." },
+    { "word": "opposite", "phonetic": "/ˈɒpəzɪt/", "meaning": "đối diện", "example": "The bank is opposite the school." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "Excuse me, where is the post office?" },
+    { "speaker": "B", "text": "Go straight and turn left at the corner." },
+    { "speaker": "A", "text": "Is it far from here?" },
+    { "speaker": "B", "text": "No, it is near. It is opposite the bank." }
+  ],
+  "sentences": [
+    { "text": "Excuse me, where is the station?", "meaning": "Xin lỗi, nhà ga ở đâu?" },
+    { "text": "Go straight and turn right.", "meaning": "Đi thẳng rồi rẽ phải." },
+    { "text": "The hotel is opposite the park.", "meaning": "Khách sạn đối diện công viên." }
+  ],
+  "grammar": [
+    {
+      "title": "Giving directions with imperatives",
+      "explanation": "Use the base verb to tell someone where to go: go, turn, cross, walk.\nDùng động từ nguyên mẫu để chỉ đường.",
+      "examples": [
+        { "text": "Go straight for two blocks.", "meaning": "Đi thẳng hai dãy nhà." },
+        { "text": "Turn left at the corner.", "meaning": "Rẽ trái ở góc đường." }
+      ]
+    },
+    {
+      "title": "Prepositions of place: next to, opposite, between",
+      "explanation": "next to = bên cạnh, opposite = đối diện, between = ở giữa.",
+      "examples": [
+        { "text": "The bank is next to the school.", "meaning": "Ngân hàng bên cạnh trường học." },
+        { "text": "The shop is between the bank and the cafe.", "meaning": "Cửa hàng nằm giữa ngân hàng và quán cà phê." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which phrase means 'rẽ trái'?", "options": ["Turn left", "Turn right", "Go straight"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which phrase means 'rẽ phải'?", "options": ["Turn left", "Turn right", "Go straight"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'thẳng'?", "options": ["Corner", "Near", "Straight"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'góc đường'?", "options": ["Corner", "Opposite", "Near"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'gần'?", "options": ["Straight", "Near", "Corner"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'đối diện'?", "options": ["Near", "Corner", "Opposite"], "answer": 2 },
+    { "type": "multiple_choice", "question": "The shop is ___ the bank and the cafe.", "options": ["between", "opposite", "turn"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the best direction: ___ straight for two blocks.", "options": ["Going", "Go", "Goes"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'Where is the post office?' The best answer is:", "options": ["I am ten.", "It is Monday.", "Go straight and turn left."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'The hotel is opposite the park.' mean?", "options": ["Khách sạn đối diện công viên.", "Khách sạn bên cạnh công viên.", "Khách sạn trong công viên."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

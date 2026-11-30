@@ -1,0 +1,57 @@
+{
+  "id": "a1-47-shapes",
+  "level": "A1",
+  "order": 47,
+  "title": "Shapes",
+  "description": "Learn basic shapes and describe objects",
+  "vocabulary": [
+    { "word": "circle", "phonetic": "/ˈsɜːkl/", "meaning": "hình tròn", "example": "The clock is a circle." },
+    { "word": "square", "phonetic": "/skweər/", "meaning": "hình vuông", "example": "The box is a square." },
+    { "word": "triangle", "phonetic": "/ˈtraɪæŋɡl/", "meaning": "hình tam giác", "example": "The roof is a triangle." },
+    { "word": "rectangle", "phonetic": "/ˈrektæŋɡl/", "meaning": "hình chữ nhật", "example": "The door is a rectangle." },
+    { "word": "round", "phonetic": "/raʊnd/", "meaning": "tròn", "example": "The ball is round." },
+    { "word": "draw", "phonetic": "/drɔː/", "meaning": "vẽ", "example": "I draw a circle." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "What shape is the clock?" },
+    { "speaker": "B", "text": "It is a circle. It is round." },
+    { "speaker": "A", "text": "What shape is the door?" },
+    { "speaker": "B", "text": "It is a rectangle." }
+  ],
+  "sentences": [
+    { "text": "The clock is a circle.", "meaning": "Cái đồng hồ có hình tròn." },
+    { "text": "The door is a rectangle.", "meaning": "Cánh cửa có hình chữ nhật." },
+    { "text": "I draw a triangle.", "meaning": "Tôi vẽ một hình tam giác." }
+  ],
+  "grammar": [
+    {
+      "title": "What shape is ...?",
+      "explanation": "Use 'What shape is + noun?' to ask about shape. Answer: It is a + shape.",
+      "examples": [
+        { "text": "What shape is the table?", "meaning": "Cái bàn có hình gì?" },
+        { "text": "It is a square.", "meaning": "Nó là hình vuông." }
+      ]
+    },
+    {
+      "title": "A / an",
+      "explanation": "Use 'an' before a vowel sound: an orange, an eraser. Use 'a' before a consonant sound: a circle, a square.",
+      "examples": [
+        { "text": "a triangle", "meaning": "một hình tam giác" },
+        { "text": "an eraser", "meaning": "một cục tẩy" }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'hình tròn'?", "options": ["Circle", "Square", "Triangle"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'hình vuông'?", "options": ["Circle", "Square", "Rectangle"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'hình tam giác'?", "options": ["Square", "Rectangle", "Triangle"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'hình chữ nhật'?", "options": ["Rectangle", "Circle", "Triangle"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'vẽ'?", "options": ["Round", "Draw", "Square"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct word: It is ___ circle.", "options": ["an", "the of", "a"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct word: It is ___ orange.", "options": ["an", "a", "the of"], "answer": 0 },
+    { "type": "multiple_choice", "question": "A ball is ___.", "options": ["square", "round", "a rectangle"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'What shape is the clock?' The best answer is:", "options": ["It is blue.", "I am ten.", "It is a circle."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'I draw a triangle.' mean?", "options": ["Tôi vẽ một hình tam giác.", "Tôi vẽ một hình tròn.", "Tôi có một hình tam giác."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

@@ -1,0 +1,57 @@
+{
+  "id": "b1-46-superstitions",
+  "level": "B1",
+  "order": 46,
+  "title": "Superstitions and Beliefs",
+  "description": "Talk about beliefs and traditions using zero conditional",
+  "vocabulary": [
+    { "word": "superstition", "phonetic": "/ˌsuːpəˈstɪʃn/", "meaning": "sự mê tín", "example": "It's a common superstition." },
+    { "word": "lucky", "phonetic": "/ˈlʌki/", "meaning": "may mắn", "example": "Seven is my lucky number." },
+    { "word": "unlucky", "phonetic": "/ʌnˈlʌki/", "meaning": "xui xẻo", "example": "Some people think 13 is unlucky." },
+    { "word": "believe in", "phonetic": "/bɪˈliːv ɪn/", "meaning": "tin vào", "example": "I don't believe in ghosts." },
+    { "word": "ancient", "phonetic": "/ˈeɪnʃənt/", "meaning": "cổ xưa", "example": "It's an ancient tradition." },
+    { "word": "bring good luck", "phonetic": "/brɪŋ ɡʊd lʌk/", "meaning": "mang lại may mắn", "example": "Red envelopes bring good luck." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "Do you believe in superstitions?" },
+    { "speaker": "B", "text": "Not really. But if a black cat crosses your path, some people think you have bad luck." },
+    { "speaker": "A", "text": "In my country, if you receive a red envelope at Tet, it brings good luck." },
+    { "speaker": "B", "text": "That's a lovely tradition." }
+  ],
+  "sentences": [
+    { "text": "If a black cat crosses your path, you have bad luck.", "meaning": "Nếu một con mèo đen băng qua đường, bạn sẽ gặp xui xẻo." },
+    { "text": "If you receive a red envelope, it brings good luck.", "meaning": "Nếu bạn nhận được bao lì xì, nó mang lại may mắn." },
+    { "text": "I don't believe in ghosts.", "meaning": "Tôi không tin vào ma." }
+  ],
+  "grammar": [
+    {
+      "title": "Zero conditional: if + present, present",
+      "explanation": "Use the zero conditional for general truths, rules and beliefs that are always true. Use present simple in both clauses.\nDùng câu điều kiện loại 0 cho sự thật hiển nhiên, niềm tin chung.",
+      "examples": [
+        { "text": "If you heat ice, it melts.", "meaning": "Nếu bạn làm nóng đá, nó tan chảy." },
+        { "text": "If you break a mirror, you get seven years of bad luck.", "meaning": "Nếu bạn làm vỡ gương, bạn sẽ gặp bảy năm xui xẻo." }
+      ]
+    },
+    {
+      "title": "Believe in vs believe",
+      "explanation": "'Believe in' = trust that something exists or is good. 'Believe' + clause = think something is true.",
+      "examples": [
+        { "text": "I believe in luck.", "meaning": "Tôi tin vào may mắn." },
+        { "text": "I believe that he is honest.", "meaning": "Tôi tin rằng anh ấy trung thực." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'sự mê tín'?", "options": ["Superstition", "Lucky", "Ancient"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'may mắn'?", "options": ["Unlucky", "Lucky", "Ancient"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'xui xẻo'?", "options": ["Lucky", "Ancient", "Unlucky"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'cổ xưa'?", "options": ["Ancient", "Lucky", "Superstition"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct form: If you heat ice, it ___.", "options": ["will melted", "melts", "melting"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct form: If you ___ a mirror, you get bad luck.", "options": ["will break", "broke", "break"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which sentence is a zero conditional?", "options": ["If you heat ice, it melts.", "If I had money, I would travel.", "If it rains, I will stay."], "answer": 0 },
+    { "type": "multiple_choice", "question": "'I believe in luck' means:", "options": ["I think luck is a fact.", "I trust that luck exists.", "I want luck."], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'Do you believe in superstitions?' A good answer is:", "options": ["It is blue.", "I am ten.", "Not really."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'I don't believe in ghosts.' mean?", "options": ["Tôi không tin vào ma.", "Tôi sợ ma.", "Tôi đã thấy ma."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

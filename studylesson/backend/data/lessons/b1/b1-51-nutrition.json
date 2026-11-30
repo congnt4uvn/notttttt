@@ -1,0 +1,57 @@
+{
+  "id": "b1-51-nutrition",
+  "level": "B1",
+  "order": 51,
+  "title": "Healthy Eating",
+  "description": "Talk about diet, nutrition and eating habits",
+  "vocabulary": [
+    { "word": "nutrition", "phonetic": "/njuˈtrɪʃn/", "meaning": "dinh dưỡng", "example": "Good nutrition is important." },
+    { "word": "balanced diet", "phonetic": "/ˌbælənst ˈdaɪət/", "meaning": "chế độ ăn cân bằng", "example": "Eat a balanced diet." },
+    { "word": "calorie", "phonetic": "/ˈkæləri/", "meaning": "calo", "example": "This snack has 200 calories." },
+    { "word": "vitamin", "phonetic": "/ˈvɪtəmɪn/", "meaning": "vitamin", "example": "Oranges contain vitamin C." },
+    { "word": "junk food", "phonetic": "/dʒʌŋk fuːd/", "meaning": "đồ ăn vặt kém dinh dưỡng", "example": "Avoid junk food." },
+    { "word": "portion", "phonetic": "/ˈpɔːʃn/", "meaning": "khẩu phần", "example": "Eat smaller portions." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "I eat too much junk food. I'd like to eat more healthily." },
+    { "speaker": "B", "text": "You should eat fewer sweets and drink less soda." },
+    { "speaker": "A", "text": "Is there much sugar in fruit?" },
+    { "speaker": "B", "text": "A little, but fruit also contains a lot of vitamins." }
+  ],
+  "sentences": [
+    { "text": "You should eat fewer sweets and drink less soda.", "meaning": "Bạn nên ăn ít kẹo hơn và uống ít nước ngọt hơn." },
+    { "text": "Fruit contains a lot of vitamins.", "meaning": "Trái cây chứa nhiều vitamin." },
+    { "text": "A balanced diet is good for your health.", "meaning": "Chế độ ăn cân bằng tốt cho sức khỏe." }
+  ],
+  "grammar": [
+    {
+      "title": "Few / fewer and little / less",
+      "explanation": "'Few / fewer' + plural countable nouns. 'Little / less' + uncountable nouns.\n'Few/fewer' cho danh từ đếm được, 'little/less' cho danh từ không đếm được.",
+      "examples": [
+        { "text": "Eat fewer sweets.", "meaning": "Hãy ăn ít kẹo hơn." },
+        { "text": "Drink less soda.", "meaning": "Hãy uống ít nước ngọt hơn." }
+      ]
+    },
+    {
+      "title": "A few / a little vs few / little",
+      "explanation": "'A few / a little' = some (positive). 'Few / little' = almost none (negative).",
+      "examples": [
+        { "text": "I have a few vegetables.", "meaning": "Tôi có một ít rau." },
+        { "text": "There is little time left.", "meaning": "Còn rất ít thời gian." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'dinh dưỡng'?", "options": ["Nutrition", "Calorie", "Vitamin"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which phrase means 'chế độ ăn cân bằng'?", "options": ["Junk food", "Balanced diet", "Portion"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'calo'?", "options": ["Vitamin", "Portion", "Calorie"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which phrase means 'đồ ăn vặt kém dinh dưỡng'?", "options": ["Junk food", "Nutrition", "Vitamin"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct word: Eat ___ sweets.", "options": ["less", "fewer", "little"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct word: Drink ___ soda.", "options": ["fewer", "few", "less"], "answer": 2 },
+    { "type": "multiple_choice", "question": "'There is little time left' means:", "options": ["Almost no time.", "Some time.", "A lot of time."], "answer": 0 },
+    { "type": "multiple_choice", "question": "'I have a few vegetables' means:", "options": ["No vegetables.", "Some vegetables.", "Many vegetables."], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone says: 'I eat too much junk food.' A helpful reply is:", "options": ["It is blue.", "I am ten.", "You should eat more fruit and vegetables."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'A balanced diet is good for your health.' mean?", "options": ["Chế độ ăn cân bằng tốt cho sức khỏe.", "Chế độ ăn kiêng làm bạn yếu.", "Bạn nên ăn nhiều đồ ngọt."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

@@ -1,0 +1,210 @@
+{
+  "id": "c2-19-ai-ethics-advanced",
+  "level": "C2",
+  "order": 19,
+  "title": "Ethics of Autonomous Systems",
+  "description": "Evaluate moral responsibility for machine decisions",
+  "vocabulary": [
+    {
+      "word": "autonomous",
+      "phonetic": "/ɔːˈtɒnəməs/",
+      "meaning": "tự trị, tự động",
+      "example": "Autonomous systems make decisions."
+    },
+    {
+      "word": "culpability",
+      "phonetic": "/ˌkʌlpəˈbɪləti/",
+      "meaning": "trách nhiệm lỗi",
+      "example": "Who bears culpability?"
+    },
+    {
+      "word": "black box",
+      "phonetic": "/blæk bɒks/",
+      "meaning": "hộp đen (không minh bạch)",
+      "example": "AI is often a black box."
+    },
+    {
+      "word": "moral agency",
+      "phonetic": "/ˈmɒrəl ˈeɪdʒənsi/",
+      "meaning": "năng lực đạo đức",
+      "example": "Do machines possess moral agency?"
+    },
+    {
+      "word": "oversight",
+      "phonetic": "/ˈəʊvəsaɪt/",
+      "meaning": "sự giám sát",
+      "example": "Human oversight is essential."
+    },
+    {
+      "word": "unintended consequences",
+      "phonetic": "/ˌʌnɪnˈtendɪd ˈkɒnsɪkwənsɪz/",
+      "meaning": "hệ quả ngoài ý muốn",
+      "example": "Unintended consequences are likely."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "Were machines to possess moral agency, culpability would be far harder to assign."
+    },
+    {
+      "speaker": "B",
+      "text": "Under no circumstances should life-or-death decisions be left entirely to opaque algorithms."
+    },
+    {
+      "speaker": "A",
+      "text": "What worries ethicists is not malice but unintended consequences."
+    },
+    {
+      "speaker": "B",
+      "text": "So opaque are some systems that even their designers cannot explain their outputs."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "Were machines to possess moral agency, culpability would be harder to assign.",
+      "meaning": "Nếu máy móc có năng lực đạo đức, việc quy trách nhiệm sẽ khó hơn nhiều."
+    },
+    {
+      "text": "Under no circumstances should life-or-death decisions be left entirely to algorithms.",
+      "meaning": "Trong mọi trường hợp không được giao hoàn toàn quyết định sinh tử cho thuật toán."
+    },
+    {
+      "text": "So opaque are some systems that even their designers cannot explain their outputs.",
+      "meaning": "Một số hệ thống không minh bạch đến mức ngay cả người thiết kế cũng không giải thích được đầu ra."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Not ... but contrast with what-clause",
+      "explanation": "What worries ethicists is not X but Y.",
+      "examples": [
+        {
+          "text": "What matters is not speed but safety.",
+          "meaning": "Điều quan trọng không phải tốc độ mà là an toàn."
+        },
+        {
+          "text": "What he lacks is not skill but confidence.",
+          "meaning": "Điều anh ấy thiếu không phải kỹ năng mà là sự tự tin."
+        }
+      ]
+    },
+    {
+      "title": "Under no circumstances + inversion",
+      "explanation": "After 'Under no circumstances', use auxiliary + subject.",
+      "examples": [
+        {
+          "text": "Under no circumstances should it be released.",
+          "meaning": "Trong mọi trường hợp không được công bố."
+        },
+        {
+          "text": "On no account may you leave.",
+          "meaning": "Tuyệt đối bạn không được rời đi."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'tự trị, tự động'?",
+      "options": [
+        "autonomous",
+        "culpability",
+        "black box"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'trách nhiệm lỗi'?",
+      "options": [
+        "black box",
+        "culpability",
+        "moral agency"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'hộp đen (không minh bạch)'?",
+      "options": [
+        "moral agency",
+        "oversight",
+        "black box"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'năng lực đạo đức'?",
+      "options": [
+        "moral agency",
+        "oversight",
+        "unintended consequences"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự giám sát'?",
+      "options": [
+        "unintended consequences",
+        "oversight",
+        "autonomous"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'hệ quả ngoài ý muốn'?",
+      "options": [
+        "autonomous",
+        "culpability",
+        "unintended consequences"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: What matters is not speed ___ safety.",
+      "options": [
+        "or",
+        "but",
+        "than"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: Under no circumstances ___ it be released.",
+      "options": [
+        "it should",
+        "must to",
+        "should"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: ___ machines to possess moral agency, culpability would be harder.",
+      "options": [
+        "Were",
+        "Was",
+        "Had"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Human oversight is essential.' mean?",
+      "options": [
+        "Con người không cần giám sát.",
+        "Sự giám sát của con người là thiết yếu.",
+        "Sự giám sát đã bị bỏ."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

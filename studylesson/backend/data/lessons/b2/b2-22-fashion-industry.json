@@ -1,0 +1,210 @@
+{
+  "id": "b2-22-fashion-industry",
+  "level": "B2",
+  "order": 22,
+  "title": "The Fashion Industry",
+  "description": "Discuss fashion trends and their impact",
+  "vocabulary": [
+    {
+      "word": "trend",
+      "phonetic": "/trend/",
+      "meaning": "xu hướng",
+      "example": "It is the latest trend."
+    },
+    {
+      "word": "sustainable fashion",
+      "phonetic": "/səˈsteɪnəbl ˈfæʃn/",
+      "meaning": "thời trang bền vững",
+      "example": "Sustainable fashion is growing."
+    },
+    {
+      "word": "fast fashion",
+      "phonetic": "/fɑːst ˈfæʃn/",
+      "meaning": "thời trang nhanh",
+      "example": "Fast fashion creates waste."
+    },
+    {
+      "word": "designer",
+      "phonetic": "/dɪˈzaɪnə/",
+      "meaning": "nhà thiết kế",
+      "example": "She is a famous designer."
+    },
+    {
+      "word": "second-hand",
+      "phonetic": "/ˈsekənd hænd/",
+      "meaning": "đồ cũ",
+      "example": "I buy second-hand clothes."
+    },
+    {
+      "word": "brand",
+      "phonetic": "/brænd/",
+      "meaning": "thương hiệu",
+      "example": "It is a luxury brand."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "Fast fashion, which is cheap, produces enormous amounts of waste."
+    },
+    {
+      "speaker": "B",
+      "text": "Little is done to reduce it, though more people are buying second-hand clothes."
+    },
+    {
+      "speaker": "A",
+      "text": "Not only is it cheaper, but it is also better for the planet."
+    },
+    {
+      "speaker": "B",
+      "text": "The more consumers demand sustainable fashion, the more brands will change."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "Fast fashion produces enormous amounts of waste.",
+      "meaning": "Thời trang nhanh tạo ra lượng rác khổng lồ."
+    },
+    {
+      "text": "Not only is it cheaper, but it is also better for the planet.",
+      "meaning": "Nó không chỉ rẻ hơn mà còn tốt hơn cho hành tinh."
+    },
+    {
+      "text": "The more consumers demand it, the more brands will change.",
+      "meaning": "Người tiêu dùng đòi hỏi càng nhiều, các thương hiệu càng thay đổi."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "The more ..., the more ...",
+      "explanation": "Use 'the + comparative ..., the + comparative ...' to show two things that change together.",
+      "examples": [
+        {
+          "text": "The more you practice, the better you become.",
+          "meaning": "Càng luyện tập, bạn càng giỏi."
+        },
+        {
+          "text": "The cheaper it is, the more people buy it.",
+          "meaning": "Càng rẻ, càng nhiều người mua."
+        }
+      ]
+    },
+    {
+      "title": "Not only ... but also (inversion)",
+      "explanation": "Start with 'Not only' and invert the verb: Not only is it cheap, but it is also durable.",
+      "examples": [
+        {
+          "text": "Not only is it cheap, but it is also stylish.",
+          "meaning": "Nó không chỉ rẻ mà còn hợp thời trang."
+        },
+        {
+          "text": "Not only did she design it, but she also made it.",
+          "meaning": "Cô ấy không chỉ thiết kế mà còn tự làm."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'xu hướng'?",
+      "options": [
+        "trend",
+        "sustainable fashion",
+        "fast fashion"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'thời trang bền vững'?",
+      "options": [
+        "fast fashion",
+        "sustainable fashion",
+        "designer"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'thời trang nhanh'?",
+      "options": [
+        "designer",
+        "second-hand",
+        "fast fashion"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'nhà thiết kế'?",
+      "options": [
+        "designer",
+        "second-hand",
+        "brand"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'đồ cũ'?",
+      "options": [
+        "brand",
+        "second-hand",
+        "trend"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'thương hiệu'?",
+      "options": [
+        "trend",
+        "sustainable fashion",
+        "brand"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: The ___ you practice, the better you become.",
+      "options": [
+        "most",
+        "more",
+        "much"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: Not only ___ it cheap, but it is also stylish.",
+      "options": [
+        "it is",
+        "does",
+        "is"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: The cheaper it is, the ___ people buy it.",
+      "options": [
+        "more",
+        "most",
+        "many"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Fast fashion creates waste.' mean?",
+      "options": [
+        "Thời trang nhanh giảm rác thải.",
+        "Thời trang nhanh tạo ra rác thải.",
+        "Thời trang nhanh rất đắt."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

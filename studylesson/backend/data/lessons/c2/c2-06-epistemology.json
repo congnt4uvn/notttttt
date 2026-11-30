@@ -1,0 +1,210 @@
+{
+  "id": "c2-06-epistemology",
+  "level": "C2",
+  "order": 6,
+  "title": "Epistemology",
+  "description": "Discuss knowledge, belief and justification",
+  "vocabulary": [
+    {
+      "word": "epistemology",
+      "phonetic": "/ɪˌpɪstɪˈmɒlədʒi/",
+      "meaning": "nhận thức luận",
+      "example": "Epistemology studies knowledge."
+    },
+    {
+      "word": "justified belief",
+      "phonetic": "/ˈdʒʌstɪfaɪd bɪˈliːf/",
+      "meaning": "niềm tin có cơ sở",
+      "example": "Knowledge is justified true belief."
+    },
+    {
+      "word": "skepticism",
+      "phonetic": "/ˈskeptɪsɪzəm/",
+      "meaning": "chủ nghĩa hoài nghi",
+      "example": "Skepticism questions certainty."
+    },
+    {
+      "word": "empirical",
+      "phonetic": "/ɪmˈpɪrɪkl/",
+      "meaning": "thực nghiệm",
+      "example": "Empirical knowledge comes from experience."
+    },
+    {
+      "word": "a priori",
+      "phonetic": "/ˌeɪ praɪˈɔːraɪ/",
+      "meaning": "tiên nghiệm",
+      "example": "Mathematics is often considered a priori."
+    },
+    {
+      "word": "fallible",
+      "phonetic": "/ˈfæləbl/",
+      "meaning": "có thể sai lầm",
+      "example": "Human judgment is fallible."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "That knowledge requires justification is a view few would dispute."
+    },
+    {
+      "speaker": "B",
+      "text": "Be that as it may, skeptics contend that certainty is unattainable."
+    },
+    {
+      "speaker": "A",
+      "text": "So fallible is human judgment that doubt may be the only rational stance."
+    },
+    {
+      "speaker": "B",
+      "text": "Whatever one's stance, the question of justification cannot be evaded."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "That knowledge requires justification is a view few would dispute.",
+      "meaning": "Việc tri thức đòi hỏi sự biện minh là quan điểm ít người phản đối."
+    },
+    {
+      "text": "So fallible is human judgment that doubt may be the only rational stance.",
+      "meaning": "Phán đoán con người dễ sai đến mức nghi ngờ có thể là lập trường duy nhất hợp lý."
+    },
+    {
+      "text": "Whatever one's stance, the question of justification cannot be evaded.",
+      "meaning": "Dù lập trường nào, vấn đề biện minh cũng không thể né tránh."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Nominal that-clauses as subjects",
+      "explanation": "A 'that' clause can be the subject: That knowledge requires justification is widely accepted.",
+      "examples": [
+        {
+          "text": "That he lied is undeniable.",
+          "meaning": "Việc anh ta nói dối là không thể phủ nhận."
+        },
+        {
+          "text": "That truth exists is assumed.",
+          "meaning": "Việc chân lý tồn tại được mặc nhiên thừa nhận."
+        }
+      ]
+    },
+    {
+      "title": "Concessive: be that as it may / whatever",
+      "explanation": "Use these to concede a point before arguing against it.",
+      "examples": [
+        {
+          "text": "Be that as it may, we must act.",
+          "meaning": "Dù vậy, chúng ta vẫn phải hành động."
+        },
+        {
+          "text": "Whatever the cause, the effect is clear.",
+          "meaning": "Dù nguyên nhân là gì, hệ quả rất rõ ràng."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'nhận thức luận'?",
+      "options": [
+        "epistemology",
+        "justified belief",
+        "skepticism"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'niềm tin có cơ sở'?",
+      "options": [
+        "skepticism",
+        "justified belief",
+        "empirical"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'chủ nghĩa hoài nghi'?",
+      "options": [
+        "empirical",
+        "a priori",
+        "skepticism"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'thực nghiệm'?",
+      "options": [
+        "empirical",
+        "a priori",
+        "fallible"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'tiên nghiệm'?",
+      "options": [
+        "fallible",
+        "a priori",
+        "epistemology"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'có thể sai lầm'?",
+      "options": [
+        "epistemology",
+        "justified belief",
+        "fallible"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: ___ he lied is undeniable.",
+      "options": [
+        "What",
+        "That",
+        "Which"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the best phrase: ___, we must act.",
+      "options": [
+        "Because of this",
+        "In order to",
+        "Be that as it may"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: So fallible ___ judgment that doubt is rational.",
+      "options": [
+        "is",
+        "judgment is",
+        "does"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Human judgment is fallible.' mean?",
+      "options": [
+        "Phán đoán của con người luôn đúng.",
+        "Phán đoán của con người có thể sai.",
+        "Con người không thể phán đoán."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

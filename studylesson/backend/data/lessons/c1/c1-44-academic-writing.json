@@ -1,0 +1,210 @@
+{
+  "id": "c1-44-academic-writing",
+  "level": "C1",
+  "order": 44,
+  "title": "Academic Writing",
+  "description": "Write precisely and cautiously in academic style",
+  "vocabulary": [
+    {
+      "word": "thesis statement",
+      "phonetic": "/ˈθiːsɪs ˈsteɪtmənt/",
+      "meaning": "luận điểm chính",
+      "example": "State your thesis clearly."
+    },
+    {
+      "word": "cite",
+      "phonetic": "/saɪt/",
+      "meaning": "trích dẫn",
+      "example": "Always cite your sources."
+    },
+    {
+      "word": "paraphrase",
+      "phonetic": "/ˈpærəfreɪz/",
+      "meaning": "diễn đạt lại",
+      "example": "Paraphrase the passage."
+    },
+    {
+      "word": "plagiarism",
+      "phonetic": "/ˈpleɪdʒərɪzəm/",
+      "meaning": "đạo văn",
+      "example": "Plagiarism is a serious offense."
+    },
+    {
+      "word": "coherent",
+      "phonetic": "/kəʊˈhɪərənt/",
+      "meaning": "mạch lạc",
+      "example": "The argument is coherent."
+    },
+    {
+      "word": "critique",
+      "phonetic": "/krɪˈtiːk/",
+      "meaning": "phê bình",
+      "example": "She wrote a critique."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "It is argued that the thesis is supported by substantial evidence."
+    },
+    {
+      "speaker": "B",
+      "text": "Were sources not cited, the work would constitute plagiarism."
+    },
+    {
+      "speaker": "A",
+      "text": "What a strong essay requires is a coherent argument, not merely a list of facts."
+    },
+    {
+      "speaker": "B",
+      "text": "Not only must claims be supported, but they must also be critically evaluated."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "It is argued that the thesis is supported by substantial evidence.",
+      "meaning": "Có ý kiến cho rằng luận điểm được hỗ trợ bởi bằng chứng đáng kể."
+    },
+    {
+      "text": "Were sources not cited, the work would constitute plagiarism.",
+      "meaning": "Nếu nguồn không được trích dẫn, bài viết sẽ là đạo văn."
+    },
+    {
+      "text": "What a strong essay requires is a coherent argument.",
+      "meaning": "Điều một bài luận mạnh cần là lập luận mạch lạc."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Impersonal passive in academic style",
+      "explanation": "Use 'It is argued / suggested / widely accepted that ...' instead of 'I think'.",
+      "examples": [
+        {
+          "text": "It is widely accepted that ...",
+          "meaning": "Người ta thừa nhận rộng rãi rằng ..."
+        },
+        {
+          "text": "It has been suggested that ...",
+          "meaning": "Có ý kiến cho rằng ..."
+        }
+      ]
+    },
+    {
+      "title": "Hedging verbs: suggest, appear, tend",
+      "explanation": "Use hedging verbs to avoid overstating.",
+      "examples": [
+        {
+          "text": "The results suggest a link.",
+          "meaning": "Kết quả gợi ý một mối liên hệ."
+        },
+        {
+          "text": "This appears to confirm the theory.",
+          "meaning": "Điều này dường như xác nhận lý thuyết."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'luận điểm chính'?",
+      "options": [
+        "thesis statement",
+        "cite",
+        "paraphrase"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'trích dẫn'?",
+      "options": [
+        "paraphrase",
+        "cite",
+        "plagiarism"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'diễn đạt lại'?",
+      "options": [
+        "plagiarism",
+        "coherent",
+        "paraphrase"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'đạo văn'?",
+      "options": [
+        "plagiarism",
+        "coherent",
+        "critique"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'mạch lạc'?",
+      "options": [
+        "critique",
+        "coherent",
+        "thesis statement"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'phê bình'?",
+      "options": [
+        "thesis statement",
+        "cite",
+        "critique"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the best academic phrase: It ___ widely accepted that ...",
+      "options": [
+        "are",
+        "is",
+        "does"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct hedge: The results ___ a link.",
+      "options": [
+        "prove completely",
+        "are sure of",
+        "suggest"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: ___ sources not cited, the work would be plagiarism.",
+      "options": [
+        "Were",
+        "Was",
+        "Had"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Always cite your sources.' mean?",
+      "options": [
+        "Đừng bao giờ trích dẫn.",
+        "Luôn trích dẫn nguồn của bạn.",
+        "Hãy giấu nguồn."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

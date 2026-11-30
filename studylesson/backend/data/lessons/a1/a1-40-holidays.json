@@ -1,0 +1,57 @@
+{
+  "id": "a1-40-holidays",
+  "level": "A1",
+  "order": 40,
+  "title": "Holidays",
+  "description": "Talk about holidays and what you do on them",
+  "vocabulary": [
+    { "word": "holiday", "phonetic": "/ˈhɒlədeɪ/", "meaning": "ngày lễ, kỳ nghỉ", "example": "Tet is a big holiday." },
+    { "word": "Christmas", "phonetic": "/ˈkrɪsməs/", "meaning": "Giáng sinh", "example": "We celebrate Christmas in December." },
+    { "word": "beach", "phonetic": "/biːtʃ/", "meaning": "bãi biển", "example": "We go to the beach." },
+    { "word": "travel", "phonetic": "/ˈtrævl/", "meaning": "đi du lịch", "example": "I love to travel." },
+    { "word": "family", "phonetic": "/ˈfæməli/", "meaning": "gia đình", "example": "I am with my family." },
+    { "word": "happy", "phonetic": "/ˈhæpi/", "meaning": "vui vẻ", "example": "We are happy on holiday." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "What do you do on holiday?" },
+    { "speaker": "B", "text": "I go to the beach with my family." },
+    { "speaker": "A", "text": "Do you like Tet?" },
+    { "speaker": "B", "text": "Yes, I love it. It is my favorite holiday." }
+  ],
+  "sentences": [
+    { "text": "I go to the beach with my family.", "meaning": "Tôi đi biển với gia đình." },
+    { "text": "Tet is my favorite holiday.", "meaning": "Tết là ngày lễ yêu thích của tôi." },
+    { "text": "We are happy on holiday.", "meaning": "Chúng tôi vui vẻ trong kỳ nghỉ." }
+  ],
+  "grammar": [
+    {
+      "title": "With + person",
+      "explanation": "Use 'with + person' to say who you do something with.",
+      "examples": [
+        { "text": "I travel with my family.", "meaning": "Tôi đi du lịch với gia đình." },
+        { "text": "She plays with her friends.", "meaning": "Cô ấy chơi với bạn bè." }
+      ]
+    },
+    {
+      "title": "Go to + place",
+      "explanation": "Use 'go to + place' to say where you go: go to the beach, go to school.",
+      "examples": [
+        { "text": "We go to the beach in summer.", "meaning": "Chúng tôi đi biển vào mùa hè." },
+        { "text": "They go to Hanoi.", "meaning": "Họ đi Hà Nội." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'ngày lễ, kỳ nghỉ'?", "options": ["Holiday", "Beach", "Travel"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'bãi biển'?", "options": ["Travel", "Beach", "Family"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'đi du lịch'?", "options": ["Beach", "Family", "Travel"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'gia đình'?", "options": ["Family", "Holiday", "Beach"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'Giáng sinh'?", "options": ["Holiday", "Christmas", "Travel"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct word: I go ___ the beach.", "options": ["at", "in", "to"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct word: I travel ___ my family.", "options": ["with", "on", "of"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which sentence is correct?", "options": ["I go beach.", "I go to the beach.", "I go at the beach."], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'What do you do on holiday?' The best answer is:", "options": ["It is blue.", "I am ten.", "I go to the beach with my family."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'Tet is my favorite holiday.' mean?", "options": ["Tết là ngày lễ yêu thích của tôi.", "Tôi không thích Tết.", "Tết ở tháng Hai."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

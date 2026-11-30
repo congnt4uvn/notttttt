@@ -1,0 +1,57 @@
+{
+  "id": "b1-11-food-culture",
+  "level": "B1",
+  "order": 11,
+  "title": "Food and Culture",
+  "description": "Describe food from different cultures and how it is made",
+  "vocabulary": [
+    { "word": "cuisine", "phonetic": "/kwɪˈziːn/", "meaning": "ẩm thực", "example": "Vietnamese cuisine is famous around the world." },
+    { "word": "traditional", "phonetic": "/trəˈdɪʃənl/", "meaning": "truyền thống", "example": "Pho is a traditional dish." },
+    { "word": "spicy", "phonetic": "/ˈspaɪsi/", "meaning": "cay", "example": "This soup is very spicy." },
+    { "word": "flavor", "phonetic": "/ˈfleɪvər/", "meaning": "hương vị", "example": "I love the flavor of fresh herbs." },
+    { "word": "prepare", "phonetic": "/prɪˈpeər/", "meaning": "chuẩn bị", "example": "She prepares the meal in the morning." },
+    { "word": "local", "phonetic": "/ˈləʊkl/", "meaning": "địa phương", "example": "We eat local food." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "What is your favorite traditional dish?" },
+    { "speaker": "B", "text": "Pho. It is made with rice noodles and beef broth." },
+    { "speaker": "A", "text": "Is it spicy?" },
+    { "speaker": "B", "text": "Not at all. It is so tasty that I eat it every week." }
+  ],
+  "sentences": [
+    { "text": "Pho is made with rice noodles and beef broth.", "meaning": "Phở được làm từ bánh phở và nước dùng bò." },
+    { "text": "It is so tasty that I eat it every week.", "meaning": "Nó ngon đến nỗi tuần nào tôi cũng ăn." },
+    { "text": "Vietnamese cuisine is famous around the world.", "meaning": "Ẩm thực Việt Nam nổi tiếng khắp thế giới." }
+  ],
+  "grammar": [
+    {
+      "title": "Passive voice to describe how food is made",
+      "explanation": "Use 'is / are + past participle' to describe a process: Pho is made with ..., Rice is grown in ...",
+      "examples": [
+        { "text": "Rice is grown in the Mekong Delta.", "meaning": "Lúa gạo được trồng ở đồng bằng sông Cửu Long." },
+        { "text": "The soup is cooked for several hours.", "meaning": "Món súp được nấu trong vài giờ." }
+      ]
+    },
+    {
+      "title": "So ... that / such ... that",
+      "explanation": "Use 'so + adjective + that' and 'such + (a) + adjective + noun + that' to show a result.\nDùng để nói về kết quả.",
+      "examples": [
+        { "text": "The soup was so hot that I couldn't eat it.", "meaning": "Món súp nóng đến nỗi tôi không ăn được." },
+        { "text": "It was such a good meal that we ate everything.", "meaning": "Đó là bữa ăn ngon đến nỗi chúng tôi ăn hết." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'ẩm thực'?", "options": ["Cuisine", "Flavor", "Local"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'truyền thống'?", "options": ["Spicy", "Traditional", "Local"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'cay'?", "options": ["Flavor", "Local", "Spicy"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'hương vị'?", "options": ["Flavor", "Prepare", "Cuisine"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'địa phương'?", "options": ["Spicy", "Local", "Traditional"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct passive: Rice ___ in the Mekong Delta.", "options": ["grows", "grow", "is grown"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct word: The soup was ___ hot that I couldn't eat it.", "options": ["so", "such", "too much"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct word: It was ___ a good meal that we ate everything.", "options": ["so", "such", "very that"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'What is your favorite traditional dish?' A good answer is:", "options": ["It is blue.", "I am ten.", "Pho. It is made with rice noodles and beef broth."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'Vietnamese cuisine is famous around the world.' mean?", "options": ["Ẩm thực Việt Nam nổi tiếng khắp thế giới.", "Ẩm thực Việt Nam chỉ phổ biến ở Việt Nam.", "Ẩm thực Việt Nam rất cay."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

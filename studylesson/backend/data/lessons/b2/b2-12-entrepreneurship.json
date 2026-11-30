@@ -1,0 +1,210 @@
+{
+  "id": "b2-12-entrepreneurship",
+  "level": "B2",
+  "order": 12,
+  "title": "Entrepreneurship",
+  "description": "Discuss starting and running a business",
+  "vocabulary": [
+    {
+      "word": "startup",
+      "phonetic": "/ˈstɑːtʌp/",
+      "meaning": "công ty khởi nghiệp",
+      "example": "She founded a tech startup."
+    },
+    {
+      "word": "investor",
+      "phonetic": "/ɪnˈvestə/",
+      "meaning": "nhà đầu tư",
+      "example": "We need an investor."
+    },
+    {
+      "word": "profit",
+      "phonetic": "/ˈprɒfɪt/",
+      "meaning": "lợi nhuận",
+      "example": "The company made a profit."
+    },
+    {
+      "word": "venture",
+      "phonetic": "/ˈventʃə/",
+      "meaning": "dự án kinh doanh mạo hiểm",
+      "example": "It was a risky venture."
+    },
+    {
+      "word": "launch",
+      "phonetic": "/lɔːntʃ/",
+      "meaning": "ra mắt",
+      "example": "They launched the product in May."
+    },
+    {
+      "word": "competitor",
+      "phonetic": "/kəmˈpetɪtə/",
+      "meaning": "đối thủ cạnh tranh",
+      "example": "Our main competitor lowered its prices."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "She launched her startup after having worked for a bank for ten years."
+    },
+    {
+      "speaker": "B",
+      "text": "Not having had any investors, she had to rely on her own savings."
+    },
+    {
+      "speaker": "A",
+      "text": "Had she failed, she would have gone back to banking."
+    },
+    {
+      "speaker": "B",
+      "text": "Fortunately, the venture turned out to be profitable."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "She launched her startup after having worked for a bank.",
+      "meaning": "Cô ấy ra mắt công ty khởi nghiệp sau khi đã làm việc cho ngân hàng."
+    },
+    {
+      "text": "Having no investors, she used her savings.",
+      "meaning": "Không có nhà đầu tư, cô ấy dùng tiền tiết kiệm."
+    },
+    {
+      "text": "Had she failed, she would have gone back to banking.",
+      "meaning": "Nếu thất bại, cô ấy đã quay lại làm ngân hàng."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Perfect participle clauses",
+      "explanation": "Use 'having + past participle' to show an action finished before the main action: Having studied law, he opened a firm.",
+      "examples": [
+        {
+          "text": "Having saved enough money, he started a business.",
+          "meaning": "Sau khi tiết kiệm đủ tiền, anh ấy bắt đầu kinh doanh."
+        },
+        {
+          "text": "Not having had experience, she took a course.",
+          "meaning": "Vì chưa có kinh nghiệm, cô ấy học một khóa học."
+        }
+      ]
+    },
+    {
+      "title": "Inverted third conditional",
+      "explanation": "In formal English: Had + subject + past participle, ... = If + subject + had + past participle, ...",
+      "examples": [
+        {
+          "text": "Had I known, I would have invested.",
+          "meaning": "Nếu tôi biết, tôi đã đầu tư."
+        },
+        {
+          "text": "Had they failed, they would have stopped.",
+          "meaning": "Nếu họ thất bại, họ đã dừng lại."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'công ty khởi nghiệp'?",
+      "options": [
+        "startup",
+        "investor",
+        "profit"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'nhà đầu tư'?",
+      "options": [
+        "profit",
+        "investor",
+        "venture"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'lợi nhuận'?",
+      "options": [
+        "venture",
+        "launch",
+        "profit"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'dự án kinh doanh mạo hiểm'?",
+      "options": [
+        "venture",
+        "launch",
+        "competitor"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'ra mắt'?",
+      "options": [
+        "competitor",
+        "launch",
+        "startup"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'đối thủ cạnh tranh'?",
+      "options": [
+        "startup",
+        "investor",
+        "competitor"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: ___ saved enough money, he started a business.",
+      "options": [
+        "Had to",
+        "Having",
+        "To have"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: ___ I known, I would have invested.",
+      "options": [
+        "Have",
+        "If had",
+        "Had"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: Not ___ had experience, she took a course.",
+      "options": [
+        "having",
+        "have",
+        "had"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'The venture turned out to be profitable.' mean?",
+      "options": [
+        "Dự án bị lỗ.",
+        "Dự án hóa ra có lãi.",
+        "Dự án bị hủy."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

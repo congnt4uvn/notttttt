@@ -1,0 +1,57 @@
+{
+  "id": "a1-06-days-week",
+  "level": "A1",
+  "order": 6,
+  "title": "Days of the Week",
+  "description": "Learn the days of the week and talk about your week",
+  "vocabulary": [
+    { "word": "Monday", "phonetic": "/ˈmʌndeɪ/", "meaning": "thứ Hai", "example": "I go to work on Monday." },
+    { "word": "Wednesday", "phonetic": "/ˈwenzdeɪ/", "meaning": "thứ Tư", "example": "We have English class on Wednesday." },
+    { "word": "Friday", "phonetic": "/ˈfraɪdeɪ/", "meaning": "thứ Sáu", "example": "I am happy on Friday." },
+    { "word": "Saturday", "phonetic": "/ˈsætədeɪ/", "meaning": "thứ Bảy", "example": "I visit my family on Saturday." },
+    { "word": "Sunday", "phonetic": "/ˈsʌndeɪ/", "meaning": "Chủ nhật", "example": "I rest on Sunday." },
+    { "word": "weekend", "phonetic": "/ˌwiːkˈend/", "meaning": "cuối tuần", "example": "I play football at the weekend." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "What day is it today?" },
+    { "speaker": "B", "text": "It is Friday." },
+    { "speaker": "A", "text": "What do you do on Saturday?" },
+    { "speaker": "B", "text": "I visit my family on Saturday." }
+  ],
+  "sentences": [
+    { "text": "Today is Monday.", "meaning": "Hôm nay là thứ Hai." },
+    { "text": "I have English class on Wednesday.", "meaning": "Tôi có lớp tiếng Anh vào thứ Tư." },
+    { "text": "I like the weekend.", "meaning": "Tôi thích cuối tuần." }
+  ],
+  "grammar": [
+    {
+      "title": "On + day",
+      "explanation": "Use 'on' before a day of the week. Days always start with a capital letter.\nDùng 'on' trước thứ trong tuần. Tên thứ luôn viết hoa chữ cái đầu.",
+      "examples": [
+        { "text": "I work on Monday.", "meaning": "Tôi đi làm vào thứ Hai." },
+        { "text": "She rests on Sunday.", "meaning": "Cô ấy nghỉ vào Chủ nhật." }
+      ]
+    },
+    {
+      "title": "What day is it today?",
+      "explanation": "Use this question to ask the day. Answer with 'It is + day' or 'Today is + day'.",
+      "examples": [
+        { "text": "What day is it today?", "meaning": "Hôm nay là thứ mấy?" },
+        { "text": "It is Friday.", "meaning": "Hôm nay là thứ Sáu." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'thứ Hai'?", "options": ["Monday", "Friday", "Sunday"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'thứ Tư'?", "options": ["Saturday", "Wednesday", "Monday"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'thứ Sáu'?", "options": ["Sunday", "Monday", "Friday"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'thứ Bảy'?", "options": ["Saturday", "Sunday", "Friday"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'Chủ nhật'?", "options": ["Wednesday", "Sunday", "Monday"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'cuối tuần'?", "options": ["Today", "Morning", "Weekend"], "answer": 2 },
+    { "type": "multiple_choice", "question": "I have English class ___ Wednesday.", "options": ["on", "in", "at"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which sentence is written correctly?", "options": ["I work on monday.", "I work on Monday.", "I work in Monday."], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'What day is it today?' The best answer is:", "options": ["I am ten.", "It is blue.", "It is Friday."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'I like the weekend.' mean?", "options": ["Tôi thích cuối tuần.", "Tôi thích thứ Hai.", "Tôi thích ngày hôm nay."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

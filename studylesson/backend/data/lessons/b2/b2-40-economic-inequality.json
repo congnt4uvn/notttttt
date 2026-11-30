@@ -1,0 +1,210 @@
+{
+  "id": "b2-40-economic-inequality",
+  "level": "B2",
+  "order": 40,
+  "title": "Economic Inequality",
+  "description": "Discuss wealth gaps and possible solutions",
+  "vocabulary": [
+    {
+      "word": "wealth",
+      "phonetic": "/welθ/",
+      "meaning": "của cải",
+      "example": "Wealth is unevenly distributed."
+    },
+    {
+      "word": "poverty",
+      "phonetic": "/ˈpɒvəti/",
+      "meaning": "nghèo đói",
+      "example": "Poverty affects millions."
+    },
+    {
+      "word": "distribute",
+      "phonetic": "/dɪˈstrɪbjuːt/",
+      "meaning": "phân phối",
+      "example": "Resources should be fairly distributed."
+    },
+    {
+      "word": "tax",
+      "phonetic": "/tæks/",
+      "meaning": "thuế",
+      "example": "Higher taxes on the rich."
+    },
+    {
+      "word": "welfare",
+      "phonetic": "/ˈwelfeə/",
+      "meaning": "phúc lợi",
+      "example": "The welfare system helps the poor."
+    },
+    {
+      "word": "gap",
+      "phonetic": "/ɡæp/",
+      "meaning": "khoảng cách",
+      "example": "The gap between rich and poor is growing."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "The gap between rich and poor is widening."
+    },
+    {
+      "speaker": "B",
+      "text": "It is argued that higher taxes on wealth would reduce inequality."
+    },
+    {
+      "speaker": "A",
+      "text": "Were wealth distributed more fairly, fewer people would live in poverty."
+    },
+    {
+      "speaker": "B",
+      "text": "That said, whoever proposes a solution must consider the consequences."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "The gap between rich and poor is widening.",
+      "meaning": "Khoảng cách giàu nghèo đang rộng ra."
+    },
+    {
+      "text": "Higher taxes on wealth would reduce inequality.",
+      "meaning": "Thuế cao hơn đánh vào của cải sẽ giảm bất bình đẳng."
+    },
+    {
+      "text": "Whoever proposes a solution must consider the consequences.",
+      "meaning": "Ai đưa ra giải pháp cũng phải xem xét hệ quả."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Comparative structures: the + comparative",
+      "explanation": "Use 'the + comparative ..., the + comparative ...'.",
+      "examples": [
+        {
+          "text": "The richer they are, the less they pay.",
+          "meaning": "Họ càng giàu thì càng trả ít."
+        },
+        {
+          "text": "The wider the gap, the greater the tension.",
+          "meaning": "Khoảng cách càng rộng, căng thẳng càng lớn."
+        }
+      ]
+    },
+    {
+      "title": "That said / even so",
+      "explanation": "Use 'That said' or 'Even so' to introduce a counterpoint.",
+      "examples": [
+        {
+          "text": "It's costly. That said, it's necessary.",
+          "meaning": "Nó tốn kém. Dù vậy, nó cần thiết."
+        },
+        {
+          "text": "It's unpopular; even so, it works.",
+          "meaning": "Nó không được ưa chuộng; dù vậy nó hiệu quả."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'của cải'?",
+      "options": [
+        "wealth",
+        "poverty",
+        "distribute"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'nghèo đói'?",
+      "options": [
+        "distribute",
+        "poverty",
+        "tax"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'phân phối'?",
+      "options": [
+        "tax",
+        "welfare",
+        "distribute"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'thuế'?",
+      "options": [
+        "tax",
+        "welfare",
+        "gap"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'phúc lợi'?",
+      "options": [
+        "gap",
+        "welfare",
+        "wealth"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'khoảng cách'?",
+      "options": [
+        "wealth",
+        "poverty",
+        "gap"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: The ___ the gap, the greater the tension.",
+      "options": [
+        "widest",
+        "wider",
+        "wide"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the best phrase: It's costly. ___, it's necessary.",
+      "options": [
+        "Because",
+        "So",
+        "That said"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: The richer they are, the ___ they pay.",
+      "options": [
+        "less",
+        "least",
+        "little"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Poverty affects millions.' mean?",
+      "options": [
+        "Nghèo đói không còn tồn tại.",
+        "Nghèo đói ảnh hưởng đến hàng triệu người.",
+        "Nghèo đói chỉ ảnh hưởng vài người."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

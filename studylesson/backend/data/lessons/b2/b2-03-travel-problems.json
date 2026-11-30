@@ -1,0 +1,57 @@
+{
+  "id": "b2-03-travel-problems",
+  "level": "B2",
+  "order": 3,
+  "title": "Travel Problems and Complaints",
+  "description": "Explain problems and make polite complaints",
+  "vocabulary": [
+    { "word": "delay", "phonetic": "/dɪˈleɪ/", "meaning": "sự chậm trễ", "example": "There was a two-hour delay." },
+    { "word": "refund", "phonetic": "/ˈriːfʌnd/", "meaning": "tiền hoàn lại", "example": "I would like a refund, please." },
+    { "word": "complain", "phonetic": "/kəmˈpleɪn/", "meaning": "phàn nàn", "example": "I want to complain about the service." },
+    { "word": "apologize", "phonetic": "/əˈpɒlədʒaɪz/", "meaning": "xin lỗi", "example": "We apologize for the inconvenience." },
+    { "word": "compensation", "phonetic": "/ˌkɒmpenˈseɪʃn/", "meaning": "tiền bồi thường", "example": "The airline offered us compensation." },
+    { "word": "inconvenience", "phonetic": "/ˌɪnkənˈviːniəns/", "meaning": "sự bất tiện", "example": "Sorry for the inconvenience." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "Excuse me, my flight was delayed for three hours." },
+    { "speaker": "B", "text": "I apologize for the inconvenience. How can I help?" },
+    { "speaker": "A", "text": "I would like to know if I could get a refund." },
+    { "speaker": "B", "text": "I will check what the airline can offer you." }
+  ],
+  "sentences": [
+    { "text": "I would like to complain about the service.", "meaning": "Tôi muốn phàn nàn về dịch vụ." },
+    { "text": "I was wondering if I could get a refund.", "meaning": "Tôi không biết liệu tôi có thể được hoàn tiền không." },
+    { "text": "We apologize for the delay.", "meaning": "Chúng tôi xin lỗi vì sự chậm trễ." }
+  ],
+  "grammar": [
+    {
+      "title": "Indirect questions",
+      "explanation": "Use indirect questions to be more polite. The word order is the same as a statement.\nCâu hỏi gián tiếp lịch sự hơn, trật tự từ như câu khẳng định.",
+      "examples": [
+        { "text": "Could you tell me where the desk is?", "meaning": "Bạn có thể cho tôi biết quầy ở đâu không?" },
+        { "text": "I was wondering if I could get a refund.", "meaning": "Tôi không biết liệu tôi có thể được hoàn tiền không." }
+      ]
+    },
+    {
+      "title": "Apologizing and responding",
+      "explanation": "I apologize for + noun / -ing. Response: That's all right. / It doesn't matter.",
+      "examples": [
+        { "text": "I apologize for the delay.", "meaning": "Tôi xin lỗi vì sự chậm trễ." },
+        { "text": "I am sorry for being late.", "meaning": "Tôi xin lỗi vì đến muộn." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'sự chậm trễ'?", "options": ["Delay", "Refund", "Complain"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'tiền hoàn lại'?", "options": ["Delay", "Refund", "Apologize"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'phàn nàn'?", "options": ["Apologize", "Refund", "Complain"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'xin lỗi'?", "options": ["Apologize", "Complain", "Delay"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which is a polite indirect question?", "options": ["Where is the desk?", "Could you tell me where the desk is?", "Where the desk is you tell me?"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct word order: Could you tell me ___?", "options": ["where is the bank", "where the is bank", "where the bank is"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct form: I apologize ___ the delay.", "options": ["for", "of", "about to"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct form: I am sorry for ___ late.", "options": ["be", "being", "to be"], "answer": 1 },
+    { "type": "multiple_choice", "question": "An airline says: 'We apologize for the inconvenience.' A polite reply is:", "options": ["It is blue.", "I am ten.", "That's all right, but I would like a refund."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'I would like to complain about the service.' mean?", "options": ["Tôi muốn phàn nàn về dịch vụ.", "Tôi muốn khen dịch vụ.", "Tôi muốn đặt dịch vụ."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

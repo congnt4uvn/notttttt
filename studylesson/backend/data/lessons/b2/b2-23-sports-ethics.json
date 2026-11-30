@@ -1,0 +1,210 @@
+{
+  "id": "b2-23-sports-ethics",
+  "level": "B2",
+  "order": 23,
+  "title": "Ethics in Sport",
+  "description": "Discuss fair play, doping and professional sport",
+  "vocabulary": [
+    {
+      "word": "doping",
+      "phonetic": "/ˈdəʊpɪŋ/",
+      "meaning": "sử dụng chất kích thích",
+      "example": "Doping is banned."
+    },
+    {
+      "word": "fair play",
+      "phonetic": "/feə pleɪ/",
+      "meaning": "chơi đẹp",
+      "example": "Fair play matters."
+    },
+    {
+      "word": "referee",
+      "phonetic": "/ˌrefəˈriː/",
+      "meaning": "trọng tài",
+      "example": "The referee made a mistake."
+    },
+    {
+      "word": "sponsor",
+      "phonetic": "/ˈspɒnsə/",
+      "meaning": "nhà tài trợ",
+      "example": "The club has a sponsor."
+    },
+    {
+      "word": "disqualify",
+      "phonetic": "/dɪsˈkwɒlɪfaɪ/",
+      "meaning": "loại khỏi cuộc thi",
+      "example": "He was disqualified."
+    },
+    {
+      "word": "integrity",
+      "phonetic": "/ɪnˈteɡrəti/",
+      "meaning": "sự liêm chính",
+      "example": "Sport depends on integrity."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "The athlete was disqualified for doping."
+    },
+    {
+      "speaker": "B",
+      "text": "He ought to have been banned for life. He can't be allowed to compete again."
+    },
+    {
+      "speaker": "A",
+      "text": "Had the referee noticed earlier, the match would have been stopped."
+    },
+    {
+      "speaker": "B",
+      "text": "What matters most is integrity, not just winning."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "The athlete was disqualified for doping.",
+      "meaning": "Vận động viên bị loại vì doping."
+    },
+    {
+      "text": "He ought to have been banned for life.",
+      "meaning": "Lẽ ra anh ta phải bị cấm thi đấu suốt đời."
+    },
+    {
+      "text": "What matters most is integrity.",
+      "meaning": "Điều quan trọng nhất là sự liêm chính."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Ought to have + past participle",
+      "explanation": "Use 'ought to have' for something that should have been done in the past.",
+      "examples": [
+        {
+          "text": "You ought to have told me.",
+          "meaning": "Lẽ ra bạn nên nói với tôi."
+        },
+        {
+          "text": "They ought to have checked.",
+          "meaning": "Lẽ ra họ nên kiểm tra."
+        }
+      ]
+    },
+    {
+      "title": "Passive with modals",
+      "explanation": "Use 'can't / must / should + be + past participle'.",
+      "examples": [
+        {
+          "text": "He can't be allowed to compete.",
+          "meaning": "Không thể cho phép anh ta thi đấu."
+        },
+        {
+          "text": "Rules must be followed.",
+          "meaning": "Các quy tắc phải được tuân thủ."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sử dụng chất kích thích'?",
+      "options": [
+        "doping",
+        "fair play",
+        "referee"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'chơi đẹp'?",
+      "options": [
+        "referee",
+        "fair play",
+        "sponsor"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'trọng tài'?",
+      "options": [
+        "sponsor",
+        "disqualify",
+        "referee"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'nhà tài trợ'?",
+      "options": [
+        "sponsor",
+        "disqualify",
+        "integrity"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'loại khỏi cuộc thi'?",
+      "options": [
+        "integrity",
+        "disqualify",
+        "doping"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự liêm chính'?",
+      "options": [
+        "doping",
+        "fair play",
+        "integrity"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: You ought to ___ told me.",
+      "options": [
+        "had",
+        "have",
+        "has"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: Rules must ___ followed.",
+      "options": [
+        "been",
+        "being",
+        "be"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: He ___ be allowed to compete again. (not permitted)",
+      "options": [
+        "can't",
+        "mustn't to",
+        "doesn't"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Sport depends on integrity.' mean?",
+      "options": [
+        "Thể thao không cần luật.",
+        "Thể thao phụ thuộc vào sự liêm chính.",
+        "Thể thao chỉ cần chiến thắng."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

@@ -1,0 +1,210 @@
+{
+  "id": "b2-10-urban-planning",
+  "level": "B2",
+  "order": 10,
+  "title": "Urban Planning",
+  "description": "Discuss how cities are designed and improved",
+  "vocabulary": [
+    {
+      "word": "infrastructure",
+      "phonetic": "/ˈɪnfrəstrʌktʃə/",
+      "meaning": "cơ sở hạ tầng",
+      "example": "The city needs better infrastructure."
+    },
+    {
+      "word": "zoning",
+      "phonetic": "/ˈzəʊnɪŋ/",
+      "meaning": "quy hoạch phân vùng",
+      "example": "Zoning laws control land use."
+    },
+    {
+      "word": "sprawl",
+      "phonetic": "/sprɔːl/",
+      "meaning": "sự mở rộng lan tràn",
+      "example": "Urban sprawl damages farmland."
+    },
+    {
+      "word": "pedestrian",
+      "phonetic": "/pəˈdestriən/",
+      "meaning": "người đi bộ",
+      "example": "The street is for pedestrians only."
+    },
+    {
+      "word": "regenerate",
+      "phonetic": "/rɪˈdʒenəreɪt/",
+      "meaning": "tái thiết, phục hồi",
+      "example": "They plan to regenerate the old district."
+    },
+    {
+      "word": "green space",
+      "phonetic": "/ɡriːn speɪs/",
+      "meaning": "không gian xanh",
+      "example": "Green spaces improve quality of life."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "Our city's infrastructure needs to be upgraded."
+    },
+    {
+      "speaker": "B",
+      "text": "It is being upgraded as we speak. A new tram line is being built."
+    },
+    {
+      "speaker": "A",
+      "text": "I'd like to see more green spaces too."
+    },
+    {
+      "speaker": "B",
+      "text": "More parks are bound to be created if the plan is approved."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "A new tram line is being built.",
+      "meaning": "Một tuyến tàu điện mới đang được xây dựng."
+    },
+    {
+      "text": "The old district is going to be regenerated.",
+      "meaning": "Khu phố cũ sắp được tái thiết."
+    },
+    {
+      "text": "More parks are bound to be created.",
+      "meaning": "Chắc chắn sẽ có thêm nhiều công viên được tạo ra."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Passive with modals and continuous forms",
+      "explanation": "Use 'is / are being + past participle' for actions in progress and 'modal + be + past participle' for possibilities and necessities.",
+      "examples": [
+        {
+          "text": "The road is being repaired.",
+          "meaning": "Con đường đang được sửa."
+        },
+        {
+          "text": "The plan must be approved first.",
+          "meaning": "Kế hoạch phải được phê duyệt trước."
+        }
+      ]
+    },
+    {
+      "title": "Be bound to / be likely to",
+      "explanation": "Use 'be bound to + verb' for something that is certain to happen.",
+      "examples": [
+        {
+          "text": "Prices are bound to rise.",
+          "meaning": "Giá chắc chắn sẽ tăng."
+        },
+        {
+          "text": "It is likely to be approved.",
+          "meaning": "Nó có khả năng được phê duyệt."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'cơ sở hạ tầng'?",
+      "options": [
+        "infrastructure",
+        "zoning",
+        "sprawl"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'quy hoạch phân vùng'?",
+      "options": [
+        "sprawl",
+        "zoning",
+        "pedestrian"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự mở rộng lan tràn'?",
+      "options": [
+        "pedestrian",
+        "regenerate",
+        "sprawl"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'người đi bộ'?",
+      "options": [
+        "pedestrian",
+        "regenerate",
+        "green space"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'tái thiết, phục hồi'?",
+      "options": [
+        "green space",
+        "regenerate",
+        "infrastructure"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'không gian xanh'?",
+      "options": [
+        "infrastructure",
+        "zoning",
+        "green space"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: A new tram line ___ at the moment.",
+      "options": [
+        "is built",
+        "is being built",
+        "builds"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: The plan must ___ approved first.",
+      "options": [
+        "been",
+        "being",
+        "be"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the best phrase: Prices ___ to rise. (certain)",
+      "options": [
+        "are bound",
+        "are bounding",
+        "will bound"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Green spaces improve quality of life.' mean?",
+      "options": [
+        "Không gian xanh làm tăng giá nhà.",
+        "Không gian xanh cải thiện chất lượng cuộc sống.",
+        "Không gian xanh gây ô nhiễm."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

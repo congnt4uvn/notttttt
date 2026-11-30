@@ -1,0 +1,210 @@
+{
+  "id": "c1-23-cross-cultural-communication",
+  "level": "C1",
+  "order": 23,
+  "title": "Cross-Cultural Communication",
+  "description": "Navigate cultural differences in communication",
+  "vocabulary": [
+    {
+      "word": "high-context",
+      "phonetic": "/haɪ ˈkɒntekst/",
+      "meaning": "văn hóa giao tiếp ngữ cảnh cao",
+      "example": "Japan is a high-context culture."
+    },
+    {
+      "word": "directness",
+      "phonetic": "/dɪˈrektnəs/",
+      "meaning": "sự thẳng thắn",
+      "example": "Directness is valued in some cultures."
+    },
+    {
+      "word": "etiquette",
+      "phonetic": "/ˈetɪket/",
+      "meaning": "phép xã giao",
+      "example": "Business etiquette varies."
+    },
+    {
+      "word": "taboo",
+      "phonetic": "/təˈbuː/",
+      "meaning": "điều cấm kỵ",
+      "example": "That topic is taboo."
+    },
+    {
+      "word": "misinterpret",
+      "phonetic": "/ˌmɪsɪnˈtɜːprɪt/",
+      "meaning": "hiểu sai",
+      "example": "Gestures can be misinterpreted."
+    },
+    {
+      "word": "adapt",
+      "phonetic": "/əˈdæpt/",
+      "meaning": "thích nghi",
+      "example": "Learn to adapt."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "What is considered polite in one culture may be misinterpreted in another."
+    },
+    {
+      "speaker": "B",
+      "text": "Were more people aware of etiquette differences, fewer misunderstandings would occur."
+    },
+    {
+      "speaker": "A",
+      "text": "So subtle can gestures be that they are easily misread."
+    },
+    {
+      "speaker": "B",
+      "text": "It is important that visitors adapt to local customs."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "What is considered polite in one culture may be misinterpreted in another.",
+      "meaning": "Điều được coi là lịch sự ở văn hóa này có thể bị hiểu sai ở văn hóa khác."
+    },
+    {
+      "text": "So subtle can gestures be that they are easily misread.",
+      "meaning": "Cử chỉ tinh tế đến mức dễ bị đọc sai."
+    },
+    {
+      "text": "It is important that visitors adapt to local customs.",
+      "meaning": "Điều quan trọng là du khách thích nghi với phong tục địa phương."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "What-clauses as subjects",
+      "explanation": "A 'what' clause can be a full subject: What is polite varies.",
+      "examples": [
+        {
+          "text": "What offends one person may amuse another.",
+          "meaning": "Điều xúc phạm người này có thể làm người khác thích thú."
+        },
+        {
+          "text": "What matters is respect.",
+          "meaning": "Điều quan trọng là sự tôn trọng."
+        }
+      ]
+    },
+    {
+      "title": "So + adjective + can/be + subject + that",
+      "explanation": "So subtle can gestures be that ...",
+      "examples": [
+        {
+          "text": "So complex is it that experts differ.",
+          "meaning": "Nó phức tạp đến mức các chuyên gia bất đồng."
+        },
+        {
+          "text": "So vast are the differences that errors occur.",
+          "meaning": "Sự khác biệt lớn đến mức xảy ra sai sót."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'văn hóa giao tiếp ngữ cảnh cao'?",
+      "options": [
+        "high-context",
+        "directness",
+        "etiquette"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự thẳng thắn'?",
+      "options": [
+        "etiquette",
+        "directness",
+        "taboo"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'phép xã giao'?",
+      "options": [
+        "taboo",
+        "misinterpret",
+        "etiquette"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'điều cấm kỵ'?",
+      "options": [
+        "taboo",
+        "misinterpret",
+        "adapt"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'hiểu sai'?",
+      "options": [
+        "adapt",
+        "misinterpret",
+        "high-context"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'thích nghi'?",
+      "options": [
+        "high-context",
+        "directness",
+        "adapt"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: ___ offends one person may amuse another.",
+      "options": [
+        "That",
+        "What",
+        "Which"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: So complex ___ it that experts differ.",
+      "options": [
+        "it is",
+        "does",
+        "is"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: It is important that visitors ___ to local customs.",
+      "options": [
+        "adapt",
+        "adapts",
+        "adapting"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'That topic is taboo.' mean?",
+      "options": [
+        "Chủ đề đó rất thú vị.",
+        "Chủ đề đó là điều cấm kỵ.",
+        "Chủ đề đó đã lỗi thời."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

@@ -1,0 +1,210 @@
+{
+  "id": "b2-29-public-health",
+  "level": "B2",
+  "order": 29,
+  "title": "Public Health",
+  "description": "Discuss prevention, vaccination and healthcare systems",
+  "vocabulary": [
+    {
+      "word": "epidemic",
+      "phonetic": "/ˌepɪˈdemɪk/",
+      "meaning": "dịch bệnh",
+      "example": "The epidemic spread quickly."
+    },
+    {
+      "word": "vaccination",
+      "phonetic": "/ˌvæksɪˈneɪʃn/",
+      "meaning": "sự tiêm chủng",
+      "example": "Vaccination protects communities."
+    },
+    {
+      "word": "prevention",
+      "phonetic": "/prɪˈvenʃn/",
+      "meaning": "sự phòng ngừa",
+      "example": "Prevention is better than cure."
+    },
+    {
+      "word": "outbreak",
+      "phonetic": "/ˈaʊtbreɪk/",
+      "meaning": "sự bùng phát",
+      "example": "There was an outbreak of flu."
+    },
+    {
+      "word": "healthcare",
+      "phonetic": "/ˈhelθkeə/",
+      "meaning": "chăm sóc sức khỏe",
+      "example": "Healthcare should be accessible."
+    },
+    {
+      "word": "immune",
+      "phonetic": "/ɪˈmjuːn/",
+      "meaning": "miễn dịch",
+      "example": "She is immune to the virus."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "Vaccination is considered to be one of the greatest achievements of medicine."
+    },
+    {
+      "speaker": "B",
+      "text": "It is thought that millions of lives have been saved by it."
+    },
+    {
+      "speaker": "A",
+      "text": "Were vaccines not available, outbreaks would be far more common."
+    },
+    {
+      "speaker": "B",
+      "text": "Prevention is far better than cure, so everyone is advised to get vaccinated."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "Vaccination is considered to be one of the greatest achievements of medicine.",
+      "meaning": "Tiêm chủng được xem là một trong những thành tựu lớn nhất của y học."
+    },
+    {
+      "text": "Millions of lives have been saved.",
+      "meaning": "Hàng triệu sinh mạng đã được cứu."
+    },
+    {
+      "text": "Everyone is advised to get vaccinated.",
+      "meaning": "Mọi người được khuyến cáo nên tiêm phòng."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Passive with reporting verbs",
+      "explanation": "Use 'is considered / thought / said to be ...' to report general opinion.",
+      "examples": [
+        {
+          "text": "It is considered to be safe.",
+          "meaning": "Nó được coi là an toàn."
+        },
+        {
+          "text": "It is thought that the virus spread fast.",
+          "meaning": "Người ta cho rằng virus lây nhanh."
+        }
+      ]
+    },
+    {
+      "title": "Present perfect passive",
+      "explanation": "Use 'have / has been + past participle' for completed actions with present relevance.",
+      "examples": [
+        {
+          "text": "Millions of lives have been saved.",
+          "meaning": "Hàng triệu sinh mạng đã được cứu."
+        },
+        {
+          "text": "The disease has been eliminated.",
+          "meaning": "Căn bệnh đã được loại trừ."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'dịch bệnh'?",
+      "options": [
+        "epidemic",
+        "vaccination",
+        "prevention"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự tiêm chủng'?",
+      "options": [
+        "prevention",
+        "vaccination",
+        "outbreak"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự phòng ngừa'?",
+      "options": [
+        "outbreak",
+        "healthcare",
+        "prevention"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự bùng phát'?",
+      "options": [
+        "outbreak",
+        "healthcare",
+        "immune"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'chăm sóc sức khỏe'?",
+      "options": [
+        "immune",
+        "healthcare",
+        "epidemic"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'miễn dịch'?",
+      "options": [
+        "epidemic",
+        "vaccination",
+        "immune"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: Millions of lives have ___ saved.",
+      "options": [
+        "be",
+        "been",
+        "being"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: It is ___ to be safe.",
+      "options": [
+        "consider",
+        "considering",
+        "considered"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: Everyone is ___ to get vaccinated.",
+      "options": [
+        "advised",
+        "advise",
+        "advising"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Prevention is better than cure.' mean?",
+      "options": [
+        "Chữa bệnh hơn phòng bệnh.",
+        "Phòng bệnh hơn chữa bệnh.",
+        "Không cần phòng bệnh."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

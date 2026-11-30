@@ -1,0 +1,57 @@
+{
+  "id": "b1-15-music-arts",
+  "level": "B1",
+  "order": 15,
+  "title": "Music and Arts",
+  "description": "Talk about music, art and cultural events",
+  "vocabulary": [
+    { "word": "concert", "phonetic": "/ˈkɒnsət/", "meaning": "buổi hòa nhạc", "example": "We went to a concert last night." },
+    { "word": "exhibition", "phonetic": "/ˌeksɪˈbɪʃn/", "meaning": "triển lãm", "example": "There is a photo exhibition in town." },
+    { "word": "painting", "phonetic": "/ˈpeɪntɪŋ/", "meaning": "bức tranh", "example": "This painting is beautiful." },
+    { "word": "musician", "phonetic": "/mjuˈzɪʃn/", "meaning": "nhạc sĩ, nhạc công", "example": "He is a talented musician." },
+    { "word": "talented", "phonetic": "/ˈtæləntɪd/", "meaning": "tài năng", "example": "She is a talented painter." },
+    { "word": "perform", "phonetic": "/pəˈfɔːm/", "meaning": "biểu diễn", "example": "The band performs every Friday." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "Listening to live music is my favorite thing to do." },
+    { "speaker": "B", "text": "I enjoy going to exhibitions more." },
+    { "speaker": "A", "text": "Have you been to the new art exhibition?" },
+    { "speaker": "B", "text": "Not yet, but I am looking forward to seeing it." }
+  ],
+  "sentences": [
+    { "text": "Listening to live music is my favorite thing to do.", "meaning": "Nghe nhạc sống là việc yêu thích nhất của tôi." },
+    { "text": "I am looking forward to seeing the exhibition.", "meaning": "Tôi đang mong chờ được xem triển lãm." },
+    { "text": "She is good at painting.", "meaning": "Cô ấy vẽ giỏi." }
+  ],
+  "grammar": [
+    {
+      "title": "Gerund as subject and after prepositions",
+      "explanation": "The -ing form can be the subject of a sentence and can follow a preposition.\nDạng V-ing có thể làm chủ ngữ và đứng sau giới từ.",
+      "examples": [
+        { "text": "Painting is relaxing.", "meaning": "Vẽ tranh thật thư giãn." },
+        { "text": "She is good at singing.", "meaning": "Cô ấy hát giỏi." }
+      ]
+    },
+    {
+      "title": "Look forward to + -ing",
+      "explanation": "In 'look forward to', 'to' is a preposition, so the next verb ends in -ing.",
+      "examples": [
+        { "text": "I am looking forward to meeting you.", "meaning": "Tôi mong được gặp bạn." },
+        { "text": "We are looking forward to the concert.", "meaning": "Chúng tôi mong chờ buổi hòa nhạc." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'buổi hòa nhạc'?", "options": ["Concert", "Exhibition", "Painting"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'triển lãm'?", "options": ["Concert", "Exhibition", "Musician"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'bức tranh'?", "options": ["Concert", "Talented", "Painting"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'tài năng'?", "options": ["Talented", "Musician", "Perform"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'biểu diễn'?", "options": ["Concert", "Perform", "Painting"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct form: ___ is relaxing.", "options": ["Paint", "To painting", "Painting"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct form: She is good at ___.", "options": ["singing", "sing", "to sing"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct form: I am looking forward to ___ you.", "options": ["meet", "meeting", "met"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'Have you been to the new art exhibition?' A good answer is:", "options": ["It is blue.", "I am ten.", "Not yet, but I am looking forward to seeing it."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'She is good at painting.' mean?", "options": ["Cô ấy vẽ giỏi.", "Cô ấy thích tranh.", "Cô ấy bán tranh."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

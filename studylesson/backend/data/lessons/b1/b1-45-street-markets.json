@@ -1,0 +1,57 @@
+{
+  "id": "b1-45-street-markets",
+  "level": "B1",
+  "order": 45,
+  "title": "Markets and Bargaining",
+  "description": "Shop at a market and negotiate prices",
+  "vocabulary": [
+    { "word": "bargain", "phonetic": "/ˈbɑːɡɪn/", "meaning": "mặc cả; món hời", "example": "It was a real bargain." },
+    { "word": "fresh", "phonetic": "/freʃ/", "meaning": "tươi", "example": "The vegetables are fresh." },
+    { "word": "stall", "phonetic": "/stɔːl/", "meaning": "quầy hàng", "example": "She has a fruit stall." },
+    { "word": "vendor", "phonetic": "/ˈvendə/", "meaning": "người bán hàng", "example": "The vendor was friendly." },
+    { "word": "reasonable", "phonetic": "/ˈriːznəbl/", "meaning": "hợp lý", "example": "The price is reasonable." },
+    { "word": "give a discount", "phonetic": "/ɡɪv ə ˈdɪskaʊnt/", "meaning": "giảm giá", "example": "Can you give me a discount?" }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "How much are these mangoes?" },
+    { "speaker": "B", "text": "They are twenty thousand a kilo. They're the freshest in the market." },
+    { "speaker": "A", "text": "That's a bit expensive. Could you give me a discount if I buy two kilos?" },
+    { "speaker": "B", "text": "All right. I'll sell them for thirty-five thousand." }
+  ],
+  "sentences": [
+    { "text": "They are the freshest mangoes in the market.", "meaning": "Đó là những quả xoài tươi nhất trong chợ." },
+    { "text": "Could you give me a discount if I buy two kilos?", "meaning": "Bạn có thể giảm giá nếu tôi mua hai ký không?" },
+    { "text": "That's a bit expensive.", "meaning": "Cái đó hơi đắt." }
+  ],
+  "grammar": [
+    {
+      "title": "Superlatives with 'in' and 'of'",
+      "explanation": "Use 'the + superlative + in + place' and 'the + superlative + of + group'.",
+      "examples": [
+        { "text": "This is the cheapest stall in the market.", "meaning": "Đây là quầy rẻ nhất trong chợ." },
+        { "text": "She is the friendliest of all the vendors.", "meaning": "Cô ấy thân thiện nhất trong tất cả những người bán." }
+      ]
+    },
+    {
+      "title": "Negotiating with first conditional",
+      "explanation": "Use 'If I buy ..., will you ...?' or 'Could you ... if I ...?' to negotiate a deal.",
+      "examples": [
+        { "text": "If I buy three, will you give me a discount?", "meaning": "Nếu tôi mua ba cái, bạn có giảm giá không?" },
+        { "text": "Could you lower the price if I pay in cash?", "meaning": "Bạn có thể giảm giá nếu tôi trả tiền mặt không?" }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'món hời; mặc cả'?", "options": ["Bargain", "Stall", "Vendor"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'quầy hàng'?", "options": ["Vendor", "Stall", "Fresh"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'người bán hàng'?", "options": ["Stall", "Fresh", "Vendor"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'hợp lý'?", "options": ["Reasonable", "Fresh", "Bargain"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct form: This is the ___ stall in the market.", "options": ["cheaper", "cheapest", "most cheap"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct word: She is the friendliest ___ all the vendors.", "options": ["in", "than", "of"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct form: If I buy three, ___ you give me a discount?", "options": ["will", "would to", "do"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which sentence is a polite way to bargain?", "options": ["Too expensive!", "Could you lower the price if I pay in cash?", "Give discount."], "answer": 1 },
+    { "type": "multiple_choice", "question": "A vendor says: 'They're twenty thousand a kilo.' A good reply is:", "options": ["It is blue.", "I am ten.", "That's a bit expensive. Could you give me a discount?"], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'That's a bit expensive.' mean?", "options": ["Cái đó hơi đắt.", "Cái đó rất rẻ.", "Cái đó miễn phí."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

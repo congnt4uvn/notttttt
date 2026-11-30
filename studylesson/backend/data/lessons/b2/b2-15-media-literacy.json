@@ -1,0 +1,210 @@
+{
+  "id": "b2-15-media-literacy",
+  "level": "B2",
+  "order": 15,
+  "title": "Media Literacy",
+  "description": "Evaluate sources and spot misleading information",
+  "vocabulary": [
+    {
+      "word": "source",
+      "phonetic": "/sɔːs/",
+      "meaning": "nguồn",
+      "example": "Check the source."
+    },
+    {
+      "word": "fact-check",
+      "phonetic": "/ˈfækt tʃek/",
+      "meaning": "kiểm chứng thông tin",
+      "example": "Always fact-check a story."
+    },
+    {
+      "word": "misleading",
+      "phonetic": "/mɪsˈliːdɪŋ/",
+      "meaning": "gây hiểu lầm",
+      "example": "The headline is misleading."
+    },
+    {
+      "word": "clickbait",
+      "phonetic": "/ˈklɪkbeɪt/",
+      "meaning": "tiêu đề giật gân câu view",
+      "example": "Beware of clickbait."
+    },
+    {
+      "word": "credible",
+      "phonetic": "/ˈkredəbl/",
+      "meaning": "đáng tin",
+      "example": "Is the site credible?"
+    },
+    {
+      "word": "propaganda",
+      "phonetic": "/ˌprɒpəˈɡændə/",
+      "meaning": "tuyên truyền",
+      "example": "It was political propaganda."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "It is claimed that the video is real."
+    },
+    {
+      "speaker": "B",
+      "text": "It has been shown to be fake. The source can't be trusted."
+    },
+    {
+      "speaker": "A",
+      "text": "I should have checked before sharing it."
+    },
+    {
+      "speaker": "B",
+      "text": "Never share anything without fact-checking it first."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "It is claimed that the video is real.",
+      "meaning": "Người ta khẳng định video là thật."
+    },
+    {
+      "text": "The video has been shown to be fake.",
+      "meaning": "Video đã bị chứng minh là giả."
+    },
+    {
+      "text": "I should have checked before sharing it.",
+      "meaning": "Lẽ ra tôi nên kiểm tra trước khi chia sẻ."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Reporting verbs with passive",
+      "explanation": "Use 'It is claimed / reported / believed that ...' to report information without naming who said it.",
+      "examples": [
+        {
+          "text": "It is reported that prices will rise.",
+          "meaning": "Có thông tin rằng giá sẽ tăng."
+        },
+        {
+          "text": "He is believed to be innocent.",
+          "meaning": "Anh ta được cho là vô tội."
+        }
+      ]
+    },
+    {
+      "title": "Should have + past participle",
+      "explanation": "Use 'should have' for regret or criticism about the past.",
+      "examples": [
+        {
+          "text": "You should have asked first.",
+          "meaning": "Lẽ ra bạn nên hỏi trước."
+        },
+        {
+          "text": "They shouldn't have published it.",
+          "meaning": "Lẽ ra họ không nên đăng nó."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'nguồn'?",
+      "options": [
+        "source",
+        "fact-check",
+        "misleading"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'kiểm chứng thông tin'?",
+      "options": [
+        "misleading",
+        "fact-check",
+        "clickbait"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'gây hiểu lầm'?",
+      "options": [
+        "clickbait",
+        "credible",
+        "misleading"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'tiêu đề giật gân câu view'?",
+      "options": [
+        "clickbait",
+        "credible",
+        "propaganda"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'đáng tin'?",
+      "options": [
+        "propaganda",
+        "credible",
+        "source"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'tuyên truyền'?",
+      "options": [
+        "source",
+        "fact-check",
+        "propaganda"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: It ___ claimed that the video is real.",
+      "options": [
+        "are",
+        "is",
+        "does"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: He is believed ___ innocent.",
+      "options": [
+        "being",
+        "be to",
+        "to be"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: You should ___ asked first.",
+      "options": [
+        "have",
+        "had",
+        "has"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Never share anything without fact-checking it.' mean?",
+      "options": [
+        "Hãy chia sẻ mọi thứ.",
+        "Đừng bao giờ chia sẻ gì khi chưa kiểm chứng.",
+        "Hãy kiểm chứng sau khi chia sẻ."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

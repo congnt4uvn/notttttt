@@ -1,0 +1,57 @@
+{
+  "id": "b1-28-time-management",
+  "level": "B1",
+  "order": 28,
+  "title": "Time Management",
+  "description": "Talk about schedules, deadlines and managing your day",
+  "vocabulary": [
+    { "word": "schedule", "phonetic": "/ˈskedʒuːl/", "meaning": "lịch trình", "example": "I have a busy schedule today." },
+    { "word": "priority", "phonetic": "/praɪˈɒrəti/", "meaning": "ưu tiên", "example": "Health is my top priority." },
+    { "word": "procrastinate", "phonetic": "/prəˈkræstɪneɪt/", "meaning": "trì hoãn", "example": "I often procrastinate when I'm tired." },
+    { "word": "on time", "phonetic": "/ɒn taɪm/", "meaning": "đúng giờ", "example": "Please arrive on time." },
+    { "word": "waste time", "phonetic": "/weɪst taɪm/", "meaning": "lãng phí thời gian", "example": "Don't waste time on social media." },
+    { "word": "organize", "phonetic": "/ˈɔːɡənaɪz/", "meaning": "sắp xếp, tổ chức", "example": "I organize my day in the morning." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "I never have enough time to finish my work." },
+    { "speaker": "B", "text": "Have you tried making a to-do list?" },
+    { "speaker": "A", "text": "No, but I'm used to doing everything at the last minute." },
+    { "speaker": "B", "text": "You'd better organize your tasks by priority. It will save you time." }
+  ],
+  "sentences": [
+    { "text": "I never have enough time to finish my work.", "meaning": "Tôi không bao giờ có đủ thời gian để hoàn thành công việc." },
+    { "text": "You'd better organize your tasks by priority.", "meaning": "Tốt hơn hết bạn nên sắp xếp công việc theo thứ tự ưu tiên." },
+    { "text": "Don't waste time on things that aren't important.", "meaning": "Đừng lãng phí thời gian vào những việc không quan trọng." }
+  ],
+  "grammar": [
+    {
+      "title": "Enough + noun / adjective + enough",
+      "explanation": "Use 'enough + noun' (enough time) and 'adjective + enough' (fast enough). Add 'to + verb' to say what is possible.\nEnough đứng trước danh từ và sau tính từ.",
+      "examples": [
+        { "text": "I don't have enough time to cook.", "meaning": "Tôi không có đủ thời gian để nấu ăn." },
+        { "text": "She isn't fast enough to catch the bus.", "meaning": "Cô ấy không đủ nhanh để bắt kịp xe buýt." }
+      ]
+    },
+    {
+      "title": "Too + adjective + to",
+      "explanation": "Use 'too + adjective + to + verb' to say something is more than needed and prevents an action.",
+      "examples": [
+        { "text": "I'm too tired to study tonight.", "meaning": "Tôi quá mệt để học tối nay." },
+        { "text": "It's too late to call him.", "meaning": "Đã quá muộn để gọi anh ấy." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'lịch trình'?", "options": ["Schedule", "Priority", "Organize"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'ưu tiên'?", "options": ["Schedule", "Priority", "Procrastinate"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'trì hoãn'?", "options": ["Organize", "Schedule", "Procrastinate"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which phrase means 'đúng giờ'?", "options": ["On time", "Waste time", "Priority"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which phrase means 'lãng phí thời gian'?", "options": ["On time", "Waste time", "Organize"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct word: I don't have ___ time to cook.", "options": ["too", "very", "enough"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct word: She isn't fast ___ to catch the bus.", "options": ["enough", "too", "much"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct word: I'm ___ tired to study tonight.", "options": ["enough", "too", "so much"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone says: 'I never have enough time.' A helpful reply is:", "options": ["It is blue.", "I am ten.", "Have you tried making a to-do list?"], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'It's too late to call him.' mean?", "options": ["Đã quá muộn để gọi anh ấy.", "Vẫn còn sớm để gọi anh ấy.", "Bạn nên gọi anh ấy ngay."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

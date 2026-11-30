@@ -1,0 +1,210 @@
+{
+  "id": "c2-30-music-criticism",
+  "level": "C2",
+  "order": 30,
+  "title": "Music Criticism",
+  "description": "Describe and evaluate musical works with precision",
+  "vocabulary": [
+    {
+      "word": "timbre",
+      "phonetic": "/ˈtæmbə/",
+      "meaning": "âm sắc",
+      "example": "The timbre of the cello is warm."
+    },
+    {
+      "word": "crescendo",
+      "phonetic": "/krɪˈʃendəʊ/",
+      "meaning": "nhạc tăng dần",
+      "example": "The piece builds to a crescendo."
+    },
+    {
+      "word": "motif",
+      "phonetic": "/məʊˈtiːf/",
+      "meaning": "mô-típ",
+      "example": "A recurring motif unifies the symphony."
+    },
+    {
+      "word": "virtuosic",
+      "phonetic": "/ˌvɜːtʃuˈɒsɪk/",
+      "meaning": "điêu luyện",
+      "example": "A virtuosic performance."
+    },
+    {
+      "word": "dissonance",
+      "phonetic": "/ˈdɪsənəns/",
+      "meaning": "sự bất hòa âm",
+      "example": "The composer exploits dissonance."
+    },
+    {
+      "word": "orchestration",
+      "phonetic": "/ˌɔːkɪˈstreɪʃn/",
+      "meaning": "phối khí",
+      "example": "The orchestration is lush."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "What lends the symphony its coherence is a single recurring motif."
+    },
+    {
+      "speaker": "B",
+      "text": "Not only is the performance virtuosic, but it is also profoundly moving."
+    },
+    {
+      "speaker": "A",
+      "text": "So skillfully does the composer exploit dissonance that tension is almost unbearable."
+    },
+    {
+      "speaker": "B",
+      "text": "Rarely does orchestration achieve such luminous clarity."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "What lends the symphony its coherence is a single recurring motif.",
+      "meaning": "Điều tạo nên sự mạch lạc cho bản giao hưởng là một mô-típ lặp lại."
+    },
+    {
+      "text": "Not only is the performance virtuosic, but it is profoundly moving.",
+      "meaning": "Màn trình diễn không chỉ điêu luyện mà còn xúc động sâu sắc."
+    },
+    {
+      "text": "Rarely does orchestration achieve such luminous clarity.",
+      "meaning": "Hiếm khi phối khí đạt được sự trong sáng rực rỡ như vậy."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Evaluative adjectives and adverbs",
+      "explanation": "Use precise evaluative language: luminous, searing, understated, masterful, deftly, hauntingly.",
+      "examples": [
+        {
+          "text": "The melody is hauntingly beautiful.",
+          "meaning": "Giai điệu đẹp đến ám ảnh."
+        },
+        {
+          "text": "She plays with understated elegance.",
+          "meaning": "Cô ấy chơi với sự thanh lịch kín đáo."
+        }
+      ]
+    },
+    {
+      "title": "So + adverb + does + subject + that",
+      "explanation": "Inversion with 'so + adverb' for emphasis.",
+      "examples": [
+        {
+          "text": "So deftly does she play that it seems effortless.",
+          "meaning": "Cô ấy chơi khéo léo đến mức dường như dễ dàng."
+        },
+        {
+          "text": "So tightly is it structured that nothing is wasted.",
+          "meaning": "Nó được cấu trúc chặt chẽ đến mức không có gì thừa."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'âm sắc'?",
+      "options": [
+        "timbre",
+        "crescendo",
+        "motif"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'nhạc tăng dần'?",
+      "options": [
+        "motif",
+        "crescendo",
+        "virtuosic"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'mô-típ'?",
+      "options": [
+        "virtuosic",
+        "dissonance",
+        "motif"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'điêu luyện'?",
+      "options": [
+        "virtuosic",
+        "dissonance",
+        "orchestration"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự bất hòa âm'?",
+      "options": [
+        "orchestration",
+        "dissonance",
+        "timbre"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'phối khí'?",
+      "options": [
+        "timbre",
+        "crescendo",
+        "orchestration"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: What lends the symphony its coherence ___ a recurring motif.",
+      "options": [
+        "are",
+        "is",
+        "be"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: So deftly ___ she play that it seems effortless.",
+      "options": [
+        "she does",
+        "is",
+        "does"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: Not only ___ the performance virtuosic, but moving.",
+      "options": [
+        "is",
+        "the performance is",
+        "does"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'The orchestration is lush.' mean?",
+      "options": [
+        "Phối khí nghèo nàn.",
+        "Phối khí phong phú, giàu có.",
+        "Không có phối khí."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

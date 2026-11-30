@@ -1,0 +1,57 @@
+{
+  "id": "b1-16-personal-finance",
+  "level": "B1",
+  "order": 16,
+  "title": "Personal Finance",
+  "description": "Talk about budgeting, saving and wishes",
+  "vocabulary": [
+    { "word": "budget", "phonetic": "/ˈbʌdʒɪt/", "meaning": "ngân sách", "example": "I make a monthly budget." },
+    { "word": "income", "phonetic": "/ˈɪnkʌm/", "meaning": "thu nhập", "example": "My income is not high." },
+    { "word": "expense", "phonetic": "/ɪkˈspens/", "meaning": "chi phí", "example": "Rent is my biggest expense." },
+    { "word": "debt", "phonetic": "/det/", "meaning": "khoản nợ", "example": "He is in debt." },
+    { "word": "afford", "phonetic": "/əˈfɔːd/", "meaning": "có đủ khả năng chi trả", "example": "I can't afford a new car." },
+    { "word": "invest", "phonetic": "/ɪnˈvest/", "meaning": "đầu tư", "example": "She invests in a small business." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "I wish I could afford a new laptop." },
+    { "speaker": "B", "text": "Why don't you make a budget and save a little each month?" },
+    { "speaker": "A", "text": "I should. If only I didn't spend so much on food." },
+    { "speaker": "B", "text": "Try to track your expenses. It really helps." }
+  ],
+  "sentences": [
+    { "text": "I wish I could afford a new laptop.", "meaning": "Ước gì tôi đủ tiền mua laptop mới." },
+    { "text": "Rent is my biggest expense.", "meaning": "Tiền thuê nhà là khoản chi lớn nhất của tôi." },
+    { "text": "It is important to track your expenses.", "meaning": "Điều quan trọng là theo dõi các khoản chi tiêu." }
+  ],
+  "grammar": [
+    {
+      "title": "Wish + past simple",
+      "explanation": "Use 'wish + past simple' to talk about things you want to be different now.\nDùng 'wish + quá khứ đơn' để ước điều trái với hiện tại.",
+      "examples": [
+        { "text": "I wish I had more free time.", "meaning": "Ước gì tôi có nhiều thời gian rảnh hơn." },
+        { "text": "I wish I could afford a bigger house.", "meaning": "Ước gì tôi đủ tiền mua nhà lớn hơn." }
+      ]
+    },
+    {
+      "title": "It is important to + verb",
+      "explanation": "Use 'It is + adjective + to + verb' to give opinions about actions.",
+      "examples": [
+        { "text": "It is important to save money.", "meaning": "Tiết kiệm tiền là điều quan trọng." },
+        { "text": "It is difficult to live on a low income.", "meaning": "Sống với thu nhập thấp rất khó khăn." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'ngân sách'?", "options": ["Budget", "Income", "Expense"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'thu nhập'?", "options": ["Expense", "Income", "Debt"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'chi phí'?", "options": ["Income", "Debt", "Expense"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'khoản nợ'?", "options": ["Debt", "Budget", "Invest"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'đầu tư'?", "options": ["Afford", "Invest", "Expense"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct form: I wish I ___ more free time.", "options": ["have", "will have", "had"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct form: I wish I ___ afford a bigger house.", "options": ["could", "can", "will"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct form: It is important ___ money.", "options": ["save", "to save", "saved"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone says: 'I wish I could afford a new laptop.' A helpful reply is:", "options": ["It is blue.", "I am ten.", "Why don't you make a budget and save a little each month?"], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'Rent is my biggest expense.' mean?", "options": ["Tiền thuê nhà là khoản chi lớn nhất của tôi.", "Tiền thuê nhà là thu nhập của tôi.", "Tôi không trả tiền thuê nhà."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

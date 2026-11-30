@@ -1,0 +1,57 @@
+{
+  "id": "b1-48-repairs",
+  "level": "B1",
+  "order": 48,
+  "title": "Repairs and Services",
+  "description": "Talk about getting things repaired using have something done",
+  "vocabulary": [
+    { "word": "repair", "phonetic": "/rɪˈpeər/", "meaning": "sửa chữa", "example": "I need to repair my bike." },
+    { "word": "broken", "phonetic": "/ˈbrəʊkən/", "meaning": "bị hỏng", "example": "My phone is broken." },
+    { "word": "mechanic", "phonetic": "/məˈkænɪk/", "meaning": "thợ máy", "example": "The mechanic fixed my car." },
+    { "word": "plumber", "phonetic": "/ˈplʌmə/", "meaning": "thợ sửa ống nước", "example": "We called a plumber." },
+    { "word": "service", "phonetic": "/ˈsɜːvɪs/", "meaning": "bảo dưỡng", "example": "My car needs a service." },
+    { "word": "estimate", "phonetic": "/ˈestɪmət/", "meaning": "báo giá ước tính", "example": "Can I have an estimate?" }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "My laptop is broken. I'm going to have it repaired." },
+    { "speaker": "B", "text": "Where will you have it fixed?" },
+    { "speaker": "A", "text": "At the service center near my house. I had my phone repaired there last year." },
+    { "speaker": "B", "text": "Ask for an estimate first." }
+  ],
+  "sentences": [
+    { "text": "I'm going to have my laptop repaired.", "meaning": "Tôi sẽ mang laptop đi sửa." },
+    { "text": "I had my phone repaired last year.", "meaning": "Năm ngoái tôi đã mang điện thoại đi sửa." },
+    { "text": "Ask for an estimate first.", "meaning": "Hãy hỏi báo giá trước." }
+  ],
+  "grammar": [
+    {
+      "title": "Have + object + past participle",
+      "explanation": "Use 'have something done' when someone else does a service for you. The structure is: have + object + past participle.\nDùng 'have something done' khi nhờ người khác làm giúp.",
+      "examples": [
+        { "text": "I had my hair cut yesterday.", "meaning": "Hôm qua tôi đã đi cắt tóc." },
+        { "text": "She is having her car serviced.", "meaning": "Cô ấy đang mang xe đi bảo dưỡng." }
+      ]
+    },
+    {
+      "title": "Do it yourself vs have it done",
+      "explanation": "'I repaired my bike' = I did it myself. 'I had my bike repaired' = someone else did it.",
+      "examples": [
+        { "text": "I painted the wall myself.", "meaning": "Tôi tự sơn tường." },
+        { "text": "We had the wall painted.", "meaning": "Chúng tôi thuê người sơn tường." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'sửa chữa'?", "options": ["Repair", "Broken", "Estimate"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'bị hỏng'?", "options": ["Repair", "Broken", "Plumber"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'thợ máy'?", "options": ["Plumber", "Service", "Mechanic"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'báo giá ước tính'?", "options": ["Estimate", "Service", "Repair"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct form: I had my hair ___ yesterday.", "options": ["cut", "cutting", "to cut"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct form: She is having her car ___.", "options": ["service", "serviced", "servicing"], "answer": 1 },
+    { "type": "multiple_choice", "question": "'We had the wall painted' means:", "options": ["We painted it ourselves.", "We didn't paint it.", "Someone else painted it for us."], "answer": 2 },
+    { "type": "multiple_choice", "question": "'I fixed my bike myself' means:", "options": ["I did it on my own.", "Someone fixed it.", "I sold it."], "answer": 0 },
+    { "type": "multiple_choice", "question": "Someone says: 'My laptop is broken.' A helpful reply is:", "options": ["It is blue.", "I am ten.", "Have it repaired at the service center."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'Ask for an estimate first.' mean?", "options": ["Hãy hỏi báo giá trước.", "Hãy sửa nó ngay.", "Hãy mua cái mới."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

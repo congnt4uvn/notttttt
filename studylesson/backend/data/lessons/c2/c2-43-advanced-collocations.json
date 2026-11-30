@@ -1,0 +1,210 @@
+{
+  "id": "c2-43-advanced-collocations",
+  "level": "C2",
+  "order": 43,
+  "title": "Advanced Collocations",
+  "description": "Use natural, precise word combinations",
+  "vocabulary": [
+    {
+      "word": "inherent risk",
+      "phonetic": "/ɪnˈhɪərənt rɪsk/",
+      "meaning": "rủi ro vốn có",
+      "example": "There is an inherent risk in investing."
+    },
+    {
+      "word": "sweeping generalization",
+      "phonetic": "/ˈswiːpɪŋ ˌdʒenrəlaɪˈzeɪʃn/",
+      "meaning": "sự khái quát hóa tràn lan",
+      "example": "Avoid sweeping generalizations."
+    },
+    {
+      "word": "wholeheartedly agree",
+      "phonetic": "/ˌhəʊlˈhɑːtɪdli əˈɡriː/",
+      "meaning": "hoàn toàn đồng ý",
+      "example": "I wholeheartedly agree."
+    },
+    {
+      "word": "rigorous scrutiny",
+      "phonetic": "/ˈrɪɡərəs ˈskruːtəni/",
+      "meaning": "sự xem xét nghiêm ngặt",
+      "example": "The plan faced rigorous scrutiny."
+    },
+    {
+      "word": "vested interest",
+      "phonetic": "/ˈvestɪd ˈɪntrəst/",
+      "meaning": "lợi ích gắn liền",
+      "example": "He has a vested interest."
+    },
+    {
+      "word": "a foregone conclusion",
+      "phonetic": "/ə fɔːˈɡɒn kənˈkluːʒn/",
+      "meaning": "kết luận đã định sẵn",
+      "example": "The result was a foregone conclusion."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "To say that all politicians are corrupt is a sweeping generalization."
+    },
+    {
+      "speaker": "B",
+      "text": "I wholeheartedly agree that the plan must undergo rigorous scrutiny."
+    },
+    {
+      "speaker": "A",
+      "text": "There is an inherent risk in any venture, though some stand to gain a great deal."
+    },
+    {
+      "speaker": "B",
+      "text": "With so many people holding a vested interest, the outcome was a foregone conclusion."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "To say that all politicians are corrupt is a sweeping generalization.",
+      "meaning": "Nói rằng mọi chính trị gia đều tham nhũng là một sự khái quát hóa tràn lan."
+    },
+    {
+      "text": "I wholeheartedly agree the plan must undergo rigorous scrutiny.",
+      "meaning": "Tôi hoàn toàn đồng ý kế hoạch phải được xem xét nghiêm ngặt."
+    },
+    {
+      "text": "The outcome was a foregone conclusion.",
+      "meaning": "Kết quả là một kết luận đã định sẵn."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Strong collocations",
+      "explanation": "Some words naturally go together: heavy rain, deeply concerned, make a decision, rigorous scrutiny, wholeheartedly agree.",
+      "examples": [
+        {
+          "text": "It was heavily criticized.",
+          "meaning": "Nó bị chỉ trích nặng nề."
+        },
+        {
+          "text": "She is deeply committed.",
+          "meaning": "Cô ấy cam kết sâu sắc."
+        }
+      ]
+    },
+    {
+      "title": "Adverb + adjective collocations",
+      "explanation": "Use adverb + adjective pairs: utterly ridiculous, highly unlikely, bitterly disappointed.",
+      "examples": [
+        {
+          "text": "It is highly unlikely.",
+          "meaning": "Điều đó rất khó xảy ra."
+        },
+        {
+          "text": "He was bitterly disappointed.",
+          "meaning": "Anh ấy thất vọng cay đắng."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'rủi ro vốn có'?",
+      "options": [
+        "inherent risk",
+        "sweeping generalization",
+        "wholeheartedly agree"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự khái quát hóa tràn lan'?",
+      "options": [
+        "wholeheartedly agree",
+        "sweeping generalization",
+        "rigorous scrutiny"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'hoàn toàn đồng ý'?",
+      "options": [
+        "rigorous scrutiny",
+        "vested interest",
+        "wholeheartedly agree"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự xem xét nghiêm ngặt'?",
+      "options": [
+        "rigorous scrutiny",
+        "vested interest",
+        "a foregone conclusion"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'lợi ích gắn liền'?",
+      "options": [
+        "a foregone conclusion",
+        "vested interest",
+        "inherent risk"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'kết luận đã định sẵn'?",
+      "options": [
+        "inherent risk",
+        "sweeping generalization",
+        "a foregone conclusion"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the best collocation: He was ___ disappointed.",
+      "options": [
+        "strongly",
+        "bitterly",
+        "heavily"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the best collocation: It is ___ unlikely.",
+      "options": [
+        "heavily",
+        "hardly high",
+        "highly"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the best collocation: To say all X is bad is a ___ generalization.",
+      "options": [
+        "sweeping",
+        "wide",
+        "long"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'a foregone conclusion' mean?",
+      "options": [
+        "Một bất ngờ lớn",
+        "Kết luận đã định sẵn",
+        "Một kết quả không chắc chắn"
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

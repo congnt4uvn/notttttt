@@ -1,0 +1,210 @@
+{
+  "id": "a2-49-free-time-frequency",
+  "level": "A2",
+  "order": 49,
+  "title": "Free Time Habits",
+  "description": "Say how often you do free-time activities",
+  "vocabulary": [
+    {
+      "word": "often",
+      "phonetic": "/ˈɒfn/",
+      "meaning": "thường xuyên",
+      "example": "I often read at night."
+    },
+    {
+      "word": "sometimes",
+      "phonetic": "/ˈsʌmtaɪmz/",
+      "meaning": "đôi khi",
+      "example": "We sometimes eat out."
+    },
+    {
+      "word": "hardly ever",
+      "phonetic": "/ˈhɑːdli ˈevə/",
+      "meaning": "hầu như không bao giờ",
+      "example": "I hardly ever watch TV."
+    },
+    {
+      "word": "every weekend",
+      "phonetic": "/ˈevri ˌwiːkˈend/",
+      "meaning": "mỗi cuối tuần",
+      "example": "I play football every weekend."
+    },
+    {
+      "word": "once a month",
+      "phonetic": "/wʌns ə mʌnθ/",
+      "meaning": "một lần một tháng",
+      "example": "We go to the cinema once a month."
+    },
+    {
+      "word": "spare time",
+      "phonetic": "/speə taɪm/",
+      "meaning": "thời gian rảnh",
+      "example": "What do you do in your spare time?"
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "What do you do in your spare time?"
+    },
+    {
+      "speaker": "B",
+      "text": "I often read, and I play football every weekend."
+    },
+    {
+      "speaker": "A",
+      "text": "Do you watch TV?"
+    },
+    {
+      "speaker": "B",
+      "text": "I hardly ever watch TV. I go to the cinema once a month."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "I often read at night.",
+      "meaning": "Tôi thường đọc sách vào ban đêm."
+    },
+    {
+      "text": "I hardly ever watch TV.",
+      "meaning": "Tôi hầu như không bao giờ xem TV."
+    },
+    {
+      "text": "We go to the cinema once a month.",
+      "meaning": "Chúng tôi đi xem phim một lần một tháng."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Adverbs of frequency",
+      "explanation": "always > usually > often > sometimes > hardly ever > never. They go before the main verb but after 'be'.",
+      "examples": [
+        {
+          "text": "She is always late.",
+          "meaning": "Cô ấy luôn đến muộn."
+        },
+        {
+          "text": "He often plays chess.",
+          "meaning": "Anh ấy thường chơi cờ."
+        }
+      ]
+    },
+    {
+      "title": "Frequency phrases at the end",
+      "explanation": "Phrases like 'every day', 'once a week', 'twice a month' go at the end of the sentence.",
+      "examples": [
+        {
+          "text": "I swim twice a week.",
+          "meaning": "Tôi bơi hai lần một tuần."
+        },
+        {
+          "text": "We eat out once a month.",
+          "meaning": "Chúng tôi ăn ngoài một lần một tháng."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'thường xuyên'?",
+      "options": [
+        "often",
+        "sometimes",
+        "hardly ever"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'đôi khi'?",
+      "options": [
+        "hardly ever",
+        "sometimes",
+        "every weekend"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'hầu như không bao giờ'?",
+      "options": [
+        "every weekend",
+        "once a month",
+        "hardly ever"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'mỗi cuối tuần'?",
+      "options": [
+        "every weekend",
+        "once a month",
+        "spare time"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'một lần một tháng'?",
+      "options": [
+        "spare time",
+        "once a month",
+        "often"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'thời gian rảnh'?",
+      "options": [
+        "often",
+        "sometimes",
+        "spare time"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word order: I ___ read at night.",
+      "options": [
+        "read often to",
+        "often",
+        "am often"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word order: She ___ late.",
+      "options": [
+        "always is",
+        "does always",
+        "is always"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Someone asks: 'What do you do in your spare time?' A good answer is:",
+      "options": [
+        "I often read.",
+        "It is blue.",
+        "I am ten."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'I hardly ever watch TV.' mean?",
+      "options": [
+        "Tôi luôn xem TV.",
+        "Tôi hầu như không bao giờ xem TV.",
+        "Tôi xem TV mỗi ngày."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

@@ -1,0 +1,57 @@
+{
+  "id": "a2-20-city-countryside",
+  "level": "A2",
+  "order": 20,
+  "title": "City and Countryside",
+  "description": "Describe places and compare life in the city and the countryside",
+  "vocabulary": [
+    { "word": "traffic", "phonetic": "/ˈtræfɪk/", "meaning": "giao thông", "example": "The traffic is terrible in the morning." },
+    { "word": "noisy", "phonetic": "/ˈnɔɪzi/", "meaning": "ồn ào", "example": "The city is very noisy." },
+    { "word": "peaceful", "phonetic": "/ˈpiːsfl/", "meaning": "yên bình", "example": "The countryside is peaceful." },
+    { "word": "crowded", "phonetic": "/ˈkraʊdɪd/", "meaning": "đông đúc", "example": "The streets are crowded." },
+    { "word": "fresh air", "phonetic": "/freʃ eər/", "meaning": "không khí trong lành", "example": "I love the fresh air in the mountains." },
+    { "word": "convenient", "phonetic": "/kənˈviːniənt/", "meaning": "tiện lợi", "example": "Living in the city is convenient." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "Do you prefer the city or the countryside?" },
+    { "speaker": "B", "text": "I prefer the countryside. It is more peaceful than the city." },
+    { "speaker": "A", "text": "But the city is more convenient." },
+    { "speaker": "B", "text": "That's true, but I don't like the traffic and the noise." }
+  ],
+  "sentences": [
+    { "text": "The city is noisier than the countryside.", "meaning": "Thành phố ồn ào hơn vùng quê." },
+    { "text": "I prefer the countryside because it is peaceful.", "meaning": "Tôi thích vùng quê hơn vì nó yên bình." },
+    { "text": "The streets are very crowded.", "meaning": "Đường phố rất đông đúc." }
+  ],
+  "grammar": [
+    {
+      "title": "Prefer + noun / prefer + -ing",
+      "explanation": "Use 'prefer' to say which thing you like more. Use 'prefer A to B' to compare.",
+      "examples": [
+        { "text": "I prefer tea to coffee.", "meaning": "Tôi thích trà hơn cà phê." },
+        { "text": "She prefers living in the countryside.", "meaning": "Cô ấy thích sống ở vùng quê hơn." }
+      ]
+    },
+    {
+      "title": "Comparatives with longer adjectives",
+      "explanation": "Use 'more + adjective + than' with long adjectives: more peaceful than, more convenient than.",
+      "examples": [
+        { "text": "The countryside is more peaceful than the city.", "meaning": "Vùng quê yên bình hơn thành phố." },
+        { "text": "The city is more convenient than the village.", "meaning": "Thành phố tiện lợi hơn làng quê." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'giao thông'?", "options": ["Traffic", "Noisy", "Peaceful"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'ồn ào'?", "options": ["Peaceful", "Noisy", "Crowded"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'yên bình'?", "options": ["Noisy", "Crowded", "Peaceful"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'đông đúc'?", "options": ["Crowded", "Convenient", "Noisy"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which phrase means 'không khí trong lành'?", "options": ["Traffic", "Fresh air", "Peaceful"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct word: The countryside is more ___ than the city.", "options": ["noisy", "crowded", "peaceful"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct word: I prefer tea ___ coffee.", "options": ["to", "than", "of"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct form: The city is ___ convenient than the village.", "options": ["much", "more", "most"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'Do you prefer the city or the countryside?' A good answer is:", "options": ["It is blue.", "I am ten.", "I prefer the countryside because it is peaceful."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'The streets are very crowded.' mean?", "options": ["Đường phố rất đông đúc.", "Đường phố rất yên tĩnh.", "Đường phố rất sạch."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

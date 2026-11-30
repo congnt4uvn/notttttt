@@ -1,0 +1,210 @@
+{
+  "id": "c2-45-abstract-writing",
+  "level": "C2",
+  "order": 45,
+  "title": "Writing an Abstract",
+  "description": "Summarize research concisely in academic style",
+  "vocabulary": [
+    {
+      "word": "abstract",
+      "phonetic": "/ˈæbstrækt/",
+      "meaning": "bản tóm tắt",
+      "example": "The abstract summarizes the paper."
+    },
+    {
+      "word": "objective",
+      "phonetic": "/əbˈdʒektɪv/",
+      "meaning": "mục tiêu",
+      "example": "The objective of this study is ..."
+    },
+    {
+      "word": "methodology",
+      "phonetic": "/ˌmeθəˈdɒlədʒi/",
+      "meaning": "phương pháp luận",
+      "example": "The methodology is described."
+    },
+    {
+      "word": "findings",
+      "phonetic": "/ˈfaɪndɪŋz/",
+      "meaning": "phát hiện",
+      "example": "The findings indicate ..."
+    },
+    {
+      "word": "implications",
+      "phonetic": "/ˌɪmplɪˈkeɪʃnz/",
+      "meaning": "hàm ý",
+      "example": "The implications are discussed."
+    },
+    {
+      "word": "limitations",
+      "phonetic": "/ˌlɪmɪˈteɪʃnz/",
+      "meaning": "hạn chế",
+      "example": "Limitations are acknowledged."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "This study examines the relationship between sleep and cognitive performance."
+    },
+    {
+      "speaker": "B",
+      "text": "Data were collected from 200 participants and analyzed using regression."
+    },
+    {
+      "speaker": "A",
+      "text": "The findings indicate a significant positive correlation."
+    },
+    {
+      "speaker": "B",
+      "text": "Implications for educational policy are discussed, and limitations are acknowledged."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "This study examines the relationship between sleep and cognitive performance.",
+      "meaning": "Nghiên cứu này khảo sát mối quan hệ giữa giấc ngủ và hiệu suất nhận thức."
+    },
+    {
+      "text": "Data were collected from 200 participants.",
+      "meaning": "Dữ liệu được thu thập từ 200 người tham gia."
+    },
+    {
+      "text": "The findings indicate a significant positive correlation.",
+      "meaning": "Các phát hiện cho thấy mối tương quan dương đáng kể."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Passive voice in methods",
+      "explanation": "Academic methods sections use the passive: Data were collected ... Participants were recruited ...",
+      "examples": [
+        {
+          "text": "Participants were recruited online.",
+          "meaning": "Người tham gia được tuyển trực tuyến."
+        },
+        {
+          "text": "Samples were analyzed.",
+          "meaning": "Mẫu được phân tích."
+        }
+      ]
+    },
+    {
+      "title": "Reporting verbs: indicate, suggest, reveal",
+      "explanation": "Use indicate / suggest / reveal / demonstrate to present results.",
+      "examples": [
+        {
+          "text": "The results indicate a trend.",
+          "meaning": "Kết quả cho thấy một xu hướng."
+        },
+        {
+          "text": "The data suggest a link.",
+          "meaning": "Dữ liệu gợi ý một mối liên hệ."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'bản tóm tắt'?",
+      "options": [
+        "abstract",
+        "objective",
+        "methodology"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'mục tiêu'?",
+      "options": [
+        "methodology",
+        "objective",
+        "findings"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'phương pháp luận'?",
+      "options": [
+        "findings",
+        "implications",
+        "methodology"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'phát hiện'?",
+      "options": [
+        "findings",
+        "implications",
+        "limitations"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'hàm ý'?",
+      "options": [
+        "limitations",
+        "implications",
+        "abstract"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'hạn chế'?",
+      "options": [
+        "abstract",
+        "objective",
+        "limitations"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: Data ___ collected from 200 participants.",
+      "options": [
+        "was",
+        "were",
+        "are"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the best verb: The results ___ a trend.",
+      "options": [
+        "tell",
+        "say",
+        "indicate"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which section describes how the study was done?",
+      "options": [
+        "Methodology",
+        "Acknowledgments",
+        "References"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Limitations are acknowledged.' mean?",
+      "options": [
+        "Các hạn chế bị che giấu.",
+        "Các hạn chế được thừa nhận.",
+        "Không có hạn chế nào."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

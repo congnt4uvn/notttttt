@@ -1,0 +1,57 @@
+{
+  "id": "c1-05-psychology-behavior",
+  "level": "C1",
+  "order": 5,
+  "title": "Psychology and Behavior",
+  "description": "Discuss motivation and behavior using mixed conditionals",
+  "vocabulary": [
+    { "word": "motivation", "phonetic": "/ˌməʊtɪˈveɪʃn/", "meaning": "động lực", "example": "Motivation drives success." },
+    { "word": "subconscious", "phonetic": "/ˌsʌbˈkɒnʃəs/", "meaning": "tiềm thức", "example": "Habits are stored in the subconscious." },
+    { "word": "resilient", "phonetic": "/rɪˈzɪliənt/", "meaning": "kiên cường", "example": "Resilient people recover quickly." },
+    { "word": "trigger", "phonetic": "/ˈtrɪɡə/", "meaning": "tác nhân kích hoạt", "example": "Stress can be a trigger." },
+    { "word": "reinforce", "phonetic": "/ˌriːɪnˈfɔːs/", "meaning": "củng cố", "example": "Praise reinforces good behavior." },
+    { "word": "inhibit", "phonetic": "/ɪnˈhɪbɪt/", "meaning": "kìm hãm", "example": "Fear can inhibit creativity." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "If I had grown up in a stricter home, I would be more disciplined now." },
+    { "speaker": "B", "text": "On the other hand, if you hadn't been so independent, you wouldn't be so resilient today." },
+    { "speaker": "A", "text": "That's a fair point. If you were less critical of yourself, you would have achieved more." },
+    { "speaker": "B", "text": "Perhaps. Fear can inhibit people more than they realize." }
+  ],
+  "sentences": [
+    { "text": "If I had grown up in a stricter home, I would be more disciplined now.", "meaning": "Nếu tôi lớn lên trong gia đình nghiêm khắc hơn, giờ tôi sẽ kỷ luật hơn." },
+    { "text": "If you hadn't been so independent, you wouldn't be so resilient today.", "meaning": "Nếu bạn không độc lập như vậy, hôm nay bạn đã không kiên cường đến thế." },
+    { "text": "Praise reinforces good behavior.", "meaning": "Lời khen củng cố hành vi tốt." }
+  ],
+  "grammar": [
+    {
+      "title": "Mixed conditionals",
+      "explanation": "Mixed conditional 1: if + past perfect (past), would + base verb (present result). Mixed conditional 2: if + past simple (present state), would have + past participle (past result).\nCâu điều kiện hỗn hợp trộn quá khứ và hiện tại.",
+      "examples": [
+        { "text": "If I had studied harder, I would have a better job now.", "meaning": "Nếu tôi học chăm hơn, giờ tôi đã có công việc tốt hơn." },
+        { "text": "If I were more confident, I would have applied for the job.", "meaning": "Nếu tôi tự tin hơn, tôi đã nộp đơn xin việc đó." }
+      ]
+    },
+    {
+      "title": "Unless, provided that, as long as",
+      "explanation": "'Unless' = if not. 'Provided that' and 'as long as' = only if.",
+      "examples": [
+        { "text": "Unless you practice, you won't improve.", "meaning": "Nếu bạn không luyện tập, bạn sẽ không tiến bộ." },
+        { "text": "You can go as long as you finish your work.", "meaning": "Bạn có thể đi miễn là bạn hoàn thành công việc." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'động lực'?", "options": ["Motivation", "Trigger", "Subconscious"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'kiên cường'?", "options": ["Subconscious", "Resilient", "Inhibit"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'củng cố'?", "options": ["Inhibit", "Trigger", "Reinforce"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'kìm hãm'?", "options": ["Inhibit", "Reinforce", "Trigger"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct mixed conditional: If I ___ studied harder, I would have a better job now.", "options": ["would have", "had", "have"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct mixed conditional: If I ___ more confident, I would have applied.", "options": ["had been", "am", "were"], "answer": 2 },
+    { "type": "multiple_choice", "question": "'Unless you practice, you won't improve' means:", "options": ["If you don't practice, you won't improve.", "If you practice, you won't improve.", "You practice a lot."], "answer": 0 },
+    { "type": "multiple_choice", "question": "'As long as' means:", "options": ["Even if", "Only if", "Because"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone says: 'I never took that chance.' A mixed conditional reply is:", "options": ["It is blue.", "I am ten.", "If you had taken it, you would be living abroad now."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'Praise reinforces good behavior.' mean?", "options": ["Lời khen củng cố hành vi tốt.", "Lời khen làm hành vi tệ hơn.", "Lời khen không ảnh hưởng gì."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

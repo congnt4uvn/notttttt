@@ -1,0 +1,57 @@
+{
+  "id": "b1-25-online-safety",
+  "level": "B1",
+  "order": 25,
+  "title": "Online Safety",
+  "description": "Talk about internet risks and how to protect yourself",
+  "vocabulary": [
+    { "word": "privacy", "phonetic": "/ˈprɪvəsi/", "meaning": "quyền riêng tư", "example": "Protect your privacy online." },
+    { "word": "scam", "phonetic": "/skæm/", "meaning": "trò lừa đảo", "example": "That email is a scam." },
+    { "word": "hacker", "phonetic": "/ˈhækər/", "meaning": "tin tặc", "example": "A hacker stole her account." },
+    { "word": "personal information", "phonetic": "/ˈpɜːsənl ˌɪnfəˈmeɪʃn/", "meaning": "thông tin cá nhân", "example": "Never share personal information." },
+    { "word": "secure", "phonetic": "/sɪˈkjʊər/", "meaning": "an toàn", "example": "Use a secure website." },
+    { "word": "suspicious", "phonetic": "/səˈspɪʃəs/", "meaning": "đáng ngờ", "example": "Don't open suspicious links." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "My account was hacked last week." },
+    { "speaker": "B", "text": "That's terrible. You should have used a stronger password." },
+    { "speaker": "A", "text": "I know. Now I always check whether a website is secure." },
+    { "speaker": "B", "text": "You must never click on suspicious links." }
+  ],
+  "sentences": [
+    { "text": "My account was hacked last week.", "meaning": "Tuần trước tài khoản của tôi bị tấn công." },
+    { "text": "You should have used a stronger password.", "meaning": "Lẽ ra bạn nên dùng mật khẩu mạnh hơn." },
+    { "text": "You must never click on suspicious links.", "meaning": "Bạn tuyệt đối không được nhấp vào liên kết đáng ngờ." }
+  ],
+  "grammar": [
+    {
+      "title": "Should have + past participle",
+      "explanation": "Use 'should have + past participle' to talk about a mistake or a better choice in the past.\nDùng để nói về điều lẽ ra nên làm trong quá khứ.",
+      "examples": [
+        { "text": "I should have changed my password.", "meaning": "Lẽ ra tôi nên đổi mật khẩu." },
+        { "text": "You shouldn't have shared your password.", "meaning": "Lẽ ra bạn không nên chia sẻ mật khẩu." }
+      ]
+    },
+    {
+      "title": "Passive voice with modals: can be / must be",
+      "explanation": "Use 'modal + be + past participle' to say what can or must be done to something.",
+      "examples": [
+        { "text": "Your data can be stolen.", "meaning": "Dữ liệu của bạn có thể bị đánh cắp." },
+        { "text": "Passwords must be changed regularly.", "meaning": "Mật khẩu phải được thay đổi thường xuyên." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'quyền riêng tư'?", "options": ["Privacy", "Scam", "Hacker"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'trò lừa đảo'?", "options": ["Privacy", "Scam", "Secure"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'tin tặc'?", "options": ["Scam", "Secure", "Hacker"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'đáng ngờ'?", "options": ["Suspicious", "Secure", "Privacy"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'an toàn'?", "options": ["Hacker", "Secure", "Scam"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct form: I should ___ changed my password.", "options": ["has", "had", "have"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct form: You shouldn't have ___ your password.", "options": ["shared", "share", "sharing"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct passive: Passwords must ___ changed regularly.", "options": ["is", "be", "been"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone says: 'My account was hacked.' A good reply is:", "options": ["It is blue.", "I am ten.", "That's terrible. You should have used a stronger password."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'Your data can be stolen.' mean?", "options": ["Dữ liệu của bạn có thể bị đánh cắp.", "Dữ liệu của bạn đã được lưu.", "Dữ liệu của bạn rất an toàn."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

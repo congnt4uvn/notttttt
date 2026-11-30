@@ -1,0 +1,210 @@
+{
+  "id": "c1-09-behavioral-economics",
+  "level": "C1",
+  "order": 9,
+  "title": "Behavioral Economics",
+  "description": "Discuss why people make irrational economic decisions",
+  "vocabulary": [
+    {
+      "word": "bias",
+      "phonetic": "/ˈbaɪəs/",
+      "meaning": "thiên kiến",
+      "example": "Cognitive bias affects choices."
+    },
+    {
+      "word": "incentive",
+      "phonetic": "/ɪnˈsentɪv/",
+      "meaning": "sự khuyến khích",
+      "example": "Incentives change behavior."
+    },
+    {
+      "word": "nudge",
+      "phonetic": "/nʌdʒ/",
+      "meaning": "cú huých (chính sách)",
+      "example": "A nudge encourages healthy choices."
+    },
+    {
+      "word": "irrational",
+      "phonetic": "/ɪˈræʃənl/",
+      "meaning": "phi lý",
+      "example": "People act irrationally."
+    },
+    {
+      "word": "heuristic",
+      "phonetic": "/hjʊˈrɪstɪk/",
+      "meaning": "quy tắc ngón tay cái",
+      "example": "We rely on heuristics."
+    },
+    {
+      "word": "loss aversion",
+      "phonetic": "/lɒs əˈvɜːʒn/",
+      "meaning": "tâm lý ngại mất mát",
+      "example": "Loss aversion explains risk-avoidance."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "People tend to fear losses more than they value equivalent gains."
+    },
+    {
+      "speaker": "B",
+      "text": "Only by understanding bias can policymakers design effective nudges."
+    },
+    {
+      "speaker": "A",
+      "text": "Little did economists realize how irrational consumers could be."
+    },
+    {
+      "speaker": "B",
+      "text": "Were incentives aligned properly, behavior would change dramatically."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "People fear losses more than they value gains.",
+      "meaning": "Con người sợ mất mát hơn là coi trọng lợi ích tương đương."
+    },
+    {
+      "text": "Only by understanding bias can policymakers design nudges.",
+      "meaning": "Chỉ bằng cách hiểu thiên kiến, các nhà hoạch định chính sách mới thiết kế được cú huých hiệu quả."
+    },
+    {
+      "text": "Little did economists realize how irrational consumers could be.",
+      "meaning": "Các nhà kinh tế ít ngờ rằng người tiêu dùng có thể phi lý đến thế."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Inversion after 'Only by / Only when / Little did'",
+      "explanation": "After 'Only + adverbial' or 'Little', invert the auxiliary and subject.",
+      "examples": [
+        {
+          "text": "Only then did I understand.",
+          "meaning": "Chỉ khi đó tôi mới hiểu."
+        },
+        {
+          "text": "Little did she know the truth.",
+          "meaning": "Cô ấy hoàn toàn không biết sự thật."
+        }
+      ]
+    },
+    {
+      "title": "Hedging with tend to / appear to",
+      "explanation": "Use 'tend to', 'appear to', 'seem to' to avoid overgeneralizing.",
+      "examples": [
+        {
+          "text": "Consumers tend to prefer defaults.",
+          "meaning": "Người tiêu dùng có xu hướng thích mặc định."
+        },
+        {
+          "text": "Evidence appears to support this view.",
+          "meaning": "Bằng chứng dường như ủng hộ quan điểm này."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'thiên kiến'?",
+      "options": [
+        "bias",
+        "incentive",
+        "nudge"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự khuyến khích'?",
+      "options": [
+        "nudge",
+        "incentive",
+        "irrational"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'cú huých (chính sách)'?",
+      "options": [
+        "irrational",
+        "heuristic",
+        "nudge"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'phi lý'?",
+      "options": [
+        "irrational",
+        "heuristic",
+        "loss aversion"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'quy tắc ngón tay cái'?",
+      "options": [
+        "loss aversion",
+        "heuristic",
+        "bias"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'tâm lý ngại mất mát'?",
+      "options": [
+        "bias",
+        "incentive",
+        "loss aversion"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: Only then ___ I understand.",
+      "options": [
+        "I did",
+        "did",
+        "had"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: Little ___ she know the truth.",
+      "options": [
+        "she did",
+        "was",
+        "did"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the best hedge: Consumers ___ to prefer defaults.",
+      "options": [
+        "tend",
+        "must",
+        "always"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Incentives change behavior.' mean?",
+      "options": [
+        "Hành vi không bị ảnh hưởng.",
+        "Sự khuyến khích thay đổi hành vi.",
+        "Sự khuyến khích là vô dụng."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

@@ -1,0 +1,57 @@
+{
+  "id": "a2-13-invitations",
+  "level": "A2",
+  "order": 13,
+  "title": "Invitations",
+  "description": "Invite people, accept and refuse politely",
+  "vocabulary": [
+    { "word": "invite", "phonetic": "/ɪnˈvaɪt/", "meaning": "mời", "example": "I want to invite you to my party." },
+    { "word": "party", "phonetic": "/ˈpɑːti/", "meaning": "bữa tiệc", "example": "The party starts at seven." },
+    { "word": "accept", "phonetic": "/əkˈsept/", "meaning": "chấp nhận", "example": "She accepted the invitation." },
+    { "word": "refuse", "phonetic": "/rɪˈfjuːz/", "meaning": "từ chối", "example": "He refused politely." },
+    { "word": "sorry", "phonetic": "/ˈsɒri/", "meaning": "xin lỗi; tiếc", "example": "I am sorry, I can't come." },
+    { "word": "would love to", "phonetic": "/wʊd lʌv tuː/", "meaning": "rất muốn", "example": "I would love to come." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "Would you like to come to my birthday party on Saturday?" },
+    { "speaker": "B", "text": "I would love to! What time does it start?" },
+    { "speaker": "A", "text": "It starts at seven o'clock." },
+    { "speaker": "B", "text": "Great. See you there!" }
+  ],
+  "sentences": [
+    { "text": "Would you like to come to my party?", "meaning": "Bạn có muốn đến bữa tiệc của tôi không?" },
+    { "text": "I would love to come.", "meaning": "Tôi rất muốn đến." },
+    { "text": "I am sorry, I can't come.", "meaning": "Xin lỗi, tôi không thể đến." }
+  ],
+  "grammar": [
+    {
+      "title": "Would you like to ...?",
+      "explanation": "Use 'Would you like to + verb?' to invite politely. Answer: 'I would love to.' or 'I'd like to, but ...'.",
+      "examples": [
+        { "text": "Would you like to have dinner with us?", "meaning": "Bạn có muốn ăn tối với chúng tôi không?" },
+        { "text": "I would love to.", "meaning": "Tôi rất muốn." }
+      ]
+    },
+    {
+      "title": "Refusing politely",
+      "explanation": "Say sorry first and give a reason: 'I am sorry, I can't because I have to work.'",
+      "examples": [
+        { "text": "I am sorry, I can't come because I have to work.", "meaning": "Xin lỗi, tôi không thể đến vì phải làm việc." },
+        { "text": "Thanks for inviting me, but I am busy.", "meaning": "Cảm ơn đã mời, nhưng tôi bận." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'mời'?", "options": ["Invite", "Accept", "Refuse"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'bữa tiệc'?", "options": ["Message", "Party", "Reservation"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'từ chối'?", "options": ["Accept", "Invite", "Refuse"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'chấp nhận'?", "options": ["Accept", "Refuse", "Party"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which is a polite invitation?", "options": ["Come here.", "Would you like to come to my party?", "You come party."], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct form: Would you like ___ have dinner with us?", "options": ["-", "-ing", "to"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which reply accepts an invitation?", "options": ["I would love to!", "I am sorry, I can't.", "No."], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which reply refuses politely?", "options": ["No way.", "I am sorry, I can't because I have to work.", "I don't want."], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'What time does the party start?' The best answer is:", "options": ["It is blue.", "I am ten.", "It starts at seven o'clock."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'Thanks for inviting me, but I am busy.' mean?", "options": ["Cảm ơn đã mời, nhưng tôi bận.", "Cảm ơn đã mời, tôi sẽ đến.", "Xin lỗi, tôi đến muộn."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

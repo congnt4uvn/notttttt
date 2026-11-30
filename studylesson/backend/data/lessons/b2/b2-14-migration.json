@@ -1,0 +1,210 @@
+{
+  "id": "b2-14-migration",
+  "level": "B2",
+  "order": 14,
+  "title": "Migration and Identity",
+  "description": "Discuss moving abroad and cultural adaptation",
+  "vocabulary": [
+    {
+      "word": "immigrant",
+      "phonetic": "/ˈɪmɪɡrənt/",
+      "meaning": "người nhập cư",
+      "example": "She is an immigrant."
+    },
+    {
+      "word": "refugee",
+      "phonetic": "/ˌrefjuˈdʒiː/",
+      "meaning": "người tị nạn",
+      "example": "Refugees need shelter."
+    },
+    {
+      "word": "assimilate",
+      "phonetic": "/əˈsɪməleɪt/",
+      "meaning": "hòa nhập",
+      "example": "They assimilated quickly."
+    },
+    {
+      "word": "integrate",
+      "phonetic": "/ˈɪntɪɡreɪt/",
+      "meaning": "hội nhập",
+      "example": "It takes time to integrate."
+    },
+    {
+      "word": "diaspora",
+      "phonetic": "/daɪˈæspərə/",
+      "meaning": "cộng đồng người hải ngoại",
+      "example": "The diaspora keeps its traditions."
+    },
+    {
+      "word": "homesick",
+      "phonetic": "/ˈhəʊmsɪk/",
+      "meaning": "nhớ nhà",
+      "example": "He felt homesick."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "She was brought up abroad, so she's used to living between two cultures."
+    },
+    {
+      "speaker": "B",
+      "text": "Having moved so often, she must have found it hard to feel at home."
+    },
+    {
+      "speaker": "A",
+      "text": "It can't have been easy. She might have felt homesick at times."
+    },
+    {
+      "speaker": "B",
+      "text": "Yet she is now determined to help other immigrants integrate."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "She was brought up abroad.",
+      "meaning": "Cô ấy được nuôi dạy ở nước ngoài."
+    },
+    {
+      "text": "She must have found it hard to feel at home.",
+      "meaning": "Chắc hẳn cô ấy thấy khó cảm thấy như ở nhà."
+    },
+    {
+      "text": "She might have felt homesick at times.",
+      "meaning": "Có lẽ đôi khi cô ấy đã nhớ nhà."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Modals of deduction in the past",
+      "explanation": "Use 'must have / can't have / might have + past participle' to make guesses about the past.",
+      "examples": [
+        {
+          "text": "He must have left early.",
+          "meaning": "Chắc hẳn anh ấy đã đi sớm."
+        },
+        {
+          "text": "She can't have known.",
+          "meaning": "Cô ấy không thể đã biết."
+        }
+      ]
+    },
+    {
+      "title": "Be used to / get used to",
+      "explanation": "Use 'be used to + -ing / noun' for something familiar, and 'get used to' for becoming familiar.",
+      "examples": [
+        {
+          "text": "I'm used to the cold.",
+          "meaning": "Tôi đã quen với cái lạnh."
+        },
+        {
+          "text": "It took time to get used to the food.",
+          "meaning": "Mất thời gian để làm quen với đồ ăn."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'người nhập cư'?",
+      "options": [
+        "immigrant",
+        "refugee",
+        "assimilate"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'người tị nạn'?",
+      "options": [
+        "assimilate",
+        "refugee",
+        "integrate"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'hòa nhập'?",
+      "options": [
+        "integrate",
+        "diaspora",
+        "assimilate"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'hội nhập'?",
+      "options": [
+        "integrate",
+        "diaspora",
+        "homesick"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'cộng đồng người hải ngoại'?",
+      "options": [
+        "homesick",
+        "diaspora",
+        "immigrant"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'nhớ nhà'?",
+      "options": [
+        "immigrant",
+        "refugee",
+        "homesick"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: He ___ have left early. (almost sure)",
+      "options": [
+        "can",
+        "must",
+        "should to"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: She ___ have known. (impossible)",
+      "options": [
+        "must",
+        "might not to",
+        "can't"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: I'm used to ___ in the cold.",
+      "options": [
+        "living",
+        "live",
+        "lived"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'It took time to get used to the food.' mean?",
+      "options": [
+        "Đồ ăn đã từng ngon.",
+        "Mất thời gian để làm quen với đồ ăn.",
+        "Tôi thích đồ ăn ngay lập tức."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

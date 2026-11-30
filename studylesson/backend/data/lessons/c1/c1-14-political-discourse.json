@@ -1,0 +1,210 @@
+{
+  "id": "c1-14-political-discourse",
+  "level": "C1",
+  "order": 14,
+  "title": "Political Discourse",
+  "description": "Understand and analyze political language",
+  "vocabulary": [
+    {
+      "word": "rhetoric",
+      "phonetic": "/ˈretərɪk/",
+      "meaning": "thuật hùng biện",
+      "example": "Political rhetoric can mislead."
+    },
+    {
+      "word": "legislation",
+      "phonetic": "/ˌledʒɪˈsleɪʃn/",
+      "meaning": "luật pháp",
+      "example": "New legislation was passed."
+    },
+    {
+      "word": "electorate",
+      "phonetic": "/ɪˈlektərət/",
+      "meaning": "khối cử tri",
+      "example": "The electorate is divided."
+    },
+    {
+      "word": "campaign",
+      "phonetic": "/kæmˈpeɪn/",
+      "meaning": "chiến dịch vận động",
+      "example": "The campaign was successful."
+    },
+    {
+      "word": "polarize",
+      "phonetic": "/ˈpəʊləraɪz/",
+      "meaning": "phân cực",
+      "example": "Social media polarizes opinion."
+    },
+    {
+      "word": "scrutiny",
+      "phonetic": "/ˈskruːtəni/",
+      "meaning": "sự giám sát kỹ lưỡng",
+      "example": "Policies face public scrutiny."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "The government is expected to introduce legislation, though details remain unclear."
+    },
+    {
+      "speaker": "B",
+      "text": "So polarized has the electorate become that compromise seems impossible."
+    },
+    {
+      "speaker": "A",
+      "text": "Not only did the campaign promise reform, but it also pledged transparency."
+    },
+    {
+      "speaker": "B",
+      "text": "Had voters scrutinized the proposals, the outcome might have differed."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "So polarized has the electorate become that compromise seems impossible.",
+      "meaning": "Cử tri phân cực đến mức thỏa hiệp dường như không thể."
+    },
+    {
+      "text": "Not only did the campaign promise reform, but it also pledged transparency.",
+      "meaning": "Chiến dịch không chỉ hứa cải cách mà còn cam kết minh bạch."
+    },
+    {
+      "text": "Had voters scrutinized the proposals, the outcome might have differed.",
+      "meaning": "Nếu cử tri đã xem xét kỹ các đề xuất, kết quả có thể đã khác."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "So + adjective + have/has + subject + become + that",
+      "explanation": "Use 'So + adjective' at the start for emphasis, followed by inversion.",
+      "examples": [
+        {
+          "text": "So tense was the debate that it ended early.",
+          "meaning": "Cuộc tranh luận căng thẳng đến mức kết thúc sớm."
+        },
+        {
+          "text": "So low was turnout that the vote was invalid.",
+          "meaning": "Tỷ lệ đi bầu thấp đến mức cuộc bỏ phiếu vô hiệu."
+        }
+      ]
+    },
+    {
+      "title": "Not only ... but also (inversion)",
+      "explanation": "Invert the auxiliary and subject after 'Not only'.",
+      "examples": [
+        {
+          "text": "Not only did he resign, but he also apologized.",
+          "meaning": "Ông ấy không chỉ từ chức mà còn xin lỗi."
+        },
+        {
+          "text": "Not only is it costly, but it is also risky.",
+          "meaning": "Nó không chỉ tốn kém mà còn rủi ro."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'thuật hùng biện'?",
+      "options": [
+        "rhetoric",
+        "legislation",
+        "electorate"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'luật pháp'?",
+      "options": [
+        "electorate",
+        "legislation",
+        "campaign"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'khối cử tri'?",
+      "options": [
+        "campaign",
+        "polarize",
+        "electorate"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'chiến dịch vận động'?",
+      "options": [
+        "campaign",
+        "polarize",
+        "scrutiny"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'phân cực'?",
+      "options": [
+        "scrutiny",
+        "polarize",
+        "rhetoric"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự giám sát kỹ lưỡng'?",
+      "options": [
+        "rhetoric",
+        "legislation",
+        "scrutiny"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: So tense ___ the debate that it ended early.",
+      "options": [
+        "the debate was",
+        "was",
+        "did"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: Not only ___ he resign, but he also apologized.",
+      "options": [
+        "he did",
+        "has",
+        "did"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: ___ voters scrutinized the proposals, the outcome might have differed.",
+      "options": [
+        "Had",
+        "Did",
+        "Have"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Policies face public scrutiny.' mean?",
+      "options": [
+        "Các chính sách được giữ bí mật.",
+        "Các chính sách chịu sự giám sát kỹ của công chúng.",
+        "Công chúng bỏ qua các chính sách."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

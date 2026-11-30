@@ -1,0 +1,57 @@
+{
+  "id": "a2-10-comparing",
+  "level": "A2",
+  "order": 10,
+  "title": "Comparing Things",
+  "description": "Compare people, places and things",
+  "vocabulary": [
+    { "word": "bigger", "phonetic": "/ˈbɪɡər/", "meaning": "to hơn", "example": "This room is bigger than that room." },
+    { "word": "faster", "phonetic": "/ˈfɑːstər/", "meaning": "nhanh hơn", "example": "A train is faster than a bus." },
+    { "word": "better", "phonetic": "/ˈbetər/", "meaning": "tốt hơn", "example": "This phone is better than that one." },
+    { "word": "the best", "phonetic": "/ðə best/", "meaning": "tốt nhất", "example": "She is the best student in the class." },
+    { "word": "the most popular", "phonetic": "/ðə məʊst ˈpɒpjələr/", "meaning": "phổ biến nhất", "example": "Football is the most popular sport." },
+    { "word": "as ... as", "phonetic": "/æz ... æz/", "meaning": "bằng, như", "example": "He is as tall as his father." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "Which is faster, a bus or a train?" },
+    { "speaker": "B", "text": "A train is faster than a bus." },
+    { "speaker": "A", "text": "And which is the fastest?" },
+    { "speaker": "B", "text": "A plane is the fastest of all." }
+  ],
+  "sentences": [
+    { "text": "A train is faster than a bus.", "meaning": "Tàu hỏa nhanh hơn xe buýt." },
+    { "text": "She is the best student in the class.", "meaning": "Cô ấy là học sinh giỏi nhất lớp." },
+    { "text": "He is as tall as his father.", "meaning": "Anh ấy cao bằng bố mình." }
+  ],
+  "grammar": [
+    {
+      "title": "Comparatives and superlatives",
+      "explanation": "Short adjectives: tall → taller → the tallest. Long adjectives: popular → more popular → the most popular. Irregular: good → better → the best.",
+      "examples": [
+        { "text": "My bag is bigger than your bag.", "meaning": "Cái túi của tôi to hơn túi của bạn." },
+        { "text": "This is the biggest house in the street.", "meaning": "Đây là ngôi nhà to nhất trong phố." }
+      ]
+    },
+    {
+      "title": "as + adjective + as",
+      "explanation": "Use 'as ... as' to say two things are equal. Use 'not as ... as' to say they are different.",
+      "examples": [
+        { "text": "He is as tall as his father.", "meaning": "Anh ấy cao bằng bố." },
+        { "text": "This book is not as interesting as that one.", "meaning": "Quyển sách này không thú vị bằng quyển kia." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'nhanh hơn'?", "options": ["Faster", "Bigger", "Better"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'tốt hơn'?", "options": ["Bigger", "Better", "Faster"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which phrase means 'tốt nhất'?", "options": ["Better", "As good as", "The best"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct word: A train is ___ than a bus.", "options": ["faster", "fastest", "more fast"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct word: This is the ___ house in the street.", "options": ["bigger", "biggest", "more big"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct word: Football is the ___ popular sport.", "options": ["more", "much", "most"], "answer": 2 },
+    { "type": "multiple_choice", "question": "The comparative of 'good' is ___.", "options": ["better", "gooder", "more good"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct word: He is as tall ___ his father.", "options": ["than", "as", "like"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'Which is faster, a bus or a train?' The best answer is:", "options": ["It is blue.", "I am ten.", "A train is faster than a bus."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'She is the best student in the class.' mean?", "options": ["Cô ấy là học sinh giỏi nhất lớp.", "Cô ấy là học sinh giỏi hơn bạn.", "Cô ấy là học sinh mới."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

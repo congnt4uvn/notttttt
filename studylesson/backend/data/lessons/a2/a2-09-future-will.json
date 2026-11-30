@@ -1,0 +1,57 @@
+{
+  "id": "a2-09-future-will",
+  "level": "A2",
+  "order": 9,
+  "title": "Future Predictions",
+  "description": "Make predictions and quick decisions with will",
+  "vocabulary": [
+    { "word": "tomorrow", "phonetic": "/təˈmɒrəʊ/", "meaning": "ngày mai", "example": "I will call you tomorrow." },
+    { "word": "next week", "phonetic": "/nekst wiːk/", "meaning": "tuần sau", "example": "We will have a test next week." },
+    { "word": "probably", "phonetic": "/ˈprɒbəbli/", "meaning": "có lẽ", "example": "It will probably rain." },
+    { "word": "promise", "phonetic": "/ˈprɒmɪs/", "meaning": "hứa", "example": "I promise I will help you." },
+    { "word": "future", "phonetic": "/ˈfjuːtʃər/", "meaning": "tương lai", "example": "I think about my future." },
+    { "word": "believe", "phonetic": "/bɪˈliːv/", "meaning": "tin tưởng", "example": "I believe you will pass the exam." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "Do you think it will rain tomorrow?" },
+    { "speaker": "B", "text": "Yes, it will probably rain." },
+    { "speaker": "A", "text": "Then I will take an umbrella." },
+    { "speaker": "B", "text": "Good idea. I will take one too." }
+  ],
+  "sentences": [
+    { "text": "It will probably rain tomorrow.", "meaning": "Ngày mai có lẽ trời sẽ mưa." },
+    { "text": "I will help you.", "meaning": "Tôi sẽ giúp bạn." },
+    { "text": "We will not be late.", "meaning": "Chúng tôi sẽ không đến muộn." }
+  ],
+  "grammar": [
+    {
+      "title": "Will for predictions and decisions",
+      "explanation": "Use 'will + base verb' for predictions and decisions made at the moment of speaking.\nDùng 'will' cho dự đoán và quyết định tức thời.",
+      "examples": [
+        { "text": "It will be sunny tomorrow.", "meaning": "Ngày mai trời sẽ nắng." },
+        { "text": "I will open the door.", "meaning": "Để tôi mở cửa." }
+      ]
+    },
+    {
+      "title": "Questions and negatives with will",
+      "explanation": "Question: Will you ...? Negative: will not (won't).",
+      "examples": [
+        { "text": "Will you come tomorrow?", "meaning": "Ngày mai bạn sẽ đến chứ?" },
+        { "text": "I won't forget.", "meaning": "Tôi sẽ không quên." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'ngày mai'?", "options": ["Tomorrow", "Yesterday", "Today"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'có lẽ'?", "options": ["Always", "Probably", "Never"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'hứa'?", "options": ["Believe", "Future", "Promise"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'tương lai'?", "options": ["Future", "Promise", "Plan"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct word: It ___ be sunny tomorrow.", "options": ["is", "will", "was"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct word: I will ___ you.", "options": ["helps", "helped", "help"], "answer": 2 },
+    { "type": "multiple_choice", "question": "The short form of 'will not' is ___.", "options": ["won't", "don't", "isn't"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which sentence is correct?", "options": ["Will you to come?", "Will you come tomorrow?", "You will come?"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'Will you come tomorrow?' The best answer is:", "options": ["I am ten.", "It is blue.", "Yes, I will."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'We will not be late.' mean?", "options": ["Chúng tôi sẽ không đến muộn.", "Chúng tôi đã đến muộn.", "Chúng tôi sẽ đến muộn."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

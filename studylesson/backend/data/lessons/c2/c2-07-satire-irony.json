@@ -1,0 +1,210 @@
+{
+  "id": "c2-07-satire-irony",
+  "level": "C2",
+  "order": 7,
+  "title": "Satire and Irony",
+  "description": "Interpret and produce satire, irony and understatement",
+  "vocabulary": [
+    {
+      "word": "satire",
+      "phonetic": "/ˈsætaɪə/",
+      "meaning": "văn châm biếm",
+      "example": "Swift's satire targeted society."
+    },
+    {
+      "word": "verbal irony",
+      "phonetic": "/ˈvɜːbl ˈaɪrəni/",
+      "meaning": "mỉa mai bằng lời",
+      "example": "Verbal irony says the opposite of what is meant."
+    },
+    {
+      "word": "lampoon",
+      "phonetic": "/læmˈpuːn/",
+      "meaning": "châm chọc",
+      "example": "The magazine lampooned the minister."
+    },
+    {
+      "word": "hyperbole",
+      "phonetic": "/haɪˈpɜːbəli/",
+      "meaning": "phép cường điệu",
+      "example": "'I've told you a million times' is hyperbole."
+    },
+    {
+      "word": "deadpan",
+      "phonetic": "/ˈdedpæn/",
+      "meaning": "nghiêm mặt đùa",
+      "example": "He delivered it deadpan."
+    },
+    {
+      "word": "subtext",
+      "phonetic": "/ˈsʌbtekst/",
+      "meaning": "hàm ý ngầm",
+      "example": "The subtext was unmistakable."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "One could hardly describe the minister's performance as a triumph of foresight."
+    },
+    {
+      "speaker": "B",
+      "text": "Not for a moment did the audience suspect that the deadpan delivery concealed irony."
+    },
+    {
+      "speaker": "A",
+      "text": "What lies beneath the surface is a savage critique of the establishment."
+    },
+    {
+      "speaker": "B",
+      "text": "Little did the author imagine that his lampoon would be read as prophecy."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "One could hardly describe the performance as a triumph of foresight.",
+      "meaning": "Khó có thể gọi màn trình diễn đó là thành công của tầm nhìn xa."
+    },
+    {
+      "text": "Not for a moment did the audience suspect irony.",
+      "meaning": "Khán giả không một khoảnh khắc nào nghi ngờ đó là mỉa mai."
+    },
+    {
+      "text": "Little did the author imagine that his lampoon would be read as prophecy.",
+      "meaning": "Tác giả không ngờ bài châm biếm của mình lại được đọc như một lời tiên tri."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Litotes and understatement",
+      "explanation": "Express a strong idea by negating its opposite: 'not unimpressive', 'hardly a triumph'.",
+      "examples": [
+        {
+          "text": "It was hardly a success.",
+          "meaning": "Nó khó có thể gọi là thành công."
+        },
+        {
+          "text": "The result was not unwelcome.",
+          "meaning": "Kết quả không phải là không được chào đón."
+        }
+      ]
+    },
+    {
+      "title": "Inversion with 'Not for a moment' / 'Little did'",
+      "explanation": "Use inversion for dramatic emphasis.",
+      "examples": [
+        {
+          "text": "Not for a moment did I doubt him.",
+          "meaning": "Tôi không một giây phút nào nghi ngờ anh ấy."
+        },
+        {
+          "text": "Little did we expect such a response.",
+          "meaning": "Chúng tôi hoàn toàn không ngờ phản ứng như vậy."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'văn châm biếm'?",
+      "options": [
+        "satire",
+        "verbal irony",
+        "lampoon"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'mỉa mai bằng lời'?",
+      "options": [
+        "lampoon",
+        "verbal irony",
+        "hyperbole"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'châm chọc'?",
+      "options": [
+        "hyperbole",
+        "deadpan",
+        "lampoon"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'phép cường điệu'?",
+      "options": [
+        "hyperbole",
+        "deadpan",
+        "subtext"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'nghiêm mặt đùa'?",
+      "options": [
+        "subtext",
+        "deadpan",
+        "satire"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'hàm ý ngầm'?",
+      "options": [
+        "satire",
+        "verbal irony",
+        "subtext"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "'It was hardly a success' means it was:",
+      "options": [
+        "very successful",
+        "not very successful",
+        "average"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: Not for a moment ___ I doubt him.",
+      "options": [
+        "I did",
+        "was",
+        "did"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: Little ___ we expect such a response.",
+      "options": [
+        "did",
+        "we did",
+        "had"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'The subtext was unmistakable.' mean?",
+      "options": [
+        "Hàm ý ngầm khó thấy.",
+        "Hàm ý ngầm rất rõ ràng.",
+        "Không có hàm ý nào."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

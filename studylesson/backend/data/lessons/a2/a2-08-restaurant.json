@@ -1,0 +1,57 @@
+{
+  "id": "a2-08-restaurant",
+  "level": "A2",
+  "order": 8,
+  "title": "At the Restaurant",
+  "description": "Order food and ask for the bill",
+  "vocabulary": [
+    { "word": "menu", "phonetic": "/ˈmenjuː/", "meaning": "thực đơn", "example": "Can I see the menu, please?" },
+    { "word": "order", "phonetic": "/ˈɔːdər/", "meaning": "gọi món", "example": "Are you ready to order?" },
+    { "word": "waiter", "phonetic": "/ˈweɪtər/", "meaning": "người phục vụ nam", "example": "The waiter is very polite." },
+    { "word": "bill", "phonetic": "/bɪl/", "meaning": "hóa đơn", "example": "Can we have the bill, please?" },
+    { "word": "delicious", "phonetic": "/dɪˈlɪʃəs/", "meaning": "ngon", "example": "The soup is delicious." },
+    { "word": "table for two", "phonetic": "/ˈteɪbl fə tuː/", "meaning": "bàn cho hai người", "example": "I would like a table for two." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "Good evening. Are you ready to order?" },
+    { "speaker": "B", "text": "Yes, I would like the chicken soup and a glass of water." },
+    { "speaker": "A", "text": "Anything else?" },
+    { "speaker": "B", "text": "No, thank you. That is all." }
+  ],
+  "sentences": [
+    { "text": "Can I see the menu, please?", "meaning": "Cho tôi xem thực đơn được không?" },
+    { "text": "I would like a table for two.", "meaning": "Tôi muốn một bàn cho hai người." },
+    { "text": "Can we have the bill, please?", "meaning": "Cho chúng tôi xin hóa đơn." }
+  ],
+  "grammar": [
+    {
+      "title": "Polite requests: Can I / Could I ...?",
+      "explanation": "Use 'Can I ...?' or 'Could I ...?' to ask politely. 'Could' is a little more polite.",
+      "examples": [
+        { "text": "Can I have some water, please?", "meaning": "Cho tôi xin ít nước." },
+        { "text": "Could I see the menu?", "meaning": "Tôi có thể xem thực đơn không?" }
+      ]
+    },
+    {
+      "title": "Countable and uncountable: some / any",
+      "explanation": "Use 'some' in positive sentences and offers. Use 'any' in negatives and questions.\nDùng 'some' trong câu khẳng định, 'any' trong câu phủ định và câu hỏi.",
+      "examples": [
+        { "text": "I would like some bread.", "meaning": "Tôi muốn một ít bánh mì." },
+        { "text": "We don't have any rice.", "meaning": "Chúng tôi không có cơm." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'thực đơn'?", "options": ["Menu", "Bill", "Order"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'gọi món'?", "options": ["Bill", "Order", "Menu"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'hóa đơn'?", "options": ["Menu", "Waiter", "Bill"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'ngon'?", "options": ["Delicious", "Cheap", "Hungry"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which is a polite way to ask for water?", "options": ["Give me water.", "Could I have some water, please?", "Water now."], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct word: I would like ___ bread.", "options": ["any", "an", "some"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct word: We don't have ___ rice.", "options": ["any", "some", "a"], "answer": 0 },
+    { "type": "multiple_choice", "question": "At the end of the meal, you say:", "options": ["Can I see the menu?", "Can we have the bill, please?", "I would like to order."], "answer": 1 },
+    { "type": "multiple_choice", "question": "A waiter asks: 'Are you ready to order?' The best answer is:", "options": ["I am ten.", "It is hot.", "Yes, I would like the chicken soup."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'I would like a table for two.' mean?", "options": ["Tôi muốn một bàn cho hai người.", "Tôi muốn hai món ăn.", "Tôi muốn thanh toán hóa đơn."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

@@ -1,0 +1,210 @@
+{
+  "id": "c1-24-innovation-management",
+  "level": "C1",
+  "order": 24,
+  "title": "Innovation Management",
+  "description": "Discuss how organizations foster innovation",
+  "vocabulary": [
+    {
+      "word": "innovate",
+      "phonetic": "/ˈɪnəveɪt/",
+      "meaning": "đổi mới",
+      "example": "Companies must innovate."
+    },
+    {
+      "word": "prototype",
+      "phonetic": "/ˈprəʊtətaɪp/",
+      "meaning": "bản mẫu",
+      "example": "They built a prototype."
+    },
+    {
+      "word": "disruptive",
+      "phonetic": "/dɪsˈrʌptɪv/",
+      "meaning": "mang tính đột phá, phá vỡ",
+      "example": "Disruptive technology changes markets."
+    },
+    {
+      "word": "R&D",
+      "phonetic": "/ˌɑːr ən ˈdiː/",
+      "meaning": "nghiên cứu và phát triển",
+      "example": "R&D spending increased."
+    },
+    {
+      "word": "risk-averse",
+      "phonetic": "/rɪsk əˈvɜːs/",
+      "meaning": "ngại rủi ro",
+      "example": "Risk-averse firms rarely innovate."
+    },
+    {
+      "word": "breakthrough",
+      "phonetic": "/ˈbreɪkθruː/",
+      "meaning": "bước đột phá",
+      "example": "It was a major breakthrough."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "Seldom do risk-averse firms produce breakthroughs."
+    },
+    {
+      "speaker": "B",
+      "text": "Had the company invested more in R&D, it would be a market leader today."
+    },
+    {
+      "speaker": "A",
+      "text": "What distinguishes innovators is their willingness to fail."
+    },
+    {
+      "speaker": "B",
+      "text": "Were failure tolerated, more prototypes would be tested."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "Seldom do risk-averse firms produce breakthroughs.",
+      "meaning": "Hiếm khi các công ty ngại rủi ro tạo ra đột phá."
+    },
+    {
+      "text": "Had the company invested more in R&D, it would be a market leader today.",
+      "meaning": "Nếu công ty đầu tư nhiều hơn vào R&D, giờ họ đã dẫn đầu thị trường."
+    },
+    {
+      "text": "What distinguishes innovators is their willingness to fail.",
+      "meaning": "Điều phân biệt người đổi mới là sẵn sàng thất bại."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Seldom / rarely + inversion",
+      "explanation": "After 'Seldom / Rarely', use auxiliary + subject + verb.",
+      "examples": [
+        {
+          "text": "Seldom do they innovate.",
+          "meaning": "Hiếm khi họ đổi mới."
+        },
+        {
+          "text": "Rarely has so much been invested.",
+          "meaning": "Hiếm khi có nhiều tiền được đầu tư đến vậy."
+        }
+      ]
+    },
+    {
+      "title": "Mixed conditional with inversion",
+      "explanation": "Had + subject + participle, would + base verb (now).",
+      "examples": [
+        {
+          "text": "Had we tried, we would be leaders.",
+          "meaning": "Nếu đã thử, giờ chúng ta đã là người dẫn đầu."
+        },
+        {
+          "text": "Had she invested, she would be rich now.",
+          "meaning": "Nếu cô ấy đã đầu tư, giờ cô ấy đã giàu."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'đổi mới'?",
+      "options": [
+        "innovate",
+        "prototype",
+        "disruptive"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'bản mẫu'?",
+      "options": [
+        "disruptive",
+        "prototype",
+        "R&D"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'mang tính đột phá, phá vỡ'?",
+      "options": [
+        "R&D",
+        "risk-averse",
+        "disruptive"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'nghiên cứu và phát triển'?",
+      "options": [
+        "R&D",
+        "risk-averse",
+        "breakthrough"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'ngại rủi ro'?",
+      "options": [
+        "breakthrough",
+        "risk-averse",
+        "innovate"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'bước đột phá'?",
+      "options": [
+        "innovate",
+        "prototype",
+        "breakthrough"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: Seldom ___ they innovate.",
+      "options": [
+        "they do",
+        "do",
+        "are"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: Rarely ___ so much been invested.",
+      "options": [
+        "it has",
+        "did",
+        "has"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: ___ we tried, we would be leaders now.",
+      "options": [
+        "Had",
+        "Did",
+        "Have"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Disruptive technology changes markets.' mean?",
+      "options": [
+        "Công nghệ đột phá bị cấm.",
+        "Công nghệ đột phá làm thay đổi thị trường.",
+        "Công nghệ không ảnh hưởng thị trường."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

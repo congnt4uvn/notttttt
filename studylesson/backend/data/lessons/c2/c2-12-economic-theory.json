@@ -1,0 +1,210 @@
+{
+  "id": "c2-12-economic-theory",
+  "level": "C2",
+  "order": 12,
+  "title": "Economic Theory",
+  "description": "Discuss markets, incentives and economic models",
+  "vocabulary": [
+    {
+      "word": "equilibrium",
+      "phonetic": "/ˌiːkwɪˈlɪbriəm/",
+      "meaning": "trạng thái cân bằng",
+      "example": "Markets tend toward equilibrium."
+    },
+    {
+      "word": "externality",
+      "phonetic": "/ˌekstɜːˈnæləti/",
+      "meaning": "ngoại tác",
+      "example": "Pollution is a negative externality."
+    },
+    {
+      "word": "scarcity",
+      "phonetic": "/ˈskeəsəti/",
+      "meaning": "sự khan hiếm",
+      "example": "Scarcity is the basic economic problem."
+    },
+    {
+      "word": "monopoly",
+      "phonetic": "/məˈnɒpəli/",
+      "meaning": "độc quyền",
+      "example": "A monopoly restricts competition."
+    },
+    {
+      "word": "laissez-faire",
+      "phonetic": "/ˌleseɪ ˈfeə/",
+      "meaning": "chủ nghĩa tự do kinh doanh",
+      "example": "A laissez-faire approach minimizes intervention."
+    },
+    {
+      "word": "deflation",
+      "phonetic": "/diːˈfleɪʃn/",
+      "meaning": "giảm phát",
+      "example": "Deflation can depress growth."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "Were markets perfectly competitive, equilibrium would be reached efficiently."
+    },
+    {
+      "speaker": "B",
+      "text": "What the model overlooks is the role of externalities such as pollution."
+    },
+    {
+      "speaker": "A",
+      "text": "Seldom has a theory been so influential, yet so frequently misapplied."
+    },
+    {
+      "speaker": "B",
+      "text": "So severe can deflation be that central banks intervene aggressively."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "Were markets perfectly competitive, equilibrium would be reached efficiently.",
+      "meaning": "Nếu thị trường cạnh tranh hoàn hảo, trạng thái cân bằng sẽ đạt được hiệu quả."
+    },
+    {
+      "text": "What the model overlooks is the role of externalities.",
+      "meaning": "Điều mô hình bỏ qua là vai trò của các ngoại tác."
+    },
+    {
+      "text": "Seldom has a theory been so influential, yet so misapplied.",
+      "meaning": "Hiếm khi một lý thuyết vừa có ảnh hưởng lớn vừa bị áp dụng sai nhiều đến vậy."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Inverted conditional with were",
+      "explanation": "Were + subject + adjective/noun ..., would + verb.",
+      "examples": [
+        {
+          "text": "Were competition perfect, prices would fall.",
+          "meaning": "Nếu cạnh tranh hoàn hảo, giá sẽ giảm."
+        },
+        {
+          "text": "Were demand to fall, output would shrink.",
+          "meaning": "Nếu cầu giảm, sản lượng sẽ co lại."
+        }
+      ]
+    },
+    {
+      "title": "Concessive yet / nevertheless",
+      "explanation": "Use 'yet' or 'nevertheless' to add contrast in an academic style.",
+      "examples": [
+        {
+          "text": "It is simple, yet powerful.",
+          "meaning": "Nó đơn giản nhưng mạnh mẽ."
+        },
+        {
+          "text": "The model is flawed; nevertheless, it is useful.",
+          "meaning": "Mô hình có khiếm khuyết; tuy nhiên nó hữu ích."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'trạng thái cân bằng'?",
+      "options": [
+        "equilibrium",
+        "externality",
+        "scarcity"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'ngoại tác'?",
+      "options": [
+        "scarcity",
+        "externality",
+        "monopoly"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự khan hiếm'?",
+      "options": [
+        "monopoly",
+        "laissez-faire",
+        "scarcity"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'độc quyền'?",
+      "options": [
+        "monopoly",
+        "laissez-faire",
+        "deflation"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'chủ nghĩa tự do kinh doanh'?",
+      "options": [
+        "deflation",
+        "laissez-faire",
+        "equilibrium"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'giảm phát'?",
+      "options": [
+        "equilibrium",
+        "externality",
+        "deflation"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: ___ competition perfect, prices would fall.",
+      "options": [
+        "Was",
+        "Were",
+        "Had"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: It is simple, ___ powerful.",
+      "options": [
+        "because",
+        "unless",
+        "yet"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: Seldom ___ a theory been so influential.",
+      "options": [
+        "has",
+        "a theory has",
+        "did"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Pollution is a negative externality.' mean?",
+      "options": [
+        "Ô nhiễm là một lợi ích.",
+        "Ô nhiễm là một ngoại tác tiêu cực.",
+        "Ô nhiễm không ảnh hưởng kinh tế."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

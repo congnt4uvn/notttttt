@@ -1,0 +1,210 @@
+{
+  "id": "c1-29-consumer-psychology",
+  "level": "C1",
+  "order": 29,
+  "title": "Consumer Psychology",
+  "description": "Discuss why people buy and how marketing influences choice",
+  "vocabulary": [
+    {
+      "word": "impulse",
+      "phonetic": "/ˈɪmpʌls/",
+      "meaning": "sự bốc đồng",
+      "example": "Impulse purchases are common."
+    },
+    {
+      "word": "persuasion",
+      "phonetic": "/pəˈsweɪʒn/",
+      "meaning": "sự thuyết phục",
+      "example": "Marketing relies on persuasion."
+    },
+    {
+      "word": "scarcity",
+      "phonetic": "/ˈskeəsəti/",
+      "meaning": "sự khan hiếm",
+      "example": "Scarcity creates urgency."
+    },
+    {
+      "word": "brand loyalty",
+      "phonetic": "/brænd ˈlɔɪəlti/",
+      "meaning": "lòng trung thành thương hiệu",
+      "example": "Brand loyalty is hard to earn."
+    },
+    {
+      "word": "manipulate",
+      "phonetic": "/məˈnɪpjuleɪt/",
+      "meaning": "thao túng",
+      "example": "Ads can manipulate emotions."
+    },
+    {
+      "word": "status symbol",
+      "phonetic": "/ˈsteɪtəs ˈsɪmbl/",
+      "meaning": "biểu tượng địa vị",
+      "example": "A luxury watch is a status symbol."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "Scarcity, which marketers exploit, makes products seem more desirable."
+    },
+    {
+      "speaker": "B",
+      "text": "So persuasive can advertising be that consumers rarely notice its influence."
+    },
+    {
+      "speaker": "A",
+      "text": "What drives impulse purchases is emotion rather than logic."
+    },
+    {
+      "speaker": "B",
+      "text": "Were consumers more aware of manipulation, they would spend more carefully."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "Scarcity makes products seem more desirable.",
+      "meaning": "Sự khan hiếm làm sản phẩm trông hấp dẫn hơn."
+    },
+    {
+      "text": "So persuasive can advertising be that consumers rarely notice its influence.",
+      "meaning": "Quảng cáo thuyết phục đến mức người tiêu dùng hiếm khi nhận ra ảnh hưởng của nó."
+    },
+    {
+      "text": "What drives impulse purchases is emotion rather than logic.",
+      "meaning": "Điều thúc đẩy mua sắm bốc đồng là cảm xúc hơn là lý trí."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Rather than / instead of",
+      "explanation": "Use 'rather than' to contrast two things: emotion rather than logic.",
+      "examples": [
+        {
+          "text": "He chose quality rather than price.",
+          "meaning": "Anh ấy chọn chất lượng thay vì giá."
+        },
+        {
+          "text": "Rather than spend, she saved.",
+          "meaning": "Thay vì tiêu, cô ấy tiết kiệm."
+        }
+      ]
+    },
+    {
+      "title": "Cleft with what",
+      "explanation": "Use 'What + clause + is ...' to emphasize.",
+      "examples": [
+        {
+          "text": "What attracts buyers is the story.",
+          "meaning": "Điều thu hút người mua là câu chuyện."
+        },
+        {
+          "text": "What we want is trust.",
+          "meaning": "Điều chúng ta muốn là niềm tin."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự bốc đồng'?",
+      "options": [
+        "impulse",
+        "persuasion",
+        "scarcity"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự thuyết phục'?",
+      "options": [
+        "scarcity",
+        "persuasion",
+        "brand loyalty"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự khan hiếm'?",
+      "options": [
+        "brand loyalty",
+        "manipulate",
+        "scarcity"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'lòng trung thành thương hiệu'?",
+      "options": [
+        "brand loyalty",
+        "manipulate",
+        "status symbol"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'thao túng'?",
+      "options": [
+        "status symbol",
+        "manipulate",
+        "impulse"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'biểu tượng địa vị'?",
+      "options": [
+        "impulse",
+        "persuasion",
+        "status symbol"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: He chose quality ___ than price.",
+      "options": [
+        "more",
+        "rather",
+        "better"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: ___ attracts buyers is the story.",
+      "options": [
+        "That",
+        "Which",
+        "What"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: So persuasive ___ ads be that no one notices.",
+      "options": [
+        "can",
+        "ads can",
+        "do"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Ads can manipulate emotions.' mean?",
+      "options": [
+        "Quảng cáo không ảnh hưởng đến cảm xúc.",
+        "Quảng cáo có thể thao túng cảm xúc.",
+        "Quảng cáo luôn trung thực."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

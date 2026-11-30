@@ -1,0 +1,210 @@
+{
+  "id": "c1-10-bioethics",
+  "level": "C1",
+  "order": 10,
+  "title": "Bioethics",
+  "description": "Discuss ethical issues in medicine and biotechnology",
+  "vocabulary": [
+    {
+      "word": "consent",
+      "phonetic": "/kənˈsent/",
+      "meaning": "sự đồng ý",
+      "example": "Informed consent is essential."
+    },
+    {
+      "word": "genetic engineering",
+      "phonetic": "/dʒəˈnetɪk ˌendʒɪˈnɪərɪŋ/",
+      "meaning": "kỹ thuật di truyền",
+      "example": "Genetic engineering raises concerns."
+    },
+    {
+      "word": "clinical trial",
+      "phonetic": "/ˈklɪnɪkl ˈtraɪəl/",
+      "meaning": "thử nghiệm lâm sàng",
+      "example": "The drug is in clinical trials."
+    },
+    {
+      "word": "euthanasia",
+      "phonetic": "/ˌjuːθəˈneɪziə/",
+      "meaning": "an tử",
+      "example": "Euthanasia is highly controversial."
+    },
+    {
+      "word": "moral",
+      "phonetic": "/ˈmɒrəl/",
+      "meaning": "thuộc đạo đức",
+      "example": "It is a moral question."
+    },
+    {
+      "word": "safeguard",
+      "phonetic": "/ˈseɪfɡɑːd/",
+      "meaning": "biện pháp bảo vệ",
+      "example": "Strict safeguards are needed."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "It is imperative that patients give informed consent."
+    },
+    {
+      "speaker": "B",
+      "text": "Were genetic editing to become routine, society would face profound moral questions."
+    },
+    {
+      "speaker": "A",
+      "text": "Not until safeguards are in place should trials proceed."
+    },
+    {
+      "speaker": "B",
+      "text": "However promising the technology, it must be regulated."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "It is imperative that patients give informed consent.",
+      "meaning": "Điều bắt buộc là bệnh nhân phải đồng ý có hiểu biết."
+    },
+    {
+      "text": "Not until safeguards are in place should trials proceed.",
+      "meaning": "Chỉ khi có biện pháp bảo vệ thì thử nghiệm mới nên tiến hành."
+    },
+    {
+      "text": "However promising the technology, it must be regulated.",
+      "meaning": "Công nghệ triển vọng đến đâu cũng phải được quản lý."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Subjunctive after imperative / essential / vital",
+      "explanation": "Use 'It is imperative / essential / vital that + subject + base verb'.",
+      "examples": [
+        {
+          "text": "It is vital that he be informed.",
+          "meaning": "Điều thiết yếu là anh ấy phải được thông báo."
+        },
+        {
+          "text": "It is essential that rules be followed.",
+          "meaning": "Điều thiết yếu là các quy tắc phải được tuân thủ."
+        }
+      ]
+    },
+    {
+      "title": "Not until + inversion",
+      "explanation": "After 'Not until', invert the main clause.",
+      "examples": [
+        {
+          "text": "Not until midnight did she arrive.",
+          "meaning": "Mãi đến nửa đêm cô ấy mới đến."
+        },
+        {
+          "text": "Not until the results came did he relax.",
+          "meaning": "Mãi đến khi có kết quả anh ấy mới thư giãn."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự đồng ý'?",
+      "options": [
+        "consent",
+        "genetic engineering",
+        "clinical trial"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'kỹ thuật di truyền'?",
+      "options": [
+        "clinical trial",
+        "genetic engineering",
+        "euthanasia"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'thử nghiệm lâm sàng'?",
+      "options": [
+        "euthanasia",
+        "moral",
+        "clinical trial"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'an tử'?",
+      "options": [
+        "euthanasia",
+        "moral",
+        "safeguard"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'thuộc đạo đức'?",
+      "options": [
+        "safeguard",
+        "moral",
+        "consent"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'biện pháp bảo vệ'?",
+      "options": [
+        "consent",
+        "genetic engineering",
+        "safeguard"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: It is vital that he ___ informed.",
+      "options": [
+        "is",
+        "be",
+        "was"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: Not until midnight ___ she arrive.",
+      "options": [
+        "she did",
+        "was",
+        "did"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: ___ promising the technology, it must be regulated.",
+      "options": [
+        "However",
+        "Whatever",
+        "Whoever"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Strict safeguards are needed.' mean?",
+      "options": [
+        "Không cần biện pháp bảo vệ.",
+        "Cần có các biện pháp bảo vệ nghiêm ngặt.",
+        "Các biện pháp đã bị bỏ."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

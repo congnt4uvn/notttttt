@@ -1,0 +1,58 @@
+{
+  "id": "a1-04-colors",
+  "level": "A1",
+  "order": 4,
+  "title": "Colors",
+  "description": "Name common colors and describe things",
+  "vocabulary": [
+    { "word": "red", "phonetic": "/red/", "meaning": "màu đỏ", "example": "The apple is red." },
+    { "word": "blue", "phonetic": "/bluː/", "meaning": "màu xanh dương", "example": "The sky is blue." },
+    { "word": "green", "phonetic": "/ɡriːn/", "meaning": "màu xanh lá", "example": "The grass is green." },
+    { "word": "yellow", "phonetic": "/ˈjeləʊ/", "meaning": "màu vàng", "example": "The banana is yellow." },
+    { "word": "black", "phonetic": "/blæk/", "meaning": "màu đen", "example": "I have a black bag." },
+    { "word": "white", "phonetic": "/waɪt/", "meaning": "màu trắng", "example": "The milk is white." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "What is your favorite color?" },
+    { "speaker": "B", "text": "My favorite color is blue. What about you?" },
+    { "speaker": "A", "text": "I like green." },
+    { "speaker": "B", "text": "Green is a nice color." }
+  ],
+  "sentences": [
+    { "text": "The sky is blue.", "meaning": "Bầu trời màu xanh dương." },
+    { "text": "I have a red pen.", "meaning": "Tôi có một cây bút màu đỏ." },
+    { "text": "My cat is black and white.", "meaning": "Con mèo của tôi màu đen và trắng." }
+  ],
+  "grammar": [
+    {
+      "title": "Adjective + noun",
+      "explanation": "In English, the color goes before the noun.\nTrong tiếng Anh, màu sắc đứng trước danh từ.",
+      "examples": [
+        { "text": "a red apple", "meaning": "một quả táo đỏ" },
+        { "text": "a yellow banana", "meaning": "một quả chuối vàng" },
+        { "text": "two green books", "meaning": "hai quyển sách xanh lá" }
+      ]
+    },
+    {
+      "title": "What color is ...?",
+      "explanation": "Use 'What color is + noun?' to ask about color. Answer with 'It is + color'.",
+      "examples": [
+        { "text": "What color is the sky?", "meaning": "Bầu trời màu gì?" },
+        { "text": "It is blue.", "meaning": "Nó màu xanh dương." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'màu đỏ'?", "options": ["Red", "Blue", "Green"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'màu xanh dương'?", "options": ["Yellow", "Blue", "Black"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'màu xanh lá'?", "options": ["White", "Red", "Green"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'màu vàng'?", "options": ["Yellow", "Black", "Blue"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'màu đen'?", "options": ["White", "Black", "Red"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'màu trắng'?", "options": ["Green", "Yellow", "White"], "answer": 2 },
+    { "type": "multiple_choice", "question": "The color of a banana is ___.", "options": ["yellow", "black", "blue"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which phrase is correct?", "options": ["apple red", "a red apple", "red a apple"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'What color is the sky?' The best answer is:", "options": ["It is a book.", "I am ten.", "It is blue."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'I have a red pen.' mean?", "options": ["Tôi có một cây bút màu đỏ.", "Tôi có một cây bút màu xanh.", "Tôi có một quyển sách màu đỏ."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

@@ -1,0 +1,57 @@
+{
+  "id": "a1-29-city-places",
+  "level": "A1",
+  "order": 29,
+  "title": "Places in the City",
+  "description": "Name places in a city and say where they are",
+  "vocabulary": [
+    { "word": "bank", "phonetic": "/bæŋk/", "meaning": "ngân hàng", "example": "The bank is near the school." },
+    { "word": "hospital", "phonetic": "/ˈhɒspɪtl/", "meaning": "bệnh viện", "example": "The hospital is big." },
+    { "word": "market", "phonetic": "/ˈmɑːkɪt/", "meaning": "chợ", "example": "I go to the market on Sunday." },
+    { "word": "school", "phonetic": "/skuːl/", "meaning": "trường học", "example": "My school is old." },
+    { "word": "park", "phonetic": "/pɑːk/", "meaning": "công viên", "example": "We play in the park." },
+    { "word": "station", "phonetic": "/ˈsteɪʃn/", "meaning": "nhà ga", "example": "The station is busy." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "Is there a bank near here?" },
+    { "speaker": "B", "text": "Yes, there is. It is next to the school." },
+    { "speaker": "A", "text": "Is there a park?" },
+    { "speaker": "B", "text": "Yes, there is a park behind the market." }
+  ],
+  "sentences": [
+    { "text": "There is a bank near here.", "meaning": "Có một ngân hàng gần đây." },
+    { "text": "The park is behind the market.", "meaning": "Công viên ở phía sau chợ." },
+    { "text": "The hospital is big.", "meaning": "Bệnh viện rất lớn." }
+  ],
+  "grammar": [
+    {
+      "title": "Is there a ...? / There is a ...",
+      "explanation": "Use 'Is there a ...?' to ask if a place exists. Answers: Yes, there is. / No, there isn't.",
+      "examples": [
+        { "text": "Is there a park near here?", "meaning": "Gần đây có công viên không?" },
+        { "text": "No, there isn't.", "meaning": "Không, không có." }
+      ]
+    },
+    {
+      "title": "Prepositions: near, next to, behind, in front of",
+      "explanation": "near = gần, next to = bên cạnh, behind = phía sau, in front of = phía trước.",
+      "examples": [
+        { "text": "The school is in front of the park.", "meaning": "Trường học ở phía trước công viên." },
+        { "text": "The market is behind the bank.", "meaning": "Chợ ở phía sau ngân hàng." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'ngân hàng'?", "options": ["Bank", "Market", "Station"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'bệnh viện'?", "options": ["School", "Hospital", "Park"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'chợ'?", "options": ["Park", "Bank", "Market"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'công viên'?", "options": ["Park", "Station", "School"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'nhà ga'?", "options": ["Bank", "Station", "Hospital"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct form: ___ a bank near here?", "options": ["Are there", "There is", "Is there"], "answer": 2 },
+    { "type": "multiple_choice", "question": "The park is ___ the market. (at the back)", "options": ["behind", "in front of", "under"], "answer": 0 },
+    { "type": "multiple_choice", "question": "The school is ___ the park. (at the front)", "options": ["behind", "in front of", "under"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'Is there a park?' To say yes, you answer:", "options": ["It is blue.", "I am ten.", "Yes, there is."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'There is a bank near here.' mean?", "options": ["Có một ngân hàng gần đây.", "Không có ngân hàng nào.", "Ngân hàng ở xa."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

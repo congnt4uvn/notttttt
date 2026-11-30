@@ -1,0 +1,57 @@
+{
+  "id": "a1-50-about-me",
+  "level": "A1",
+  "order": 50,
+  "title": "About Me",
+  "description": "Review: introduce yourself with a short paragraph",
+  "vocabulary": [
+    { "word": "introduce", "phonetic": "/ˌɪntrəˈdjuːs/", "meaning": "giới thiệu", "example": "Let me introduce myself." },
+    { "word": "live", "phonetic": "/lɪv/", "meaning": "sống", "example": "I live in Hanoi." },
+    { "word": "study", "phonetic": "/ˈstʌdi/", "meaning": "học", "example": "I study English." },
+    { "word": "work", "phonetic": "/wɜːk/", "meaning": "làm việc", "example": "My father works in a bank." },
+    { "word": "hobby", "phonetic": "/ˈhɒbi/", "meaning": "sở thích", "example": "My hobby is music." },
+    { "word": "family", "phonetic": "/ˈfæməli/", "meaning": "gia đình", "example": "I have a small family." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "Hello! Can you introduce yourself?" },
+    { "speaker": "B", "text": "Sure. My name is Lan. I am twelve years old." },
+    { "speaker": "A", "text": "Where do you live?" },
+    { "speaker": "B", "text": "I live in Hanoi. I study English and my hobby is music." }
+  ],
+  "sentences": [
+    { "text": "My name is Lan and I am twelve years old.", "meaning": "Tên tôi là Lan và tôi mười hai tuổi." },
+    { "text": "I live in Hanoi with my family.", "meaning": "Tôi sống ở Hà Nội cùng gia đình." },
+    { "text": "I study English and my hobby is music.", "meaning": "Tôi học tiếng Anh và sở thích của tôi là âm nhạc." }
+  ],
+  "grammar": [
+    {
+      "title": "Review: be, have and present simple",
+      "explanation": "Use 'be' for name, age and feelings (I am Lan). Use 'have' for family and things (I have a sister). Use the present simple for routines (I study English).",
+      "examples": [
+        { "text": "I am twelve years old.", "meaning": "Tôi mười hai tuổi." },
+        { "text": "I have a brother and a sister.", "meaning": "Tôi có một anh/em trai và một chị/em gái." }
+      ]
+    },
+    {
+      "title": "Joining ideas with and / but",
+      "explanation": "Use 'and' to add information and 'but' to show contrast.",
+      "examples": [
+        { "text": "I like music and I like sports.", "meaning": "Tôi thích âm nhạc và tôi thích thể thao." },
+        { "text": "I like tea but I don't like coffee.", "meaning": "Tôi thích trà nhưng không thích cà phê." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'giới thiệu'?", "options": ["Introduce", "Live", "Study"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'sống'?", "options": ["Work", "Live", "Hobby"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'sở thích'?", "options": ["Family", "Study", "Hobby"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'làm việc'?", "options": ["Work", "Live", "Study"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct word: My name ___ Lan.", "options": ["am", "is", "are"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct word: I ___ a brother and a sister.", "options": ["is", "am", "have"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct word: My father ___ in a bank.", "options": ["works", "work", "working"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct word: I like tea ___ I don't like coffee.", "options": ["and", "but", "because"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone says: 'Can you introduce yourself?' A good answer is:", "options": ["It is blue.", "Goodbye.", "My name is Lan. I am twelve years old."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'I live in Hanoi with my family.' mean?", "options": ["Tôi sống ở Hà Nội cùng gia đình.", "Tôi làm việc ở Hà Nội.", "Tôi đến từ Hà Nội."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

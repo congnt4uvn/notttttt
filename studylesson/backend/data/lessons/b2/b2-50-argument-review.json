@@ -1,0 +1,210 @@
+{
+  "id": "b2-50-argument-review",
+  "level": "B2",
+  "order": 50,
+  "title": "Arguing Your Case",
+  "description": "Review: present balanced, well-structured arguments",
+  "vocabulary": [
+    {
+      "word": "firstly",
+      "phonetic": "/ˈfɜːstli/",
+      "meaning": "thứ nhất",
+      "example": "Firstly, it saves money."
+    },
+    {
+      "word": "moreover",
+      "phonetic": "/mɔːrˈəʊvə/",
+      "meaning": "hơn nữa",
+      "example": "Moreover, it protects the environment."
+    },
+    {
+      "word": "nevertheless",
+      "phonetic": "/ˌnevəðəˈles/",
+      "meaning": "tuy nhiên",
+      "example": "Nevertheless, there are drawbacks."
+    },
+    {
+      "word": "on balance",
+      "phonetic": "/ɒn ˈbæləns/",
+      "meaning": "xét tổng thể",
+      "example": "On balance, the plan is worthwhile."
+    },
+    {
+      "word": "in conclusion",
+      "phonetic": "/ɪn kənˈkluːʒn/",
+      "meaning": "tóm lại",
+      "example": "In conclusion, I support the proposal."
+    },
+    {
+      "word": "justify",
+      "phonetic": "/ˈdʒʌstɪfaɪ/",
+      "meaning": "biện minh, chứng minh hợp lý",
+      "example": "Can you justify your claim?"
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "Firstly, the proposal would save money. Moreover, it would protect the environment."
+    },
+    {
+      "speaker": "B",
+      "text": "Nevertheless, it would be unfair to ignore the drawbacks."
+    },
+    {
+      "speaker": "A",
+      "text": "On balance, however, the benefits outweigh the costs."
+    },
+    {
+      "speaker": "B",
+      "text": "In conclusion, I strongly support the proposal."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "Firstly, the proposal would save money.",
+      "meaning": "Thứ nhất, đề xuất sẽ tiết kiệm tiền."
+    },
+    {
+      "text": "Nevertheless, it would be unfair to ignore the drawbacks.",
+      "meaning": "Tuy nhiên, thật không công bằng nếu bỏ qua các nhược điểm."
+    },
+    {
+      "text": "On balance, the benefits outweigh the costs.",
+      "meaning": "Xét tổng thể, lợi ích lớn hơn chi phí."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Linking words in an argument",
+      "explanation": "Use firstly, moreover, in addition (adding); nevertheless, however (contrast); therefore, as a result (result); in conclusion, on balance (concluding).",
+      "examples": [
+        {
+          "text": "Moreover, it is cheap.",
+          "meaning": "Hơn nữa, nó rẻ."
+        },
+        {
+          "text": "Therefore, we should act.",
+          "meaning": "Vì vậy chúng ta nên hành động."
+        }
+      ]
+    },
+    {
+      "title": "Balanced argument structure",
+      "explanation": "Introduce your view, give reasons, consider the other side, and conclude.",
+      "examples": [
+        {
+          "text": "Some people argue that it is costly.",
+          "meaning": "Một số người cho rằng nó tốn kém."
+        },
+        {
+          "text": "However, the long-term benefits are greater.",
+          "meaning": "Tuy nhiên lợi ích lâu dài lớn hơn."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'thứ nhất'?",
+      "options": [
+        "firstly",
+        "moreover",
+        "nevertheless"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'hơn nữa'?",
+      "options": [
+        "nevertheless",
+        "moreover",
+        "on balance"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'tuy nhiên'?",
+      "options": [
+        "on balance",
+        "in conclusion",
+        "nevertheless"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'xét tổng thể'?",
+      "options": [
+        "on balance",
+        "in conclusion",
+        "justify"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'tóm lại'?",
+      "options": [
+        "justify",
+        "in conclusion",
+        "firstly"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'biện minh, chứng minh hợp lý'?",
+      "options": [
+        "firstly",
+        "moreover",
+        "justify"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the best linker (adding an idea): It is cheap. ___, it is practical.",
+      "options": [
+        "However",
+        "Moreover",
+        "Unless"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the best linker (contrast): It is cheap. ___, it is unreliable.",
+      "options": [
+        "Moreover",
+        "Therefore",
+        "Nevertheless"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the best linker (concluding): ___, I support the proposal.",
+      "options": [
+        "In conclusion",
+        "Firstly",
+        "Although"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'On balance, the benefits outweigh the costs.' mean?",
+      "options": [
+        "Chi phí lớn hơn lợi ích.",
+        "Xét tổng thể, lợi ích lớn hơn chi phí.",
+        "Lợi ích bằng chi phí."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

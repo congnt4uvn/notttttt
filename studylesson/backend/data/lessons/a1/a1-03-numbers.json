@@ -1,0 +1,58 @@
+{
+  "id": "a1-03-numbers",
+  "level": "A1",
+  "order": 3,
+  "title": "Numbers and Age",
+  "description": "Count from one to ten and say how old you are",
+  "vocabulary": [
+    { "word": "one", "phonetic": "/wʌn/", "meaning": "một", "example": "I have one book." },
+    { "word": "two", "phonetic": "/tuː/", "meaning": "hai", "example": "She has two cats." },
+    { "word": "three", "phonetic": "/θriː/", "meaning": "ba", "example": "There are three chairs." },
+    { "word": "five", "phonetic": "/faɪv/", "meaning": "năm", "example": "I get up at five." },
+    { "word": "ten", "phonetic": "/ten/", "meaning": "mười", "example": "He is ten years old." },
+    { "word": "age", "phonetic": "/eɪdʒ/", "meaning": "tuổi", "example": "What is your age?" }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "How old are you?" },
+    { "speaker": "B", "text": "I am twenty years old. And you?" },
+    { "speaker": "A", "text": "I am ten." },
+    { "speaker": "B", "text": "Oh, you are very young!" }
+  ],
+  "sentences": [
+    { "text": "I am ten years old.", "meaning": "Tôi mười tuổi." },
+    { "text": "I have three books.", "meaning": "Tôi có ba quyển sách." },
+    { "text": "There are five students in the room.", "meaning": "Có năm học sinh trong phòng." }
+  ],
+  "grammar": [
+    {
+      "title": "How old are you? / I am ... years old",
+      "explanation": "Use 'How old' to ask about age. Answer with 'I am + number + years old'.\nDùng 'How old' để hỏi tuổi, trả lời bằng 'I am + số + years old'.",
+      "examples": [
+        { "text": "How old are you?", "meaning": "Bạn bao nhiêu tuổi?" },
+        { "text": "I am twelve years old.", "meaning": "Tôi mười hai tuổi." },
+        { "text": "She is nine years old.", "meaning": "Cô ấy chín tuổi." }
+      ]
+    },
+    {
+      "title": "There is / There are",
+      "explanation": "Use 'There is' for one thing. Use 'There are' for two or more things.\nDùng 'There is' cho số ít, 'There are' cho số nhiều.",
+      "examples": [
+        { "text": "There is one cat.", "meaning": "Có một con mèo." },
+        { "text": "There are three cats.", "meaning": "Có ba con mèo." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'một'?", "options": ["One", "Two", "Ten"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'hai'?", "options": ["Three", "Two", "Five"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'ba'?", "options": ["Ten", "One", "Three"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'năm'?", "options": ["Five", "Two", "Ten"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'mười'?", "options": ["Three", "Ten", "One"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'tuổi'?", "options": ["Family", "Number", "Age"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Someone asks: 'How old are you?' The best answer is:", "options": ["I am ten years old.", "I am fine.", "I am a student."], "answer": 0 },
+    { "type": "multiple_choice", "question": "There ___ three chairs in the room.", "options": ["is", "are", "am"], "answer": 1 },
+    { "type": "multiple_choice", "question": "There ___ one book on the table.", "options": ["are", "am", "is"], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'I have three books.' mean?", "options": ["Tôi có ba quyển sách.", "Tôi có hai quyển sách.", "Tôi có năm quyển sách."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

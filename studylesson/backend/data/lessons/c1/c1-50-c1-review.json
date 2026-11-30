@@ -1,0 +1,210 @@
+{
+  "id": "c1-50-c1-review",
+  "level": "C1",
+  "order": 50,
+  "title": "Advanced Discourse Review",
+  "description": "Review: express complex ideas with precision and emphasis",
+  "vocabulary": [
+    {
+      "word": "emphasize",
+      "phonetic": "/ˈemfəsaɪz/",
+      "meaning": "nhấn mạnh",
+      "example": "Inversion can emphasize ideas."
+    },
+    {
+      "word": "nuanced",
+      "phonetic": "/ˈnjuːɑːnst/",
+      "meaning": "tinh tế, nhiều sắc thái",
+      "example": "A nuanced argument."
+    },
+    {
+      "word": "coherent",
+      "phonetic": "/kəʊˈhɪərənt/",
+      "meaning": "mạch lạc",
+      "example": "A coherent essay."
+    },
+    {
+      "word": "concession",
+      "phonetic": "/kənˈseʃn/",
+      "meaning": "sự nhượng bộ",
+      "example": "Make a concession."
+    },
+    {
+      "word": "counterpoint",
+      "phonetic": "/ˈkaʊntəpɔɪnt/",
+      "meaning": "ý đối lập",
+      "example": "Offer a counterpoint."
+    },
+    {
+      "word": "synthesize",
+      "phonetic": "/ˈsɪnθəsaɪz/",
+      "meaning": "tổng hợp",
+      "example": "Synthesize the ideas."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "Not only must an argument be coherent, but it must also be nuanced."
+    },
+    {
+      "speaker": "B",
+      "text": "Rarely does a single viewpoint capture the whole truth."
+    },
+    {
+      "speaker": "A",
+      "text": "Were we to synthesize these ideas, a clearer picture would emerge."
+    },
+    {
+      "speaker": "B",
+      "text": "What advanced users of English master is the art of emphasis."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "Not only must an argument be coherent, but it must also be nuanced.",
+      "meaning": "Một lập luận không chỉ phải mạch lạc mà còn phải tinh tế."
+    },
+    {
+      "text": "Rarely does a single viewpoint capture the whole truth.",
+      "meaning": "Hiếm khi một quan điểm đơn lẻ nắm được toàn bộ sự thật."
+    },
+    {
+      "text": "What advanced users master is the art of emphasis.",
+      "meaning": "Điều người dùng tiếng Anh nâng cao thành thạo là nghệ thuật nhấn mạnh."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Review: inversion",
+      "explanation": "After Not only / Rarely / Never / Hardly / Under no circumstances / Only when, invert the auxiliary and subject.",
+      "examples": [
+        {
+          "text": "Never have I seen such a thing.",
+          "meaning": "Tôi chưa bao giờ thấy điều như vậy."
+        },
+        {
+          "text": "Under no circumstances should you leave.",
+          "meaning": "Trong mọi trường hợp bạn không được rời đi."
+        }
+      ]
+    },
+    {
+      "title": "Review: cleft sentences and conditionals",
+      "explanation": "Use 'What ... is ...', 'It is ... that ...', and inverted conditionals (Had / Were / Should).",
+      "examples": [
+        {
+          "text": "What matters is clarity.",
+          "meaning": "Điều quan trọng là sự rõ ràng."
+        },
+        {
+          "text": "Had I known, I would have helped.",
+          "meaning": "Nếu tôi biết, tôi đã giúp."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'nhấn mạnh'?",
+      "options": [
+        "emphasize",
+        "nuanced",
+        "coherent"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'tinh tế, nhiều sắc thái'?",
+      "options": [
+        "coherent",
+        "nuanced",
+        "concession"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'mạch lạc'?",
+      "options": [
+        "concession",
+        "counterpoint",
+        "coherent"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự nhượng bộ'?",
+      "options": [
+        "concession",
+        "counterpoint",
+        "synthesize"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'ý đối lập'?",
+      "options": [
+        "synthesize",
+        "counterpoint",
+        "emphasize"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'tổng hợp'?",
+      "options": [
+        "emphasize",
+        "nuanced",
+        "synthesize"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: Never ___ I seen such a thing.",
+      "options": [
+        "I have",
+        "have",
+        "did"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: ___ I known, I would have helped.",
+      "options": [
+        "Did",
+        "Have",
+        "Had"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: ___ matters is clarity.",
+      "options": [
+        "What",
+        "That",
+        "Which"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Rarely does one viewpoint capture the whole truth.' mean?",
+      "options": [
+        "Một quan điểm luôn đúng.",
+        "Hiếm khi một quan điểm nắm được toàn bộ sự thật.",
+        "Mọi quan điểm đều sai."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

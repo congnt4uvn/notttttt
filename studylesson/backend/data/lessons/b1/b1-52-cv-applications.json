@@ -1,0 +1,57 @@
+{
+  "id": "b1-52-cv-applications",
+  "level": "B1",
+  "order": 52,
+  "title": "CVs and Job Applications",
+  "description": "Write about your experience and describe your achievements",
+  "vocabulary": [
+    { "word": "CV", "phonetic": "/ˌsiː ˈviː/", "meaning": "sơ yếu lý lịch", "example": "I sent my CV yesterday." },
+    { "word": "cover letter", "phonetic": "/ˈkʌvə ˈletə/", "meaning": "thư xin việc", "example": "Write a short cover letter." },
+    { "word": "responsibilities", "phonetic": "/rɪˌspɒnsəˈbɪlətiz/", "meaning": "trách nhiệm công việc", "example": "My responsibilities included managing a team." },
+    { "word": "achievement", "phonetic": "/əˈtʃiːvmənt/", "meaning": "thành tích", "example": "My biggest achievement was winning an award." },
+    { "word": "manage", "phonetic": "/ˈmænɪdʒ/", "meaning": "quản lý", "example": "I managed a team of five." },
+    { "word": "deadline", "phonetic": "/ˈdedlaɪn/", "meaning": "hạn chót", "example": "The application deadline is Friday." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "Have you sent your CV to the company yet?" },
+    { "speaker": "B", "text": "Not yet. I'm still writing my cover letter." },
+    { "speaker": "A", "text": "Make sure you mention what you achieved in your last job." },
+    { "speaker": "B", "text": "I managed a team of five and increased sales by 20 percent." }
+  ],
+  "sentences": [
+    { "text": "I managed a team of five people.", "meaning": "Tôi đã quản lý một nhóm năm người." },
+    { "text": "I increased sales by 20 percent.", "meaning": "Tôi đã tăng doanh số thêm 20 phần trăm." },
+    { "text": "I'm writing to apply for the position of assistant manager.", "meaning": "Tôi viết thư này để ứng tuyển vị trí trợ lý quản lý." }
+  ],
+  "grammar": [
+    {
+      "title": "Past simple action verbs for achievements",
+      "explanation": "On a CV, start sentences with strong action verbs in the past simple: managed, created, increased, organized, developed.",
+      "examples": [
+        { "text": "I organized a company event.", "meaning": "Tôi đã tổ chức một sự kiện của công ty." },
+        { "text": "I developed a new training program.", "meaning": "Tôi đã phát triển một chương trình đào tạo mới." }
+      ]
+    },
+    {
+      "title": "Formal phrases for a cover letter",
+      "explanation": "Use formal phrases: I am writing to apply for ... / I would be grateful if ... / I look forward to hearing from you. / Yours sincerely,",
+      "examples": [
+        { "text": "I am writing to apply for the position of designer.", "meaning": "Tôi viết thư này để ứng tuyển vị trí thiết kế." },
+        { "text": "I look forward to hearing from you.", "meaning": "Tôi mong nhận được phản hồi của bạn." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'sơ yếu lý lịch'?", "options": ["CV", "Cover letter", "Deadline"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which phrase means 'thư xin việc'?", "options": ["CV", "Cover letter", "Achievement"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'thành tích'?", "options": ["Manage", "Deadline", "Achievement"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'quản lý'?", "options": ["Manage", "Achievement", "CV"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the best action verb form: I ___ a team of five.", "options": ["manage", "managed", "managing"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the best action verb form: I ___ a new training program.", "options": ["develop", "developing", "developed"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which is a formal way to start a cover letter?", "options": ["I am writing to apply for the position of designer.", "Hi, I want a job.", "Hey there!"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which is a formal way to end a cover letter?", "options": ["See you!", "I look forward to hearing from you.", "Bye bye."], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'What did you achieve in your last job?' A good answer is:", "options": ["It is blue.", "I am ten.", "I managed a team of five and increased sales by 20 percent."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'I increased sales by 20 percent.' mean?", "options": ["Tôi đã tăng doanh số thêm 20 phần trăm.", "Tôi đã giảm doanh số 20 phần trăm.", "Tôi đã bán 20 sản phẩm."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

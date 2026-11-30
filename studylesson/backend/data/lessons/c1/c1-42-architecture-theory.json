@@ -1,0 +1,210 @@
+{
+  "id": "c1-42-architecture-theory",
+  "level": "C1",
+  "order": 42,
+  "title": "Architecture Theory",
+  "description": "Discuss form, function and urban meaning",
+  "vocabulary": [
+    {
+      "word": "form follows function",
+      "phonetic": "/fɔːm ˈfɒləʊz ˈfʌŋkʃn/",
+      "meaning": "hình thức theo công năng",
+      "example": "Form follows function."
+    },
+    {
+      "word": "minimalism",
+      "phonetic": "/ˈmɪnɪməlɪzəm/",
+      "meaning": "chủ nghĩa tối giản",
+      "example": "Minimalism favors simplicity."
+    },
+    {
+      "word": "vernacular architecture",
+      "phonetic": "/vəˈnækjələ ˈɑːkɪtektʃə/",
+      "meaning": "kiến trúc bản địa",
+      "example": "Vernacular architecture suits the climate."
+    },
+    {
+      "word": "monumental",
+      "phonetic": "/ˌmɒnjuˈmentl/",
+      "meaning": "đồ sộ",
+      "example": "A monumental building."
+    },
+    {
+      "word": "aesthetic",
+      "phonetic": "/iːsˈθetɪk/",
+      "meaning": "thẩm mỹ",
+      "example": "The aesthetic is austere."
+    },
+    {
+      "word": "sustainable design",
+      "phonetic": "/səˈsteɪnəbl dɪˈzaɪn/",
+      "meaning": "thiết kế bền vững",
+      "example": "Sustainable design is essential."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "Central to modernist architecture is the principle that form follows function."
+    },
+    {
+      "speaker": "B",
+      "text": "Not only is the building visually striking, but it is also environmentally sustainable."
+    },
+    {
+      "speaker": "A",
+      "text": "What defines vernacular architecture is its adaptation to local climate."
+    },
+    {
+      "speaker": "B",
+      "text": "Had the architect prioritized aesthetics, the design would have been less functional."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "Central to modernist architecture is the principle that form follows function.",
+      "meaning": "Trọng tâm của kiến trúc hiện đại là nguyên tắc hình thức theo công năng."
+    },
+    {
+      "text": "Not only is the building visually striking, but it is also sustainable.",
+      "meaning": "Tòa nhà không chỉ ấn tượng về thị giác mà còn bền vững."
+    },
+    {
+      "text": "What defines vernacular architecture is its adaptation to local climate.",
+      "meaning": "Điều định nghĩa kiến trúc bản địa là sự thích ứng với khí hậu địa phương."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Fronting for emphasis",
+      "explanation": "Place the important phrase first: Central to the design is simplicity.",
+      "examples": [
+        {
+          "text": "Key to the project is cost.",
+          "meaning": "Điều then chốt của dự án là chi phí."
+        },
+        {
+          "text": "Notable is the use of light.",
+          "meaning": "Đáng chú ý là cách dùng ánh sáng."
+        }
+      ]
+    },
+    {
+      "title": "Not only + inversion",
+      "explanation": "Use 'Not only + be / do + subject'.",
+      "examples": [
+        {
+          "text": "Not only is it cheap, but it is elegant.",
+          "meaning": "Nó không chỉ rẻ mà còn thanh lịch."
+        },
+        {
+          "text": "Not only does it work, but it also lasts.",
+          "meaning": "Nó không chỉ hoạt động mà còn bền."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'hình thức theo công năng'?",
+      "options": [
+        "form follows function",
+        "minimalism",
+        "vernacular architecture"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'chủ nghĩa tối giản'?",
+      "options": [
+        "vernacular architecture",
+        "minimalism",
+        "monumental"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'kiến trúc bản địa'?",
+      "options": [
+        "monumental",
+        "aesthetic",
+        "vernacular architecture"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'đồ sộ'?",
+      "options": [
+        "monumental",
+        "aesthetic",
+        "sustainable design"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'thẩm mỹ'?",
+      "options": [
+        "sustainable design",
+        "aesthetic",
+        "form follows function"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'thiết kế bền vững'?",
+      "options": [
+        "form follows function",
+        "minimalism",
+        "sustainable design"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct fronting: Central to the design ___ simplicity.",
+      "options": [
+        "are",
+        "is",
+        "does"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: Not only ___ it cheap, but it is elegant.",
+      "options": [
+        "it is",
+        "does",
+        "is"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: What defines vernacular architecture ___ adaptation.",
+      "options": [
+        "is",
+        "are",
+        "be"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Form follows function.' mean?",
+      "options": [
+        "Công năng theo hình thức.",
+        "Hình thức theo công năng.",
+        "Hình thức quan trọng nhất."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

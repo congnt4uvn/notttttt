@@ -1,0 +1,210 @@
+{
+  "id": "b2-42-debating",
+  "level": "B2",
+  "order": 42,
+  "title": "Debating Skills",
+  "description": "Structure arguments and respond to counterarguments",
+  "vocabulary": [
+    {
+      "word": "argument",
+      "phonetic": "/ˈɑːɡjumənt/",
+      "meaning": "lập luận",
+      "example": "He made a strong argument."
+    },
+    {
+      "word": "counterargument",
+      "phonetic": "/ˈkaʊntərɑːɡjumənt/",
+      "meaning": "phản biện",
+      "example": "She raised a counterargument."
+    },
+    {
+      "word": "evidence",
+      "phonetic": "/ˈevɪdəns/",
+      "meaning": "bằng chứng",
+      "example": "There is little evidence."
+    },
+    {
+      "word": "persuasive",
+      "phonetic": "/pəˈsweɪsɪv/",
+      "meaning": "có sức thuyết phục",
+      "example": "It was a persuasive speech."
+    },
+    {
+      "word": "concede",
+      "phonetic": "/kənˈsiːd/",
+      "meaning": "thừa nhận",
+      "example": "I concede that you are right."
+    },
+    {
+      "word": "rebut",
+      "phonetic": "/rɪˈbʌt/",
+      "meaning": "bác bỏ",
+      "example": "She rebutted the claim."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "I concede that the plan has its merits, but I would argue that it is flawed."
+    },
+    {
+      "speaker": "B",
+      "text": "Granted, but what is the evidence for that?"
+    },
+    {
+      "speaker": "A",
+      "text": "It could be argued that the costs outweigh the benefits."
+    },
+    {
+      "speaker": "B",
+      "text": "Even so, no one can deny that action is needed."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "I concede that the plan has its merits.",
+      "meaning": "Tôi thừa nhận kế hoạch có ưu điểm."
+    },
+    {
+      "text": "It could be argued that the costs outweigh the benefits.",
+      "meaning": "Có thể lập luận rằng chi phí lớn hơn lợi ích."
+    },
+    {
+      "text": "No one can deny that action is needed.",
+      "meaning": "Không ai có thể phủ nhận rằng cần phải hành động."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Conceding and counter-arguing",
+      "explanation": "Use 'Granted, ...' / 'I concede that ..., but ...' / 'Even so, ...' to balance an argument.",
+      "examples": [
+        {
+          "text": "Granted, it's expensive, but it works.",
+          "meaning": "Đành thừa nhận nó đắt, nhưng nó hiệu quả."
+        },
+        {
+          "text": "I concede that you have a point.",
+          "meaning": "Tôi thừa nhận bạn có lý."
+        }
+      ]
+    },
+    {
+      "title": "Hedging: it could be argued that",
+      "explanation": "Use hedges to sound careful: It could be argued that ... / It seems that ...",
+      "examples": [
+        {
+          "text": "It could be argued that it is unfair.",
+          "meaning": "Có thể lập luận rằng điều đó không công bằng."
+        },
+        {
+          "text": "It seems that the data is incomplete.",
+          "meaning": "Có vẻ dữ liệu chưa đầy đủ."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'lập luận'?",
+      "options": [
+        "argument",
+        "counterargument",
+        "evidence"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'phản biện'?",
+      "options": [
+        "evidence",
+        "counterargument",
+        "persuasive"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'bằng chứng'?",
+      "options": [
+        "persuasive",
+        "concede",
+        "evidence"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'có sức thuyết phục'?",
+      "options": [
+        "persuasive",
+        "concede",
+        "rebut"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'thừa nhận'?",
+      "options": [
+        "rebut",
+        "concede",
+        "argument"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'bác bỏ'?",
+      "options": [
+        "argument",
+        "counterargument",
+        "rebut"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the best phrase: ___, it's expensive, but it works.",
+      "options": [
+        "Because",
+        "Granted",
+        "Unless"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: I ___ that you have a point.",
+      "options": [
+        "conceding",
+        "conceded to",
+        "concede"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct hedge: It ___ be argued that it is unfair.",
+      "options": [
+        "could",
+        "does",
+        "is"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'No one can deny that action is needed.' mean?",
+      "options": [
+        "Mọi người phủ nhận cần hành động.",
+        "Không ai có thể phủ nhận rằng cần hành động.",
+        "Hành động đã được thực hiện."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

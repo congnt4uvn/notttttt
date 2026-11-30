@@ -1,0 +1,57 @@
+{
+  "id": "a1-22-at-the-shop",
+  "level": "A1",
+  "order": 22,
+  "title": "At the Shop",
+  "description": "Ask for things and prices in a small shop",
+  "vocabulary": [
+    { "word": "shop", "phonetic": "/ʃɒp/", "meaning": "cửa hàng", "example": "The shop is open." },
+    { "word": "buy", "phonetic": "/baɪ/", "meaning": "mua", "example": "I want to buy a pen." },
+    { "word": "price", "phonetic": "/praɪs/", "meaning": "giá", "example": "What is the price?" },
+    { "word": "dollar", "phonetic": "/ˈdɒlər/", "meaning": "đô la", "example": "It is five dollars." },
+    { "word": "cheap", "phonetic": "/tʃiːp/", "meaning": "rẻ", "example": "This bag is cheap." },
+    { "word": "expensive", "phonetic": "/ɪkˈspensɪv/", "meaning": "đắt", "example": "That watch is expensive." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "Can I help you?" },
+    { "speaker": "B", "text": "How much is this pen?" },
+    { "speaker": "A", "text": "It is two dollars." },
+    { "speaker": "B", "text": "OK, I will buy it. Thank you." }
+  ],
+  "sentences": [
+    { "text": "How much is this pen?", "meaning": "Cây bút này giá bao nhiêu?" },
+    { "text": "It is two dollars.", "meaning": "Nó giá hai đô la." },
+    { "text": "I want to buy a bag.", "meaning": "Tôi muốn mua một cái túi." }
+  ],
+  "grammar": [
+    {
+      "title": "How much is / are ...?",
+      "explanation": "Use 'How much is' for one thing and 'How much are' for many things.",
+      "examples": [
+        { "text": "How much is this book?", "meaning": "Quyển sách này giá bao nhiêu?" },
+        { "text": "How much are these shoes?", "meaning": "Đôi giày này giá bao nhiêu?" }
+      ]
+    },
+    {
+      "title": "I want to + verb",
+      "explanation": "Use 'I want to + verb' to say what you would like to do.",
+      "examples": [
+        { "text": "I want to buy a hat.", "meaning": "Tôi muốn mua một cái mũ." },
+        { "text": "She wants to see the shoes.", "meaning": "Cô ấy muốn xem đôi giày." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'cửa hàng'?", "options": ["Shop", "Price", "Dollar"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'mua'?", "options": ["Cheap", "Buy", "Price"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'giá'?", "options": ["Shop", "Buy", "Price"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'rẻ'?", "options": ["Cheap", "Expensive", "Dollar"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'đắt'?", "options": ["Cheap", "Expensive", "Buy"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct word: How much ___ this pen?", "options": ["are", "am", "is"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct word: How much ___ these shoes?", "options": ["are", "is", "am"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct form: I want ___ buy a hat.", "options": ["-", "to", "for"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'How much is this pen?' The best answer is:", "options": ["It is blue.", "I am ten.", "It is two dollars."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'I want to buy a bag.' mean?", "options": ["Tôi muốn mua một cái túi.", "Tôi muốn bán một cái túi.", "Tôi có một cái túi."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

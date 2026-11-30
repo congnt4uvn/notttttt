@@ -1,0 +1,210 @@
+{
+  "id": "b2-26-historical-events",
+  "level": "B2",
+  "order": 26,
+  "title": "Historical Events",
+  "description": "Talk about key events in history and their causes",
+  "vocabulary": [
+    {
+      "word": "revolution",
+      "phonetic": "/ˌrevəˈluːʃn/",
+      "meaning": "cuộc cách mạng",
+      "example": "The revolution changed the country."
+    },
+    {
+      "word": "independence",
+      "phonetic": "/ˌɪndɪˈpendəns/",
+      "meaning": "nền độc lập",
+      "example": "The country gained independence."
+    },
+    {
+      "word": "treaty",
+      "phonetic": "/ˈtriːti/",
+      "meaning": "hiệp ước",
+      "example": "They signed a peace treaty."
+    },
+    {
+      "word": "conquer",
+      "phonetic": "/ˈkɒŋkə/",
+      "meaning": "chinh phục",
+      "example": "The empire conquered many lands."
+    },
+    {
+      "word": "era",
+      "phonetic": "/ˈɪərə/",
+      "meaning": "thời đại",
+      "example": "It was a golden era."
+    },
+    {
+      "word": "consequence",
+      "phonetic": "/ˈkɒnsɪkwəns/",
+      "meaning": "hệ quả",
+      "example": "The consequences were severe."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "The treaty was signed in 1945, after the war had ended."
+    },
+    {
+      "speaker": "B",
+      "text": "By then, millions had lost their homes."
+    },
+    {
+      "speaker": "A",
+      "text": "Had the leaders not negotiated, the conflict would have continued."
+    },
+    {
+      "speaker": "B",
+      "text": "It was only after independence had been declared that peace returned."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "The treaty was signed after the war had ended.",
+      "meaning": "Hiệp ước được ký sau khi chiến tranh đã kết thúc."
+    },
+    {
+      "text": "Millions had lost their homes.",
+      "meaning": "Hàng triệu người đã mất nhà cửa."
+    },
+    {
+      "text": "It was only after independence had been declared that peace returned.",
+      "meaning": "Chỉ sau khi độc lập được tuyên bố thì hòa bình mới trở lại."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Past perfect and past perfect passive",
+      "explanation": "Use 'had + past participle' for an earlier action and 'had been + past participle' for a passive earlier action.",
+      "examples": [
+        {
+          "text": "The war had ended before they met.",
+          "meaning": "Chiến tranh đã kết thúc trước khi họ gặp nhau."
+        },
+        {
+          "text": "The treaty had been signed.",
+          "meaning": "Hiệp ước đã được ký."
+        }
+      ]
+    },
+    {
+      "title": "Only after / only when (inversion)",
+      "explanation": "After 'only after / only when', invert the verb in the main clause.",
+      "examples": [
+        {
+          "text": "Only after the war did peace return.",
+          "meaning": "Chỉ sau chiến tranh hòa bình mới trở lại."
+        },
+        {
+          "text": "Only when they signed did the fighting stop.",
+          "meaning": "Chỉ khi họ ký thì giao tranh mới dừng."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'cuộc cách mạng'?",
+      "options": [
+        "revolution",
+        "independence",
+        "treaty"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'nền độc lập'?",
+      "options": [
+        "treaty",
+        "independence",
+        "conquer"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'hiệp ước'?",
+      "options": [
+        "conquer",
+        "era",
+        "treaty"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'chinh phục'?",
+      "options": [
+        "conquer",
+        "era",
+        "consequence"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'thời đại'?",
+      "options": [
+        "consequence",
+        "era",
+        "revolution"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'hệ quả'?",
+      "options": [
+        "revolution",
+        "independence",
+        "consequence"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: The war ___ ended before they met.",
+      "options": [
+        "has",
+        "had",
+        "was"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: The treaty had ___ signed.",
+      "options": [
+        "be",
+        "being",
+        "been"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: Only after the war ___ peace return.",
+      "options": [
+        "did",
+        "peace did",
+        "was"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'The consequences were severe.' mean?",
+      "options": [
+        "Hệ quả không đáng kể.",
+        "Hệ quả rất nghiêm trọng.",
+        "Không có hệ quả nào."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

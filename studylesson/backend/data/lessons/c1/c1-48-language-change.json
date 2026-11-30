@@ -1,0 +1,210 @@
+{
+  "id": "c1-48-language-change",
+  "level": "C1",
+  "order": 48,
+  "title": "Language Change",
+  "description": "Discuss how and why languages evolve",
+  "vocabulary": [
+    {
+      "word": "evolve",
+      "phonetic": "/ɪˈvɒlv/",
+      "meaning": "tiến hóa",
+      "example": "Languages evolve over time."
+    },
+    {
+      "word": "loanword",
+      "phonetic": "/ˈləʊnwɜːd/",
+      "meaning": "từ vay mượn",
+      "example": "'Café' is a loanword."
+    },
+    {
+      "word": "neologism",
+      "phonetic": "/niːˈɒlədʒɪzəm/",
+      "meaning": "từ mới",
+      "example": "'Selfie' is a neologism."
+    },
+    {
+      "word": "obsolete",
+      "phonetic": "/ˈɒbsəliːt/",
+      "meaning": "lỗi thời",
+      "example": "That word is obsolete."
+    },
+    {
+      "word": "prescriptive",
+      "phonetic": "/prɪˈskrɪptɪv/",
+      "meaning": "mang tính quy phạm",
+      "example": "Prescriptive grammar sets rules."
+    },
+    {
+      "word": "descriptive",
+      "phonetic": "/dɪˈskrɪptɪv/",
+      "meaning": "mô tả",
+      "example": "Descriptive linguistics records usage."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "Languages are constantly evolving, absorbing loanwords and coining neologisms."
+    },
+    {
+      "speaker": "B",
+      "text": "Little did prescriptivists realize how quickly usage would change."
+    },
+    {
+      "speaker": "A",
+      "text": "What descriptive linguists record is how people actually speak."
+    },
+    {
+      "speaker": "B",
+      "text": "Were language never to change, it would cease to serve its speakers."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "Languages absorb loanwords and coin neologisms.",
+      "meaning": "Ngôn ngữ liên tục hấp thụ từ vay mượn và tạo từ mới."
+    },
+    {
+      "text": "Little did prescriptivists realize how quickly usage would change.",
+      "meaning": "Những người theo quy phạm ít ngờ cách dùng thay đổi nhanh đến thế."
+    },
+    {
+      "text": "What descriptive linguists record is how people actually speak.",
+      "meaning": "Điều các nhà ngôn ngữ học mô tả ghi lại là cách mọi người thực sự nói."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Little did + subject + verb",
+      "explanation": "Use 'Little did + subject + base verb' to show someone was unaware.",
+      "examples": [
+        {
+          "text": "Little did I know the truth.",
+          "meaning": "Tôi hoàn toàn không biết sự thật."
+        },
+        {
+          "text": "Little did they realize the danger.",
+          "meaning": "Họ không hề nhận ra nguy hiểm."
+        }
+      ]
+    },
+    {
+      "title": "Participle clauses of manner",
+      "explanation": "Use -ing clauses to add information: absorbing loanwords and coining new words.",
+      "examples": [
+        {
+          "text": "Languages evolve, absorbing new words.",
+          "meaning": "Ngôn ngữ tiến hóa, hấp thụ từ mới."
+        },
+        {
+          "text": "She spoke, choosing her words carefully.",
+          "meaning": "Cô ấy nói, chọn từ rất cẩn thận."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'tiến hóa'?",
+      "options": [
+        "evolve",
+        "loanword",
+        "neologism"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'từ vay mượn'?",
+      "options": [
+        "neologism",
+        "loanword",
+        "obsolete"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'từ mới'?",
+      "options": [
+        "obsolete",
+        "prescriptive",
+        "neologism"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'lỗi thời'?",
+      "options": [
+        "obsolete",
+        "prescriptive",
+        "descriptive"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'mang tính quy phạm'?",
+      "options": [
+        "descriptive",
+        "prescriptive",
+        "evolve"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'mô tả'?",
+      "options": [
+        "evolve",
+        "loanword",
+        "descriptive"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: Little ___ I know the truth.",
+      "options": [
+        "I did",
+        "did",
+        "had"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: Languages evolve, ___ new words.",
+      "options": [
+        "absorbed",
+        "absorb",
+        "absorbing"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: What descriptive linguists record ___ how people speak.",
+      "options": [
+        "is",
+        "are",
+        "be"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'That word is obsolete.' mean?",
+      "options": [
+        "Từ đó mới được tạo ra.",
+        "Từ đó đã lỗi thời.",
+        "Từ đó rất phổ biến."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

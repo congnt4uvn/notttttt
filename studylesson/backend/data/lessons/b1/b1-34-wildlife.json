@@ -1,0 +1,57 @@
+{
+  "id": "b1-34-wildlife",
+  "level": "B1",
+  "order": 34,
+  "title": "Wildlife and Nature",
+  "description": "Talk about animals, nature and protecting wildlife",
+  "vocabulary": [
+    { "word": "wildlife", "phonetic": "/ˈwaɪldlaɪf/", "meaning": "động vật hoang dã", "example": "The park is full of wildlife." },
+    { "word": "endangered", "phonetic": "/ɪnˈdeɪndʒəd/", "meaning": "có nguy cơ tuyệt chủng", "example": "Tigers are endangered animals." },
+    { "word": "habitat", "phonetic": "/ˈhæbɪtæt/", "meaning": "môi trường sống", "example": "Forests are the habitat of many animals." },
+    { "word": "extinct", "phonetic": "/ɪkˈstɪŋkt/", "meaning": "tuyệt chủng", "example": "Dinosaurs are extinct." },
+    { "word": "protect", "phonetic": "/prəˈtekt/", "meaning": "bảo vệ", "example": "We must protect nature." },
+    { "word": "national park", "phonetic": "/ˌnæʃnəl ˈpɑːk/", "meaning": "vườn quốc gia", "example": "We visited a national park." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "Did you know that tigers are endangered?" },
+    { "speaker": "B", "text": "Yes. Their habitat is being destroyed." },
+    { "speaker": "A", "text": "What is being done to protect them?" },
+    { "speaker": "B", "text": "Many national parks have been created to keep them safe." }
+  ],
+  "sentences": [
+    { "text": "Tigers are endangered animals.", "meaning": "Hổ là loài động vật có nguy cơ tuyệt chủng." },
+    { "text": "Their habitat is being destroyed.", "meaning": "Môi trường sống của chúng đang bị phá hủy." },
+    { "text": "Many national parks have been created.", "meaning": "Nhiều vườn quốc gia đã được thành lập." }
+  ],
+  "grammar": [
+    {
+      "title": "Present continuous passive: is / are being + past participle",
+      "explanation": "Use 'is / are being + past participle' for an action that is in progress and done to something.\nDùng bị động hiện tại tiếp diễn cho hành động đang diễn ra.",
+      "examples": [
+        { "text": "The forest is being cut down.", "meaning": "Khu rừng đang bị chặt phá." },
+        { "text": "New parks are being built.", "meaning": "Các công viên mới đang được xây dựng." }
+      ]
+    },
+    {
+      "title": "Articles with nature words",
+      "explanation": "Use 'the' for specific things (the Amazon, the ocean). Use no article for general plurals (Tigers are endangered).",
+      "examples": [
+        { "text": "The Amazon is the largest rainforest.", "meaning": "Amazon là khu rừng nhiệt đới lớn nhất." },
+        { "text": "Elephants live in Africa and Asia.", "meaning": "Voi sống ở châu Phi và châu Á." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'động vật hoang dã'?", "options": ["Wildlife", "Habitat", "Extinct"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'có nguy cơ tuyệt chủng'?", "options": ["Extinct", "Endangered", "Protect"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'môi trường sống'?", "options": ["Wildlife", "Extinct", "Habitat"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'tuyệt chủng'?", "options": ["Extinct", "Endangered", "Habitat"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which phrase means 'vườn quốc gia'?", "options": ["Wildlife", "National park", "Habitat"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct form: The forest is being ___ down.", "options": ["cutting", "cuts", "cut"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct form: New parks are ___ built.", "options": ["being", "be", "been"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which sentence is about an action in progress?", "options": ["Many parks have been built.", "The forest is being cut down.", "The forest was cut down."], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'What is being done to protect tigers?' A good answer is:", "options": ["It is blue.", "I am ten.", "National parks are being created."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'Their habitat is being destroyed.' mean?", "options": ["Môi trường sống của chúng đang bị phá hủy.", "Môi trường sống của chúng đã được bảo vệ.", "Chúng đã tìm thấy môi trường sống mới."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

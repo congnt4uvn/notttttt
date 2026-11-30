@@ -1,0 +1,210 @@
+{
+  "id": "c1-21-historical-methodology",
+  "level": "C1",
+  "order": 21,
+  "title": "Historical Methodology",
+  "description": "Discuss how historians interpret evidence",
+  "vocabulary": [
+    {
+      "word": "primary source",
+      "phonetic": "/ˈpraɪməri sɔːs/",
+      "meaning": "nguồn tư liệu gốc",
+      "example": "A letter is a primary source."
+    },
+    {
+      "word": "bias",
+      "phonetic": "/ˈbaɪəs/",
+      "meaning": "sự thiên lệch",
+      "example": "Sources may contain bias."
+    },
+    {
+      "word": "interpretation",
+      "phonetic": "/ɪnˌtɜːprɪˈteɪʃn/",
+      "meaning": "cách diễn giải",
+      "example": "Historical interpretation changes."
+    },
+    {
+      "word": "archive",
+      "phonetic": "/ˈɑːkaɪv/",
+      "meaning": "kho lưu trữ",
+      "example": "The archive holds old documents."
+    },
+    {
+      "word": "revisionism",
+      "phonetic": "/rɪˈvɪʒənɪzəm/",
+      "meaning": "chủ nghĩa xét lại",
+      "example": "Revisionism challenges accepted views."
+    },
+    {
+      "word": "corroborate",
+      "phonetic": "/kəˈrɒbəreɪt/",
+      "meaning": "chứng thực",
+      "example": "Historians corroborate claims."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "It is said to have been the most decisive battle of the war, though the evidence is limited."
+    },
+    {
+      "speaker": "B",
+      "text": "Only by corroborating sources can historians reach reliable conclusions."
+    },
+    {
+      "speaker": "A",
+      "text": "What revisionists question is the traditional account of events."
+    },
+    {
+      "speaker": "B",
+      "text": "Had the archive not been discovered, many facts would never have come to light."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "Only by corroborating sources can historians reach conclusions.",
+      "meaning": "Chỉ bằng cách đối chiếu nguồn, sử gia mới có thể đưa ra kết luận đáng tin."
+    },
+    {
+      "text": "What revisionists question is the traditional account.",
+      "meaning": "Điều các nhà xét lại đặt nghi vấn là cách kể truyền thống."
+    },
+    {
+      "text": "Had the archive not been discovered, many facts would never have come to light.",
+      "meaning": "Nếu kho lưu trữ không được phát hiện, nhiều sự thật sẽ không bao giờ lộ ra."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Only by + -ing + inversion",
+      "explanation": "After 'Only by + -ing', invert the main clause.",
+      "examples": [
+        {
+          "text": "Only by working hard can you succeed.",
+          "meaning": "Chỉ bằng cách làm việc chăm chỉ bạn mới thành công."
+        },
+        {
+          "text": "Only by asking did he learn.",
+          "meaning": "Chỉ bằng cách hỏi anh ấy mới học được."
+        }
+      ]
+    },
+    {
+      "title": "Third conditional without if",
+      "explanation": "Had + subject + participle, would have + participle.",
+      "examples": [
+        {
+          "text": "Had it been found, we would have known.",
+          "meaning": "Nếu nó được tìm thấy, chúng ta đã biết."
+        },
+        {
+          "text": "Had they asked, I would have answered.",
+          "meaning": "Nếu họ hỏi, tôi đã trả lời."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'nguồn tư liệu gốc'?",
+      "options": [
+        "primary source",
+        "bias",
+        "interpretation"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự thiên lệch'?",
+      "options": [
+        "interpretation",
+        "bias",
+        "archive"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'cách diễn giải'?",
+      "options": [
+        "archive",
+        "revisionism",
+        "interpretation"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'kho lưu trữ'?",
+      "options": [
+        "archive",
+        "revisionism",
+        "corroborate"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'chủ nghĩa xét lại'?",
+      "options": [
+        "corroborate",
+        "revisionism",
+        "primary source"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'chứng thực'?",
+      "options": [
+        "primary source",
+        "bias",
+        "corroborate"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: Only by working hard ___ you succeed.",
+      "options": [
+        "you can",
+        "can",
+        "do"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: ___ it been found, we would have known.",
+      "options": [
+        "Has",
+        "Did",
+        "Had"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: Had they asked, I would have ___.",
+      "options": [
+        "answered",
+        "answer",
+        "answering"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Historical interpretation changes.' mean?",
+      "options": [
+        "Cách diễn giải lịch sử cố định.",
+        "Cách diễn giải lịch sử thay đổi.",
+        "Lịch sử không cần diễn giải."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

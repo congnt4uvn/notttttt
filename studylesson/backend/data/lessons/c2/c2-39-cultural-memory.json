@@ -1,0 +1,210 @@
+{
+  "id": "c2-39-cultural-memory",
+  "level": "C2",
+  "order": 39,
+  "title": "Cultural Memory",
+  "description": "Discuss how societies remember and forget",
+  "vocabulary": [
+    {
+      "word": "collective memory",
+      "phonetic": "/kəˈlektɪv ˈmeməri/",
+      "meaning": "ký ức tập thể",
+      "example": "Collective memory binds communities."
+    },
+    {
+      "word": "commemorate",
+      "phonetic": "/kəˈmeməreɪt/",
+      "meaning": "tưởng niệm",
+      "example": "The monument commemorates the dead."
+    },
+    {
+      "word": "amnesia",
+      "phonetic": "/æmˈniːziə/",
+      "meaning": "sự lãng quên",
+      "example": "National amnesia obscures atrocities."
+    },
+    {
+      "word": "monument",
+      "phonetic": "/ˈmɒnjumənt/",
+      "meaning": "đài tưởng niệm",
+      "example": "A monument stands in the square."
+    },
+    {
+      "word": "narrative",
+      "phonetic": "/ˈnærətɪv/",
+      "meaning": "lối kể, câu chuyện",
+      "example": "The national narrative is contested."
+    },
+    {
+      "word": "reconcile",
+      "phonetic": "/ˈrekənsaɪl/",
+      "meaning": "hòa giải",
+      "example": "Societies must reconcile with the past."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "It is through monuments and ceremonies that societies fix their collective memory."
+    },
+    {
+      "speaker": "B",
+      "text": "What a nation chooses to forget is as telling as what it chooses to commemorate."
+    },
+    {
+      "speaker": "A",
+      "text": "So contested is the past that the same monument can inspire pride in some and pain in others."
+    },
+    {
+      "speaker": "B",
+      "text": "Only by confronting the past can a society hope to reconcile with it."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "It is through monuments and ceremonies that societies fix their collective memory.",
+      "meaning": "Chính qua đài tưởng niệm và nghi lễ mà xã hội cố định ký ức tập thể."
+    },
+    {
+      "text": "What a nation chooses to forget is as telling as what it commemorates.",
+      "meaning": "Điều một quốc gia chọn quên cũng nói lên nhiều như điều nó chọn tưởng niệm."
+    },
+    {
+      "text": "Only by confronting the past can a society hope to reconcile with it.",
+      "meaning": "Chỉ bằng cách đối diện với quá khứ xã hội mới có thể hòa giải với nó."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "As ... as for equal importance",
+      "explanation": "Use 'as + adjective + as' to compare equal importance.",
+      "examples": [
+        {
+          "text": "Silence is as telling as speech.",
+          "meaning": "Im lặng cũng nói lên nhiều như lời nói."
+        },
+        {
+          "text": "It is as important as the event.",
+          "meaning": "Nó quan trọng ngang với sự kiện."
+        }
+      ]
+    },
+    {
+      "title": "Only by + -ing + inversion",
+      "explanation": "Only by + -ing + auxiliary + subject.",
+      "examples": [
+        {
+          "text": "Only by remembering can we learn.",
+          "meaning": "Chỉ bằng cách ghi nhớ chúng ta mới học được."
+        },
+        {
+          "text": "Only by listening do we understand.",
+          "meaning": "Chỉ bằng cách lắng nghe chúng ta mới hiểu."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'ký ức tập thể'?",
+      "options": [
+        "collective memory",
+        "commemorate",
+        "amnesia"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'tưởng niệm'?",
+      "options": [
+        "amnesia",
+        "commemorate",
+        "monument"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự lãng quên'?",
+      "options": [
+        "monument",
+        "narrative",
+        "amnesia"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'đài tưởng niệm'?",
+      "options": [
+        "monument",
+        "narrative",
+        "reconcile"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'lối kể, câu chuyện'?",
+      "options": [
+        "reconcile",
+        "narrative",
+        "collective memory"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'hòa giải'?",
+      "options": [
+        "collective memory",
+        "commemorate",
+        "reconcile"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: Silence is as telling ___ speech.",
+      "options": [
+        "than",
+        "as",
+        "like"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: Only by remembering ___ we learn.",
+      "options": [
+        "we can",
+        "do",
+        "can"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: So contested ___ the past that monuments divide.",
+      "options": [
+        "is",
+        "the past is",
+        "does"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Collective memory binds communities.' mean?",
+      "options": [
+        "Ký ức tập thể chia rẽ cộng đồng.",
+        "Ký ức tập thể gắn kết các cộng đồng.",
+        "Ký ức tập thể không tồn tại."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

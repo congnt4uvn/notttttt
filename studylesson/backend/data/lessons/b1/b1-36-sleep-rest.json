@@ -1,0 +1,57 @@
+{
+  "id": "b1-36-sleep-rest",
+  "level": "B1",
+  "order": 36,
+  "title": "Sleep and Rest",
+  "description": "Talk about sleep habits and what helps you relax",
+  "vocabulary": [
+    { "word": "insomnia", "phonetic": "/ɪnˈsɒmniə/", "meaning": "chứng mất ngủ", "example": "He suffers from insomnia." },
+    { "word": "exhausted", "phonetic": "/ɪɡˈzɔːstɪd/", "meaning": "kiệt sức", "example": "I'm exhausted after work." },
+    { "word": "relax", "phonetic": "/rɪˈlæks/", "meaning": "thư giãn", "example": "Music helps me relax." },
+    { "word": "nap", "phonetic": "/næp/", "meaning": "giấc ngủ ngắn", "example": "I take a nap after lunch." },
+    { "word": "routine", "phonetic": "/ruːˈtiːn/", "meaning": "thói quen hằng ngày", "example": "A good routine helps you sleep." },
+    { "word": "stay up late", "phonetic": "/steɪ ʌp leɪt/", "meaning": "thức khuya", "example": "I often stay up late." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "You look exhausted. Did you sleep well?" },
+    { "speaker": "B", "text": "Not really. Coffee makes me stay awake at night." },
+    { "speaker": "A", "text": "My doctor lets me take a short nap, but she doesn't let me drink coffee after noon." },
+    { "speaker": "B", "text": "Maybe I should do the same." }
+  ],
+  "sentences": [
+    { "text": "Coffee makes me stay awake at night.", "meaning": "Cà phê làm tôi tỉnh táo vào ban đêm." },
+    { "text": "My doctor lets me take a short nap.", "meaning": "Bác sĩ cho phép tôi ngủ một giấc ngắn." },
+    { "text": "Music helps me relax.", "meaning": "Âm nhạc giúp tôi thư giãn." }
+  ],
+  "grammar": [
+    {
+      "title": "Make / let + object + base verb",
+      "explanation": "Use 'make + person + verb' when someone is forced to do something. Use 'let + person + verb' when someone is allowed to do it. No 'to' after make/let.",
+      "examples": [
+        { "text": "My boss made me work late.", "meaning": "Sếp bắt tôi làm việc muộn." },
+        { "text": "My parents let me stay up late.", "meaning": "Bố mẹ cho tôi thức khuya." }
+      ]
+    },
+    {
+      "title": "Help + (to) verb",
+      "explanation": "After 'help' you can use the base verb with or without 'to'.",
+      "examples": [
+        { "text": "Exercise helps you sleep better.", "meaning": "Tập thể dục giúp bạn ngủ ngon hơn." },
+        { "text": "Exercise helps you to sleep better.", "meaning": "Tập thể dục giúp bạn ngủ ngon hơn." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'chứng mất ngủ'?", "options": ["Insomnia", "Routine", "Nap"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'kiệt sức'?", "options": ["Relax", "Exhausted", "Nap"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'giấc ngủ ngắn'?", "options": ["Insomnia", "Routine", "Nap"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which phrase means 'thức khuya'?", "options": ["Stay up late", "Relax", "Routine"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct form: My boss made me ___ late.", "options": ["to work", "work", "working"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct form: My parents let me ___ up late.", "options": ["to stay", "staying", "stay"], "answer": 2 },
+    { "type": "multiple_choice", "question": "'Let' means:", "options": ["allow", "force", "stop"], "answer": 0 },
+    { "type": "multiple_choice", "question": "'Make someone do something' means:", "options": ["allow", "force", "ask politely"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'Did you sleep well?' A good answer is:", "options": ["It is blue.", "I am ten.", "Not really. I'm exhausted."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'Music helps me relax.' mean?", "options": ["Âm nhạc giúp tôi thư giãn.", "Âm nhạc làm tôi mệt.", "Tôi không thích âm nhạc."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

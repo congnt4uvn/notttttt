@@ -1,0 +1,210 @@
+{
+  "id": "c1-19-education-reform",
+  "level": "C1",
+  "order": 19,
+  "title": "Education Reform",
+  "description": "Debate how education should change",
+  "vocabulary": [
+    {
+      "word": "pedagogy",
+      "phonetic": "/ˈpedəɡɒdʒi/",
+      "meaning": "phương pháp sư phạm",
+      "example": "Modern pedagogy values creativity."
+    },
+    {
+      "word": "assessment",
+      "phonetic": "/əˈsesmənt/",
+      "meaning": "sự đánh giá",
+      "example": "Assessment should be fair."
+    },
+    {
+      "word": "inclusive",
+      "phonetic": "/ɪnˈkluːsɪv/",
+      "meaning": "toàn diện, hòa nhập",
+      "example": "Education should be inclusive."
+    },
+    {
+      "word": "standardized testing",
+      "phonetic": "/ˈstændədaɪzd ˈtestɪŋ/",
+      "meaning": "thi chuẩn hóa",
+      "example": "Standardized testing is controversial."
+    },
+    {
+      "word": "rote",
+      "phonetic": "/rəʊt/",
+      "meaning": "học vẹt",
+      "example": "Rote learning is criticized."
+    },
+    {
+      "word": "critical thinking",
+      "phonetic": "/ˈkrɪtɪkl ˈθɪŋkɪŋ/",
+      "meaning": "tư duy phản biện",
+      "example": "Critical thinking is vital."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "Were pedagogy to shift toward critical thinking, rote learning would decline."
+    },
+    {
+      "speaker": "B",
+      "text": "What reformers advocate is assessment that rewards understanding, not memorization."
+    },
+    {
+      "speaker": "A",
+      "text": "Rarely has the case for inclusive education been so compelling."
+    },
+    {
+      "speaker": "B",
+      "text": "It is imperative that every child have access to quality teaching."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "Were pedagogy to shift toward critical thinking, rote learning would decline.",
+      "meaning": "Nếu phương pháp sư phạm chuyển sang tư duy phản biện, học vẹt sẽ giảm."
+    },
+    {
+      "text": "Rarely has the case for inclusive education been so compelling.",
+      "meaning": "Hiếm khi lập luận cho giáo dục hòa nhập lại thuyết phục như vậy."
+    },
+    {
+      "text": "It is imperative that every child have access to quality teaching.",
+      "meaning": "Điều bắt buộc là mọi trẻ em đều được tiếp cận giáo viên chất lượng."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Present subjunctive: imperative that + base verb",
+      "explanation": "Use the base verb after 'It is imperative / essential that + subject'.",
+      "examples": [
+        {
+          "text": "It is essential that he attend.",
+          "meaning": "Điều thiết yếu là anh ấy phải tham dự."
+        },
+        {
+          "text": "It is vital that she be heard.",
+          "meaning": "Điều thiết yếu là cô ấy phải được lắng nghe."
+        }
+      ]
+    },
+    {
+      "title": "Were + to-infinitive",
+      "explanation": "Use 'Were + subject + to + verb' for formal hypotheticals.",
+      "examples": [
+        {
+          "text": "Were we to fail, we'd retry.",
+          "meaning": "Nếu thất bại, chúng ta sẽ thử lại."
+        },
+        {
+          "text": "Were schools to close, children would suffer.",
+          "meaning": "Nếu trường học đóng cửa, trẻ em sẽ chịu thiệt."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'phương pháp sư phạm'?",
+      "options": [
+        "pedagogy",
+        "assessment",
+        "inclusive"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự đánh giá'?",
+      "options": [
+        "inclusive",
+        "assessment",
+        "standardized testing"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'toàn diện, hòa nhập'?",
+      "options": [
+        "standardized testing",
+        "rote",
+        "inclusive"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'thi chuẩn hóa'?",
+      "options": [
+        "standardized testing",
+        "rote",
+        "critical thinking"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'học vẹt'?",
+      "options": [
+        "critical thinking",
+        "rote",
+        "pedagogy"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'tư duy phản biện'?",
+      "options": [
+        "pedagogy",
+        "assessment",
+        "critical thinking"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: It is essential that he ___.",
+      "options": [
+        "attends",
+        "attend",
+        "attended"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: It is vital that she ___ heard.",
+      "options": [
+        "is",
+        "was",
+        "be"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: ___ schools to close, children would suffer.",
+      "options": [
+        "Were",
+        "Was",
+        "Had"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Critical thinking is vital.' mean?",
+      "options": [
+        "Tư duy phản biện là vô ích.",
+        "Tư duy phản biện là thiết yếu.",
+        "Tư duy phản biện đã lỗi thời."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

@@ -1,0 +1,210 @@
+{
+  "id": "b2-32-job-market",
+  "level": "B2",
+  "order": 32,
+  "title": "The Job Market",
+  "description": "Discuss employment trends and career choices",
+  "vocabulary": [
+    {
+      "word": "unemployment",
+      "phonetic": "/ˌʌnɪmˈplɔɪmənt/",
+      "meaning": "thất nghiệp",
+      "example": "Unemployment is falling."
+    },
+    {
+      "word": "recruit",
+      "phonetic": "/rɪˈkruːt/",
+      "meaning": "tuyển dụng",
+      "example": "The company is recruiting."
+    },
+    {
+      "word": "qualification",
+      "phonetic": "/ˌkwɒlɪfɪˈkeɪʃn/",
+      "meaning": "bằng cấp, trình độ",
+      "example": "You need a degree qualification."
+    },
+    {
+      "word": "redundancy",
+      "phonetic": "/rɪˈdʌndənsi/",
+      "meaning": "việc bị cho thôi việc",
+      "example": "He faced redundancy."
+    },
+    {
+      "word": "skills gap",
+      "phonetic": "/skɪlz ɡæp/",
+      "meaning": "khoảng cách kỹ năng",
+      "example": "There is a skills gap."
+    },
+    {
+      "word": "freelance",
+      "phonetic": "/ˈfriːlɑːns/",
+      "meaning": "làm tự do",
+      "example": "She works as a freelance writer."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "Jobs in technology are expected to grow over the next decade."
+    },
+    {
+      "speaker": "B",
+      "text": "By then, many routine jobs will have been automated."
+    },
+    {
+      "speaker": "A",
+      "text": "Whoever wants a secure career should keep learning new skills."
+    },
+    {
+      "speaker": "B",
+      "text": "It is employees who adapt quickly that will thrive."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "Jobs in technology are expected to grow.",
+      "meaning": "Việc làm trong công nghệ được dự kiến sẽ tăng."
+    },
+    {
+      "text": "Many routine jobs will have been automated.",
+      "meaning": "Nhiều công việc thường nhật sẽ được tự động hóa."
+    },
+    {
+      "text": "Whoever wants a secure career should keep learning.",
+      "meaning": "Ai muốn có sự nghiệp ổn định nên liên tục học hỏi."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Future perfect passive",
+      "explanation": "Use 'will have been + past participle' for something completed by a future time.",
+      "examples": [
+        {
+          "text": "The work will have been finished by Friday.",
+          "meaning": "Công việc sẽ được hoàn thành trước thứ Sáu."
+        },
+        {
+          "text": "Many jobs will have been replaced.",
+          "meaning": "Nhiều công việc sẽ bị thay thế."
+        }
+      ]
+    },
+    {
+      "title": "Cleft sentence: It is ... who / that",
+      "explanation": "Use 'It is + person + who ...' to emphasize who does something.",
+      "examples": [
+        {
+          "text": "It is employees who adapt that thrive.",
+          "meaning": "Chính những nhân viên biết thích nghi mới thành công."
+        },
+        {
+          "text": "It was the manager who decided.",
+          "meaning": "Chính người quản lý đã quyết định."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'thất nghiệp'?",
+      "options": [
+        "unemployment",
+        "recruit",
+        "qualification"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'tuyển dụng'?",
+      "options": [
+        "qualification",
+        "recruit",
+        "redundancy"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'bằng cấp, trình độ'?",
+      "options": [
+        "redundancy",
+        "skills gap",
+        "qualification"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'việc bị cho thôi việc'?",
+      "options": [
+        "redundancy",
+        "skills gap",
+        "freelance"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'khoảng cách kỹ năng'?",
+      "options": [
+        "freelance",
+        "skills gap",
+        "unemployment"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'làm tự do'?",
+      "options": [
+        "unemployment",
+        "recruit",
+        "freelance"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: The work will have ___ finished by Friday.",
+      "options": [
+        "be",
+        "been",
+        "being"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: It is employees ___ adapt that thrive.",
+      "options": [
+        "which",
+        "what",
+        "who"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: ___ wants a secure career should keep learning.",
+      "options": [
+        "Whoever",
+        "Whatever",
+        "However"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'There is a skills gap.' mean?",
+      "options": [
+        "Mọi người đều có kỹ năng.",
+        "Có sự thiếu hụt kỹ năng.",
+        "Kỹ năng không quan trọng."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

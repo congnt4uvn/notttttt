@@ -1,0 +1,58 @@
+{
+  "id": "a2-17-sports",
+  "level": "A2",
+  "order": 17,
+  "title": "Sports and Fitness",
+  "description": "Talk about sports and how often you exercise",
+  "vocabulary": [
+    { "word": "sport", "phonetic": "/spɔːt/", "meaning": "môn thể thao", "example": "Football is my favorite sport." },
+    { "word": "team", "phonetic": "/tiːm/", "meaning": "đội", "example": "He plays for the school team." },
+    { "word": "win", "phonetic": "/wɪn/", "meaning": "thắng", "example": "Our team won the match." },
+    { "word": "lose", "phonetic": "/luːz/", "meaning": "thua", "example": "They lost the game." },
+    { "word": "gym", "phonetic": "/dʒɪm/", "meaning": "phòng tập thể hình", "example": "I go to the gym twice a week." },
+    { "word": "match", "phonetic": "/mætʃ/", "meaning": "trận đấu", "example": "The match starts at three." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "What sport do you play?" },
+    { "speaker": "B", "text": "I play football. I play for a local team." },
+    { "speaker": "A", "text": "How often do you practice?" },
+    { "speaker": "B", "text": "Three times a week. Last Sunday we won our match." }
+  ],
+  "sentences": [
+    { "text": "I go to the gym twice a week.", "meaning": "Tôi đến phòng tập hai lần một tuần." },
+    { "text": "Our team won the match.", "meaning": "Đội chúng tôi đã thắng trận đấu." },
+    { "text": "How often do you practice?", "meaning": "Bạn luyện tập thường xuyên thế nào?" }
+  ],
+  "grammar": [
+    {
+      "title": "How often ...? and frequency expressions",
+      "explanation": "Use 'How often' to ask about frequency. Answers: once a week, twice a week, three times a month, every day.",
+      "examples": [
+        { "text": "How often do you swim?", "meaning": "Bạn bơi thường xuyên thế nào?" },
+        { "text": "I swim twice a week.", "meaning": "Tôi bơi hai lần một tuần." }
+      ]
+    },
+    {
+      "title": "Play, go, do with sports",
+      "explanation": "Use 'play' with ball games (play football), 'go' with -ing activities (go swimming), 'do' with individual activities (do yoga).",
+      "examples": [
+        { "text": "I play tennis.", "meaning": "Tôi chơi quần vợt." },
+        { "text": "She goes swimming on Sundays.", "meaning": "Cô ấy đi bơi vào Chủ nhật." },
+        { "text": "He does yoga every morning.", "meaning": "Anh ấy tập yoga mỗi sáng." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'môn thể thao'?", "options": ["Sport", "Team", "Match"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'đội'?", "options": ["Match", "Team", "Gym"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'thắng'?", "options": ["Lose", "Play", "Win"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'thua'?", "options": ["Lose", "Win", "Team"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'trận đấu'?", "options": ["Gym", "Match", "Sport"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct verb: I ___ football.", "options": ["go", "do", "play"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct verb: She ___ swimming on Sundays.", "options": ["goes", "plays", "does"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct verb: He ___ yoga every morning.", "options": ["plays", "does", "goes"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'How often do you practice?' The best answer is:", "options": ["It is blue.", "I am ten.", "Three times a week."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'Our team won the match.' mean?", "options": ["Đội chúng tôi đã thắng trận đấu.", "Đội chúng tôi đã thua trận đấu.", "Đội chúng tôi sẽ thi đấu."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

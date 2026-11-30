@@ -1,0 +1,57 @@
+{
+  "id": "b1-26-cultural-differences",
+  "level": "B1",
+  "order": 26,
+  "title": "Cultural Differences",
+  "description": "Compare customs from different countries",
+  "vocabulary": [
+    { "word": "custom", "phonetic": "/ˈkʌstəm/", "meaning": "phong tục", "example": "It is a local custom." },
+    { "word": "greet", "phonetic": "/ɡriːt/", "meaning": "chào hỏi", "example": "People greet each other with a bow." },
+    { "word": "polite", "phonetic": "/pəˈlaɪt/", "meaning": "lịch sự", "example": "It is polite to say thank you." },
+    { "word": "rude", "phonetic": "/ruːd/", "meaning": "thô lỗ", "example": "It is rude to interrupt." },
+    { "word": "whereas", "phonetic": "/weərˈæz/", "meaning": "trong khi đó", "example": "He likes tea, whereas I like coffee." },
+    { "word": "foreigner", "phonetic": "/ˈfɒrənə/", "meaning": "người nước ngoài", "example": "Many foreigners visit Vietnam." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "In my country, people shake hands when they meet." },
+    { "speaker": "B", "text": "In Japan, people bow, whereas in Vietnam we often nod or smile." },
+    { "speaker": "A", "text": "Although the customs are different, the idea is the same." },
+    { "speaker": "B", "text": "Yes. Being polite is important everywhere." }
+  ],
+  "sentences": [
+    { "text": "In Japan, people bow, whereas in my country we shake hands.", "meaning": "Ở Nhật, người ta cúi chào, trong khi ở nước tôi chúng tôi bắt tay." },
+    { "text": "Although the customs are different, the idea is the same.", "meaning": "Mặc dù phong tục khác nhau, ý nghĩa vẫn giống nhau." },
+    { "text": "It is rude to interrupt someone.", "meaning": "Ngắt lời người khác là thô lỗ." }
+  ],
+  "grammar": [
+    {
+      "title": "Contrast: although, while, whereas, however",
+      "explanation": "'Although', 'while' and 'whereas' join two contrasting ideas in one sentence. 'However' starts a new sentence.\n'However' đứng đầu câu mới và có dấu phẩy.",
+      "examples": [
+        { "text": "Although it was raining, we went out.", "meaning": "Mặc dù trời mưa, chúng tôi vẫn ra ngoài." },
+        { "text": "It was raining. However, we went out.", "meaning": "Trời mưa. Tuy nhiên, chúng tôi vẫn ra ngoài." }
+      ]
+    },
+    {
+      "title": "It is + adjective + to + verb",
+      "explanation": "Use this pattern to talk about customs and rules: It is polite to ... / It is rude to ...",
+      "examples": [
+        { "text": "It is polite to take off your shoes.", "meaning": "Cởi giày ra là lịch sự." },
+        { "text": "It is rude to point at people.", "meaning": "Chỉ tay vào người khác là thô lỗ." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'phong tục'?", "options": ["Custom", "Greet", "Foreigner"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'lịch sự'?", "options": ["Rude", "Polite", "Custom"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'thô lỗ'?", "options": ["Polite", "Greet", "Rude"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'người nước ngoài'?", "options": ["Foreigner", "Custom", "Whereas"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'trong khi đó' (contrast)?", "options": ["Greet", "Whereas", "Polite"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct word: ___ it was raining, we went out.", "options": ["However", "Whereas of", "Although"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct word: It was raining. ___, we went out.", "options": ["However", "Although", "Because"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct form: It is polite ___ off your shoes.", "options": ["take", "to take", "taking to"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone says: 'In Japan, people bow.' A good reply is:", "options": ["It is blue.", "I am ten.", "In my country, we shake hands, whereas in Vietnam we nod."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'It is rude to interrupt someone.' mean?", "options": ["Ngắt lời người khác là thô lỗ.", "Ngắt lời người khác là lịch sự.", "Bạn nên ngắt lời người khác."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

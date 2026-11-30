@@ -1,0 +1,57 @@
+{
+  "id": "a1-24-meals",
+  "level": "A1",
+  "order": 24,
+  "title": "Breakfast, Lunch and Dinner",
+  "description": "Talk about meals and what you eat",
+  "vocabulary": [
+    { "word": "breakfast", "phonetic": "/ˈbrekfəst/", "meaning": "bữa sáng", "example": "I have breakfast at seven." },
+    { "word": "lunch", "phonetic": "/lʌntʃ/", "meaning": "bữa trưa", "example": "We have lunch at noon." },
+    { "word": "dinner", "phonetic": "/ˈdɪnər/", "meaning": "bữa tối", "example": "Dinner is at six." },
+    { "word": "egg", "phonetic": "/eɡ/", "meaning": "quả trứng", "example": "I eat an egg for breakfast." },
+    { "word": "soup", "phonetic": "/suːp/", "meaning": "món súp", "example": "I like hot soup." },
+    { "word": "eat", "phonetic": "/iːt/", "meaning": "ăn", "example": "We eat together." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "What do you have for breakfast?" },
+    { "speaker": "B", "text": "I have bread and an egg." },
+    { "speaker": "A", "text": "What do you have for dinner?" },
+    { "speaker": "B", "text": "I have rice and soup." }
+  ],
+  "sentences": [
+    { "text": "I have breakfast at seven.", "meaning": "Tôi ăn sáng lúc bảy giờ." },
+    { "text": "We eat dinner together.", "meaning": "Chúng tôi ăn tối cùng nhau." },
+    { "text": "I have rice and soup for lunch.", "meaning": "Tôi ăn cơm và súp vào bữa trưa." }
+  ],
+  "grammar": [
+    {
+      "title": "Have + meal",
+      "explanation": "In English we say 'have breakfast / lunch / dinner', not 'eat breakfast'.\nNói 'have breakfast', không nói 'eat breakfast'.",
+      "examples": [
+        { "text": "I have lunch at noon.", "meaning": "Tôi ăn trưa lúc mười hai giờ." },
+        { "text": "They have dinner at six.", "meaning": "Họ ăn tối lúc sáu giờ." }
+      ]
+    },
+    {
+      "title": "What do you have for ...?",
+      "explanation": "Use this question to ask what someone eats at a meal.",
+      "examples": [
+        { "text": "What do you have for lunch?", "meaning": "Bạn ăn gì vào bữa trưa?" },
+        { "text": "I have noodles for lunch.", "meaning": "Tôi ăn mì vào bữa trưa." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'bữa sáng'?", "options": ["Breakfast", "Lunch", "Dinner"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'bữa trưa'?", "options": ["Breakfast", "Lunch", "Dinner"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'bữa tối'?", "options": ["Lunch", "Breakfast", "Dinner"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'quả trứng'?", "options": ["Egg", "Soup", "Rice"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'món súp'?", "options": ["Egg", "Soup", "Eat"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct word: I ___ breakfast at seven.", "options": ["eat to", "make to", "have"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct word: They ___ dinner at six.", "options": ["have", "has", "am"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Someone asks: 'What do you have for breakfast?' The best answer is:", "options": ["I am ten.", "I have bread and an egg.", "It is blue."], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which meal is eaten in the evening?", "options": ["Breakfast", "Lunch", "Dinner"], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'We eat dinner together.' mean?", "options": ["Chúng tôi ăn tối cùng nhau.", "Chúng tôi ăn sáng cùng nhau.", "Chúng tôi nấu bữa tối."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

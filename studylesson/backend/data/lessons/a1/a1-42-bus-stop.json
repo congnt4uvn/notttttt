@@ -1,0 +1,57 @@
+{
+  "id": "a1-42-bus-stop",
+  "level": "A1",
+  "order": 42,
+  "title": "At the Bus Stop",
+  "description": "Ask about buses and times",
+  "vocabulary": [
+    { "word": "bus stop", "phonetic": "/ˈbʌs stɒp/", "meaning": "trạm xe buýt", "example": "I wait at the bus stop." },
+    { "word": "ticket", "phonetic": "/ˈtɪkɪt/", "meaning": "vé", "example": "I buy a ticket." },
+    { "word": "wait", "phonetic": "/weɪt/", "meaning": "chờ", "example": "Please wait here." },
+    { "word": "late", "phonetic": "/leɪt/", "meaning": "muộn", "example": "The bus is late." },
+    { "word": "early", "phonetic": "/ˈɜːli/", "meaning": "sớm", "example": "I get up early." },
+    { "word": "next", "phonetic": "/nekst/", "meaning": "tiếp theo", "example": "The next bus is at nine." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "Excuse me, when is the next bus?" },
+    { "speaker": "B", "text": "It is at nine o'clock." },
+    { "speaker": "A", "text": "How much is the ticket?" },
+    { "speaker": "B", "text": "It is two dollars." }
+  ],
+  "sentences": [
+    { "text": "When is the next bus?", "meaning": "Khi nào có chuyến xe buýt tiếp theo?" },
+    { "text": "The bus is late.", "meaning": "Xe buýt đến muộn." },
+    { "text": "I wait at the bus stop.", "meaning": "Tôi chờ ở trạm xe buýt." }
+  ],
+  "grammar": [
+    {
+      "title": "When is ...? / What time is ...?",
+      "explanation": "Use 'When is ...?' or 'What time is ...?' to ask about time.",
+      "examples": [
+        { "text": "What time is the bus?", "meaning": "Xe buýt mấy giờ?" },
+        { "text": "When is the next train?", "meaning": "Khi nào có chuyến tàu tiếp theo?" }
+      ]
+    },
+    {
+      "title": "At + time / by + transport",
+      "explanation": "Use 'at' with clock times (at nine) and 'by' with transport (by bus).",
+      "examples": [
+        { "text": "The bus comes at nine.", "meaning": "Xe buýt đến lúc chín giờ." },
+        { "text": "I go by bus.", "meaning": "Tôi đi bằng xe buýt." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which phrase means 'trạm xe buýt'?", "options": ["Bus stop", "Ticket", "Wait"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'vé'?", "options": ["Next", "Ticket", "Late"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'chờ'?", "options": ["Late", "Early", "Wait"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'muộn'?", "options": ["Late", "Early", "Next"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'sớm'?", "options": ["Late", "Early", "Wait"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct word: The bus comes ___ nine.", "options": ["in", "on", "at"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct word: I go ___ bus.", "options": ["by", "at", "on time"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct word: ___ is the next bus?", "options": ["Who", "When", "Where"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'When is the next bus?' The best answer is:", "options": ["It is blue.", "I am ten.", "It is at nine o'clock."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'The bus is late.' mean?", "options": ["Xe buýt đến muộn.", "Xe buýt đến sớm.", "Xe buýt đã đi."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

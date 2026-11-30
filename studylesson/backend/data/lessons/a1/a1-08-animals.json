@@ -1,0 +1,58 @@
+{
+  "id": "a1-08-animals",
+  "level": "A1",
+  "order": 8,
+  "title": "Animals",
+  "description": "Talk about common animals and pets",
+  "vocabulary": [
+    { "word": "dog", "phonetic": "/dɒɡ/", "meaning": "con chó", "example": "I have a dog." },
+    { "word": "cat", "phonetic": "/kæt/", "meaning": "con mèo", "example": "The cat is sleeping." },
+    { "word": "bird", "phonetic": "/bɜːd/", "meaning": "con chim", "example": "The bird can fly." },
+    { "word": "fish", "phonetic": "/fɪʃ/", "meaning": "con cá", "example": "The fish lives in water." },
+    { "word": "horse", "phonetic": "/hɔːs/", "meaning": "con ngựa", "example": "A horse can run fast." },
+    { "word": "pet", "phonetic": "/pet/", "meaning": "thú cưng", "example": "My pet is a cat." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "Do you have a pet?" },
+    { "speaker": "B", "text": "Yes, I have a dog. Do you have a pet?" },
+    { "speaker": "A", "text": "No, I don't. But I like cats." },
+    { "speaker": "B", "text": "Cats are very cute." }
+  ],
+  "sentences": [
+    { "text": "I have a dog.", "meaning": "Tôi có một con chó." },
+    { "text": "A bird can fly.", "meaning": "Một con chim có thể bay." },
+    { "text": "My cat likes fish.", "meaning": "Con mèo của tôi thích cá." }
+  ],
+  "grammar": [
+    {
+      "title": "Can / can't",
+      "explanation": "Use 'can' for ability. Use 'can't' for the opposite. The verb after 'can' does not change.\nDùng 'can' nói khả năng, 'can't' là không thể.",
+      "examples": [
+        { "text": "A bird can fly.", "meaning": "Chim có thể bay." },
+        { "text": "A fish can't walk.", "meaning": "Cá không thể đi bộ." },
+        { "text": "Can a horse run fast?", "meaning": "Ngựa có thể chạy nhanh không?" }
+      ]
+    },
+    {
+      "title": "Plural nouns",
+      "explanation": "Add -s to make most nouns plural. Fish stays the same.",
+      "examples": [
+        { "text": "one dog, two dogs", "meaning": "một con chó, hai con chó" },
+        { "text": "one cat, three cats", "meaning": "một con mèo, ba con mèo" }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'con chó'?", "options": ["Dog", "Cat", "Bird"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'con mèo'?", "options": ["Fish", "Cat", "Horse"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'con chim'?", "options": ["Dog", "Pet", "Bird"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'con cá'?", "options": ["Fish", "Horse", "Cat"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'con ngựa'?", "options": ["Bird", "Horse", "Dog"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'thú cưng'?", "options": ["Fish", "Cat", "Pet"], "answer": 2 },
+    { "type": "multiple_choice", "question": "A bird ___ fly.", "options": ["can", "are", "is"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which sentence is correct?", "options": ["A fish can walks.", "A fish can't walk.", "A fish cans walk."], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'Do you have a pet?' The best answer is:", "options": ["Yes, I have a dog.", "It is blue.", "I am ten."], "answer": 0 },
+    { "type": "multiple_choice", "question": "What does 'My cat likes fish.' mean?", "options": ["Con chó của tôi thích cá.", "Con mèo của tôi thích cá.", "Con mèo của tôi thích sữa."], "answer": 1 }
+  ],
+  "pass_score": 70
+}

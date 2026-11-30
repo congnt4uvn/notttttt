@@ -1,0 +1,57 @@
+{
+  "id": "a1-12-telling-time",
+  "level": "A1",
+  "order": 12,
+  "title": "Telling the Time",
+  "description": "Ask and say the time",
+  "vocabulary": [
+    { "word": "clock", "phonetic": "/klɒk/", "meaning": "đồng hồ", "example": "The clock is on the wall." },
+    { "word": "hour", "phonetic": "/ˈaʊər/", "meaning": "giờ, tiếng", "example": "There are 24 hours in a day." },
+    { "word": "minute", "phonetic": "/ˈmɪnɪt/", "meaning": "phút", "example": "Wait a minute, please." },
+    { "word": "morning", "phonetic": "/ˈmɔːnɪŋ/", "meaning": "buổi sáng", "example": "I run in the morning." },
+    { "word": "evening", "phonetic": "/ˈiːvnɪŋ/", "meaning": "buổi tối", "example": "We eat dinner in the evening." },
+    { "word": "o'clock", "phonetic": "/əˈklɒk/", "meaning": "giờ đúng", "example": "It is seven o'clock." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "What time is it?" },
+    { "speaker": "B", "text": "It is seven o'clock." },
+    { "speaker": "A", "text": "What time does the class start?" },
+    { "speaker": "B", "text": "It starts at eight." }
+  ],
+  "sentences": [
+    { "text": "It is nine o'clock.", "meaning": "Bây giờ là chín giờ." },
+    { "text": "I get up at six in the morning.", "meaning": "Tôi thức dậy lúc sáu giờ sáng." },
+    { "text": "The class starts at eight.", "meaning": "Lớp học bắt đầu lúc tám giờ." }
+  ],
+  "grammar": [
+    {
+      "title": "What time is it?",
+      "explanation": "Ask the time with 'What time is it?'. Answer with 'It is + time'.",
+      "examples": [
+        { "text": "What time is it?", "meaning": "Mấy giờ rồi?" },
+        { "text": "It is three o'clock.", "meaning": "Bây giờ là ba giờ." }
+      ]
+    },
+    {
+      "title": "At + time, in + part of day",
+      "explanation": "Use 'at' with a clock time. Use 'in' with the morning / afternoon / evening.",
+      "examples": [
+        { "text": "I wake up at six.", "meaning": "Tôi thức dậy lúc sáu giờ." },
+        { "text": "I study in the evening.", "meaning": "Tôi học vào buổi tối." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'đồng hồ'?", "options": ["Clock", "Hour", "Minute"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'giờ, tiếng'?", "options": ["Minute", "Hour", "Clock"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'phút'?", "options": ["Hour", "Clock", "Minute"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'buổi sáng'?", "options": ["Morning", "Evening", "Hour"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'buổi tối'?", "options": ["Morning", "Evening", "Minute"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'giờ đúng'?", "options": ["Hour", "Minute", "O'clock"], "answer": 2 },
+    { "type": "multiple_choice", "question": "I wake up ___ six.", "options": ["at", "in", "on"], "answer": 0 },
+    { "type": "multiple_choice", "question": "I study ___ the evening.", "options": ["at", "in", "on"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'What time is it?' The best answer is:", "options": ["I am ten.", "It is red.", "It is seven o'clock."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'The class starts at eight.' mean?", "options": ["Lớp học bắt đầu lúc tám giờ.", "Lớp học kết thúc lúc tám giờ.", "Tôi thức dậy lúc tám giờ."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

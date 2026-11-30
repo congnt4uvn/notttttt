@@ -1,0 +1,210 @@
+{
+  "id": "c2-10-linguistic-relativity",
+  "level": "C2",
+  "order": 10,
+  "title": "Linguistic Relativity",
+  "description": "Discuss whether language shapes thought",
+  "vocabulary": [
+    {
+      "word": "relativity",
+      "phonetic": "/ˌrelətɪvəti/",
+      "meaning": "tính tương đối",
+      "example": "Linguistic relativity is debated."
+    },
+    {
+      "word": "cognition",
+      "phonetic": "/kɒɡˈnɪʃn/",
+      "meaning": "nhận thức",
+      "example": "Language may influence cognition."
+    },
+    {
+      "word": "lexicon",
+      "phonetic": "/ˈleksɪkən/",
+      "meaning": "vốn từ vựng",
+      "example": "The lexicon reflects culture."
+    },
+    {
+      "word": "determinism",
+      "phonetic": "/dɪˈtɜːmɪnɪzəm/",
+      "meaning": "thuyết tất định",
+      "example": "Strong determinism is rejected."
+    },
+    {
+      "word": "conceptualize",
+      "phonetic": "/kənˈseptʃuəlaɪz/",
+      "meaning": "khái niệm hóa",
+      "example": "We conceptualize time spatially."
+    },
+    {
+      "word": "untranslatable",
+      "phonetic": "/ˌʌntrænzˈleɪtəbl/",
+      "meaning": "không thể dịch được",
+      "example": "Some words are untranslatable."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "That language shapes thought is a claim that has been both defended and rejected."
+    },
+    {
+      "speaker": "B",
+      "text": "Were the strong version true, translation would be virtually impossible."
+    },
+    {
+      "speaker": "A",
+      "text": "What the evidence supports is a weaker claim: language influences, but does not determine, thought."
+    },
+    {
+      "speaker": "B",
+      "text": "Not only does the lexicon vary, but so do the ways speakers conceptualize time."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "That language shapes thought is a claim defended and rejected.",
+      "meaning": "Việc ngôn ngữ định hình tư duy là một tuyên bố vừa được bảo vệ vừa bị bác bỏ."
+    },
+    {
+      "text": "Were the strong version true, translation would be impossible.",
+      "meaning": "Nếu phiên bản mạnh là đúng, dịch thuật gần như không thể."
+    },
+    {
+      "text": "What the evidence supports is a weaker claim.",
+      "meaning": "Điều bằng chứng ủng hộ là một tuyên bố yếu hơn."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Nominal clauses as subject and complement",
+      "explanation": "That-clauses and what-clauses can be subject or complement: The claim is that language shapes thought.",
+      "examples": [
+        {
+          "text": "The claim is that language shapes thought.",
+          "meaning": "Tuyên bố là ngôn ngữ định hình tư duy."
+        },
+        {
+          "text": "What he said was surprising.",
+          "meaning": "Điều anh ấy nói thật bất ngờ."
+        }
+      ]
+    },
+    {
+      "title": "Not only ... but also (inversion)",
+      "explanation": "Not only does X, but also Y.",
+      "examples": [
+        {
+          "text": "Not only does it vary, but it evolves.",
+          "meaning": "Nó không chỉ khác biệt mà còn tiến hóa."
+        },
+        {
+          "text": "Not only is it complex, but it is subtle.",
+          "meaning": "Nó không chỉ phức tạp mà còn tinh tế."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'tính tương đối'?",
+      "options": [
+        "relativity",
+        "cognition",
+        "lexicon"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'nhận thức'?",
+      "options": [
+        "lexicon",
+        "cognition",
+        "determinism"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'vốn từ vựng'?",
+      "options": [
+        "determinism",
+        "conceptualize",
+        "lexicon"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'thuyết tất định'?",
+      "options": [
+        "determinism",
+        "conceptualize",
+        "untranslatable"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'khái niệm hóa'?",
+      "options": [
+        "untranslatable",
+        "conceptualize",
+        "relativity"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'không thể dịch được'?",
+      "options": [
+        "relativity",
+        "cognition",
+        "untranslatable"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: The claim is ___ language shapes thought.",
+      "options": [
+        "what",
+        "that",
+        "which"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: Not only ___ it vary, but it evolves.",
+      "options": [
+        "it does",
+        "is",
+        "does"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: ___ the strong version true, translation would be impossible.",
+      "options": [
+        "Were",
+        "Was",
+        "Had"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Some words are untranslatable.' mean?",
+      "options": [
+        "Mọi từ đều dịch được.",
+        "Một số từ không thể dịch được.",
+        "Không từ nào có nghĩa."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

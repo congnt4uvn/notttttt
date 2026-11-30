@@ -1,0 +1,57 @@
+{
+  "id": "a2-19-rules",
+  "level": "A2",
+  "order": 19,
+  "title": "Rules and Obligations",
+  "description": "Talk about what you must, have to or can't do",
+  "vocabulary": [
+    { "word": "rule", "phonetic": "/ruːl/", "meaning": "quy tắc", "example": "There is a rule about wearing helmets." },
+    { "word": "allowed", "phonetic": "/əˈlaʊd/", "meaning": "được phép", "example": "You are not allowed to smoke here." },
+    { "word": "forbidden", "phonetic": "/fəˈbɪdn/", "meaning": "bị cấm", "example": "Phones are forbidden in the exam." },
+    { "word": "uniform", "phonetic": "/ˈjuːnɪfɔːm/", "meaning": "đồng phục", "example": "We have to wear a uniform." },
+    { "word": "helmet", "phonetic": "/ˈhelmɪt/", "meaning": "mũ bảo hiểm", "example": "You must wear a helmet." },
+    { "word": "queue", "phonetic": "/kjuː/", "meaning": "hàng đợi", "example": "Please wait in the queue." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "Do we have to wear a uniform at your school?" },
+    { "speaker": "B", "text": "Yes, we do. We must wear it every day." },
+    { "speaker": "A", "text": "Are you allowed to use your phone in class?" },
+    { "speaker": "B", "text": "No, we aren't. We mustn't use phones during lessons." }
+  ],
+  "sentences": [
+    { "text": "You must wear a helmet.", "meaning": "Bạn phải đội mũ bảo hiểm." },
+    { "text": "You mustn't use your phone in class.", "meaning": "Bạn không được dùng điện thoại trong lớp." },
+    { "text": "We have to wear a uniform.", "meaning": "Chúng tôi phải mặc đồng phục." }
+  ],
+  "grammar": [
+    {
+      "title": "Must / mustn't",
+      "explanation": "'Must' means it is necessary. 'Mustn't' means it is forbidden.\n'Must' là bắt buộc, 'mustn't' là bị cấm.",
+      "examples": [
+        { "text": "You must stop at a red light.", "meaning": "Bạn phải dừng lại ở đèn đỏ." },
+        { "text": "You mustn't smoke here.", "meaning": "Bạn không được hút thuốc ở đây." }
+      ]
+    },
+    {
+      "title": "Have to / don't have to",
+      "explanation": "'Have to' means it is necessary. 'Don't have to' means it is not necessary (but you can).",
+      "examples": [
+        { "text": "I have to get up early.", "meaning": "Tôi phải dậy sớm." },
+        { "text": "You don't have to come.", "meaning": "Bạn không cần phải đến." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'quy tắc'?", "options": ["Rule", "Queue", "Helmet"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'được phép'?", "options": ["Forbidden", "Allowed", "Uniform"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'bị cấm'?", "options": ["Allowed", "Rule", "Forbidden"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'đồng phục'?", "options": ["Uniform", "Helmet", "Queue"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'mũ bảo hiểm'?", "options": ["Uniform", "Helmet", "Rule"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct word: You ___ smoke here. It is forbidden.", "options": ["must", "have to", "mustn't"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct word: You ___ stop at a red light.", "options": ["must", "mustn't", "don't have to"], "answer": 0 },
+    { "type": "multiple_choice", "question": "'You don't have to come.' means:", "options": ["You can't come.", "It is not necessary for you to come.", "You must come."], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'Do we have to wear a uniform?' The best answer is:", "options": ["It is blue.", "I am ten.", "Yes, we do."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'You mustn't use your phone in class.' mean?", "options": ["Bạn không được dùng điện thoại trong lớp.", "Bạn phải dùng điện thoại trong lớp.", "Bạn không cần dùng điện thoại."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

@@ -1,0 +1,57 @@
+{
+  "id": "b1-13-sports-competition",
+  "level": "B1",
+  "order": 13,
+  "title": "Sports and Competition",
+  "description": "Talk about sporting events and compare past and present experiences",
+  "vocabulary": [
+    { "word": "competition", "phonetic": "/ˌkɒmpəˈtɪʃn/", "meaning": "cuộc thi", "example": "She won the swimming competition." },
+    { "word": "champion", "phonetic": "/ˈtʃæmpiən/", "meaning": "nhà vô địch", "example": "He is the national champion." },
+    { "word": "training", "phonetic": "/ˈtreɪnɪŋ/", "meaning": "việc luyện tập", "example": "Training starts at six." },
+    { "word": "score", "phonetic": "/skɔː/", "meaning": "ghi bàn; tỉ số", "example": "He scored two goals." },
+    { "word": "defeat", "phonetic": "/dɪˈfiːt/", "meaning": "đánh bại", "example": "We defeated the other team." },
+    { "word": "fan", "phonetic": "/fæn/", "meaning": "người hâm mộ", "example": "I am a big fan of this team." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "Have you seen the match yet?" },
+    { "speaker": "B", "text": "Yes, I watched it last night. Our team defeated them 3-1." },
+    { "speaker": "A", "text": "I haven't seen a better game this season." },
+    { "speaker": "B", "text": "They have trained very hard since January." }
+  ],
+  "sentences": [
+    { "text": "I watched the match last night.", "meaning": "Tối qua tôi đã xem trận đấu." },
+    { "text": "They have trained very hard since January.", "meaning": "Họ đã luyện tập rất chăm chỉ từ tháng Một." },
+    { "text": "He has scored ten goals this season.", "meaning": "Anh ấy đã ghi mười bàn trong mùa giải này." }
+  ],
+  "grammar": [
+    {
+      "title": "Present perfect vs past simple",
+      "explanation": "Use the past simple for a finished time (last night, in 2020). Use the present perfect when the time is not given or still continues (this season, since January, already).\nQuá khứ đơn: thời gian đã kết thúc. Hiện tại hoàn thành: thời gian không nêu hoặc còn kéo dài.",
+      "examples": [
+        { "text": "We won the match last Sunday.", "meaning": "Chủ nhật tuần trước chúng tôi thắng trận." },
+        { "text": "We have won five matches this season.", "meaning": "Chúng tôi đã thắng năm trận mùa này." }
+      ]
+    },
+    {
+      "title": "Superlatives with present perfect",
+      "explanation": "Use 'the + superlative + I have ever + past participle' to talk about the best or worst experience in your life.",
+      "examples": [
+        { "text": "It is the best game I have ever seen.", "meaning": "Đó là trận đấu hay nhất tôi từng xem." },
+        { "text": "He is the fastest runner I have ever met.", "meaning": "Anh ấy là vận động viên chạy nhanh nhất tôi từng gặp." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'cuộc thi'?", "options": ["Competition", "Training", "Champion"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'nhà vô địch'?", "options": ["Fan", "Champion", "Score"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'đánh bại'?", "options": ["Score", "Fan", "Defeat"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'người hâm mộ'?", "options": ["Fan", "Champion", "Training"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct form: We ___ the match last Sunday.", "options": ["have won", "won", "win"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct form: We ___ five matches this season.", "options": ["won", "win", "have won"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct form: It is the best game I have ever ___.", "options": ["seen", "saw", "see"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which time expression goes with the past simple?", "options": ["since January", "yesterday", "this season"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'Have you seen the match yet?' A good answer is:", "options": ["It is blue.", "I am ten.", "Yes, I watched it last night."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'He has scored ten goals this season.' mean?", "options": ["Anh ấy đã ghi mười bàn trong mùa giải này.", "Anh ấy sẽ ghi mười bàn.", "Anh ấy đã ghi mười bàn năm ngoái."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

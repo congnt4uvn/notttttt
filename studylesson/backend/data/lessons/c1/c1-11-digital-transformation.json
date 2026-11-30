@@ -1,0 +1,210 @@
+{
+  "id": "c1-11-digital-transformation",
+  "level": "C1",
+  "order": 11,
+  "title": "Digital Transformation",
+  "description": "Discuss how organizations adapt to digital technology",
+  "vocabulary": [
+    {
+      "word": "disrupt",
+      "phonetic": "/dɪsˈrʌpt/",
+      "meaning": "làm gián đoạn, đảo lộn",
+      "example": "Technology disrupts industries."
+    },
+    {
+      "word": "automate",
+      "phonetic": "/ˈɔːtəmeɪt/",
+      "meaning": "tự động hóa",
+      "example": "Routine tasks are automated."
+    },
+    {
+      "word": "scalable",
+      "phonetic": "/ˈskeɪləbl/",
+      "meaning": "có thể mở rộng",
+      "example": "The system must be scalable."
+    },
+    {
+      "word": "legacy system",
+      "phonetic": "/ˈleɡəsi ˈsɪstəm/",
+      "meaning": "hệ thống cũ",
+      "example": "Legacy systems slow progress."
+    },
+    {
+      "word": "agile",
+      "phonetic": "/ˈædʒaɪl/",
+      "meaning": "linh hoạt, nhanh nhạy",
+      "example": "Agile teams adapt quickly."
+    },
+    {
+      "word": "stakeholder",
+      "phonetic": "/ˈsteɪkhəʊldə/",
+      "meaning": "bên liên quan",
+      "example": "Stakeholders must be consulted."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "Had the company embraced digital tools earlier, it wouldn't be struggling now."
+    },
+    {
+      "speaker": "B",
+      "text": "Such is the pace of change that legacy systems quickly become obsolete."
+    },
+    {
+      "speaker": "A",
+      "text": "What organizations need is agility, not just technology."
+    },
+    {
+      "speaker": "B",
+      "text": "No sooner had one innovation spread than another emerged."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "Had the company embraced digital tools earlier, it wouldn't be struggling now.",
+      "meaning": "Nếu công ty đã áp dụng công cụ số sớm hơn, giờ họ đã không vất vả."
+    },
+    {
+      "text": "Such is the pace of change that legacy systems become obsolete.",
+      "meaning": "Tốc độ thay đổi nhanh đến nỗi hệ thống cũ nhanh chóng lỗi thời."
+    },
+    {
+      "text": "What organizations need is agility.",
+      "meaning": "Điều các tổ chức cần là sự nhanh nhạy."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Mixed conditional with inversion",
+      "explanation": "Had + subject + participle, subject + would + base verb (present result).",
+      "examples": [
+        {
+          "text": "Had we invested, we would be leading now.",
+          "meaning": "Nếu đã đầu tư, giờ chúng ta đã dẫn đầu."
+        },
+        {
+          "text": "Had she trained, she would be a manager.",
+          "meaning": "Nếu cô ấy đã được đào tạo, giờ cô ấy đã là quản lý."
+        }
+      ]
+    },
+    {
+      "title": "Cleft sentences for emphasis",
+      "explanation": "'What + subject + verb + is ...' or 'It is ... that ...' highlight key information.",
+      "examples": [
+        {
+          "text": "What we need is a strategy.",
+          "meaning": "Điều chúng ta cần là một chiến lược."
+        },
+        {
+          "text": "It is agility that matters.",
+          "meaning": "Chính sự nhanh nhạy mới quan trọng."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'làm gián đoạn, đảo lộn'?",
+      "options": [
+        "disrupt",
+        "automate",
+        "scalable"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'tự động hóa'?",
+      "options": [
+        "scalable",
+        "automate",
+        "legacy system"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'có thể mở rộng'?",
+      "options": [
+        "legacy system",
+        "agile",
+        "scalable"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'hệ thống cũ'?",
+      "options": [
+        "legacy system",
+        "agile",
+        "stakeholder"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'linh hoạt, nhanh nhạy'?",
+      "options": [
+        "stakeholder",
+        "agile",
+        "disrupt"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'bên liên quan'?",
+      "options": [
+        "disrupt",
+        "automate",
+        "stakeholder"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: ___ we invested, we would be leading now.",
+      "options": [
+        "Have",
+        "Had",
+        "Were"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: What we need ___ a strategy.",
+      "options": [
+        "are",
+        "be",
+        "is"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: It is agility ___ matters.",
+      "options": [
+        "that",
+        "what",
+        "who"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Technology disrupts industries.' mean?",
+      "options": [
+        "Công nghệ bảo vệ các ngành.",
+        "Công nghệ làm đảo lộn các ngành công nghiệp.",
+        "Công nghệ không ảnh hưởng ngành nào."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

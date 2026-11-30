@@ -1,0 +1,57 @@
+{
+  "id": "a1-41-computers-phones",
+  "level": "A1",
+  "order": 41,
+  "title": "Computers and Phones",
+  "description": "Talk about phones and computers",
+  "vocabulary": [
+    { "word": "computer", "phonetic": "/kəmˈpjuːtər/", "meaning": "máy tính", "example": "I use a computer at school." },
+    { "word": "phone", "phonetic": "/fəʊn/", "meaning": "điện thoại", "example": "My phone is new." },
+    { "word": "internet", "phonetic": "/ˈɪntənet/", "meaning": "mạng internet", "example": "I use the internet to study." },
+    { "word": "message", "phonetic": "/ˈmesɪdʒ/", "meaning": "tin nhắn", "example": "I send a message." },
+    { "word": "photo", "phonetic": "/ˈfəʊtəʊ/", "meaning": "bức ảnh", "example": "I take a photo." },
+    { "word": "game", "phonetic": "/ɡeɪm/", "meaning": "trò chơi", "example": "I play a game on my phone." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "Do you have a phone?" },
+    { "speaker": "B", "text": "Yes, I do. I take photos with it." },
+    { "speaker": "A", "text": "Do you use a computer?" },
+    { "speaker": "B", "text": "Yes. I use it to study English." }
+  ],
+  "sentences": [
+    { "text": "I use a computer to study.", "meaning": "Tôi dùng máy tính để học." },
+    { "text": "I send a message to my friend.", "meaning": "Tôi gửi tin nhắn cho bạn tôi." },
+    { "text": "I take photos with my phone.", "meaning": "Tôi chụp ảnh bằng điện thoại." }
+  ],
+  "grammar": [
+    {
+      "title": "Use ... to + verb",
+      "explanation": "Use 'use + noun + to + verb' to say what something is for.",
+      "examples": [
+        { "text": "I use my phone to take photos.", "meaning": "Tôi dùng điện thoại để chụp ảnh." },
+        { "text": "She uses a computer to study.", "meaning": "Cô ấy dùng máy tính để học." }
+      ]
+    },
+    {
+      "title": "Do you have ...? Yes, I do. / No, I don't.",
+      "explanation": "Ask about things you have with 'Do you have ...?'. Short answers: Yes, I do. / No, I don't.",
+      "examples": [
+        { "text": "Do you have a computer?", "meaning": "Bạn có máy tính không?" },
+        { "text": "No, I don't.", "meaning": "Không, tôi không có." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'máy tính'?", "options": ["Computer", "Phone", "Game"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'điện thoại'?", "options": ["Computer", "Phone", "Photo"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'tin nhắn'?", "options": ["Photo", "Internet", "Message"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'bức ảnh'?", "options": ["Photo", "Game", "Phone"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'trò chơi'?", "options": ["Message", "Game", "Computer"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct form: I use my phone ___ take photos.", "options": ["for", "of", "to"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct word: She ___ a computer to study.", "options": ["uses", "use", "using"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Someone asks: 'Do you have a phone?' To say yes, you answer:", "options": ["It is blue.", "Yes, I do.", "I am ten."], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'Do you have a computer?' To say no, you answer:", "options": ["Yes, I do.", "I am ten.", "No, I don't."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'I take photos with my phone.' mean?", "options": ["Tôi chụp ảnh bằng điện thoại.", "Tôi gọi điện bằng máy tính.", "Tôi chơi game bằng điện thoại."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

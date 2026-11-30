@@ -1,0 +1,57 @@
+{
+  "id": "b1-08-travel-tourism",
+  "level": "B1",
+  "order": 8,
+  "title": "Travel and Tourism",
+  "description": "Plan trips, talk about possibilities and give travel tips",
+  "vocabulary": [
+    { "word": "tourist", "phonetic": "/ˈtʊərɪst/", "meaning": "khách du lịch", "example": "Many tourists visit Ha Long Bay." },
+    { "word": "sightseeing", "phonetic": "/ˈsaɪtsiːɪŋ/", "meaning": "tham quan", "example": "We went sightseeing in Hue." },
+    { "word": "souvenir", "phonetic": "/ˌsuːvəˈnɪər/", "meaning": "quà lưu niệm", "example": "I bought a souvenir for my mother." },
+    { "word": "itinerary", "phonetic": "/aɪˈtɪnərəri/", "meaning": "lịch trình", "example": "Our itinerary includes three cities." },
+    { "word": "destination", "phonetic": "/ˌdestɪˈneɪʃn/", "meaning": "điểm đến", "example": "Da Lat is a popular destination." },
+    { "word": "accommodation", "phonetic": "/əˌkɒməˈdeɪʃn/", "meaning": "chỗ ở", "example": "We booked our accommodation online." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "Where are you going for your holiday?" },
+    { "speaker": "B", "text": "We might go to Da Lat. We haven't decided yet." },
+    { "speaker": "A", "text": "It may be cold there, so take a jacket." },
+    { "speaker": "B", "text": "Good idea. I'm not used to cold weather." }
+  ],
+  "sentences": [
+    { "text": "We might go to Da Lat next month.", "meaning": "Có thể tháng sau chúng tôi sẽ đi Đà Lạt." },
+    { "text": "It may be cold, so take a jacket.", "meaning": "Trời có thể lạnh nên hãy mang áo khoác." },
+    { "text": "I'm not used to cold weather.", "meaning": "Tôi không quen với thời tiết lạnh." }
+  ],
+  "grammar": [
+    {
+      "title": "Might / may for possibility",
+      "explanation": "Use 'might' or 'may' + base verb when something is possible but not certain.\nDùng 'might / may' khi điều gì đó có thể xảy ra nhưng chưa chắc.",
+      "examples": [
+        { "text": "It might rain this afternoon.", "meaning": "Chiều nay trời có thể mưa." },
+        { "text": "We may visit Hue next year.", "meaning": "Năm sau chúng tôi có thể thăm Huế." }
+      ]
+    },
+    {
+      "title": "Be used to + noun / -ing",
+      "explanation": "'Be used to' means 'be familiar with' something. It is different from 'used to + verb' (past habit).",
+      "examples": [
+        { "text": "I am used to getting up early.", "meaning": "Tôi quen dậy sớm." },
+        { "text": "She isn't used to the heat.", "meaning": "Cô ấy không quen với cái nóng." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'khách du lịch'?", "options": ["Tourist", "Souvenir", "Itinerary"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'quà lưu niệm'?", "options": ["Destination", "Souvenir", "Accommodation"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'lịch trình'?", "options": ["Tourist", "Destination", "Itinerary"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'điểm đến'?", "options": ["Destination", "Itinerary", "Sightseeing"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'chỗ ở'?", "options": ["Souvenir", "Accommodation", "Tourist"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct word: It ___ rain this afternoon. (possible, not sure)", "options": ["is", "will to", "might"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct form: I am used to ___ up early.", "options": ["getting", "get", "got"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which sentence describes a familiar situation?", "options": ["I used to live here.", "I am used to the heat.", "I might go there."], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'Where are you going for your holiday?' A good answer is:", "options": ["It is blue.", "I am ten.", "We might go to Da Lat."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'She isn't used to the heat.' mean?", "options": ["Cô ấy không quen với cái nóng.", "Cô ấy từng sống ở nơi nóng.", "Cô ấy thích cái nóng."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

@@ -1,0 +1,58 @@
+{
+  "id": "a1-10-body",
+  "level": "A1",
+  "order": 10,
+  "title": "My Body",
+  "description": "Name parts of the body",
+  "vocabulary": [
+    { "word": "head", "phonetic": "/hed/", "meaning": "cái đầu", "example": "I have a headache." },
+    { "word": "eye", "phonetic": "/aɪ/", "meaning": "con mắt", "example": "She has blue eyes." },
+    { "word": "hand", "phonetic": "/hænd/", "meaning": "bàn tay", "example": "Wash your hands." },
+    { "word": "leg", "phonetic": "/leɡ/", "meaning": "cái chân", "example": "My leg hurts." },
+    { "word": "mouth", "phonetic": "/maʊθ/", "meaning": "cái miệng", "example": "Open your mouth." },
+    { "word": "ear", "phonetic": "/ɪər/", "meaning": "cái tai", "example": "I hear with my ears." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "What is wrong?" },
+    { "speaker": "B", "text": "My leg hurts." },
+    { "speaker": "A", "text": "Sit down, please." },
+    { "speaker": "B", "text": "Thank you." }
+  ],
+  "sentences": [
+    { "text": "I have two eyes.", "meaning": "Tôi có hai mắt." },
+    { "text": "Wash your hands.", "meaning": "Hãy rửa tay của bạn." },
+    { "text": "My head hurts.", "meaning": "Đầu tôi đau." }
+  ],
+  "grammar": [
+    {
+      "title": "Imperatives",
+      "explanation": "Use the base verb to give a command or instruction. Add 'please' to be polite.\nDùng động từ nguyên mẫu để ra lệnh hoặc hướng dẫn.",
+      "examples": [
+        { "text": "Open your mouth.", "meaning": "Hãy mở miệng ra." },
+        { "text": "Please sit down.", "meaning": "Làm ơn ngồi xuống." },
+        { "text": "Don't touch your eyes.", "meaning": "Đừng chạm vào mắt." }
+      ]
+    },
+    {
+      "title": "Irregular plurals",
+      "explanation": "Most body parts add -s, but some pairs are used in plural: eyes, ears, hands, legs.",
+      "examples": [
+        { "text": "I have two ears.", "meaning": "Tôi có hai cái tai." },
+        { "text": "She has two hands.", "meaning": "Cô ấy có hai bàn tay." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'cái đầu'?", "options": ["Head", "Hand", "Leg"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'con mắt'?", "options": ["Ear", "Eye", "Mouth"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'bàn tay'?", "options": ["Leg", "Head", "Hand"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'cái chân'?", "options": ["Leg", "Hand", "Ear"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'cái miệng'?", "options": ["Eye", "Mouth", "Head"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'cái tai'?", "options": ["Eye", "Hand", "Ear"], "answer": 2 },
+    { "type": "multiple_choice", "question": "We see with our ___.", "options": ["eyes", "ears", "legs"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which sentence is a polite command?", "options": ["Sit down.", "Please sit down.", "You sit down now."], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'What is wrong?' The best answer is:", "options": ["It is blue.", "I am ten.", "My head hurts."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'Wash your hands.' mean?", "options": ["Hãy rửa tay của bạn.", "Hãy rửa mặt của bạn.", "Hãy mở miệng ra."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

@@ -1,0 +1,57 @@
+{
+  "id": "a1-34-opposites",
+  "level": "A1",
+  "order": 34,
+  "title": "Opposites",
+  "description": "Learn common opposite words and describe things",
+  "vocabulary": [
+    { "word": "big", "phonetic": "/bɪɡ/", "meaning": "to, lớn", "example": "The elephant is big." },
+    { "word": "small", "phonetic": "/smɔːl/", "meaning": "nhỏ", "example": "The mouse is small." },
+    { "word": "new", "phonetic": "/njuː/", "meaning": "mới", "example": "I have a new phone." },
+    { "word": "old", "phonetic": "/əʊld/", "meaning": "cũ, già", "example": "My bike is old." },
+    { "word": "hot", "phonetic": "/hɒt/", "meaning": "nóng", "example": "The tea is hot." },
+    { "word": "cold", "phonetic": "/kəʊld/", "meaning": "lạnh", "example": "The water is cold." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "Is your house big?" },
+    { "speaker": "B", "text": "No, it is small. But it is new." },
+    { "speaker": "A", "text": "Is your bike new?" },
+    { "speaker": "B", "text": "No, it is old." }
+  ],
+  "sentences": [
+    { "text": "The elephant is big and the mouse is small.", "meaning": "Con voi to còn con chuột nhỏ." },
+    { "text": "My house is new.", "meaning": "Nhà tôi mới." },
+    { "text": "The tea is hot.", "meaning": "Trà nóng." }
+  ],
+  "grammar": [
+    {
+      "title": "Opposite adjectives",
+      "explanation": "Opposites have the opposite meaning: big ↔ small, new ↔ old, hot ↔ cold, long ↔ short.\nTừ trái nghĩa có nghĩa ngược nhau.",
+      "examples": [
+        { "text": "The box is big. The pen is small.", "meaning": "Cái hộp to. Cây bút nhỏ." },
+        { "text": "Summer is hot. Winter is cold.", "meaning": "Mùa hè nóng. Mùa đông lạnh." }
+      ]
+    },
+    {
+      "title": "Is it ...? Yes, it is. / No, it isn't.",
+      "explanation": "Ask about a thing with 'Is it + adjective?'. Short answers: Yes, it is. / No, it isn't.",
+      "examples": [
+        { "text": "Is it big?", "meaning": "Nó có to không?" },
+        { "text": "No, it isn't. It is small.", "meaning": "Không. Nó nhỏ." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'to, lớn'?", "options": ["Big", "Small", "New"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'nhỏ'?", "options": ["Big", "Small", "Old"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'mới'?", "options": ["Old", "Hot", "New"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'nóng'?", "options": ["Hot", "Cold", "Old"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'lạnh'?", "options": ["Hot", "Cold", "Small"], "answer": 1 },
+    { "type": "multiple_choice", "question": "The opposite of 'big' is ___.", "options": ["new", "hot", "small"], "answer": 2 },
+    { "type": "multiple_choice", "question": "The opposite of 'old' is ___.", "options": ["new", "cold", "big"], "answer": 0 },
+    { "type": "multiple_choice", "question": "The opposite of 'hot' is ___.", "options": ["small", "cold", "new"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'Is your house big?' To say no, you answer:", "options": ["It is blue.", "I am ten.", "No, it isn't. It is small."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'The tea is hot.' mean?", "options": ["Trà nóng.", "Trà lạnh.", "Trà ngon."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

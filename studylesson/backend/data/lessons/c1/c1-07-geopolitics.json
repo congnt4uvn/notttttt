@@ -1,0 +1,210 @@
+{
+  "id": "c1-07-geopolitics",
+  "level": "C1",
+  "order": 7,
+  "title": "Geopolitics",
+  "description": "Discuss international relations and power",
+  "vocabulary": [
+    {
+      "word": "sovereignty",
+      "phonetic": "/ˈsɒvrənti/",
+      "meaning": "chủ quyền",
+      "example": "The treaty respects national sovereignty."
+    },
+    {
+      "word": "alliance",
+      "phonetic": "/əˈlaɪəns/",
+      "meaning": "liên minh",
+      "example": "The two states formed an alliance."
+    },
+    {
+      "word": "sanction",
+      "phonetic": "/ˈsæŋkʃn/",
+      "meaning": "lệnh trừng phạt",
+      "example": "Sanctions were imposed."
+    },
+    {
+      "word": "diplomacy",
+      "phonetic": "/dɪˈpləʊməsi/",
+      "meaning": "ngoại giao",
+      "example": "Diplomacy prevented war."
+    },
+    {
+      "word": "tension",
+      "phonetic": "/ˈtenʃn/",
+      "meaning": "sự căng thẳng",
+      "example": "Tensions are rising."
+    },
+    {
+      "word": "de-escalate",
+      "phonetic": "/ˌdiː ˈeskəleɪt/",
+      "meaning": "hạ nhiệt",
+      "example": "Leaders sought to de-escalate the crisis."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "Under no circumstances should sovereignty be compromised."
+    },
+    {
+      "speaker": "B",
+      "text": "Rarely have tensions been so high between the two states."
+    },
+    {
+      "speaker": "A",
+      "text": "Should talks fail, sanctions will almost certainly follow."
+    },
+    {
+      "speaker": "B",
+      "text": "No sooner had diplomats arrived than negotiations collapsed."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "Under no circumstances should sovereignty be compromised.",
+      "meaning": "Trong mọi trường hợp, không được làm tổn hại chủ quyền."
+    },
+    {
+      "text": "Should talks fail, sanctions will follow.",
+      "meaning": "Nếu đàm phán thất bại, các lệnh trừng phạt sẽ theo sau."
+    },
+    {
+      "text": "No sooner had diplomats arrived than negotiations collapsed.",
+      "meaning": "Các nhà ngoại giao vừa đến thì đàm phán đã đổ vỡ."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Inversion after restrictive adverbials",
+      "explanation": "After 'Under no circumstances', 'Rarely', 'No sooner', 'Hardly', use auxiliary + subject + verb.",
+      "examples": [
+        {
+          "text": "Hardly had he spoken when the line went dead.",
+          "meaning": "Anh ấy vừa nói thì đường dây bị ngắt."
+        },
+        {
+          "text": "Rarely do leaders agree so quickly.",
+          "meaning": "Hiếm khi các nhà lãnh đạo đồng ý nhanh như vậy."
+        }
+      ]
+    },
+    {
+      "title": "Inverted conditional with should",
+      "explanation": "'Should + subject + verb' = 'If + subject + should + verb'.",
+      "examples": [
+        {
+          "text": "Should you need help, call me.",
+          "meaning": "Nếu bạn cần giúp, hãy gọi tôi."
+        },
+        {
+          "text": "Should negotiations fail, war may follow.",
+          "meaning": "Nếu đàm phán thất bại, chiến tranh có thể xảy ra."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'chủ quyền'?",
+      "options": [
+        "sovereignty",
+        "alliance",
+        "sanction"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'liên minh'?",
+      "options": [
+        "sanction",
+        "alliance",
+        "diplomacy"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'lệnh trừng phạt'?",
+      "options": [
+        "diplomacy",
+        "tension",
+        "sanction"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'ngoại giao'?",
+      "options": [
+        "diplomacy",
+        "tension",
+        "de-escalate"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự căng thẳng'?",
+      "options": [
+        "de-escalate",
+        "tension",
+        "sovereignty"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'hạ nhiệt'?",
+      "options": [
+        "sovereignty",
+        "alliance",
+        "de-escalate"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: Rarely ___ leaders agree so quickly.",
+      "options": [
+        "leaders do",
+        "do",
+        "are"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: No sooner had he arrived ___ it rained.",
+      "options": [
+        "when",
+        "that",
+        "than"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: ___ you need help, call me.",
+      "options": [
+        "Should",
+        "Would",
+        "Had"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Diplomacy prevented war.' mean?",
+      "options": [
+        "Ngoại giao gây ra chiến tranh.",
+        "Ngoại giao đã ngăn chặn chiến tranh.",
+        "Chiến tranh thay thế ngoại giao."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

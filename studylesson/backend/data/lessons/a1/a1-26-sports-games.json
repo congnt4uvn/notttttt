@@ -1,0 +1,57 @@
+{
+  "id": "a1-26-sports-games",
+  "level": "A1",
+  "order": 26,
+  "title": "Sports and Games",
+  "description": "Say which sports and games you play",
+  "vocabulary": [
+    { "word": "football", "phonetic": "/ˈfʊtbɔːl/", "meaning": "bóng đá", "example": "I play football." },
+    { "word": "basketball", "phonetic": "/ˈbɑːskɪtbɔːl/", "meaning": "bóng rổ", "example": "He likes basketball." },
+    { "word": "tennis", "phonetic": "/ˈtenɪs/", "meaning": "quần vợt", "example": "She plays tennis." },
+    { "word": "swimming", "phonetic": "/ˈswɪmɪŋ/", "meaning": "bơi lội", "example": "Swimming is fun." },
+    { "word": "run", "phonetic": "/rʌn/", "meaning": "chạy", "example": "I run in the morning." },
+    { "word": "team", "phonetic": "/tiːm/", "meaning": "đội", "example": "We are a good team." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "Do you play sports?" },
+    { "speaker": "B", "text": "Yes, I play football." },
+    { "speaker": "A", "text": "Can you swim?" },
+    { "speaker": "B", "text": "Yes, I can. I swim on Sundays." }
+  ],
+  "sentences": [
+    { "text": "I play football.", "meaning": "Tôi chơi bóng đá." },
+    { "text": "I can swim.", "meaning": "Tôi biết bơi." },
+    { "text": "She plays tennis on Saturday.", "meaning": "Cô ấy chơi quần vợt vào thứ Bảy." }
+  ],
+  "grammar": [
+    {
+      "title": "Play + sport",
+      "explanation": "Use 'play' with ball games: play football, play tennis, play basketball. With he / she / it, say 'plays'.\nVới he / she / it thêm -s: plays.",
+      "examples": [
+        { "text": "I play football.", "meaning": "Tôi chơi bóng đá." },
+        { "text": "He plays basketball.", "meaning": "Anh ấy chơi bóng rổ." }
+      ]
+    },
+    {
+      "title": "Can / can't",
+      "explanation": "Use 'can' for ability and 'can't' for the opposite. The verb after 'can' does not change.",
+      "examples": [
+        { "text": "I can run fast.", "meaning": "Tôi có thể chạy nhanh." },
+        { "text": "She can't swim.", "meaning": "Cô ấy không biết bơi." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'bóng đá'?", "options": ["Football", "Tennis", "Swimming"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'bóng rổ'?", "options": ["Tennis", "Basketball", "Football"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'quần vợt'?", "options": ["Swimming", "Football", "Tennis"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'bơi lội'?", "options": ["Swimming", "Run", "Team"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'chạy'?", "options": ["Team", "Run", "Swimming"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct word: He ___ basketball.", "options": ["play", "playing", "plays"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct word: I can ___ fast.", "options": ["run", "runs", "running"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which sentence is correct?", "options": ["She cans swim.", "She can swim.", "She can swims."], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'Can you swim?' To say yes, you answer:", "options": ["It is blue.", "I am ten.", "Yes, I can."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'She can't swim.' mean?", "options": ["Cô ấy không biết bơi.", "Cô ấy biết bơi.", "Cô ấy thích bơi."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

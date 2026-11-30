@@ -1,0 +1,57 @@
+{
+  "id": "a1-36-morning-routine",
+  "level": "A1",
+  "order": 36,
+  "title": "Morning Routine",
+  "description": "Talk about getting ready in the morning",
+  "vocabulary": [
+    { "word": "wash", "phonetic": "/wɒʃ/", "meaning": "rửa", "example": "I wash my face." },
+    { "word": "brush", "phonetic": "/brʌʃ/", "meaning": "đánh (răng), chải", "example": "I brush my teeth." },
+    { "word": "teeth", "phonetic": "/tiːθ/", "meaning": "răng", "example": "Brush your teeth twice a day." },
+    { "word": "shower", "phonetic": "/ˈʃaʊər/", "meaning": "vòi hoa sen; tắm", "example": "I take a shower." },
+    { "word": "dress", "phonetic": "/dres/", "meaning": "mặc quần áo", "example": "I dress quickly." },
+    { "word": "ready", "phonetic": "/ˈredi/", "meaning": "sẵn sàng", "example": "Are you ready?" }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "Are you ready for school?" },
+    { "speaker": "B", "text": "Not yet. I need to brush my teeth." },
+    { "speaker": "A", "text": "Wash your face and get dressed." },
+    { "speaker": "B", "text": "OK, I'll be quick." }
+  ],
+  "sentences": [
+    { "text": "I wash my face.", "meaning": "Tôi rửa mặt." },
+    { "text": "I brush my teeth twice a day.", "meaning": "Tôi đánh răng hai lần một ngày." },
+    { "text": "I take a shower in the morning.", "meaning": "Tôi tắm vào buổi sáng." }
+  ],
+  "grammar": [
+    {
+      "title": "Possessive adjectives: my, your, his, her",
+      "explanation": "Use 'my / your / his / her' before a noun to show who it belongs to.",
+      "examples": [
+        { "text": "I wash my face.", "meaning": "Tôi rửa mặt của tôi." },
+        { "text": "She brushes her teeth.", "meaning": "Cô ấy đánh răng của cô ấy." }
+      ]
+    },
+    {
+      "title": "Twice a day / once a week",
+      "explanation": "Use 'once', 'twice', 'three times' + 'a day / a week' to say how often.",
+      "examples": [
+        { "text": "I brush my teeth twice a day.", "meaning": "Tôi đánh răng hai lần một ngày." },
+        { "text": "He swims once a week.", "meaning": "Anh ấy bơi một lần một tuần." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'rửa'?", "options": ["Wash", "Brush", "Dress"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'răng'?", "options": ["Wash", "Teeth", "Ready"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'đánh (răng), chải'?", "options": ["Dress", "Wash", "Brush"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'sẵn sàng'?", "options": ["Ready", "Shower", "Teeth"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'tắm vòi sen'?", "options": ["Wash", "Shower", "Dress"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct word: I wash ___ face.", "options": ["her", "his", "my"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct word: She brushes ___ teeth.", "options": ["her", "my", "his"], "answer": 0 },
+    { "type": "multiple_choice", "question": "'Twice a day' means:", "options": ["Once a day", "Two times a day", "Every week"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'Are you ready for school?' A good answer is:", "options": ["It is blue.", "I am ten.", "Not yet. I need to brush my teeth."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'I take a shower in the morning.' mean?", "options": ["Tôi tắm vào buổi sáng.", "Tôi tắm vào buổi tối.", "Tôi rửa mặt vào buổi sáng."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

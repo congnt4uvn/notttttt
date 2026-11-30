@@ -1,0 +1,210 @@
+{
+  "id": "b2-35-architecture",
+  "level": "B2",
+  "order": 35,
+  "title": "Architecture and Design",
+  "description": "Describe buildings and design choices",
+  "vocabulary": [
+    {
+      "word": "skyscraper",
+      "phonetic": "/ˈskaɪskreɪpə/",
+      "meaning": "tòa nhà chọc trời",
+      "example": "A new skyscraper was built."
+    },
+    {
+      "word": "facade",
+      "phonetic": "/fəˈsɑːd/",
+      "meaning": "mặt tiền",
+      "example": "The facade is made of glass."
+    },
+    {
+      "word": "restoration",
+      "phonetic": "/ˌrestəˈreɪʃn/",
+      "meaning": "sự trùng tu",
+      "example": "The restoration took five years."
+    },
+    {
+      "word": "blueprint",
+      "phonetic": "/ˈbluːprɪnt/",
+      "meaning": "bản thiết kế",
+      "example": "The architect drew a blueprint."
+    },
+    {
+      "word": "landmark",
+      "phonetic": "/ˈlændmɑːk/",
+      "meaning": "công trình biểu tượng",
+      "example": "It is a city landmark."
+    },
+    {
+      "word": "functional",
+      "phonetic": "/ˈfʌŋkʃənl/",
+      "meaning": "thực dụng, tiện dụng",
+      "example": "The design is functional."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "The building, which was designed in the 1920s, has been completely restored."
+    },
+    {
+      "speaker": "B",
+      "text": "It is said to be one of the finest examples of its time."
+    },
+    {
+      "speaker": "A",
+      "text": "What impresses visitors is its elegant glass facade."
+    },
+    {
+      "speaker": "B",
+      "text": "Were it not for the restoration, it would have been demolished."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "The building, which was designed in the 1920s, has been restored.",
+      "meaning": "Tòa nhà, được thiết kế vào những năm 1920, đã được trùng tu hoàn toàn."
+    },
+    {
+      "text": "It is said to be one of the finest examples of its time.",
+      "meaning": "Nó được cho là một trong những ví dụ đẹp nhất thời đó."
+    },
+    {
+      "text": "Were it not for the restoration, it would have been demolished.",
+      "meaning": "Nếu không có việc trùng tu, nó đã bị phá bỏ."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Past and present perfect passive",
+      "explanation": "Use 'was designed' for a finished past event and 'has been restored' for a result that matters now.",
+      "examples": [
+        {
+          "text": "It was built in 1920.",
+          "meaning": "Nó được xây năm 1920."
+        },
+        {
+          "text": "It has been restored.",
+          "meaning": "Nó đã được trùng tu."
+        }
+      ]
+    },
+    {
+      "title": "Conditional without if",
+      "explanation": "Use 'Were it not for + noun' to mean 'if it hadn't been for'.",
+      "examples": [
+        {
+          "text": "Were it not for funding, it would close.",
+          "meaning": "Nếu không có kinh phí, nó sẽ đóng cửa."
+        },
+        {
+          "text": "Were it not for him, we would be lost.",
+          "meaning": "Nếu không có anh ấy, chúng tôi đã lạc."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'tòa nhà chọc trời'?",
+      "options": [
+        "skyscraper",
+        "facade",
+        "restoration"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'mặt tiền'?",
+      "options": [
+        "restoration",
+        "facade",
+        "blueprint"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự trùng tu'?",
+      "options": [
+        "blueprint",
+        "landmark",
+        "restoration"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'bản thiết kế'?",
+      "options": [
+        "blueprint",
+        "landmark",
+        "functional"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'công trình biểu tượng'?",
+      "options": [
+        "functional",
+        "landmark",
+        "skyscraper"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'thực dụng, tiện dụng'?",
+      "options": [
+        "skyscraper",
+        "facade",
+        "functional"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: It ___ built in 1920.",
+      "options": [
+        "has",
+        "was",
+        "is being"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: It has ___ restored.",
+      "options": [
+        "be",
+        "being",
+        "been"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: ___ it not for funding, it would close.",
+      "options": [
+        "Were",
+        "Had",
+        "Did"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'It is a city landmark.' mean?",
+      "options": [
+        "Đó là một tòa nhà cũ.",
+        "Đó là một công trình biểu tượng của thành phố.",
+        "Đó là một con đường mới."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

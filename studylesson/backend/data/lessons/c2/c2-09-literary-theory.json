@@ -1,0 +1,210 @@
+{
+  "id": "c2-09-literary-theory",
+  "level": "C2",
+  "order": 9,
+  "title": "Literary Theory",
+  "description": "Analyze texts through critical frameworks",
+  "vocabulary": [
+    {
+      "word": "deconstruction",
+      "phonetic": "/ˌdiːkənˈstrʌkʃn/",
+      "meaning": "giải cấu trúc",
+      "example": "Deconstruction questions fixed meanings."
+    },
+    {
+      "word": "intertextuality",
+      "phonetic": "/ˌɪntətekstjuˈæləti/",
+      "meaning": "tính liên văn bản",
+      "example": "Intertextuality links texts."
+    },
+    {
+      "word": "canon",
+      "phonetic": "/ˈkænən/",
+      "meaning": "quy điển văn học",
+      "example": "The literary canon is debated."
+    },
+    {
+      "word": "authorial intent",
+      "phonetic": "/ɔːˈθɔːriəl ɪnˈtent/",
+      "meaning": "ý định của tác giả",
+      "example": "Authorial intent is questioned."
+    },
+    {
+      "word": "subvert",
+      "phonetic": "/səbˈvɜːt/",
+      "meaning": "lật đổ, phá vỡ",
+      "example": "The novel subverts conventions."
+    },
+    {
+      "word": "hermeneutics",
+      "phonetic": "/ˌhɜːməˈnjuːtɪks/",
+      "meaning": "diễn giải học",
+      "example": "Hermeneutics concerns interpretation."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "What deconstruction challenges is the assumption that texts have a single, stable meaning."
+    },
+    {
+      "speaker": "B",
+      "text": "So pervasive is intertextuality that no text can be read in isolation."
+    },
+    {
+      "speaker": "A",
+      "text": "Were authorial intent to be privileged, many readings would be dismissed."
+    },
+    {
+      "speaker": "B",
+      "text": "It is the reader, not the author, who ultimately constitutes meaning."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "What deconstruction challenges is the assumption that texts have a single meaning.",
+      "meaning": "Điều giải cấu trúc thách thức là giả định rằng văn bản có một nghĩa duy nhất."
+    },
+    {
+      "text": "So pervasive is intertextuality that no text can be read in isolation.",
+      "meaning": "Tính liên văn bản phổ biến đến mức không văn bản nào có thể đọc tách biệt."
+    },
+    {
+      "text": "It is the reader who ultimately constitutes meaning.",
+      "meaning": "Chính người đọc mới là người cuối cùng tạo nên ý nghĩa."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Cleft sentences with what / it",
+      "explanation": "Use 'What ... is ...' and 'It is ... who/that ...' to foreground key ideas.",
+      "examples": [
+        {
+          "text": "What matters is interpretation.",
+          "meaning": "Điều quan trọng là sự diễn giải."
+        },
+        {
+          "text": "It is the reader who decides.",
+          "meaning": "Chính người đọc quyết định."
+        }
+      ]
+    },
+    {
+      "title": "Inversion in so ... that clauses",
+      "explanation": "So + adjective + be + subject + that ... emphasizes degree.",
+      "examples": [
+        {
+          "text": "So dense is the text that few finish it.",
+          "meaning": "Văn bản dày đặc đến mức ít ai đọc hết."
+        },
+        {
+          "text": "So subtle is the irony that many miss it.",
+          "meaning": "Sự mỉa mai tinh tế đến mức nhiều người bỏ lỡ."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'giải cấu trúc'?",
+      "options": [
+        "deconstruction",
+        "intertextuality",
+        "canon"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'tính liên văn bản'?",
+      "options": [
+        "canon",
+        "intertextuality",
+        "authorial intent"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'quy điển văn học'?",
+      "options": [
+        "authorial intent",
+        "subvert",
+        "canon"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'ý định của tác giả'?",
+      "options": [
+        "authorial intent",
+        "subvert",
+        "hermeneutics"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'lật đổ, phá vỡ'?",
+      "options": [
+        "hermeneutics",
+        "subvert",
+        "deconstruction"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'diễn giải học'?",
+      "options": [
+        "deconstruction",
+        "intertextuality",
+        "hermeneutics"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: ___ matters is interpretation.",
+      "options": [
+        "That",
+        "What",
+        "Which"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: It is the reader ___ decides.",
+      "options": [
+        "what",
+        "which is",
+        "who"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: So dense ___ the text that few finish it.",
+      "options": [
+        "is",
+        "the text is",
+        "does"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Intertextuality links texts.' mean?",
+      "options": [
+        "Mỗi văn bản hoàn toàn độc lập.",
+        "Tính liên văn bản liên kết các văn bản.",
+        "Văn bản không có liên hệ."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

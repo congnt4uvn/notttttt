@@ -1,0 +1,58 @@
+{
+  "id": "a2-03-last-weekend",
+  "level": "A2",
+  "order": 3,
+  "title": "Last Weekend",
+  "description": "Talk about what you did in the past",
+  "vocabulary": [
+    { "word": "yesterday", "phonetic": "/ˈjestədeɪ/", "meaning": "hôm qua", "example": "I played football yesterday." },
+    { "word": "visit", "phonetic": "/ˈvɪzɪt/", "meaning": "thăm", "example": "We visited our grandparents." },
+    { "word": "cook", "phonetic": "/kʊk/", "meaning": "nấu ăn", "example": "She cooked dinner last night." },
+    { "word": "enjoy", "phonetic": "/ɪnˈdʒɔɪ/", "meaning": "thích thú, tận hưởng", "example": "I enjoyed the movie." },
+    { "word": "went", "phonetic": "/went/", "meaning": "đã đi", "example": "We went to the beach." },
+    { "word": "last weekend", "phonetic": "/lɑːst ˌwiːkˈend/", "meaning": "cuối tuần trước", "example": "I rested last weekend." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "What did you do last weekend?" },
+    { "speaker": "B", "text": "I visited my grandparents. We cooked lunch together." },
+    { "speaker": "A", "text": "Did you enjoy it?" },
+    { "speaker": "B", "text": "Yes, I did. It was a great day." }
+  ],
+  "sentences": [
+    { "text": "I visited my friends yesterday.", "meaning": "Hôm qua tôi đã thăm bạn bè." },
+    { "text": "We went to the beach last weekend.", "meaning": "Cuối tuần trước chúng tôi đã đi biển." },
+    { "text": "She cooked dinner for her family.", "meaning": "Cô ấy đã nấu bữa tối cho gia đình." }
+  ],
+  "grammar": [
+    {
+      "title": "Past simple: regular verbs (-ed)",
+      "explanation": "Add -ed to regular verbs to talk about finished actions in the past.\nThêm -ed vào động từ có quy tắc để nói về hành động đã xảy ra.",
+      "examples": [
+        { "text": "I visited my grandparents.", "meaning": "Tôi đã thăm ông bà." },
+        { "text": "She cooked dinner.", "meaning": "Cô ấy đã nấu bữa tối." }
+      ]
+    },
+    {
+      "title": "Past simple: irregular verbs and questions",
+      "explanation": "Some verbs change form: go → went, have → had. For questions use 'did + base verb'.",
+      "examples": [
+        { "text": "We went to the beach.", "meaning": "Chúng tôi đã đi biển." },
+        { "text": "Did you enjoy the movie?", "meaning": "Bạn có thích bộ phim không?" },
+        { "text": "I didn't go to school yesterday.", "meaning": "Hôm qua tôi không đi học." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'hôm qua'?", "options": ["Yesterday", "Today", "Tomorrow"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'thăm'?", "options": ["Cook", "Visit", "Enjoy"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'nấu ăn'?", "options": ["Visit", "Enjoy", "Cook"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'thích thú, tận hưởng'?", "options": ["Enjoy", "Cook", "Visit"], "answer": 0 },
+    { "type": "multiple_choice", "question": "What is the past form of 'go'?", "options": ["Goed", "Went", "Gone to"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct word: I ___ my friends yesterday.", "options": ["visit", "visits", "visited"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct word: Did you ___ the movie?", "options": ["enjoy", "enjoyed", "enjoys"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct word: I ___ go to school yesterday.", "options": ["don't", "didn't", "doesn't"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'What did you do last weekend?' The best answer is:", "options": ["I am a teacher.", "I like green.", "I visited my grandparents."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'We went to the beach last weekend.' mean?", "options": ["Chúng tôi đã đi biển cuối tuần trước.", "Chúng tôi sẽ đi biển cuối tuần này.", "Chúng tôi đã đi học cuối tuần trước."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

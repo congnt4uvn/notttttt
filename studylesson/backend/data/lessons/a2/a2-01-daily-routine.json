@@ -1,0 +1,58 @@
+{
+  "id": "a2-01-daily-routine",
+  "level": "A2",
+  "order": 1,
+  "title": "Daily Routine",
+  "description": "Describe what you do every day",
+  "vocabulary": [
+    { "word": "wake up", "phonetic": "/weɪk ʌp/", "meaning": "thức dậy", "example": "I wake up at six o'clock." },
+    { "word": "breakfast", "phonetic": "/ˈbrekfəst/", "meaning": "bữa sáng", "example": "She eats breakfast at home." },
+    { "word": "commute", "phonetic": "/kəˈmjuːt/", "meaning": "đi làm", "example": "I commute by bus." },
+    { "word": "homework", "phonetic": "/ˈhoʊmwɜːrk/", "meaning": "bài tập về nhà", "example": "He does his homework after dinner." },
+    { "word": "sleep", "phonetic": "/sliːp/", "meaning": "ngủ", "example": "I sleep eight hours a night." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "What time do you wake up?" },
+    { "speaker": "B", "text": "I usually wake up at six thirty." },
+    { "speaker": "A", "text": "What do you do after that?" },
+    { "speaker": "B", "text": "I have breakfast and then I go to work." }
+  ],
+  "sentences": [
+    { "text": "I usually get up early.", "meaning": "Tôi thường dậy sớm." },
+    { "text": "She goes to school by bike.", "meaning": "Cô ấy đi học bằng xe đạp." },
+    { "text": "We watch TV in the evening.", "meaning": "Chúng tôi xem TV vào buổi tối." }
+  ],
+  "grammar": [
+    {
+      "title": "Present simple: add -s / -es for he, she, it",
+      "explanation": "Use the present simple for habits and routines. With he / she / it, add -s (or -es after go, do, watch).\nDùng thì hiện tại đơn cho thói quen. Với he / she / it thêm -s (hoặc -es sau go, do, watch).",
+      "examples": [
+        { "text": "I wake up at six.", "meaning": "Tôi thức dậy lúc sáu giờ." },
+        { "text": "He wakes up at seven.", "meaning": "Anh ấy thức dậy lúc bảy giờ." },
+        { "text": "She goes to school by bike.", "meaning": "Cô ấy đi học bằng xe đạp." }
+      ]
+    },
+    {
+      "title": "Adverbs of frequency",
+      "explanation": "always (luôn luôn) > usually (thường) > sometimes (đôi khi) > never (không bao giờ).\nPut them before the main verb.",
+      "examples": [
+        { "text": "I usually have breakfast at home.", "meaning": "Tôi thường ăn sáng ở nhà." },
+        { "text": "We sometimes watch TV in the evening.", "meaning": "Chúng tôi đôi khi xem TV buổi tối." },
+        { "text": "He never sleeps late.", "meaning": "Anh ấy không bao giờ ngủ muộn." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'bữa sáng'?", "options": ["Breakfast", "Homework", "Commute"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which phrase means 'thức dậy'?", "options": ["Sleep", "Wake up", "Commute"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'đi làm'?", "options": ["Homework", "Sleep", "Commute"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'bài tập về nhà'?", "options": ["Breakfast", "Homework", "Sleep"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'ngủ'?", "options": ["Breakfast", "Commute", "Sleep"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct word: She ___ to school by bike.", "options": ["go", "goes", "going"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct word: I ___ up at six o'clock.", "options": ["wake", "wakes", "waking"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct word: He ___ his homework after dinner.", "options": ["do", "does", "doing"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'What time do you wake up?' The best answer is:", "options": ["I have a dog.", "I like green.", "I usually wake up at six thirty."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'We watch TV in the evening.' mean?", "options": ["Chúng tôi xem TV vào buổi sáng.", "Chúng tôi xem TV vào buổi tối.", "Chúng tôi đọc sách vào buổi tối."], "answer": 1 }
+  ],
+  "pass_score": 70
+}

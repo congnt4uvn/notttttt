@@ -1,0 +1,57 @@
+{
+  "id": "a1-38-polite-words",
+  "level": "A1",
+  "order": 38,
+  "title": "Polite Words",
+  "description": "Use please, thank you, sorry and excuse me",
+  "vocabulary": [
+    { "word": "please", "phonetic": "/pliːz/", "meaning": "làm ơn", "example": "Open the door, please." },
+    { "word": "thank you", "phonetic": "/θæŋk juː/", "meaning": "cảm ơn", "example": "Thank you very much." },
+    { "word": "sorry", "phonetic": "/ˈsɒri/", "meaning": "xin lỗi", "example": "I am sorry." },
+    { "word": "excuse me", "phonetic": "/ɪkˈskjuːs miː/", "meaning": "xin lỗi (để gây chú ý)", "example": "Excuse me, can you help me?" },
+    { "word": "welcome", "phonetic": "/ˈwelkəm/", "meaning": "không có gì", "example": "You're welcome." },
+    { "word": "help", "phonetic": "/help/", "meaning": "giúp đỡ", "example": "Can you help me?" }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "Excuse me, can you help me?" },
+    { "speaker": "B", "text": "Yes, of course. What do you need?" },
+    { "speaker": "A", "text": "Can I have a pen, please?" },
+    { "speaker": "B", "text": "Here you are." }
+  ],
+  "sentences": [
+    { "text": "Can I have a pen, please?", "meaning": "Làm ơn cho tôi một cây bút." },
+    { "text": "Thank you very much.", "meaning": "Cảm ơn bạn rất nhiều." },
+    { "text": "I am sorry. I am late.", "meaning": "Xin lỗi. Tôi đến muộn." }
+  ],
+  "grammar": [
+    {
+      "title": "Can I ...?",
+      "explanation": "Use 'Can I + verb ...?' to ask for something or permission. Add 'please' to be polite.",
+      "examples": [
+        { "text": "Can I sit here?", "meaning": "Tôi ngồi đây được không?" },
+        { "text": "Can I have some water, please?", "meaning": "Làm ơn cho tôi một ít nước." }
+      ]
+    },
+    {
+      "title": "Thank you / You're welcome / Sorry / That's OK",
+      "explanation": "Answer 'Thank you' with 'You're welcome'. Answer 'Sorry' with 'That's OK' or 'No problem'.",
+      "examples": [
+        { "text": "Thank you. — You're welcome.", "meaning": "Cảm ơn. — Không có gì." },
+        { "text": "Sorry. — That's OK.", "meaning": "Xin lỗi. — Không sao." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'làm ơn'?", "options": ["Please", "Sorry", "Welcome"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which phrase means 'cảm ơn'?", "options": ["Sorry", "Thank you", "Excuse me"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'xin lỗi (vì lỗi)'?", "options": ["Please", "Welcome", "Sorry"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which phrase gets attention politely?", "options": ["Excuse me", "Thank you", "You're welcome"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Someone says: 'Thank you.' You answer:", "options": ["Sorry.", "You're welcome.", "Please."], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone says: 'Sorry.' You answer:", "options": ["Thank you.", "Please.", "That's OK."], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which is the most polite?", "options": ["Can I have a pen, please?", "Give me a pen.", "Pen!"], "answer": 0 },
+    { "type": "multiple_choice", "question": "You arrive late. You say:", "options": ["Thank you.", "I am sorry. I am late.", "You're welcome."], "answer": 1 },
+    { "type": "multiple_choice", "question": "You want to ask for help. You say:", "options": ["It is blue.", "I am ten.", "Excuse me, can you help me?"], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'Thank you very much.' mean?", "options": ["Cảm ơn bạn rất nhiều.", "Xin lỗi bạn rất nhiều.", "Chào bạn."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

@@ -1,0 +1,57 @@
+{
+  "id": "a2-06-travel-plans",
+  "level": "A2",
+  "order": 6,
+  "title": "Travel Plans",
+  "description": "Talk about your plans for a trip",
+  "vocabulary": [
+    { "word": "trip", "phonetic": "/trɪp/", "meaning": "chuyến đi", "example": "We are planning a trip to Da Nang." },
+    { "word": "ticket", "phonetic": "/ˈtɪkɪt/", "meaning": "vé", "example": "I need to buy a train ticket." },
+    { "word": "luggage", "phonetic": "/ˈlʌɡɪdʒ/", "meaning": "hành lý", "example": "My luggage is heavy." },
+    { "word": "book", "phonetic": "/bʊk/", "meaning": "đặt chỗ", "example": "I booked a hotel online." },
+    { "word": "hotel", "phonetic": "/həʊˈtel/", "meaning": "khách sạn", "example": "The hotel is near the beach." },
+    { "word": "plan", "phonetic": "/plæn/", "meaning": "kế hoạch; dự định", "example": "What is your plan for the holiday?" }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "What are you going to do this summer?" },
+    { "speaker": "B", "text": "I am going to travel to Da Nang." },
+    { "speaker": "A", "text": "How are you going to get there?" },
+    { "speaker": "B", "text": "I am going to take the train. I already bought the ticket." }
+  ],
+  "sentences": [
+    { "text": "I am going to visit Da Nang.", "meaning": "Tôi sẽ đi thăm Đà Nẵng." },
+    { "text": "We are going to stay in a hotel.", "meaning": "Chúng tôi sẽ ở khách sạn." },
+    { "text": "She is not going to take much luggage.", "meaning": "Cô ấy sẽ không mang nhiều hành lý." }
+  ],
+  "grammar": [
+    {
+      "title": "Be going to + verb",
+      "explanation": "Use 'be going to' for plans and intentions in the future.\nDùng 'be going to' cho kế hoạch, dự định trong tương lai.",
+      "examples": [
+        { "text": "I am going to visit my aunt.", "meaning": "Tôi sẽ đi thăm dì." },
+        { "text": "They are going to travel by train.", "meaning": "Họ sẽ đi bằng tàu hỏa." }
+      ]
+    },
+    {
+      "title": "Questions and negatives with going to",
+      "explanation": "Question: Are you going to ...? Negative: I am not going to ...",
+      "examples": [
+        { "text": "Are you going to book a hotel?", "meaning": "Bạn có định đặt khách sạn không?" },
+        { "text": "He is not going to fly.", "meaning": "Anh ấy sẽ không đi máy bay." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'chuyến đi'?", "options": ["Trip", "Ticket", "Plan"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'vé'?", "options": ["Luggage", "Ticket", "Hotel"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'hành lý'?", "options": ["Trip", "Plan", "Luggage"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'khách sạn'?", "options": ["Hotel", "Ticket", "Trip"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'kế hoạch'?", "options": ["Luggage", "Plan", "Hotel"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct word: I am ___ to visit my aunt.", "options": ["go", "went", "going"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct word: They ___ going to travel by train.", "options": ["are", "is", "am"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which sentence is correct?", "options": ["He not going to fly.", "He is not going to fly.", "He is not going fly."], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'What are you going to do this summer?' The best answer is:", "options": ["I am going to travel to Da Nang.", "I am a teacher.", "It is hot."], "answer": 0 },
+    { "type": "multiple_choice", "question": "What does 'We are going to stay in a hotel.' mean?", "options": ["Chúng tôi đã ở khách sạn.", "Chúng tôi sẽ ở khách sạn.", "Chúng tôi không ở khách sạn."], "answer": 1 }
+  ],
+  "pass_score": 70
+}

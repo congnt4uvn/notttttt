@@ -1,0 +1,210 @@
+{
+  "id": "b2-34-online-privacy",
+  "level": "B2",
+  "order": 34,
+  "title": "Online Privacy",
+  "description": "Discuss data protection and digital rights",
+  "vocabulary": [
+    {
+      "word": "data breach",
+      "phonetic": "/ˈdeɪtə briːtʃ/",
+      "meaning": "rò rỉ dữ liệu",
+      "example": "There was a data breach."
+    },
+    {
+      "word": "consent",
+      "phonetic": "/kənˈsent/",
+      "meaning": "sự đồng ý",
+      "example": "You must give consent."
+    },
+    {
+      "word": "encrypt",
+      "phonetic": "/ɪnˈkrɪpt/",
+      "meaning": "mã hóa",
+      "example": "Messages are encrypted."
+    },
+    {
+      "word": "tracking",
+      "phonetic": "/ˈtrækɪŋ/",
+      "meaning": "theo dõi",
+      "example": "Tracking cookies follow you."
+    },
+    {
+      "word": "anonymous",
+      "phonetic": "/əˈnɒnɪməs/",
+      "meaning": "ẩn danh",
+      "example": "He stays anonymous online."
+    },
+    {
+      "word": "regulation",
+      "phonetic": "/ˌreɡjuˈleɪʃn/",
+      "meaning": "quy định",
+      "example": "New regulations protect data."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "Personal data is collected without people being aware of it."
+    },
+    {
+      "speaker": "B",
+      "text": "Not only are users tracked, but their data is also sold."
+    },
+    {
+      "speaker": "A",
+      "text": "Never before has so much information been shared online."
+    },
+    {
+      "speaker": "B",
+      "text": "Users ought to be given control over what is stored about them."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "Data is collected without people being aware of it.",
+      "meaning": "Dữ liệu được thu thập mà mọi người không hay biết."
+    },
+    {
+      "text": "Not only are users tracked, but their data is also sold.",
+      "meaning": "Người dùng không chỉ bị theo dõi mà dữ liệu còn bị bán."
+    },
+    {
+      "text": "Never before has so much information been shared.",
+      "meaning": "Chưa bao giờ có nhiều thông tin được chia sẻ đến thế."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Inversion after negative adverbials",
+      "explanation": "After Never / Rarely / Not only, invert the auxiliary and subject.",
+      "examples": [
+        {
+          "text": "Never have I seen such a thing.",
+          "meaning": "Tôi chưa bao giờ thấy điều như vậy."
+        },
+        {
+          "text": "Rarely do users read the terms.",
+          "meaning": "Hiếm khi người dùng đọc điều khoản."
+        }
+      ]
+    },
+    {
+      "title": "Without + -ing",
+      "explanation": "Use 'without + -ing' for 'not doing something'.",
+      "examples": [
+        {
+          "text": "He left without saying goodbye.",
+          "meaning": "Anh ấy rời đi mà không chào."
+        },
+        {
+          "text": "Data is shared without users knowing.",
+          "meaning": "Dữ liệu được chia sẻ mà người dùng không biết."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'rò rỉ dữ liệu'?",
+      "options": [
+        "data breach",
+        "consent",
+        "encrypt"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự đồng ý'?",
+      "options": [
+        "encrypt",
+        "consent",
+        "tracking"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'mã hóa'?",
+      "options": [
+        "tracking",
+        "anonymous",
+        "encrypt"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'theo dõi'?",
+      "options": [
+        "tracking",
+        "anonymous",
+        "regulation"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'ẩn danh'?",
+      "options": [
+        "regulation",
+        "anonymous",
+        "data breach"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'quy định'?",
+      "options": [
+        "data breach",
+        "consent",
+        "regulation"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: Never ___ I seen such a thing.",
+      "options": [
+        "I have",
+        "have",
+        "did have"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: Rarely ___ users read the terms.",
+      "options": [
+        "users do",
+        "are",
+        "do"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: He left without ___ goodbye.",
+      "options": [
+        "saying",
+        "say",
+        "to say"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Messages are encrypted.' mean?",
+      "options": [
+        "Tin nhắn bị xóa.",
+        "Tin nhắn được mã hóa.",
+        "Tin nhắn bị lộ."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

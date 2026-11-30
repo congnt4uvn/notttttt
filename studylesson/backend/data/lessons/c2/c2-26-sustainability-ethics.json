@@ -1,0 +1,210 @@
+{
+  "id": "c2-26-sustainability-ethics",
+  "level": "C2",
+  "order": 26,
+  "title": "Ethics of Sustainability",
+  "description": "Discuss duties to future generations and nature",
+  "vocabulary": [
+    {
+      "word": "intergenerational",
+      "phonetic": "/ˌɪntədʒenəˈreɪʃənl/",
+      "meaning": "giữa các thế hệ",
+      "example": "Intergenerational justice matters."
+    },
+    {
+      "word": "stewardship",
+      "phonetic": "/ˈstjuːədʃɪp/",
+      "meaning": "sự quản lý, trông coi",
+      "example": "Stewardship of the planet is a duty."
+    },
+    {
+      "word": "anthropocentric",
+      "phonetic": "/ˌænθrəpəʊˈsentrɪk/",
+      "meaning": "lấy con người làm trung tâm",
+      "example": "Anthropocentric ethics prioritize humans."
+    },
+    {
+      "word": "intrinsic value",
+      "phonetic": "/ɪnˈtrɪnsɪk ˈvæljuː/",
+      "meaning": "giá trị nội tại",
+      "example": "Nature has intrinsic value."
+    },
+    {
+      "word": "precautionary",
+      "phonetic": "/prɪˈkɔːʃənri/",
+      "meaning": "mang tính phòng ngừa",
+      "example": "The precautionary principle guides policy."
+    },
+    {
+      "word": "irreversible",
+      "phonetic": "/ˌɪrɪˈvɜːsəbl/",
+      "meaning": "không thể đảo ngược",
+      "example": "The damage is irreversible."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "Whether nature possesses intrinsic value or merely instrumental value remains contested."
+    },
+    {
+      "speaker": "B",
+      "text": "It is future generations who will bear the cost of present inaction."
+    },
+    {
+      "speaker": "A",
+      "text": "Were we to apply the precautionary principle, irreversible harm might be avoided."
+    },
+    {
+      "speaker": "B",
+      "text": "So grave is the risk that stewardship can no longer be considered optional."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "Whether nature possesses intrinsic value remains contested.",
+      "meaning": "Việc thiên nhiên có giá trị nội tại hay không vẫn còn tranh cãi."
+    },
+    {
+      "text": "It is future generations who will bear the cost of present inaction.",
+      "meaning": "Chính các thế hệ tương lai sẽ gánh chi phí cho sự không hành động hiện nay."
+    },
+    {
+      "text": "So grave is the risk that stewardship can no longer be optional.",
+      "meaning": "Rủi ro nghiêm trọng đến mức sự quản lý không còn là tùy chọn."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Whether ... or ... (alternative clauses)",
+      "explanation": "Use 'whether X or Y' to present alternatives.",
+      "examples": [
+        {
+          "text": "Whether we act or wait, costs will rise.",
+          "meaning": "Dù chúng ta hành động hay chờ, chi phí sẽ tăng."
+        },
+        {
+          "text": "Whether intrinsic or instrumental, it matters.",
+          "meaning": "Dù nội tại hay công cụ, nó vẫn quan trọng."
+        }
+      ]
+    },
+    {
+      "title": "Were + subject + to-infinitive",
+      "explanation": "Formal hypothetical.",
+      "examples": [
+        {
+          "text": "Were we to delay, harm would increase.",
+          "meaning": "Nếu chúng ta trì hoãn, thiệt hại sẽ tăng."
+        },
+        {
+          "text": "Were it to fail, we would regret it.",
+          "meaning": "Nếu nó thất bại, chúng ta sẽ hối tiếc."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'giữa các thế hệ'?",
+      "options": [
+        "intergenerational",
+        "stewardship",
+        "anthropocentric"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự quản lý, trông coi'?",
+      "options": [
+        "anthropocentric",
+        "stewardship",
+        "intrinsic value"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'lấy con người làm trung tâm'?",
+      "options": [
+        "intrinsic value",
+        "precautionary",
+        "anthropocentric"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'giá trị nội tại'?",
+      "options": [
+        "intrinsic value",
+        "precautionary",
+        "irreversible"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'mang tính phòng ngừa'?",
+      "options": [
+        "irreversible",
+        "precautionary",
+        "intergenerational"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'không thể đảo ngược'?",
+      "options": [
+        "intergenerational",
+        "stewardship",
+        "irreversible"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: ___ we act or wait, costs will rise.",
+      "options": [
+        "If",
+        "Whether",
+        "Unless"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: ___ we to delay, harm would increase.",
+      "options": [
+        "Was",
+        "Had",
+        "Were"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: So grave ___ the risk that stewardship is not optional.",
+      "options": [
+        "is",
+        "the risk is",
+        "does"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'The damage is irreversible.' mean?",
+      "options": [
+        "Thiệt hại có thể sửa dễ dàng.",
+        "Thiệt hại không thể đảo ngược.",
+        "Không có thiệt hại."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

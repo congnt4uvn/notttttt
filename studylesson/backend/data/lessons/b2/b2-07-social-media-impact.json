@@ -1,0 +1,57 @@
+{
+  "id": "b2-07-social-media-impact",
+  "level": "B2",
+  "order": 7,
+  "title": "The Impact of Social Media",
+  "description": "Discuss pros and cons and emphasize ideas with cleft sentences",
+  "vocabulary": [
+    { "word": "addiction", "phonetic": "/əˈdɪkʃn/", "meaning": "sự nghiện", "example": "Phone addiction is increasing." },
+    { "word": "cyberbullying", "phonetic": "/ˈsaɪbəbʊliɪŋ/", "meaning": "bắt nạt trên mạng", "example": "Cyberbullying affects many teenagers." },
+    { "word": "misinformation", "phonetic": "/ˌmɪsɪnfəˈmeɪʃn/", "meaning": "thông tin sai lệch", "example": "Misinformation spreads quickly online." },
+    { "word": "connect", "phonetic": "/kəˈnekt/", "meaning": "kết nối", "example": "Social media helps people connect." },
+    { "word": "influencer", "phonetic": "/ˈɪnfluənsə/", "meaning": "người có tầm ảnh hưởng", "example": "She is a popular influencer." },
+    { "word": "despite", "phonetic": "/dɪˈspaɪt/", "meaning": "mặc dù", "example": "Despite the risks, many people use it." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "Despite the risks, social media remains hugely popular." },
+    { "speaker": "B", "text": "What worries me most is the spread of misinformation." },
+    { "speaker": "A", "text": "In spite of that, it has helped people connect across the world." },
+    { "speaker": "B", "text": "True. It is the lack of critical thinking that causes the problem." }
+  ],
+  "sentences": [
+    { "text": "Despite the risks, social media remains hugely popular.", "meaning": "Bất chấp rủi ro, mạng xã hội vẫn cực kỳ phổ biến." },
+    { "text": "What worries me most is the spread of misinformation.", "meaning": "Điều làm tôi lo nhất là sự lan truyền thông tin sai lệch." },
+    { "text": "It is the lack of critical thinking that causes the problem.", "meaning": "Chính sự thiếu tư duy phản biện gây ra vấn đề." }
+  ],
+  "grammar": [
+    {
+      "title": "Despite / in spite of + noun or -ing",
+      "explanation": "'Despite' and 'in spite of' are followed by a noun or -ing form (not a full clause). They mean the same as 'although'.\nDespite / in spite of + danh từ hoặc V-ing.",
+      "examples": [
+        { "text": "Despite the rain, we went out.", "meaning": "Bất chấp cơn mưa, chúng tôi vẫn ra ngoài." },
+        { "text": "In spite of being tired, she kept working.", "meaning": "Dù mệt, cô ấy vẫn tiếp tục làm việc." }
+      ]
+    },
+    {
+      "title": "Cleft sentences: What ... is / It is ... that",
+      "explanation": "Use cleft sentences to emphasize part of a sentence: 'What + clause + is ...' or 'It is + emphasized part + that ...'.",
+      "examples": [
+        { "text": "What I need is more time.", "meaning": "Điều tôi cần là có thêm thời gian." },
+        { "text": "It was my brother that broke the window.", "meaning": "Chính anh trai tôi đã làm vỡ cửa sổ." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'sự nghiện'?", "options": ["Addiction", "Influencer", "Connect"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'bắt nạt trên mạng'?", "options": ["Misinformation", "Cyberbullying", "Addiction"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'thông tin sai lệch'?", "options": ["Cyberbullying", "Influencer", "Misinformation"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'mặc dù'?", "options": ["Despite", "Connect", "Addiction"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct form: ___ the rain, we went out.", "options": ["Although", "Despite", "However"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct form: In spite of ___ tired, she kept working.", "options": ["she was", "is", "being"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct form: ___ I need is more time.", "options": ["What", "That", "Which"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct form: It was my brother ___ broke the window.", "options": ["what", "that", "who is"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which sentence is a cleft sentence?", "options": ["I need time.", "I need more time than before.", "What I need is more time."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'Despite the risks, social media remains popular.' mean?", "options": ["Bất chấp rủi ro, mạng xã hội vẫn phổ biến.", "Vì có rủi ro nên mạng xã hội không phổ biến.", "Mạng xã hội không có rủi ro."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

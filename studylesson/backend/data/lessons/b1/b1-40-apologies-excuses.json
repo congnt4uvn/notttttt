@@ -1,0 +1,57 @@
+{
+  "id": "b1-40-apologies-excuses",
+  "level": "B1",
+  "order": 40,
+  "title": "Apologies and Explanations",
+  "description": "Apologize, explain what went wrong and make guesses about the past",
+  "vocabulary": [
+    { "word": "apologize", "phonetic": "/əˈpɒlədʒaɪz/", "meaning": "xin lỗi", "example": "I apologize for the mistake." },
+    { "word": "excuse", "phonetic": "/ɪkˈskjuːs/", "meaning": "lời bào chữa", "example": "That is not a good excuse." },
+    { "word": "misunderstanding", "phonetic": "/ˌmɪsʌndəˈstændɪŋ/", "meaning": "sự hiểu lầm", "example": "It was just a misunderstanding." },
+    { "word": "forgive", "phonetic": "/fəˈɡɪv/", "meaning": "tha thứ", "example": "Please forgive me." },
+    { "word": "responsible", "phonetic": "/rɪˈspɒnsəbl/", "meaning": "chịu trách nhiệm", "example": "I'm responsible for the mistake." },
+    { "word": "make up for", "phonetic": "/meɪk ʌp fɔː/", "meaning": "bù đắp cho", "example": "I'll make up for it." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "You were supposed to call me last night." },
+    { "speaker": "B", "text": "I'm so sorry. I should have called, but my phone died." },
+    { "speaker": "A", "text": "You could have used another phone." },
+    { "speaker": "B", "text": "You're right. I'll make up for it. Please forgive me." }
+  ],
+  "sentences": [
+    { "text": "I should have called you last night.", "meaning": "Lẽ ra tôi nên gọi cho bạn tối qua." },
+    { "text": "You could have used another phone.", "meaning": "Bạn đã có thể dùng điện thoại khác." },
+    { "text": "He must have forgotten about the meeting.", "meaning": "Chắc anh ấy đã quên cuộc họp." }
+  ],
+  "grammar": [
+    {
+      "title": "Should have / could have + past participle",
+      "explanation": "'Should have' = it was the right thing to do, but you didn't. 'Could have' = it was possible, but you didn't.",
+      "examples": [
+        { "text": "I should have studied harder.", "meaning": "Lẽ ra tôi nên học chăm hơn." },
+        { "text": "We could have taken a taxi.", "meaning": "Chúng ta đã có thể đi taxi." }
+      ]
+    },
+    {
+      "title": "Must have / might have / can't have (deduction about the past)",
+      "explanation": "Use 'must have' when you are almost sure, 'might have' when it is possible, and 'can't have' when you are sure it didn't happen.",
+      "examples": [
+        { "text": "He must have missed the bus.", "meaning": "Chắc hẳn anh ấy đã lỡ xe buýt." },
+        { "text": "She can't have forgotten. I reminded her.", "meaning": "Cô ấy không thể quên được. Tôi đã nhắc cô ấy." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'lời bào chữa'?", "options": ["Excuse", "Forgive", "Apologize"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'sự hiểu lầm'?", "options": ["Excuse", "Misunderstanding", "Responsible"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'tha thứ'?", "options": ["Apologize", "Excuse", "Forgive"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which phrase means 'bù đắp cho'?", "options": ["Make up for", "Apologize", "Forgive"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct form: I should ___ called you.", "options": ["has", "have", "had"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct form: We could have ___ a taxi.", "options": ["take", "took", "taken"], "answer": 2 },
+    { "type": "multiple_choice", "question": "He isn't here. He ___ missed the bus. (almost sure)", "options": ["must have", "can't have", "shouldn't have"], "answer": 0 },
+    { "type": "multiple_choice", "question": "She ___ forgotten. I reminded her. (sure it didn't happen)", "options": ["must have", "can't have", "might have"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone says: 'You were supposed to call me.' A good reply is:", "options": ["It is blue.", "I am ten.", "I'm so sorry. I should have called."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'You could have used another phone.' mean?", "options": ["Bạn đã có thể dùng điện thoại khác.", "Bạn nên dùng điện thoại này.", "Bạn không có điện thoại."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

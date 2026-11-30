@@ -1,0 +1,57 @@
+{
+  "id": "c2-03-rhetoric-persuasion",
+  "level": "C2",
+  "order": 3,
+  "title": "Rhetoric and Persuasion",
+  "description": "Use rhetorical devices to persuade and structure powerful arguments",
+  "vocabulary": [
+    { "word": "rhetoric", "phonetic": "/ˈretərɪk/", "meaning": "thuật hùng biện", "example": "Her rhetoric inspired the crowd." },
+    { "word": "eloquent", "phonetic": "/ˈeləkwənt/", "meaning": "hùng hồn, lưu loát", "example": "He gave an eloquent speech." },
+    { "word": "appeal to", "phonetic": "/əˈpiːl tuː/", "meaning": "thu hút, kêu gọi", "example": "The ad appeals to emotions." },
+    { "word": "rebuttal", "phonetic": "/rɪˈbʌtl/", "meaning": "sự phản bác", "example": "She prepared a strong rebuttal." },
+    { "word": "emphasis", "phonetic": "/ˈemfəsɪs/", "meaning": "sự nhấn mạnh", "example": "The speaker placed emphasis on unity." },
+    { "word": "sway", "phonetic": "/sweɪ/", "meaning": "thuyết phục, lay chuyển", "example": "He swayed the jury." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "So compelling was her speech that the audience gave a standing ovation." },
+    { "speaker": "B", "text": "She used repetition to great effect: 'We will not rest, we will not retreat, we will not fail.'" },
+    { "speaker": "A", "text": "Such was the power of her rhetoric that even critics were swayed." },
+    { "speaker": "B", "text": "A rebuttal would have been all but impossible." }
+  ],
+  "sentences": [
+    { "text": "So compelling was her speech that the audience applauded.", "meaning": "Bài phát biểu của bà thuyết phục đến nỗi khán giả vỗ tay." },
+    { "text": "Such was the power of her rhetoric that even critics were swayed.", "meaning": "Sức mạnh hùng biện của bà lớn đến nỗi cả những người chỉ trích cũng bị lay chuyển." },
+    { "text": "We will not rest, we will not retreat, we will not fail.", "meaning": "Chúng ta sẽ không nghỉ ngơi, sẽ không rút lui, sẽ không thất bại." }
+  ],
+  "grammar": [
+    {
+      "title": "Inversion with so / such ... that",
+      "explanation": "For emphasis, begin with 'So + adjective + be/auxiliary + subject + that ...' or 'Such + be + noun + that ...'.\nĐảo ngữ với so/such để nhấn mạnh.",
+      "examples": [
+        { "text": "So persuasive was he that nobody objected.", "meaning": "Ông ấy thuyết phục đến nỗi không ai phản đối." },
+        { "text": "Such was the noise that we couldn't hear him.", "meaning": "Tiếng ồn lớn đến nỗi chúng tôi không nghe được ông ấy." }
+      ]
+    },
+    {
+      "title": "Rhetorical devices: repetition, triplet, contrast, rhetorical question",
+      "explanation": "Strong speakers use devices such as repetition (We shall fight...), lists of three (Veni, vidi, vici), contrast (Ask not what ... but what ...) and rhetorical questions (Is this what we want?).",
+      "examples": [
+        { "text": "Is this really the future we want?", "meaning": "Đây có thực sự là tương lai chúng ta muốn không?" },
+        { "text": "Not for ourselves, but for our children.", "meaning": "Không vì bản thân chúng ta, mà vì con cái chúng ta." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'thuật hùng biện'?", "options": ["Rhetoric", "Rebuttal", "Emphasis"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'hùng hồn, lưu loát'?", "options": ["Emphasis", "Eloquent", "Sway"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'sự phản bác'?", "options": ["Rhetoric", "Emphasis", "Rebuttal"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'thuyết phục, lay chuyển'?", "options": ["Sway", "Emphasis", "Rhetoric"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct inversion: So persuasive ___ he that nobody objected.", "options": ["is", "was", "he was"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct inversion: Such ___ the noise that we couldn't hear him.", "options": ["it was", "is", "was"], "answer": 2 },
+    { "type": "multiple_choice", "question": "'Is this really the future we want?' is:", "options": ["a rhetorical question", "a command", "a statement of fact"], "answer": 0 },
+    { "type": "multiple_choice", "question": "'We will not rest, we will not retreat, we will not fail' uses:", "options": ["contrast", "repetition", "understatement"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which sentence uses 'such' inversion correctly?", "options": ["Such the power was that critics were swayed.", "Such power was that critics were swayed.", "Such was the power that critics were swayed."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'Not for ourselves, but for our children.' mean?", "options": ["Không vì bản thân chúng ta, mà vì con cái chúng ta.", "Vì cả bản thân và con cái.", "Chúng ta không có con."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

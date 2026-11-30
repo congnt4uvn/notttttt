@@ -1,0 +1,210 @@
+{
+  "id": "b2-45-tourism-impact",
+  "level": "B2",
+  "order": 45,
+  "title": "The Impact of Tourism",
+  "description": "Discuss benefits and problems of mass tourism",
+  "vocabulary": [
+    {
+      "word": "mass tourism",
+      "phonetic": "/mæs ˈtʊərɪzəm/",
+      "meaning": "du lịch đại trà",
+      "example": "Mass tourism damages beaches."
+    },
+    {
+      "word": "revenue",
+      "phonetic": "/ˈrevənjuː/",
+      "meaning": "doanh thu",
+      "example": "Tourism brings revenue."
+    },
+    {
+      "word": "overcrowding",
+      "phonetic": "/ˌəʊvəˈkraʊdɪŋ/",
+      "meaning": "tình trạng quá tải",
+      "example": "Overcrowding is a problem."
+    },
+    {
+      "word": "ecotourism",
+      "phonetic": "/ˈiːkəʊtʊərɪzəm/",
+      "meaning": "du lịch sinh thái",
+      "example": "Ecotourism protects nature."
+    },
+    {
+      "word": "local economy",
+      "phonetic": "/ˈləʊkl ɪˈkɒnəmi/",
+      "meaning": "kinh tế địa phương",
+      "example": "It boosts the local economy."
+    },
+    {
+      "word": "erode",
+      "phonetic": "/ɪˈrəʊd/",
+      "meaning": "làm xói mòn",
+      "example": "Tourists erode the paths."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "Tourism generates huge revenue, whereas it can also damage the environment."
+    },
+    {
+      "speaker": "B",
+      "text": "Having been overrun by visitors, the island is now limiting numbers."
+    },
+    {
+      "speaker": "A",
+      "text": "Despite benefiting the local economy, mass tourism has caused overcrowding."
+    },
+    {
+      "speaker": "B",
+      "text": "Unless numbers are controlled, the damage will be irreversible."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "Tourism generates revenue, whereas it can also damage the environment.",
+      "meaning": "Du lịch tạo doanh thu lớn, trong khi cũng có thể hại môi trường."
+    },
+    {
+      "text": "Despite benefiting the local economy, mass tourism has caused overcrowding.",
+      "meaning": "Mặc dù có lợi cho kinh tế địa phương, du lịch đại trà gây quá tải."
+    },
+    {
+      "text": "Unless numbers are controlled, the damage will be irreversible.",
+      "meaning": "Nếu số lượng không được kiểm soát, thiệt hại sẽ không thể đảo ngược."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Despite / in spite of + -ing",
+      "explanation": "Use 'despite / in spite of + noun or -ing' (not a full clause).",
+      "examples": [
+        {
+          "text": "Despite the rain, we went out.",
+          "meaning": "Bất chấp mưa, chúng tôi đi ra ngoài."
+        },
+        {
+          "text": "In spite of being tired, she worked.",
+          "meaning": "Dù mệt, cô ấy vẫn làm việc."
+        }
+      ]
+    },
+    {
+      "title": "Whereas / while",
+      "explanation": "Use 'whereas / while' to contrast two facts in one sentence.",
+      "examples": [
+        {
+          "text": "He is rich, whereas she is poor.",
+          "meaning": "Anh ấy giàu, còn cô ấy nghèo."
+        },
+        {
+          "text": "While it helps, it also harms.",
+          "meaning": "Dù có ích, nó cũng có hại."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'du lịch đại trà'?",
+      "options": [
+        "mass tourism",
+        "revenue",
+        "overcrowding"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'doanh thu'?",
+      "options": [
+        "overcrowding",
+        "revenue",
+        "ecotourism"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'tình trạng quá tải'?",
+      "options": [
+        "ecotourism",
+        "local economy",
+        "overcrowding"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'du lịch sinh thái'?",
+      "options": [
+        "ecotourism",
+        "local economy",
+        "erode"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'kinh tế địa phương'?",
+      "options": [
+        "erode",
+        "local economy",
+        "mass tourism"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'làm xói mòn'?",
+      "options": [
+        "mass tourism",
+        "revenue",
+        "erode"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: Despite ___ tired, she worked.",
+      "options": [
+        "she was",
+        "being",
+        "to be"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the best word: He is rich, ___ she is poor.",
+      "options": [
+        "because",
+        "unless",
+        "whereas"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: ___ numbers are controlled, damage will be irreversible.",
+      "options": [
+        "Unless",
+        "If",
+        "Whereas"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Tourism brings revenue.' mean?",
+      "options": [
+        "Du lịch làm giảm doanh thu.",
+        "Du lịch mang lại doanh thu.",
+        "Du lịch không ảnh hưởng gì."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

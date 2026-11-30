@@ -1,0 +1,210 @@
+{
+  "id": "c1-13-urban-sociology",
+  "level": "C1",
+  "order": 13,
+  "title": "Urban Sociology",
+  "description": "Discuss how cities shape communities and inequality",
+  "vocabulary": [
+    {
+      "word": "gentrification",
+      "phonetic": "/ˌdʒentrɪfɪˈkeɪʃn/",
+      "meaning": "quá trình thượng lưu hóa khu dân cư",
+      "example": "Gentrification pushes out locals."
+    },
+    {
+      "word": "displacement",
+      "phonetic": "/dɪsˈpleɪsmənt/",
+      "meaning": "sự di dời",
+      "example": "Displacement affects residents."
+    },
+    {
+      "word": "segregation",
+      "phonetic": "/ˌseɡrɪˈɡeɪʃn/",
+      "meaning": "sự phân biệt, tách biệt",
+      "example": "Housing segregation persists."
+    },
+    {
+      "word": "affordable housing",
+      "phonetic": "/əˈfɔːdəbl ˈhaʊzɪŋ/",
+      "meaning": "nhà ở giá phải chăng",
+      "example": "Affordable housing is scarce."
+    },
+    {
+      "word": "neighborhood",
+      "phonetic": "/ˈneɪbəhʊd/",
+      "meaning": "khu phố",
+      "example": "The neighborhood has changed."
+    },
+    {
+      "word": "cohesion",
+      "phonetic": "/kəʊˈhiːʒn/",
+      "meaning": "sự gắn kết",
+      "example": "Community cohesion weakens."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "Gentrification, which has transformed many districts, has displaced long-term residents."
+    },
+    {
+      "speaker": "B",
+      "text": "Not only has housing become unaffordable, but community cohesion has also eroded."
+    },
+    {
+      "speaker": "A",
+      "text": "Whatever measures are taken, they must protect vulnerable residents."
+    },
+    {
+      "speaker": "B",
+      "text": "Were affordable housing prioritized, displacement would be less severe."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "Gentrification has displaced long-term residents.",
+      "meaning": "Quá trình thượng lưu hóa đã khiến cư dân lâu năm phải di dời."
+    },
+    {
+      "text": "Not only has housing become unaffordable, but community cohesion has also eroded.",
+      "meaning": "Không chỉ nhà ở trở nên đắt đỏ mà sự gắn kết cộng đồng cũng bị xói mòn."
+    },
+    {
+      "text": "Whatever measures are taken, they must protect vulnerable residents.",
+      "meaning": "Dù biện pháp nào được thực hiện, cũng phải bảo vệ cư dân dễ bị tổn thương."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Non-defining relative clauses",
+      "explanation": "Use commas to add extra information: Gentrification, which has spread, ...",
+      "examples": [
+        {
+          "text": "The area, which was once poor, is now fashionable.",
+          "meaning": "Khu vực, từng nghèo, nay thời thượng."
+        },
+        {
+          "text": "The mayor, who was elected in May, acted.",
+          "meaning": "Thị trưởng, được bầu tháng Năm, đã hành động."
+        }
+      ]
+    },
+    {
+      "title": "Whatever / whoever / however",
+      "explanation": "Use -ever words for 'it doesn't matter which/who/how'.",
+      "examples": [
+        {
+          "text": "Whoever is responsible must act.",
+          "meaning": "Ai chịu trách nhiệm phải hành động."
+        },
+        {
+          "text": "However costly, it is needed.",
+          "meaning": "Dù tốn kém đến đâu, nó là cần thiết."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'quá trình thượng lưu hóa khu dân cư'?",
+      "options": [
+        "gentrification",
+        "displacement",
+        "segregation"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự di dời'?",
+      "options": [
+        "segregation",
+        "displacement",
+        "affordable housing"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự phân biệt, tách biệt'?",
+      "options": [
+        "affordable housing",
+        "neighborhood",
+        "segregation"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'nhà ở giá phải chăng'?",
+      "options": [
+        "affordable housing",
+        "neighborhood",
+        "cohesion"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'khu phố'?",
+      "options": [
+        "cohesion",
+        "neighborhood",
+        "gentrification"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự gắn kết'?",
+      "options": [
+        "gentrification",
+        "displacement",
+        "cohesion"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: The area, ___ was once poor, is now fashionable.",
+      "options": [
+        "that",
+        "which",
+        "what"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: ___ is responsible must act.",
+      "options": [
+        "However",
+        "Whatever",
+        "Whoever"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: ___ costly, it is needed.",
+      "options": [
+        "However",
+        "Whoever",
+        "Whichever"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Displacement affects residents.' mean?",
+      "options": [
+        "Sự di dời giúp cư dân.",
+        "Sự di dời ảnh hưởng đến cư dân.",
+        "Cư dân luôn ở lại."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

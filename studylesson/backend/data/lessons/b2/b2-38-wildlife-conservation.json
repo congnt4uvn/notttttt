@@ -1,0 +1,210 @@
+{
+  "id": "b2-38-wildlife-conservation",
+  "level": "B2",
+  "order": 38,
+  "title": "Wildlife Conservation",
+  "description": "Discuss endangered species and protection efforts",
+  "vocabulary": [
+    {
+      "word": "endangered",
+      "phonetic": "/ɪnˈdeɪndʒəd/",
+      "meaning": "có nguy cơ tuyệt chủng",
+      "example": "The tiger is endangered."
+    },
+    {
+      "word": "poaching",
+      "phonetic": "/ˈpəʊtʃɪŋ/",
+      "meaning": "săn trộm",
+      "example": "Poaching is a crime."
+    },
+    {
+      "word": "habitat",
+      "phonetic": "/ˈhæbɪtæt/",
+      "meaning": "môi trường sống",
+      "example": "Habitat loss is a threat."
+    },
+    {
+      "word": "reserve",
+      "phonetic": "/rɪˈzɜːv/",
+      "meaning": "khu bảo tồn",
+      "example": "A nature reserve was created."
+    },
+    {
+      "word": "extinction",
+      "phonetic": "/ɪkˈstɪŋkʃn/",
+      "meaning": "sự tuyệt chủng",
+      "example": "Extinction is irreversible."
+    },
+    {
+      "word": "biodiversity",
+      "phonetic": "/ˌbaɪəʊdaɪˈvɜːsəti/",
+      "meaning": "đa dạng sinh học",
+      "example": "Biodiversity must be protected."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "Hundreds of species are threatened with extinction."
+    },
+    {
+      "speaker": "B",
+      "text": "Were poaching not so profitable, it would be less widespread."
+    },
+    {
+      "speaker": "A",
+      "text": "Many reserves have been set up in an attempt to protect habitats."
+    },
+    {
+      "speaker": "B",
+      "text": "What conservationists need is stronger laws and international cooperation."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "Hundreds of species are threatened with extinction.",
+      "meaning": "Hàng trăm loài đang bị đe dọa tuyệt chủng."
+    },
+    {
+      "text": "Many reserves have been set up in an attempt to protect habitats.",
+      "meaning": "Nhiều khu bảo tồn đã được lập ra nhằm bảo vệ môi trường sống."
+    },
+    {
+      "text": "What conservationists need is stronger laws.",
+      "meaning": "Điều các nhà bảo tồn cần là luật pháp mạnh hơn."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "In an attempt to / with a view to",
+      "explanation": "Use 'in an attempt to + verb' or 'with a view to + -ing' for purpose.",
+      "examples": [
+        {
+          "text": "They acted in an attempt to save it.",
+          "meaning": "Họ hành động nhằm cứu nó."
+        },
+        {
+          "text": "He moved with a view to finding work.",
+          "meaning": "Anh ấy chuyển đi nhằm tìm việc."
+        }
+      ]
+    },
+    {
+      "title": "Second conditional (formal)",
+      "explanation": "Were + subject + ..., would + verb",
+      "examples": [
+        {
+          "text": "Were poaching illegal everywhere, it would decline.",
+          "meaning": "Nếu săn trộm bị cấm ở mọi nơi, nó sẽ giảm."
+        },
+        {
+          "text": "Were funding increased, more could be done.",
+          "meaning": "Nếu kinh phí được tăng, có thể làm được nhiều hơn."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'có nguy cơ tuyệt chủng'?",
+      "options": [
+        "endangered",
+        "poaching",
+        "habitat"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'săn trộm'?",
+      "options": [
+        "habitat",
+        "poaching",
+        "reserve"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'môi trường sống'?",
+      "options": [
+        "reserve",
+        "extinction",
+        "habitat"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'khu bảo tồn'?",
+      "options": [
+        "reserve",
+        "extinction",
+        "biodiversity"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự tuyệt chủng'?",
+      "options": [
+        "biodiversity",
+        "extinction",
+        "endangered"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'đa dạng sinh học'?",
+      "options": [
+        "endangered",
+        "poaching",
+        "biodiversity"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct phrase: They acted ___ an attempt to save it.",
+      "options": [
+        "on",
+        "in",
+        "with"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: He moved with a view to ___ work.",
+      "options": [
+        "find",
+        "found",
+        "finding"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: ___ poaching not so profitable, it would decline.",
+      "options": [
+        "Were",
+        "Was",
+        "Did"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Biodiversity must be protected.' mean?",
+      "options": [
+        "Đa dạng sinh học đã biến mất.",
+        "Đa dạng sinh học phải được bảo vệ.",
+        "Đa dạng sinh học không quan trọng."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

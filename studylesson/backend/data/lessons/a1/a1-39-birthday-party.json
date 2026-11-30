@@ -1,0 +1,57 @@
+{
+  "id": "a1-39-birthday-party",
+  "level": "A1",
+  "order": 39,
+  "title": "Birthday Party",
+  "description": "Talk about a birthday party",
+  "vocabulary": [
+    { "word": "birthday", "phonetic": "/ˈbɜːθdeɪ/", "meaning": "sinh nhật", "example": "Happy birthday!" },
+    { "word": "party", "phonetic": "/ˈpɑːti/", "meaning": "bữa tiệc", "example": "We have a party." },
+    { "word": "present", "phonetic": "/ˈpreznt/", "meaning": "món quà", "example": "I have a present for you." },
+    { "word": "candle", "phonetic": "/ˈkændl/", "meaning": "cây nến", "example": "Ten candles are on the cake." },
+    { "word": "sing", "phonetic": "/sɪŋ/", "meaning": "hát", "example": "We sing a song." },
+    { "word": "invite", "phonetic": "/ɪnˈvaɪt/", "meaning": "mời", "example": "I invite my friends." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "Happy birthday, Lan!" },
+    { "speaker": "B", "text": "Thank you! Come in." },
+    { "speaker": "A", "text": "This is a present for you." },
+    { "speaker": "B", "text": "Oh, thank you. I love it!" }
+  ],
+  "sentences": [
+    { "text": "Happy birthday!", "meaning": "Chúc mừng sinh nhật!" },
+    { "text": "This is a present for you.", "meaning": "Đây là món quà dành cho bạn." },
+    { "text": "We sing a song and eat cake.", "meaning": "Chúng tôi hát và ăn bánh." }
+  ],
+  "grammar": [
+    {
+      "title": "For + person",
+      "explanation": "Use 'for + person' to say who something is for: a present for you, a cake for him.",
+      "examples": [
+        { "text": "This cake is for Lan.", "meaning": "Cái bánh này dành cho Lan." },
+        { "text": "I have a present for you.", "meaning": "Tôi có một món quà cho bạn." }
+      ]
+    },
+    {
+      "title": "Object pronouns: me, you, him, her, us, them",
+      "explanation": "Use object pronouns after a verb or a preposition: Give it to me. I like her.",
+      "examples": [
+        { "text": "I invite them.", "meaning": "Tôi mời họ." },
+        { "text": "She loves him.", "meaning": "Cô ấy yêu anh ấy." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'sinh nhật'?", "options": ["Birthday", "Party", "Present"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'bữa tiệc'?", "options": ["Candle", "Party", "Present"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'món quà'?", "options": ["Candle", "Party", "Present"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'cây nến'?", "options": ["Candle", "Present", "Sing"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'mời'?", "options": ["Sing", "Invite", "Party"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct word: This cake is ___ Lan.", "options": ["to", "at", "for"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct word: I invite ___. (my friends)", "options": ["them", "they", "their"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct word: She loves ___. (a boy)", "options": ["he", "him", "his"], "answer": 1 },
+    { "type": "multiple_choice", "question": "At a birthday party you say:", "options": ["It is blue.", "I am ten.", "Happy birthday!"], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'This is a present for you.' mean?", "options": ["Đây là món quà dành cho bạn.", "Đây là bữa tiệc của bạn.", "Đây là bánh sinh nhật."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

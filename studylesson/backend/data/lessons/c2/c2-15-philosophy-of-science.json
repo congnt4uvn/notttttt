@@ -1,0 +1,210 @@
+{
+  "id": "c2-15-philosophy-of-science",
+  "level": "C2",
+  "order": 15,
+  "title": "Philosophy of Science",
+  "description": "Discuss falsifiability, paradigms and scientific method",
+  "vocabulary": [
+    {
+      "word": "falsifiability",
+      "phonetic": "/ˌfɔːlsɪfaɪəˈbɪləti/",
+      "meaning": "tính khả bác bỏ",
+      "example": "Falsifiability distinguishes science."
+    },
+    {
+      "word": "paradigm",
+      "phonetic": "/ˈpærədaɪm/",
+      "meaning": "mô hình, hệ hình",
+      "example": "A paradigm shift changed physics."
+    },
+    {
+      "word": "hypothesis",
+      "phonetic": "/haɪˈpɒθəsɪs/",
+      "meaning": "giả thuyết",
+      "example": "The hypothesis was rejected."
+    },
+    {
+      "word": "anomaly",
+      "phonetic": "/əˈnɒməli/",
+      "meaning": "sự bất thường",
+      "example": "The anomaly challenged the theory."
+    },
+    {
+      "word": "replicate",
+      "phonetic": "/ˈreplɪkeɪt/",
+      "meaning": "tái lập",
+      "example": "Results must be replicated."
+    },
+    {
+      "word": "induction",
+      "phonetic": "/ɪnˈdʌkʃn/",
+      "meaning": "quy nạp",
+      "example": "Induction generalizes from observations."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "It is by being falsifiable that a theory earns the status of science."
+    },
+    {
+      "speaker": "B",
+      "text": "Not until anomalies accumulate does a paradigm come under serious threat."
+    },
+    {
+      "speaker": "A",
+      "text": "Had the results not been replicated, the claim would never have gained acceptance."
+    },
+    {
+      "speaker": "B",
+      "text": "What Kuhn argued was that science advances through revolutions, not mere accumulation."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "It is by being falsifiable that a theory earns the status of science.",
+      "meaning": "Chính nhờ có thể bị bác bỏ mà một lý thuyết có được địa vị khoa học."
+    },
+    {
+      "text": "Not until anomalies accumulate does a paradigm come under threat.",
+      "meaning": "Mãi đến khi các bất thường tích lũy thì một hệ hình mới bị đe dọa."
+    },
+    {
+      "text": "What Kuhn argued was that science advances through revolutions.",
+      "meaning": "Điều Kuhn lập luận là khoa học tiến lên qua các cuộc cách mạng."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "It is by + -ing that ...",
+      "explanation": "Use this cleft to foreground the means: It is by testing that we learn.",
+      "examples": [
+        {
+          "text": "It is by questioning that we progress.",
+          "meaning": "Chính nhờ đặt câu hỏi chúng ta tiến bộ."
+        },
+        {
+          "text": "It is by failing that we improve.",
+          "meaning": "Chính nhờ thất bại chúng ta tiến bộ."
+        }
+      ]
+    },
+    {
+      "title": "Not until + inversion",
+      "explanation": "After 'Not until', the main clause is inverted.",
+      "examples": [
+        {
+          "text": "Not until it failed did they doubt.",
+          "meaning": "Mãi đến khi nó thất bại họ mới nghi ngờ."
+        },
+        {
+          "text": "Not until 1905 did it change.",
+          "meaning": "Mãi đến năm 1905 nó mới thay đổi."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'tính khả bác bỏ'?",
+      "options": [
+        "falsifiability",
+        "paradigm",
+        "hypothesis"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'mô hình, hệ hình'?",
+      "options": [
+        "hypothesis",
+        "paradigm",
+        "anomaly"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'giả thuyết'?",
+      "options": [
+        "anomaly",
+        "replicate",
+        "hypothesis"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự bất thường'?",
+      "options": [
+        "anomaly",
+        "replicate",
+        "induction"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'tái lập'?",
+      "options": [
+        "induction",
+        "replicate",
+        "falsifiability"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'quy nạp'?",
+      "options": [
+        "falsifiability",
+        "paradigm",
+        "induction"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: It is by ___ that we progress.",
+      "options": [
+        "to question",
+        "questioning",
+        "question"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: Not until it failed ___ they doubt.",
+      "options": [
+        "they did",
+        "had",
+        "did"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: ___ the results not been replicated, the claim would have failed.",
+      "options": [
+        "Had",
+        "Did",
+        "Have"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Results must be replicated.' mean?",
+      "options": [
+        "Kết quả không cần kiểm chứng.",
+        "Kết quả phải được tái lập.",
+        "Kết quả luôn sai."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

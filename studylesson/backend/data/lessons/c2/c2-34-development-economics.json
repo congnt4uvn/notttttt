@@ -1,0 +1,210 @@
+{
+  "id": "c2-34-development-economics",
+  "level": "C2",
+  "order": 34,
+  "title": "Development Economics",
+  "description": "Discuss poverty, growth and aid",
+  "vocabulary": [
+    {
+      "word": "aid dependency",
+      "phonetic": "/eɪd dɪˈpendənsi/",
+      "meaning": "sự phụ thuộc viện trợ",
+      "example": "Aid dependency can stifle growth."
+    },
+    {
+      "word": "microfinance",
+      "phonetic": "/ˈmaɪkrəʊfaɪnæns/",
+      "meaning": "tài chính vi mô",
+      "example": "Microfinance supports small entrepreneurs."
+    },
+    {
+      "word": "capital flight",
+      "phonetic": "/ˈkæpɪtl flaɪt/",
+      "meaning": "tháo chạy vốn",
+      "example": "Capital flight drains developing nations."
+    },
+    {
+      "word": "infrastructure",
+      "phonetic": "/ˈɪnfrəstrʌktʃə/",
+      "meaning": "cơ sở hạ tầng",
+      "example": "Infrastructure is key to growth."
+    },
+    {
+      "word": "inclusive growth",
+      "phonetic": "/ɪnˈkluːsɪv ɡrəʊθ/",
+      "meaning": "tăng trưởng bao trùm",
+      "example": "Inclusive growth benefits everyone."
+    },
+    {
+      "word": "poverty trap",
+      "phonetic": "/ˈpɒvəti træp/",
+      "meaning": "bẫy nghèo",
+      "example": "A poverty trap is hard to escape."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "What development economists debate is not whether aid helps but how it should be delivered."
+    },
+    {
+      "speaker": "B",
+      "text": "Were infrastructure to be prioritized, growth might become more inclusive."
+    },
+    {
+      "speaker": "A",
+      "text": "So entrenched is the poverty trap that small interventions rarely suffice."
+    },
+    {
+      "speaker": "B",
+      "text": "Not until institutions are strengthened will aid yield lasting results."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "What economists debate is not whether aid helps but how it should be delivered.",
+      "meaning": "Điều các nhà kinh tế tranh luận không phải viện trợ có giúp hay không mà là cách trao nó."
+    },
+    {
+      "text": "So entrenched is the poverty trap that small interventions rarely suffice.",
+      "meaning": "Bẫy nghèo ăn sâu đến mức các can thiệp nhỏ hiếm khi đủ."
+    },
+    {
+      "text": "Not until institutions are strengthened will aid yield lasting results.",
+      "meaning": "Mãi đến khi thể chế được củng cố thì viện trợ mới mang lại kết quả lâu dài."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Not whether ... but how ...",
+      "explanation": "Use 'not whether X but how Y' to shift the focus of a debate.",
+      "examples": [
+        {
+          "text": "The question is not whether but how.",
+          "meaning": "Câu hỏi không phải có hay không mà là như thế nào."
+        },
+        {
+          "text": "It is not whether to act but when.",
+          "meaning": "Không phải có nên hành động hay không mà là khi nào."
+        }
+      ]
+    },
+    {
+      "title": "Not until + inversion with will",
+      "explanation": "Not until + clause + will + subject + verb.",
+      "examples": [
+        {
+          "text": "Not until then will they agree.",
+          "meaning": "Mãi đến lúc đó họ mới đồng ý."
+        },
+        {
+          "text": "Not until funds arrive will work begin.",
+          "meaning": "Mãi đến khi có vốn công việc mới bắt đầu."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự phụ thuộc viện trợ'?",
+      "options": [
+        "aid dependency",
+        "microfinance",
+        "capital flight"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'tài chính vi mô'?",
+      "options": [
+        "capital flight",
+        "microfinance",
+        "infrastructure"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'tháo chạy vốn'?",
+      "options": [
+        "infrastructure",
+        "inclusive growth",
+        "capital flight"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'cơ sở hạ tầng'?",
+      "options": [
+        "infrastructure",
+        "inclusive growth",
+        "poverty trap"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'tăng trưởng bao trùm'?",
+      "options": [
+        "poverty trap",
+        "inclusive growth",
+        "aid dependency"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'bẫy nghèo'?",
+      "options": [
+        "aid dependency",
+        "microfinance",
+        "poverty trap"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: It is not whether to act ___ when.",
+      "options": [
+        "or",
+        "but",
+        "than"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: Not until funds arrive ___ work begin.",
+      "options": [
+        "work will",
+        "does",
+        "will"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: So entrenched ___ the poverty trap that small steps fail.",
+      "options": [
+        "is",
+        "the trap is",
+        "does"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Inclusive growth benefits everyone.' mean?",
+      "options": [
+        "Tăng trưởng chỉ có lợi cho người giàu.",
+        "Tăng trưởng bao trùm có lợi cho mọi người.",
+        "Tăng trưởng gây hại cho mọi người."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

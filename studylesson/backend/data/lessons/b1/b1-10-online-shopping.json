@@ -1,0 +1,57 @@
+{
+  "id": "b1-10-online-shopping",
+  "level": "B1",
+  "order": 10,
+  "title": "Online Shopping",
+  "description": "Talk about buying things online and hypothetical situations",
+  "vocabulary": [
+    { "word": "order", "phonetic": "/ˈɔːdər/", "meaning": "đặt hàng", "example": "I ordered a jacket online." },
+    { "word": "delivery", "phonetic": "/dɪˈlɪvəri/", "meaning": "việc giao hàng", "example": "Delivery takes three days." },
+    { "word": "review", "phonetic": "/rɪˈvjuː/", "meaning": "đánh giá", "example": "I read the reviews before I buy." },
+    { "word": "return", "phonetic": "/rɪˈtɜːn/", "meaning": "trả lại", "example": "You can return it within 14 days." },
+    { "word": "discount", "phonetic": "/ˈdɪskaʊnt/", "meaning": "giảm giá", "example": "There is a 20% discount today." },
+    { "word": "out of stock", "phonetic": "/aʊt əv stɒk/", "meaning": "hết hàng", "example": "That size is out of stock." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "If you could buy anything online, what would you buy?" },
+    { "speaker": "B", "text": "If I had more money, I would buy a new laptop." },
+    { "speaker": "A", "text": "I would check the reviews first if I were you." },
+    { "speaker": "B", "text": "Good point. I would also wait for a discount." }
+  ],
+  "sentences": [
+    { "text": "If I had more money, I would buy a new laptop.", "meaning": "Nếu có nhiều tiền hơn, tôi sẽ mua laptop mới." },
+    { "text": "I would check the reviews if I were you.", "meaning": "Nếu tôi là bạn, tôi sẽ xem đánh giá trước." },
+    { "text": "You can return it within 14 days.", "meaning": "Bạn có thể trả lại trong vòng 14 ngày." }
+  ],
+  "grammar": [
+    {
+      "title": "Second conditional: if + past simple, would + verb",
+      "explanation": "Use the second conditional for imaginary or unlikely situations. With 'I / he / she', we often say 'if I were'.\nDùng câu điều kiện loại 2 cho tình huống giả định.",
+      "examples": [
+        { "text": "If I won the lottery, I would travel the world.", "meaning": "Nếu trúng số, tôi sẽ đi du lịch khắp thế giới." },
+        { "text": "If she were here, she would help us.", "meaning": "Nếu cô ấy ở đây, cô ấy sẽ giúp chúng ta." }
+      ]
+    },
+    {
+      "title": "If I were you, I would ...",
+      "explanation": "Use 'If I were you, I would + verb' to give advice.",
+      "examples": [
+        { "text": "If I were you, I would read the reviews.", "meaning": "Nếu tôi là bạn, tôi sẽ đọc đánh giá." },
+        { "text": "If I were you, I would wait for a discount.", "meaning": "Nếu tôi là bạn, tôi sẽ chờ giảm giá." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'việc giao hàng'?", "options": ["Delivery", "Review", "Discount"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'đánh giá'?", "options": ["Return", "Review", "Order"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'giảm giá'?", "options": ["Return", "Delivery", "Discount"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which phrase means 'hết hàng'?", "options": ["Out of stock", "Discount", "Delivery"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct form: If I had more money, I ___ buy a laptop.", "options": ["will", "would", "am going"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct form: If she ___ here, she would help us.", "options": ["is", "will be", "were"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct form: If I ___ the lottery, I would travel the world.", "options": ["won", "win", "would win"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which sentence gives advice?", "options": ["I bought a laptop.", "If I were you, I would read the reviews.", "I will go online."], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'What would you buy if you had more money?' A good answer is:", "options": ["It is blue.", "I am ten.", "I would buy a new laptop."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'You can return it within 14 days.' mean?", "options": ["Bạn có thể trả lại trong vòng 14 ngày.", "Bạn phải mua trong 14 ngày.", "Hàng sẽ được giao sau 14 ngày."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

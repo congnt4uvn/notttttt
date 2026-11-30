@@ -1,0 +1,57 @@
+{
+  "id": "a1-09-jobs",
+  "level": "A1",
+  "order": 9,
+  "title": "Jobs",
+  "description": "Say what people do for work",
+  "vocabulary": [
+    { "word": "teacher", "phonetic": "/ˈtiːtʃər/", "meaning": "giáo viên", "example": "She is a teacher." },
+    { "word": "doctor", "phonetic": "/ˈdɒktər/", "meaning": "bác sĩ", "example": "My father is a doctor." },
+    { "word": "student", "phonetic": "/ˈstjuːdnt/", "meaning": "học sinh, sinh viên", "example": "I am a student." },
+    { "word": "driver", "phonetic": "/ˈdraɪvər/", "meaning": "tài xế", "example": "He is a bus driver." },
+    { "word": "engineer", "phonetic": "/ˌendʒɪˈnɪər/", "meaning": "kỹ sư", "example": "My brother is an engineer." },
+    { "word": "job", "phonetic": "/dʒɒb/", "meaning": "công việc", "example": "I like my job." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "What do you do?" },
+    { "speaker": "B", "text": "I am a teacher. And you?" },
+    { "speaker": "A", "text": "I am an engineer." },
+    { "speaker": "B", "text": "That is a good job." }
+  ],
+  "sentences": [
+    { "text": "I am a student.", "meaning": "Tôi là học sinh." },
+    { "text": "She is a doctor.", "meaning": "Cô ấy là bác sĩ." },
+    { "text": "He is an engineer.", "meaning": "Anh ấy là kỹ sư." }
+  ],
+  "grammar": [
+    {
+      "title": "A / an",
+      "explanation": "Use 'a' before a consonant sound and 'an' before a vowel sound (a, e, i, o, u).\nDùng 'a' trước phụ âm, 'an' trước nguyên âm.",
+      "examples": [
+        { "text": "I am a teacher.", "meaning": "Tôi là giáo viên." },
+        { "text": "He is an engineer.", "meaning": "Anh ấy là kỹ sư." }
+      ]
+    },
+    {
+      "title": "What do you do?",
+      "explanation": "This question asks about someone's job. Answer with 'I am a/an + job'.",
+      "examples": [
+        { "text": "What do you do?", "meaning": "Bạn làm nghề gì?" },
+        { "text": "I am a doctor.", "meaning": "Tôi là bác sĩ." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'giáo viên'?", "options": ["Teacher", "Doctor", "Driver"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'bác sĩ'?", "options": ["Student", "Doctor", "Engineer"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'học sinh, sinh viên'?", "options": ["Driver", "Teacher", "Student"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'tài xế'?", "options": ["Driver", "Doctor", "Job"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'kỹ sư'?", "options": ["Teacher", "Engineer", "Student"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'công việc'?", "options": ["Doctor", "Driver", "Job"], "answer": 2 },
+    { "type": "multiple_choice", "question": "He is ___ engineer.", "options": ["an", "a", "the"], "answer": 0 },
+    { "type": "multiple_choice", "question": "She is ___ teacher.", "options": ["an", "a", "are"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'What do you do?' The best answer is:", "options": ["It is red.", "I am ten.", "I am a doctor."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'I am a student.' mean?", "options": ["Tôi là học sinh.", "Tôi là giáo viên.", "Tôi là bác sĩ."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

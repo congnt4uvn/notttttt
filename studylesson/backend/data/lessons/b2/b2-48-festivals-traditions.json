@@ -1,0 +1,210 @@
+{
+  "id": "b2-48-festivals-traditions",
+  "level": "B2",
+  "order": 48,
+  "title": "Festivals and Traditions",
+  "description": "Describe traditions and explain their origins",
+  "vocabulary": [
+    {
+      "word": "ritual",
+      "phonetic": "/ˈrɪtʃuəl/",
+      "meaning": "nghi lễ",
+      "example": "The ritual is performed yearly."
+    },
+    {
+      "word": "originate",
+      "phonetic": "/əˈrɪdʒɪneɪt/",
+      "meaning": "bắt nguồn",
+      "example": "The festival originated in China."
+    },
+    {
+      "word": "ceremony",
+      "phonetic": "/ˈserəməni/",
+      "meaning": "buổi lễ",
+      "example": "The ceremony was moving."
+    },
+    {
+      "word": "heritage",
+      "phonetic": "/ˈherɪtɪdʒ/",
+      "meaning": "di sản",
+      "example": "It is part of our cultural heritage."
+    },
+    {
+      "word": "handed down",
+      "phonetic": "/ˈhændɪd daʊn/",
+      "meaning": "truyền lại",
+      "example": "Stories were handed down."
+    },
+    {
+      "word": "symbolize",
+      "phonetic": "/ˈsɪmbəlaɪz/",
+      "meaning": "tượng trưng",
+      "example": "Red symbolizes luck."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "The festival, which dates back centuries, is celebrated every spring."
+    },
+    {
+      "speaker": "B",
+      "text": "It is said to have originated as a harvest ritual."
+    },
+    {
+      "speaker": "A",
+      "text": "Stories have been handed down from generation to generation."
+    },
+    {
+      "speaker": "B",
+      "text": "Red, which symbolizes luck, is the dominant color."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "The festival dates back centuries.",
+      "meaning": "Lễ hội có từ nhiều thế kỷ trước."
+    },
+    {
+      "text": "It is said to have originated as a harvest ritual.",
+      "meaning": "Người ta nói nó bắt nguồn từ một nghi lễ thu hoạch."
+    },
+    {
+      "text": "Stories have been handed down from generation to generation.",
+      "meaning": "Những câu chuyện được truyền lại qua nhiều thế hệ."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Perfect infinitive: to have + past participle",
+      "explanation": "Use 'to have + past participle' for something that happened before: It is said to have started in China.",
+      "examples": [
+        {
+          "text": "He is believed to have left.",
+          "meaning": "Người ta tin anh ấy đã rời đi."
+        },
+        {
+          "text": "It seems to have originated here.",
+          "meaning": "Có vẻ nó bắt nguồn từ đây."
+        }
+      ]
+    },
+    {
+      "title": "Present perfect passive",
+      "explanation": "Use 'has / have been + past participle' for something done and still true.",
+      "examples": [
+        {
+          "text": "Stories have been handed down.",
+          "meaning": "Các câu chuyện đã được truyền lại."
+        },
+        {
+          "text": "The tradition has been preserved.",
+          "meaning": "Truyền thống đã được bảo tồn."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'nghi lễ'?",
+      "options": [
+        "ritual",
+        "originate",
+        "ceremony"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'bắt nguồn'?",
+      "options": [
+        "ceremony",
+        "originate",
+        "heritage"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'buổi lễ'?",
+      "options": [
+        "heritage",
+        "handed down",
+        "ceremony"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'di sản'?",
+      "options": [
+        "heritage",
+        "handed down",
+        "symbolize"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'truyền lại'?",
+      "options": [
+        "symbolize",
+        "handed down",
+        "ritual"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'tượng trưng'?",
+      "options": [
+        "ritual",
+        "originate",
+        "symbolize"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: It is said to ___ originated here.",
+      "options": [
+        "had",
+        "have",
+        "has"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: Stories have ___ handed down.",
+      "options": [
+        "be",
+        "being",
+        "been"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: He is believed to ___ left.",
+      "options": [
+        "have",
+        "has",
+        "had to"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Red symbolizes luck.' mean?",
+      "options": [
+        "Màu đỏ mang lại xui xẻo.",
+        "Màu đỏ tượng trưng cho may mắn.",
+        "Màu đỏ là màu yêu thích."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

@@ -1,0 +1,57 @@
+{
+  "id": "b1-39-weddings-celebrations",
+  "level": "B1",
+  "order": 39,
+  "title": "Weddings and Celebrations",
+  "description": "Talk about special events and plan for the future with time clauses",
+  "vocabulary": [
+    { "word": "wedding", "phonetic": "/ˈwedɪŋ/", "meaning": "đám cưới", "example": "We are going to a wedding on Saturday." },
+    { "word": "bride", "phonetic": "/braɪd/", "meaning": "cô dâu", "example": "The bride wore a red dress." },
+    { "word": "groom", "phonetic": "/ɡruːm/", "meaning": "chú rể", "example": "The groom looked nervous." },
+    { "word": "guest", "phonetic": "/ɡest/", "meaning": "khách mời", "example": "There will be 200 guests." },
+    { "word": "congratulate", "phonetic": "/kənˈɡrætʃuleɪt/", "meaning": "chúc mừng", "example": "I congratulated them on their wedding." },
+    { "word": "anniversary", "phonetic": "/ˌænɪˈvɜːsəri/", "meaning": "lễ kỷ niệm", "example": "Today is our wedding anniversary." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "When does the wedding start?" },
+    { "speaker": "B", "text": "It starts at five. As soon as the guests arrive, the ceremony will begin." },
+    { "speaker": "A", "text": "I'll call you when I get there." },
+    { "speaker": "B", "text": "Good. We'll wait until you arrive before we take the photo." }
+  ],
+  "sentences": [
+    { "text": "As soon as the guests arrive, the ceremony will begin.", "meaning": "Ngay khi khách đến, buổi lễ sẽ bắt đầu." },
+    { "text": "I'll call you when I get there.", "meaning": "Tôi sẽ gọi bạn khi tôi đến đó." },
+    { "text": "We'll wait until you arrive.", "meaning": "Chúng tôi sẽ đợi cho đến khi bạn đến." }
+  ],
+  "grammar": [
+    {
+      "title": "Time clauses with present simple for the future",
+      "explanation": "After when, as soon as, until, before, after we use the present simple (not 'will') to talk about the future.\nSau when, as soon as, until, before, after dùng hiện tại đơn cho tương lai.",
+      "examples": [
+        { "text": "I'll call you when I arrive.", "meaning": "Tôi sẽ gọi bạn khi tôi đến." },
+        { "text": "We'll start as soon as everyone is here.", "meaning": "Chúng ta sẽ bắt đầu ngay khi mọi người đến đủ." }
+      ]
+    },
+    {
+      "title": "Until / by the time",
+      "explanation": "'Until' shows when something stops. 'By the time' shows something will be finished before that moment.",
+      "examples": [
+        { "text": "Wait here until I come back.", "meaning": "Hãy đợi ở đây cho đến khi tôi quay lại." },
+        { "text": "By the time we arrive, the wedding will have started.", "meaning": "Khi chúng ta đến, đám cưới có lẽ đã bắt đầu." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'đám cưới'?", "options": ["Wedding", "Guest", "Anniversary"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'cô dâu'?", "options": ["Groom", "Bride", "Guest"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'chú rể'?", "options": ["Bride", "Guest", "Groom"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'khách mời'?", "options": ["Guest", "Bride", "Wedding"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'chúc mừng'?", "options": ["Anniversary", "Congratulate", "Wedding"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct form: I'll call you when I ___ there.", "options": ["will get", "am getting", "get"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct form: We'll start as soon as everyone ___ here.", "options": ["is", "will be", "would be"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct word: Wait here ___ I come back.", "options": ["by", "until", "since"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'When does the wedding start?' A good answer is:", "options": ["It is blue.", "I am ten.", "It starts at five."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'We'll wait until you arrive.' mean?", "options": ["Chúng tôi sẽ đợi cho đến khi bạn đến.", "Chúng tôi sẽ rời đi trước khi bạn đến.", "Chúng tôi đã đến rồi."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

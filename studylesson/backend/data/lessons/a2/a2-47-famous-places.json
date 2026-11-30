@@ -1,0 +1,210 @@
+{
+  "id": "a2-47-famous-places",
+  "level": "A2",
+  "order": 47,
+  "title": "Famous Places",
+  "description": "Describe famous tourist places",
+  "vocabulary": [
+    {
+      "word": "famous",
+      "phonetic": "/ˈfeɪməs/",
+      "meaning": "nổi tiếng",
+      "example": "Ha Long Bay is famous."
+    },
+    {
+      "word": "attraction",
+      "phonetic": "/əˈtrækʃn/",
+      "meaning": "điểm tham quan",
+      "example": "It is a popular tourist attraction."
+    },
+    {
+      "word": "beautiful",
+      "phonetic": "/ˈbjuːtɪfl/",
+      "meaning": "xinh đẹp",
+      "example": "The view is beautiful."
+    },
+    {
+      "word": "crowded",
+      "phonetic": "/ˈkraʊdɪd/",
+      "meaning": "đông đúc",
+      "example": "The beach is crowded in summer."
+    },
+    {
+      "word": "visitor",
+      "phonetic": "/ˈvɪzɪtə/",
+      "meaning": "du khách",
+      "example": "Many visitors come here."
+    },
+    {
+      "word": "worth visiting",
+      "phonetic": "/wɜːθ ˈvɪzɪtɪŋ/",
+      "meaning": "đáng để tham quan",
+      "example": "The museum is worth visiting."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "Have you ever been to Ha Long Bay?"
+    },
+    {
+      "speaker": "B",
+      "text": "Yes, I have. It is famous for its beautiful islands."
+    },
+    {
+      "speaker": "A",
+      "text": "Is it crowded?"
+    },
+    {
+      "speaker": "B",
+      "text": "In summer it is very crowded, but it is worth visiting."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "Ha Long Bay is famous for its islands.",
+      "meaning": "Vịnh Hạ Long nổi tiếng vì những hòn đảo."
+    },
+    {
+      "text": "It is a popular tourist attraction.",
+      "meaning": "Đó là một điểm du lịch nổi tiếng."
+    },
+    {
+      "text": "The museum is worth visiting.",
+      "meaning": "Bảo tàng đáng để tham quan."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Famous for",
+      "explanation": "Use 'be famous for + noun' to say what a place is known for.",
+      "examples": [
+        {
+          "text": "Paris is famous for its tower.",
+          "meaning": "Paris nổi tiếng với tòa tháp."
+        },
+        {
+          "text": "Hue is famous for its food.",
+          "meaning": "Huế nổi tiếng với ẩm thực."
+        }
+      ]
+    },
+    {
+      "title": "Superlatives: the most + adjective",
+      "explanation": "Use 'the most + long adjective' or 'the + adjective-est' for the highest degree.",
+      "examples": [
+        {
+          "text": "It is the most beautiful beach.",
+          "meaning": "Đó là bãi biển đẹp nhất."
+        },
+        {
+          "text": "It is the biggest city.",
+          "meaning": "Đó là thành phố lớn nhất."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'nổi tiếng'?",
+      "options": [
+        "famous",
+        "attraction",
+        "beautiful"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'điểm tham quan'?",
+      "options": [
+        "beautiful",
+        "attraction",
+        "crowded"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'xinh đẹp'?",
+      "options": [
+        "crowded",
+        "visitor",
+        "beautiful"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'đông đúc'?",
+      "options": [
+        "crowded",
+        "visitor",
+        "worth visiting"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'du khách'?",
+      "options": [
+        "worth visiting",
+        "visitor",
+        "famous"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'đáng để tham quan'?",
+      "options": [
+        "famous",
+        "attraction",
+        "worth visiting"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: Paris is famous ___ its tower.",
+      "options": [
+        "of",
+        "for",
+        "to"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: It is the ___ beautiful beach.",
+      "options": [
+        "more",
+        "much",
+        "most"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Someone asks: 'What is Hue famous for?' A good answer is:",
+      "options": [
+        "It is famous for its food.",
+        "It is blue.",
+        "I am ten."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'The museum is worth visiting.' mean?",
+      "options": [
+        "Bảo tàng đã đóng cửa.",
+        "Bảo tàng đáng để tham quan.",
+        "Bảo tàng rất đắt."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

@@ -1,0 +1,57 @@
+{
+  "id": "a2-29-places-in-town",
+  "level": "A2",
+  "order": 29,
+  "title": "Places in Town",
+  "description": "Describe what there is in your town and where things are",
+  "vocabulary": [
+    { "word": "supermarket", "phonetic": "/ˈsuːpəmɑːkɪt/", "meaning": "siêu thị", "example": "There is a supermarket near my house." },
+    { "word": "library", "phonetic": "/ˈlaɪbrəri/", "meaning": "thư viện", "example": "I borrow books from the library." },
+    { "word": "hospital", "phonetic": "/ˈhɒspɪtl/", "meaning": "bệnh viện", "example": "The hospital is on the main road." },
+    { "word": "post office", "phonetic": "/ˈpəʊst ɒfɪs/", "meaning": "bưu điện", "example": "I go to the post office to send a letter." },
+    { "word": "park", "phonetic": "/pɑːk/", "meaning": "công viên", "example": "We walk in the park on Sundays." },
+    { "word": "cafe", "phonetic": "/ˈkæfeɪ/", "meaning": "quán cà phê", "example": "Let's meet at the cafe." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "Is there a library in your town?" },
+    { "speaker": "B", "text": "Yes, there is. It is next to the park." },
+    { "speaker": "A", "text": "Are there any good cafes?" },
+    { "speaker": "B", "text": "Yes, there are a few cafes near the post office." }
+  ],
+  "sentences": [
+    { "text": "There is a supermarket near my house.", "meaning": "Có một siêu thị gần nhà tôi." },
+    { "text": "There are two hospitals in my town.", "meaning": "Có hai bệnh viện trong thị trấn của tôi." },
+    { "text": "The library is next to the park.", "meaning": "Thư viện ở cạnh công viên." }
+  ],
+  "grammar": [
+    {
+      "title": "There is / There are, with questions",
+      "explanation": "Question: Is there a ...? / Are there any ...? Short answers: Yes, there is. / No, there isn't. / Yes, there are. / No, there aren't.",
+      "examples": [
+        { "text": "Is there a library near here?", "meaning": "Gần đây có thư viện không?" },
+        { "text": "Are there any cafes in your town?", "meaning": "Thị trấn của bạn có quán cà phê nào không?" }
+      ]
+    },
+    {
+      "title": "Prepositions of place: near, next to, between, in front of",
+      "explanation": "near = gần, next to = bên cạnh, between = ở giữa, in front of = phía trước.",
+      "examples": [
+        { "text": "The cafe is in front of the park.", "meaning": "Quán cà phê ở phía trước công viên." },
+        { "text": "The bank is between the cafe and the library.", "meaning": "Ngân hàng nằm giữa quán cà phê và thư viện." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'siêu thị'?", "options": ["Supermarket", "Library", "Hospital"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'thư viện'?", "options": ["Hospital", "Library", "Cafe"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'bệnh viện'?", "options": ["Park", "Library", "Hospital"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which phrase means 'bưu điện'?", "options": ["Post office", "Cafe", "Supermarket"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'công viên'?", "options": ["Cafe", "Park", "Library"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct form: ___ a library in your town?", "options": ["Are there", "There is", "Is there"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct form: ___ any cafes near here?", "options": ["Are there", "Is there", "There is"], "answer": 0 },
+    { "type": "multiple_choice", "question": "The bank is ___ the cafe and the library. (in the middle)", "options": ["next", "between", "under"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'Is there a library in your town?' The best answer is:", "options": ["It is blue.", "I am ten.", "Yes, there is."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'There are two hospitals in my town.' mean?", "options": ["Có hai bệnh viện trong thị trấn của tôi.", "Có một bệnh viện trong thị trấn của tôi.", "Không có bệnh viện nào trong thị trấn của tôi."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

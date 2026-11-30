@@ -1,0 +1,210 @@
+{
+  "id": "c2-41-humor-cross-cultural",
+  "level": "C2",
+  "order": 41,
+  "title": "Humor Across Cultures",
+  "description": "Explore why humor does and doesn't translate",
+  "vocabulary": [
+    {
+      "word": "wit",
+      "phonetic": "/wɪt/",
+      "meaning": "sự dí dỏm",
+      "example": "Her wit was legendary."
+    },
+    {
+      "word": "slapstick",
+      "phonetic": "/ˈslæpstɪk/",
+      "meaning": "hài kịch hành động",
+      "example": "Slapstick relies on physical comedy."
+    },
+    {
+      "word": "dry humor",
+      "phonetic": "/draɪ ˈhjuːmə/",
+      "meaning": "hài hước khô khan",
+      "example": "British dry humor can confuse outsiders."
+    },
+    {
+      "word": "taboo",
+      "phonetic": "/təˈbuː/",
+      "meaning": "điều cấm kỵ",
+      "example": "What is taboo varies by culture."
+    },
+    {
+      "word": "offense",
+      "phonetic": "/əˈfens/",
+      "meaning": "sự xúc phạm",
+      "example": "No offense was intended."
+    },
+    {
+      "word": "lost in translation",
+      "phonetic": "/lɒst ɪn trænzˈleɪʃn/",
+      "meaning": "mất đi khi dịch",
+      "example": "The pun was lost in translation."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "What one culture finds hilarious another may find baffling or even offensive."
+    },
+    {
+      "speaker": "B",
+      "text": "So steeped in context is wit that it rarely survives translation intact."
+    },
+    {
+      "speaker": "A",
+      "text": "Were humor universal, comedians would travel the world with ease."
+    },
+    {
+      "speaker": "B",
+      "text": "It is the shared understanding of taboo that makes transgressive comedy possible."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "What one culture finds hilarious another may find baffling.",
+      "meaning": "Điều một nền văn hóa thấy cực hài, nền văn hóa khác có thể thấy khó hiểu."
+    },
+    {
+      "text": "So steeped in context is wit that it rarely survives translation.",
+      "meaning": "Sự dí dỏm gắn với ngữ cảnh đến mức hiếm khi còn nguyên sau khi dịch."
+    },
+    {
+      "text": "Were humor universal, comedians would travel with ease.",
+      "meaning": "Nếu hài hước mang tính phổ quát, diễn viên hài sẽ đi khắp thế giới dễ dàng."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "What-clauses as subjects with may",
+      "explanation": "'What + clause + may + verb' states possibility.",
+      "examples": [
+        {
+          "text": "What offends one may amuse another.",
+          "meaning": "Điều xúc phạm người này có thể làm người khác thích."
+        },
+        {
+          "text": "What works here may fail there.",
+          "meaning": "Điều hiệu quả ở đây có thể thất bại ở đó."
+        }
+      ]
+    },
+    {
+      "title": "Were + subject + universal",
+      "explanation": "Formal hypothetical.",
+      "examples": [
+        {
+          "text": "Were it universal, it would travel.",
+          "meaning": "Nếu nó phổ quát, nó sẽ lan rộng."
+        },
+        {
+          "text": "Were jokes universal, translation would be easy.",
+          "meaning": "Nếu câu đùa phổ quát, dịch sẽ dễ."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự dí dỏm'?",
+      "options": [
+        "wit",
+        "slapstick",
+        "dry humor"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'hài kịch hành động'?",
+      "options": [
+        "dry humor",
+        "slapstick",
+        "taboo"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'hài hước khô khan'?",
+      "options": [
+        "taboo",
+        "offense",
+        "dry humor"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'điều cấm kỵ'?",
+      "options": [
+        "taboo",
+        "offense",
+        "lost in translation"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự xúc phạm'?",
+      "options": [
+        "lost in translation",
+        "offense",
+        "wit"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'mất đi khi dịch'?",
+      "options": [
+        "wit",
+        "slapstick",
+        "lost in translation"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: ___ offends one may amuse another.",
+      "options": [
+        "That",
+        "What",
+        "Which"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: ___ jokes universal, translation would be easy.",
+      "options": [
+        "Was",
+        "Had",
+        "Were"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: So steeped in context ___ wit that it rarely survives translation.",
+      "options": [
+        "is",
+        "wit is",
+        "does"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Slapstick relies on physical comedy.' mean?",
+      "options": [
+        "Hài hành động dựa vào lời nói.",
+        "Hài hành động dựa vào hài hước thể chất.",
+        "Hài hành động không buồn cười."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

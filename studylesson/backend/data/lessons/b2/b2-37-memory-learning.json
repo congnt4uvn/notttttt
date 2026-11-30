@@ -1,0 +1,210 @@
+{
+  "id": "b2-37-memory-learning",
+  "level": "B2",
+  "order": 37,
+  "title": "Memory and Learning",
+  "description": "Discuss how memory works and how to study better",
+  "vocabulary": [
+    {
+      "word": "memorize",
+      "phonetic": "/ˈmeməraɪz/",
+      "meaning": "ghi nhớ",
+      "example": "I memorize vocabulary lists."
+    },
+    {
+      "word": "recall",
+      "phonetic": "/rɪˈkɔːl/",
+      "meaning": "nhớ lại",
+      "example": "I can't recall his name."
+    },
+    {
+      "word": "retain",
+      "phonetic": "/rɪˈteɪn/",
+      "meaning": "giữ lại, ghi nhớ",
+      "example": "We retain what we use."
+    },
+    {
+      "word": "revision",
+      "phonetic": "/rɪˈvɪʒn/",
+      "meaning": "sự ôn tập",
+      "example": "Revision is essential."
+    },
+    {
+      "word": "concentrate",
+      "phonetic": "/ˈkɒnsntreɪt/",
+      "meaning": "tập trung",
+      "example": "It's hard to concentrate."
+    },
+    {
+      "word": "forgetful",
+      "phonetic": "/fəˈɡetfl/",
+      "meaning": "hay quên",
+      "example": "I'm getting forgetful."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "It is thought that sleep helps consolidate memories."
+    },
+    {
+      "speaker": "B",
+      "text": "I wish I had revised earlier; I can't recall most of it."
+    },
+    {
+      "speaker": "A",
+      "text": "Spaced repetition is what enables you to retain information."
+    },
+    {
+      "speaker": "B",
+      "text": "Had I concentrated in class, I wouldn't be struggling now."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "It is thought that sleep helps consolidate memories.",
+      "meaning": "Người ta cho rằng giấc ngủ giúp củng cố trí nhớ."
+    },
+    {
+      "text": "I wish I had revised earlier.",
+      "meaning": "Ước gì tôi đã ôn tập sớm hơn."
+    },
+    {
+      "text": "Had I concentrated in class, I wouldn't be struggling now.",
+      "meaning": "Nếu tôi đã tập trung trong lớp, giờ tôi đã không vất vả."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Wish + past perfect",
+      "explanation": "Use 'wish + past perfect' for regrets about the past.",
+      "examples": [
+        {
+          "text": "I wish I had studied more.",
+          "meaning": "Ước gì tôi đã học nhiều hơn."
+        },
+        {
+          "text": "She wishes she hadn't forgotten.",
+          "meaning": "Cô ấy ước mình đã không quên."
+        }
+      ]
+    },
+    {
+      "title": "Inverted mixed conditional",
+      "explanation": "Had + subject + past participle, ... would + base verb.",
+      "examples": [
+        {
+          "text": "Had I slept, I would feel better now.",
+          "meaning": "Nếu tôi đã ngủ, giờ tôi đã thấy khỏe hơn."
+        },
+        {
+          "text": "Had she revised, she would be calmer.",
+          "meaning": "Nếu cô ấy đã ôn tập, giờ cô ấy đã bình tĩnh hơn."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'ghi nhớ'?",
+      "options": [
+        "memorize",
+        "recall",
+        "retain"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'nhớ lại'?",
+      "options": [
+        "retain",
+        "recall",
+        "revision"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'giữ lại, ghi nhớ'?",
+      "options": [
+        "revision",
+        "concentrate",
+        "retain"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự ôn tập'?",
+      "options": [
+        "revision",
+        "concentrate",
+        "forgetful"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'tập trung'?",
+      "options": [
+        "forgetful",
+        "concentrate",
+        "memorize"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'hay quên'?",
+      "options": [
+        "memorize",
+        "recall",
+        "forgetful"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: I wish I ___ studied more.",
+      "options": [
+        "have",
+        "had",
+        "would"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: She wishes she ___ forgotten.",
+      "options": [
+        "didn't",
+        "wouldn't",
+        "hadn't"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: ___ I slept, I would feel better now.",
+      "options": [
+        "Had",
+        "Did",
+        "Have"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Revision is essential.' mean?",
+      "options": [
+        "Việc ôn tập là không cần thiết.",
+        "Việc ôn tập là thiết yếu.",
+        "Việc ôn tập đã xong."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

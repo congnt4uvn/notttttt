@@ -1,0 +1,57 @@
+{
+  "id": "a1-11-weather",
+  "level": "A1",
+  "order": 11,
+  "title": "Weather",
+  "description": "Describe the weather today",
+  "vocabulary": [
+    { "word": "sunny", "phonetic": "/ˈsʌni/", "meaning": "có nắng", "example": "It is sunny today." },
+    { "word": "rainy", "phonetic": "/ˈreɪni/", "meaning": "có mưa", "example": "It is rainy in the morning." },
+    { "word": "cloudy", "phonetic": "/ˈklaʊdi/", "meaning": "nhiều mây", "example": "The sky is cloudy." },
+    { "word": "hot", "phonetic": "/hɒt/", "meaning": "nóng", "example": "It is hot in summer." },
+    { "word": "cold", "phonetic": "/kəʊld/", "meaning": "lạnh", "example": "It is cold in winter." },
+    { "word": "weather", "phonetic": "/ˈweðər/", "meaning": "thời tiết", "example": "The weather is nice." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "How is the weather today?" },
+    { "speaker": "B", "text": "It is sunny and hot." },
+    { "speaker": "A", "text": "Let's go to the park." },
+    { "speaker": "B", "text": "Good idea!" }
+  ],
+  "sentences": [
+    { "text": "It is rainy today.", "meaning": "Hôm nay trời mưa." },
+    { "text": "It is cold in winter.", "meaning": "Mùa đông trời lạnh." },
+    { "text": "The weather is nice.", "meaning": "Thời tiết đẹp." }
+  ],
+  "grammar": [
+    {
+      "title": "It is + weather adjective",
+      "explanation": "Use 'It is' to describe the weather. 'It' has no meaning here.\nDùng 'It is' để nói về thời tiết.",
+      "examples": [
+        { "text": "It is sunny.", "meaning": "Trời có nắng." },
+        { "text": "It is cloudy and cold.", "meaning": "Trời nhiều mây và lạnh." }
+      ]
+    },
+    {
+      "title": "How is the weather?",
+      "explanation": "Use this question to ask about the weather. Answer with 'It is + adjective'.",
+      "examples": [
+        { "text": "How is the weather today?", "meaning": "Hôm nay thời tiết thế nào?" },
+        { "text": "It is hot.", "meaning": "Trời nóng." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'có nắng'?", "options": ["Sunny", "Rainy", "Cloudy"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'có mưa'?", "options": ["Hot", "Rainy", "Cold"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'nhiều mây'?", "options": ["Sunny", "Weather", "Cloudy"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'nóng'?", "options": ["Hot", "Cold", "Rainy"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'lạnh'?", "options": ["Hot", "Cold", "Sunny"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'thời tiết'?", "options": ["Sunny", "Cloudy", "Weather"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct word: ___ is sunny today.", "options": ["It", "He", "They"], "answer": 0 },
+    { "type": "multiple_choice", "question": "It is ___ in winter.", "options": ["hot", "cold", "sunny"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'How is the weather today?' The best answer is:", "options": ["I am ten.", "It is Monday.", "It is sunny and hot."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'It is rainy today.' mean?", "options": ["Hôm nay trời mưa.", "Hôm nay trời nắng.", "Hôm nay trời lạnh."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

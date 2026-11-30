@@ -1,0 +1,57 @@
+{
+  "id": "a2-27-biography",
+  "level": "A2",
+  "order": 27,
+  "title": "Famous People",
+  "description": "Tell the life story of a famous person",
+  "vocabulary": [
+    { "word": "born", "phonetic": "/bɔːn/", "meaning": "được sinh ra", "example": "He was born in 1990." },
+    { "word": "famous", "phonetic": "/ˈfeɪməs/", "meaning": "nổi tiếng", "example": "She is a famous singer." },
+    { "word": "become", "phonetic": "/bɪˈkʌm/", "meaning": "trở thành", "example": "He became a doctor." },
+    { "word": "move", "phonetic": "/muːv/", "meaning": "chuyển đến", "example": "She moved to Paris." },
+    { "word": "die", "phonetic": "/daɪ/", "meaning": "qua đời", "example": "He died in 2010." },
+    { "word": "write", "phonetic": "/raɪt/", "meaning": "viết", "example": "She wrote ten books." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "Who is your favorite writer?" },
+    { "speaker": "B", "text": "I like Nguyen Du. He was born in 1766." },
+    { "speaker": "A", "text": "What did he write?" },
+    { "speaker": "B", "text": "He wrote a famous poem called The Tale of Kieu." }
+  ],
+  "sentences": [
+    { "text": "He was born in 1766.", "meaning": "Ông ấy sinh năm 1766." },
+    { "text": "She moved to Paris when she was twenty.", "meaning": "Cô ấy chuyển đến Paris khi hai mươi tuổi." },
+    { "text": "He became a famous doctor.", "meaning": "Ông ấy trở thành một bác sĩ nổi tiếng." }
+  ],
+  "grammar": [
+    {
+      "title": "Was / were born",
+      "explanation": "Use 'was / were born' to say when or where someone's life began. Do not say 'born' alone.",
+      "examples": [
+        { "text": "I was born in Hanoi.", "meaning": "Tôi sinh ra ở Hà Nội." },
+        { "text": "They were born in 1995.", "meaning": "Họ sinh năm 1995." }
+      ]
+    },
+    {
+      "title": "Past simple for life events",
+      "explanation": "Use the past simple to tell the story of someone's life: moved, became, wrote, died.",
+      "examples": [
+        { "text": "She moved to London in 2005.", "meaning": "Cô ấy chuyển đến London năm 2005." },
+        { "text": "He wrote his first book at 30.", "meaning": "Ông ấy viết quyển sách đầu tiên năm 30 tuổi." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'nổi tiếng'?", "options": ["Famous", "Born", "Move"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'trở thành'?", "options": ["Write", "Become", "Die"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'chuyển đến'?", "options": ["Die", "Become", "Move"], "answer": 2 },
+    { "type": "multiple_choice", "question": "What is the past form of 'write'?", "options": ["Wrote", "Writed", "Written to"], "answer": 0 },
+    { "type": "multiple_choice", "question": "What is the past form of 'become'?", "options": ["Becomed", "Became", "Becoming"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct form: I ___ born in Hanoi.", "options": ["is", "am", "was"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct form: They ___ born in 1995.", "options": ["were", "was", "are"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct form: She ___ to London in 2005.", "options": ["moves", "moved", "move"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'Where were you born?' The best answer is:", "options": ["It is blue.", "I am ten.", "I was born in Hanoi."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'He became a famous doctor.' mean?", "options": ["Ông ấy trở thành một bác sĩ nổi tiếng.", "Ông ấy là một bác sĩ trẻ.", "Ông ấy không muốn làm bác sĩ."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

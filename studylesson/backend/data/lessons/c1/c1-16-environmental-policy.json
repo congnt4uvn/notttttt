@@ -1,0 +1,210 @@
+{
+  "id": "c1-16-environmental-policy",
+  "level": "C1",
+  "order": 16,
+  "title": "Environmental Policy",
+  "description": "Discuss regulation, targets and global agreements",
+  "vocabulary": [
+    {
+      "word": "carbon tax",
+      "phonetic": "/ˈkɑːbən tæks/",
+      "meaning": "thuế carbon",
+      "example": "A carbon tax discourages emissions."
+    },
+    {
+      "word": "target",
+      "phonetic": "/ˈtɑːɡɪt/",
+      "meaning": "mục tiêu",
+      "example": "Countries set emission targets."
+    },
+    {
+      "word": "commitment",
+      "phonetic": "/kəˈmɪtmənt/",
+      "meaning": "cam kết",
+      "example": "Nations made commitments."
+    },
+    {
+      "word": "enforce",
+      "phonetic": "/ɪnˈfɔːs/",
+      "meaning": "thực thi",
+      "example": "Laws must be enforced."
+    },
+    {
+      "word": "subsidy",
+      "phonetic": "/ˈsʌbsədi/",
+      "meaning": "trợ cấp",
+      "example": "Subsidies support green energy."
+    },
+    {
+      "word": "accountability",
+      "phonetic": "/əˌkaʊntəˈbɪləti/",
+      "meaning": "trách nhiệm giải trình",
+      "example": "Accountability is essential."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "It is essential that governments enforce their commitments."
+    },
+    {
+      "speaker": "B",
+      "text": "Were a carbon tax introduced, emissions would fall significantly."
+    },
+    {
+      "speaker": "A",
+      "text": "Only when targets are binding will nations meet them."
+    },
+    {
+      "speaker": "B",
+      "text": "Had earlier action been taken, today's crisis would be less severe."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "It is essential that governments enforce their commitments.",
+      "meaning": "Điều thiết yếu là chính phủ phải thực thi các cam kết."
+    },
+    {
+      "text": "Only when targets are binding will nations meet them.",
+      "meaning": "Chỉ khi các mục tiêu có tính ràng buộc thì các quốc gia mới đạt được."
+    },
+    {
+      "text": "Had earlier action been taken, today's crisis would be less severe.",
+      "meaning": "Nếu đã hành động sớm hơn, cuộc khủng hoảng hôm nay đã bớt nghiêm trọng."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Only when + inversion",
+      "explanation": "After 'Only when / Only if', invert in the main clause.",
+      "examples": [
+        {
+          "text": "Only when it rained did they stop.",
+          "meaning": "Chỉ khi trời mưa họ mới dừng."
+        },
+        {
+          "text": "Only if forced will they comply.",
+          "meaning": "Chỉ khi bị buộc họ mới tuân thủ."
+        }
+      ]
+    },
+    {
+      "title": "Mixed conditionals",
+      "explanation": "If + past perfect, would + base verb for a past cause with a present result.",
+      "examples": [
+        {
+          "text": "If we had acted, the crisis would be smaller.",
+          "meaning": "Nếu chúng ta đã hành động, cuộc khủng hoảng giờ đã nhỏ hơn."
+        },
+        {
+          "text": "If they had signed, we would be safer.",
+          "meaning": "Nếu họ đã ký, giờ chúng ta đã an toàn hơn."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'thuế carbon'?",
+      "options": [
+        "carbon tax",
+        "target",
+        "commitment"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'mục tiêu'?",
+      "options": [
+        "commitment",
+        "target",
+        "enforce"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'cam kết'?",
+      "options": [
+        "enforce",
+        "subsidy",
+        "commitment"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'thực thi'?",
+      "options": [
+        "enforce",
+        "subsidy",
+        "accountability"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'trợ cấp'?",
+      "options": [
+        "accountability",
+        "subsidy",
+        "carbon tax"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'trách nhiệm giải trình'?",
+      "options": [
+        "carbon tax",
+        "target",
+        "accountability"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: Only when it rained ___ they stop.",
+      "options": [
+        "they did",
+        "did",
+        "was"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: If we had acted, the crisis ___ smaller now.",
+      "options": [
+        "would have",
+        "will be",
+        "would be"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: It is essential that governments ___ their commitments.",
+      "options": [
+        "enforce",
+        "enforces",
+        "enforced"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Laws must be enforced.' mean?",
+      "options": [
+        "Luật pháp phải bị bãi bỏ.",
+        "Luật pháp phải được thực thi.",
+        "Luật pháp không cần thiết."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

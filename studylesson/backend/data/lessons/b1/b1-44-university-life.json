@@ -1,0 +1,57 @@
+{
+  "id": "b1-44-university-life",
+  "level": "B1",
+  "order": 44,
+  "title": "University Life",
+  "description": "Talk about studying at university and use question tags",
+  "vocabulary": [
+    { "word": "lecture", "phonetic": "/ˈlektʃər/", "meaning": "bài giảng", "example": "The lecture starts at nine." },
+    { "word": "assignment", "phonetic": "/əˈsaɪnmənt/", "meaning": "bài tập lớn", "example": "I have an assignment due Friday." },
+    { "word": "dormitory", "phonetic": "/ˈdɔːmɪtri/", "meaning": "ký túc xá", "example": "I live in the dormitory." },
+    { "word": "scholarship", "phonetic": "/ˈskɒləʃɪp/", "meaning": "học bổng", "example": "She won a scholarship." },
+    { "word": "graduate", "phonetic": "/ˈɡrædʒueɪt/", "meaning": "tốt nghiệp", "example": "I graduate next year." },
+    { "word": "major", "phonetic": "/ˈmeɪdʒər/", "meaning": "chuyên ngành", "example": "My major is economics." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "You study economics, don't you?" },
+    { "speaker": "B", "text": "Yes, I do. You're in the same dormitory, aren't you?" },
+    { "speaker": "A", "text": "That's right. You haven't finished the assignment yet, have you?" },
+    { "speaker": "B", "text": "No, I haven't. It's due on Friday, isn't it?" }
+  ],
+  "sentences": [
+    { "text": "You study economics, don't you?", "meaning": "Bạn học kinh tế đúng không?" },
+    { "text": "You haven't finished the assignment yet, have you?", "meaning": "Bạn chưa làm xong bài tập lớn, đúng không?" },
+    { "text": "She won a scholarship, didn't she?", "meaning": "Cô ấy đã giành học bổng, đúng không?" }
+  ],
+  "grammar": [
+    {
+      "title": "Question tags",
+      "explanation": "Use a positive tag after a negative sentence and a negative tag after a positive sentence. The tag repeats the auxiliary verb of the sentence (use do/does/did if there is none).\nCâu hỏi đuôi: khẳng định → đuôi phủ định, phủ định → đuôi khẳng định.",
+      "examples": [
+        { "text": "It's cold, isn't it?", "meaning": "Trời lạnh, đúng không?" },
+        { "text": "You don't like coffee, do you?", "meaning": "Bạn không thích cà phê, đúng không?" }
+      ]
+    },
+    {
+      "title": "Intonation of question tags",
+      "explanation": "Falling intonation = you are sure and just checking. Rising intonation = you are really asking.",
+      "examples": [
+        { "text": "You live in the dormitory, don't you?", "meaning": "Bạn ở ký túc xá, đúng không?" },
+        { "text": "She can swim, can't she?", "meaning": "Cô ấy biết bơi, đúng không?" }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'bài giảng'?", "options": ["Lecture", "Assignment", "Major"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'bài tập lớn'?", "options": ["Lecture", "Assignment", "Scholarship"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'học bổng'?", "options": ["Major", "Graduate", "Scholarship"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'chuyên ngành'?", "options": ["Major", "Dormitory", "Lecture"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'ký túc xá'?", "options": ["Lecture", "Dormitory", "Assignment"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct tag: You study economics, ___?", "options": ["do you", "aren't you", "don't you"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct tag: You haven't finished yet, ___?", "options": ["have you", "haven't you", "do you"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct tag: She won a scholarship, ___?", "options": ["doesn't she", "didn't she", "wasn't she"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone says: 'You study economics, don't you?' A good answer is:", "options": ["It is blue.", "I am ten.", "Yes, I do."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'It's cold, isn't it?' mean?", "options": ["Trời lạnh, đúng không?", "Trời nóng, đúng không?", "Trời mưa, đúng không?"], "answer": 0 }
+  ],
+  "pass_score": 70
+}

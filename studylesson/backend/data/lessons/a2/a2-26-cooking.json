@@ -1,0 +1,57 @@
+{
+  "id": "a2-26-cooking",
+  "level": "A2",
+  "order": 26,
+  "title": "Cooking and Recipes",
+  "description": "Follow a simple recipe and give cooking instructions",
+  "vocabulary": [
+    { "word": "recipe", "phonetic": "/ˈresəpi/", "meaning": "công thức nấu ăn", "example": "I follow a simple recipe." },
+    { "word": "ingredient", "phonetic": "/ɪnˈɡriːdiənt/", "meaning": "nguyên liệu", "example": "What ingredients do we need?" },
+    { "word": "chop", "phonetic": "/tʃɒp/", "meaning": "thái, chặt", "example": "Chop the onions." },
+    { "word": "boil", "phonetic": "/bɔɪl/", "meaning": "đun sôi, luộc", "example": "Boil the water first." },
+    { "word": "fry", "phonetic": "/fraɪ/", "meaning": "chiên, rán", "example": "Fry the eggs for two minutes." },
+    { "word": "mix", "phonetic": "/mɪks/", "meaning": "trộn", "example": "Mix the flour and the eggs." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "How do you make fried rice?" },
+    { "speaker": "B", "text": "First, boil the rice. Then chop the vegetables." },
+    { "speaker": "A", "text": "What do you do next?" },
+    { "speaker": "B", "text": "Fry the vegetables, add the rice and mix everything." }
+  ],
+  "sentences": [
+    { "text": "First, boil the rice.", "meaning": "Đầu tiên, luộc cơm." },
+    { "text": "Then chop the vegetables.", "meaning": "Sau đó thái rau." },
+    { "text": "Finally, mix everything together.", "meaning": "Cuối cùng, trộn tất cả lại với nhau." }
+  ],
+  "grammar": [
+    {
+      "title": "Sequence words: first, then, next, finally",
+      "explanation": "Use these words to put instructions in order: First, ... Then, ... Next, ... Finally, ...",
+      "examples": [
+        { "text": "First, wash the vegetables.", "meaning": "Đầu tiên, rửa rau." },
+        { "text": "Finally, add some salt.", "meaning": "Cuối cùng, thêm một ít muối." }
+      ]
+    },
+    {
+      "title": "Imperatives for instructions",
+      "explanation": "Use the base verb to give instructions. Negative: Don't + verb.",
+      "examples": [
+        { "text": "Chop the onions.", "meaning": "Hãy thái hành." },
+        { "text": "Don't add too much salt.", "meaning": "Đừng cho quá nhiều muối." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'công thức nấu ăn'?", "options": ["Recipe", "Ingredient", "Chop"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'nguyên liệu'?", "options": ["Recipe", "Ingredient", "Boil"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'thái, chặt'?", "options": ["Fry", "Mix", "Chop"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'đun sôi, luộc'?", "options": ["Boil", "Fry", "Mix"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'chiên, rán'?", "options": ["Chop", "Fry", "Boil"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'trộn'?", "options": ["Boil", "Chop", "Mix"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word shows the LAST step?", "options": ["Finally", "First", "Then"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which sentence is a negative instruction?", "options": ["Add some salt.", "Don't add too much salt.", "We add salt."], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'How do you make fried rice?' A good answer is:", "options": ["It is blue.", "I am ten.", "First, boil the rice. Then chop the vegetables."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'Finally, mix everything together.' mean?", "options": ["Cuối cùng, trộn tất cả lại với nhau.", "Đầu tiên, trộn tất cả.", "Đừng trộn mọi thứ."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

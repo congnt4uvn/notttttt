@@ -1,0 +1,58 @@
+{
+  "id": "a1-02-family",
+  "level": "A1",
+  "order": 2,
+  "title": "My Family",
+  "description": "Talk about people in your family",
+  "vocabulary": [
+    { "word": "mother", "phonetic": "/ˈmʌðər/", "meaning": "mẹ", "example": "My mother is a teacher." },
+    { "word": "father", "phonetic": "/ˈfɑːðər/", "meaning": "bố", "example": "My father works in a bank." },
+    { "word": "sister", "phonetic": "/ˈsɪstər/", "meaning": "chị/em gái", "example": "I have one sister." },
+    { "word": "brother", "phonetic": "/ˈbrʌðər/", "meaning": "anh/em trai", "example": "His brother is tall." },
+    { "word": "family", "phonetic": "/ˈfæməli/", "meaning": "gia đình", "example": "I love my family." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "Do you have any brothers or sisters?" },
+    { "speaker": "B", "text": "Yes, I have one brother and one sister." },
+    { "speaker": "A", "text": "What does your father do?" },
+    { "speaker": "B", "text": "He is a doctor." }
+  ],
+  "sentences": [
+    { "text": "This is my family.", "meaning": "Đây là gia đình tôi." },
+    { "text": "I have two sisters.", "meaning": "Tôi có hai chị em gái." },
+    { "text": "My mother cooks dinner every day.", "meaning": "Mẹ tôi nấu bữa tối mỗi ngày." }
+  ],
+  "grammar": [
+    {
+      "title": "Possessive adjectives: my, your, his, her",
+      "explanation": "Put these words before a noun to show who it belongs to: my (của tôi), your (của bạn), his (của anh ấy), her (của cô ấy).",
+      "examples": [
+        { "text": "This is my mother.", "meaning": "Đây là mẹ tôi." },
+        { "text": "Your sister is nice.", "meaning": "Chị/em gái bạn thật dễ thương." },
+        { "text": "His father is a doctor.", "meaning": "Bố anh ấy là bác sĩ." },
+        { "text": "Her brother is tall.", "meaning": "Anh/em trai cô ấy rất cao." }
+      ]
+    },
+    {
+      "title": "Have / has",
+      "explanation": "Use 'has' with he / she / it. Use 'have' with I / you / we / they.\nDùng 'has' với he / she / it, 'have' với các ngôi còn lại.",
+      "examples": [
+        { "text": "I have one brother.", "meaning": "Tôi có một anh/em trai." },
+        { "text": "She has two sisters.", "meaning": "Cô ấy có hai chị/em gái." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'mẹ'?", "options": ["Father", "Sister", "Mother"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'bố'?", "options": ["Father", "Brother", "Mother"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'chị/em gái'?", "options": ["Brother", "Sister", "Family"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'anh/em trai'?", "options": ["Sister", "Mother", "Brother"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'gia đình'?", "options": ["Family", "Brother", "Father"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Your father's son is your ___.", "options": ["mother", "brother", "family"], "answer": 1 },
+    { "type": "multiple_choice", "question": "What does 'I have two sisters.' mean?", "options": ["Tôi có hai anh em trai.", "Tôi có hai người mẹ.", "Tôi có hai chị em gái."], "answer": 2 },
+    { "type": "multiple_choice", "question": "Someone asks: 'Do you have any brothers or sisters?' The best answer is:", "options": ["He is a doctor.", "Yes, I have one brother and one sister.", "I love pizza."], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'What does your father do?' The best answer is:", "options": ["I am nine.", "It is a book.", "He is a doctor."], "answer": 2 },
+    { "type": "multiple_choice", "question": "'My mother cooks dinner every day.' Who cooks dinner?", "options": ["Father", "Mother", "Sister"], "answer": 1 }
+  ],
+  "pass_score": 70
+}

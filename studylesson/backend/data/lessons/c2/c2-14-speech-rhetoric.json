@@ -1,0 +1,210 @@
+{
+  "id": "c2-14-speech-rhetoric",
+  "level": "C2",
+  "order": 14,
+  "title": "Great Speeches",
+  "description": "Analyze famous speeches and rhetorical devices",
+  "vocabulary": [
+    {
+      "word": "anaphora",
+      "phonetic": "/əˈnæfərə/",
+      "meaning": "điệp ngữ đầu câu",
+      "example": "Anaphora repeats the opening words."
+    },
+    {
+      "word": "appeal",
+      "phonetic": "/əˈpiːl/",
+      "meaning": "sự kêu gọi, sức hấp dẫn",
+      "example": "He made an emotional appeal."
+    },
+    {
+      "word": "crescendo",
+      "phonetic": "/krɪˈʃendəʊ/",
+      "meaning": "cao trào",
+      "example": "The speech built to a crescendo."
+    },
+    {
+      "word": "oratory",
+      "phonetic": "/ˈɒrətəri/",
+      "meaning": "tài hùng biện",
+      "example": "Her oratory moved the crowd."
+    },
+    {
+      "word": "peroration",
+      "phonetic": "/ˌperəˈreɪʃn/",
+      "meaning": "phần kết bài nói",
+      "example": "The peroration was memorable."
+    },
+    {
+      "word": "pathos",
+      "phonetic": "/ˈpeɪθɒs/",
+      "meaning": "sự gợi cảm xúc",
+      "example": "The speech relied on pathos."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "So masterful was her oratory that even her opponents stood to applaud."
+    },
+    {
+      "speaker": "B",
+      "text": "What gives the speech its power is the anaphora: 'We shall fight ... we shall fight ...'"
+    },
+    {
+      "speaker": "A",
+      "text": "Not only does the peroration summarize the argument, but it also moves the audience."
+    },
+    {
+      "speaker": "B",
+      "text": "Seldom has a speech united so many in so short a time."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "So masterful was her oratory that even her opponents stood to applaud.",
+      "meaning": "Tài hùng biện của bà điêu luyện đến mức ngay cả đối thủ cũng đứng dậy vỗ tay."
+    },
+    {
+      "text": "What gives the speech its power is the anaphora.",
+      "meaning": "Điều làm bài phát biểu có sức mạnh là phép điệp ngữ."
+    },
+    {
+      "text": "Seldom has a speech united so many in so short a time.",
+      "meaning": "Hiếm khi một bài phát biểu đoàn kết nhiều người trong thời gian ngắn như vậy."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Rhetorical devices: anaphora, tricolon, antithesis",
+      "explanation": "Anaphora = repeated opening words; tricolon = list of three; antithesis = contrast of ideas.",
+      "examples": [
+        {
+          "text": "Veni, vidi, vici.",
+          "meaning": "Ta đến, ta thấy, ta thắng."
+        },
+        {
+          "text": "Ask not what your country can do for you.",
+          "meaning": "Đừng hỏi đất nước làm gì cho bạn."
+        }
+      ]
+    },
+    {
+      "title": "Inversion for oratorical effect",
+      "explanation": "Inversion creates a formal, dramatic tone: Never have so many owed so much to so few.",
+      "examples": [
+        {
+          "text": "Never has so much depended on so few.",
+          "meaning": "Chưa bao giờ nhiều thứ lại phụ thuộc vào ít người đến vậy."
+        },
+        {
+          "text": "Not once did she waver.",
+          "meaning": "Không một lần nào cô ấy dao động."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'điệp ngữ đầu câu'?",
+      "options": [
+        "anaphora",
+        "appeal",
+        "crescendo"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự kêu gọi, sức hấp dẫn'?",
+      "options": [
+        "crescendo",
+        "appeal",
+        "oratory"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'cao trào'?",
+      "options": [
+        "oratory",
+        "peroration",
+        "crescendo"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'tài hùng biện'?",
+      "options": [
+        "oratory",
+        "peroration",
+        "pathos"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'phần kết bài nói'?",
+      "options": [
+        "pathos",
+        "peroration",
+        "anaphora"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự gợi cảm xúc'?",
+      "options": [
+        "anaphora",
+        "appeal",
+        "pathos"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "'Veni, vidi, vici' is an example of:",
+      "options": [
+        "anaphora",
+        "a tricolon",
+        "understatement"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: Never ___ so much depended on so few.",
+      "options": [
+        "it has",
+        "did",
+        "has"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: Not once ___ she waver.",
+      "options": [
+        "did",
+        "she did",
+        "had"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'The speech built to a crescendo.' mean?",
+      "options": [
+        "Bài phát biểu nhạt dần.",
+        "Bài phát biểu dâng lên cao trào.",
+        "Bài phát biểu bị hủy."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

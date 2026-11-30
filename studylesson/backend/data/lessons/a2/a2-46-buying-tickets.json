@@ -1,0 +1,210 @@
+{
+  "id": "a2-46-buying-tickets",
+  "level": "A2",
+  "order": 46,
+  "title": "Buying Tickets",
+  "description": "Buy tickets for a concert, film or train",
+  "vocabulary": [
+    {
+      "word": "ticket",
+      "phonetic": "/ˈtɪkɪt/",
+      "meaning": "vé",
+      "example": "I would like two tickets."
+    },
+    {
+      "word": "concert",
+      "phonetic": "/ˈkɒnsət/",
+      "meaning": "buổi hòa nhạc",
+      "example": "The concert starts at eight."
+    },
+    {
+      "word": "seat",
+      "phonetic": "/siːt/",
+      "meaning": "chỗ ngồi",
+      "example": "Is this seat free?"
+    },
+    {
+      "word": "sold out",
+      "phonetic": "/səʊld aʊt/",
+      "meaning": "đã bán hết",
+      "example": "Sorry, it is sold out."
+    },
+    {
+      "word": "online",
+      "phonetic": "/ˌɒnˈlaɪn/",
+      "meaning": "trực tuyến",
+      "example": "You can book online."
+    },
+    {
+      "word": "student discount",
+      "phonetic": "/ˈstjuːdnt ˈdɪskaʊnt/",
+      "meaning": "giảm giá cho sinh viên",
+      "example": "Is there a student discount?"
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "I would like two tickets for the concert, please."
+    },
+    {
+      "speaker": "B",
+      "text": "For which day?"
+    },
+    {
+      "speaker": "A",
+      "text": "For Saturday. Is there a student discount?"
+    },
+    {
+      "speaker": "B",
+      "text": "Yes, there is. That is twenty dollars for two tickets."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "I would like two tickets for Saturday.",
+      "meaning": "Tôi muốn hai vé cho thứ Bảy."
+    },
+    {
+      "text": "Is there a student discount?",
+      "meaning": "Có giảm giá cho sinh viên không?"
+    },
+    {
+      "text": "Sorry, the show is sold out.",
+      "meaning": "Xin lỗi, buổi diễn đã hết vé."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "I would like + noun",
+      "explanation": "Use 'I would like' for polite requests when buying things.",
+      "examples": [
+        {
+          "text": "I would like a ticket, please.",
+          "meaning": "Làm ơn cho tôi một vé."
+        },
+        {
+          "text": "We would like two seats.",
+          "meaning": "Chúng tôi muốn hai chỗ ngồi."
+        }
+      ]
+    },
+    {
+      "title": "For + day / time",
+      "explanation": "Use 'for' to say when the ticket is.",
+      "examples": [
+        {
+          "text": "Two tickets for Saturday.",
+          "meaning": "Hai vé cho thứ Bảy."
+        },
+        {
+          "text": "A seat for the eight o'clock show.",
+          "meaning": "Một chỗ cho suất tám giờ."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'vé'?",
+      "options": [
+        "ticket",
+        "concert",
+        "seat"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'buổi hòa nhạc'?",
+      "options": [
+        "seat",
+        "concert",
+        "sold out"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'chỗ ngồi'?",
+      "options": [
+        "sold out",
+        "online",
+        "seat"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'đã bán hết'?",
+      "options": [
+        "sold out",
+        "online",
+        "student discount"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'trực tuyến'?",
+      "options": [
+        "student discount",
+        "online",
+        "ticket"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'giảm giá cho sinh viên'?",
+      "options": [
+        "ticket",
+        "concert",
+        "student discount"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: I ___ like two tickets, please.",
+      "options": [
+        "will to",
+        "would",
+        "am"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: Two tickets ___ Saturday.",
+      "options": [
+        "of",
+        "at on",
+        "for"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "A clerk asks: 'For which day?' A good answer is:",
+      "options": [
+        "For Saturday, please.",
+        "It is blue.",
+        "I am ten."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Sorry, the show is sold out.' mean?",
+      "options": [
+        "Xin lỗi, buổi diễn bị hủy.",
+        "Xin lỗi, buổi diễn đã hết vé.",
+        "Xin lỗi, buổi diễn bắt đầu rồi."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

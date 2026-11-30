@@ -1,0 +1,210 @@
+{
+  "id": "c2-50-c2-review",
+  "level": "C2",
+  "order": 50,
+  "title": "Mastery Review",
+  "description": "Review: express complex ideas with precision, nuance and style",
+  "vocabulary": [
+    {
+      "word": "nuance",
+      "phonetic": "/ˈnjuːɑːns/",
+      "meaning": "sắc thái",
+      "example": "Nuance matters."
+    },
+    {
+      "word": "precision",
+      "phonetic": "/prɪˈsɪʒn/",
+      "meaning": "sự chính xác",
+      "example": "Precision is a virtue."
+    },
+    {
+      "word": "eloquence",
+      "phonetic": "/ˈeləkwəns/",
+      "meaning": "sự hùng hồn",
+      "example": "Her eloquence was striking."
+    },
+    {
+      "word": "subtlety",
+      "phonetic": "/ˈsʌtlti/",
+      "meaning": "sự tinh tế",
+      "example": "Subtlety is hard to master."
+    },
+    {
+      "word": "emphasis",
+      "phonetic": "/ˈemfəsɪs/",
+      "meaning": "sự nhấn mạnh",
+      "example": "Inversion adds emphasis."
+    },
+    {
+      "word": "mastery",
+      "phonetic": "/ˈmɑːstəri/",
+      "meaning": "sự thành thạo",
+      "example": "Mastery takes years."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "Not until one grasps nuance does one truly command a language."
+    },
+    {
+      "speaker": "B",
+      "text": "What distinguishes mastery is not vocabulary alone but the subtlety with which it is deployed."
+    },
+    {
+      "speaker": "A",
+      "text": "Seldom does precision come without effort."
+    },
+    {
+      "speaker": "B",
+      "text": "Were one to combine precision with eloquence, one would speak with real authority."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "Not until one grasps nuance does one command a language.",
+      "meaning": "Chỉ khi nắm được sắc thái người ta mới thực sự làm chủ một ngôn ngữ."
+    },
+    {
+      "text": "What distinguishes mastery is the subtlety with which vocabulary is deployed.",
+      "meaning": "Điều phân biệt sự thành thạo là sự tinh tế khi sử dụng từ vựng."
+    },
+    {
+      "text": "Seldom does precision come without effort.",
+      "meaning": "Hiếm khi sự chính xác đến mà không cần nỗ lực."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Review: inversion and cleft",
+      "explanation": "Inversion after Not until / Seldom / So ... that / Hardly; cleft with What / It is ... that.",
+      "examples": [
+        {
+          "text": "Seldom do we see such mastery.",
+          "meaning": "Hiếm khi chúng ta thấy sự thành thạo như vậy."
+        },
+        {
+          "text": "It is nuance that distinguishes mastery.",
+          "meaning": "Chính sắc thái phân biệt sự thành thạo."
+        }
+      ]
+    },
+    {
+      "title": "Review: hedging, register and idiom",
+      "explanation": "Use hedges (tend to, conceivably), choose register carefully and use idioms accurately.",
+      "examples": [
+        {
+          "text": "I would tentatively suggest otherwise.",
+          "meaning": "Tôi xin dè dặt gợi ý điều ngược lại."
+        },
+        {
+          "text": "It is not without merit.",
+          "meaning": "Nó không phải không có giá trị."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sắc thái'?",
+      "options": [
+        "nuance",
+        "precision",
+        "eloquence"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự chính xác'?",
+      "options": [
+        "eloquence",
+        "precision",
+        "subtlety"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự hùng hồn'?",
+      "options": [
+        "subtlety",
+        "emphasis",
+        "eloquence"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự tinh tế'?",
+      "options": [
+        "subtlety",
+        "emphasis",
+        "mastery"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự nhấn mạnh'?",
+      "options": [
+        "mastery",
+        "emphasis",
+        "nuance"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự thành thạo'?",
+      "options": [
+        "nuance",
+        "precision",
+        "mastery"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: Not until one grasps nuance ___ one command a language.",
+      "options": [
+        "one does",
+        "does",
+        "is"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: Seldom ___ precision come without effort.",
+      "options": [
+        "precision does",
+        "is",
+        "does"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: ___ one to combine precision with eloquence, one would speak with authority.",
+      "options": [
+        "Were",
+        "Was",
+        "Had"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Mastery takes years.' mean?",
+      "options": [
+        "Sự thành thạo đến ngay lập tức.",
+        "Sự thành thạo cần nhiều năm.",
+        "Không ai có thể thành thạo."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

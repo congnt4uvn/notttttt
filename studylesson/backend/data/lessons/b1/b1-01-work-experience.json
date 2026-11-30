@@ -1,0 +1,57 @@
+{
+  "id": "b1-01-work-experience",
+  "level": "B1",
+  "order": 1,
+  "title": "Work Experience",
+  "description": "Talk about your job and past experience",
+  "vocabulary": [
+    { "word": "experience", "phonetic": "/ɪkˈspɪəriəns/", "meaning": "kinh nghiệm", "example": "She has five years of experience." },
+    { "word": "apply", "phonetic": "/əˈplaɪ/", "meaning": "ứng tuyển", "example": "I applied for a new job." },
+    { "word": "interview", "phonetic": "/ˈɪntəvjuː/", "meaning": "buổi phỏng vấn", "example": "I have an interview on Monday." },
+    { "word": "responsible", "phonetic": "/rɪˈspɒnsəbl/", "meaning": "chịu trách nhiệm", "example": "I am responsible for the website." },
+    { "word": "colleague", "phonetic": "/ˈkɒliːɡ/", "meaning": "đồng nghiệp", "example": "My colleagues are very helpful." },
+    { "word": "salary", "phonetic": "/ˈsæləri/", "meaning": "tiền lương", "example": "The salary is good." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "Have you ever worked in a team before?" },
+    { "speaker": "B", "text": "Yes, I have. I have worked in a sales team for three years." },
+    { "speaker": "A", "text": "What were you responsible for?" },
+    { "speaker": "B", "text": "I was responsible for talking to customers." }
+  ],
+  "sentences": [
+    { "text": "I have worked here for three years.", "meaning": "Tôi đã làm việc ở đây được ba năm." },
+    { "text": "I applied for a new job last month.", "meaning": "Tháng trước tôi đã ứng tuyển một công việc mới." },
+    { "text": "She has never worked abroad.", "meaning": "Cô ấy chưa bao giờ làm việc ở nước ngoài." }
+  ],
+  "grammar": [
+    {
+      "title": "Present perfect: have / has + past participle",
+      "explanation": "Use the present perfect for experience and for actions that started in the past and continue now.\nDùng hiện tại hoàn thành cho trải nghiệm và hành động kéo dài đến hiện tại.",
+      "examples": [
+        { "text": "I have worked here for three years.", "meaning": "Tôi đã làm ở đây ba năm." },
+        { "text": "Have you ever been to London?", "meaning": "Bạn đã từng đến London chưa?" }
+      ]
+    },
+    {
+      "title": "For and since",
+      "explanation": "Use 'for' with a length of time (for three years). Use 'since' with a starting point (since 2020).",
+      "examples": [
+        { "text": "She has lived here for five years.", "meaning": "Cô ấy sống ở đây được năm năm." },
+        { "text": "She has lived here since 2020.", "meaning": "Cô ấy sống ở đây từ năm 2020." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'kinh nghiệm'?", "options": ["Experience", "Salary", "Interview"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'ứng tuyển'?", "options": ["Believe", "Apply", "Promise"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'đồng nghiệp'?", "options": ["Salary", "Interview", "Colleague"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'tiền lương'?", "options": ["Salary", "Experience", "Colleague"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct word: I ___ worked here for three years.", "options": ["has", "have", "am"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct word: She has lived here ___ 2020.", "options": ["for", "during", "since"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct word: He has worked here ___ five years.", "options": ["for", "since", "from"], "answer": 0 },
+    { "type": "multiple_choice", "question": "What is the past participle of 'go'?", "options": ["Went", "Gone", "Goed"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'Have you ever worked in a team?' The best answer is:", "options": ["It is Monday.", "I am a doctor.", "Yes, I have."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'She has never worked abroad.' mean?", "options": ["Cô ấy chưa bao giờ làm việc ở nước ngoài.", "Cô ấy đang làm việc ở nước ngoài.", "Cô ấy đã làm việc ở nước ngoài."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

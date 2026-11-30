@@ -1,0 +1,57 @@
+{
+  "id": "a1-17-months-seasons",
+  "level": "A1",
+  "order": 17,
+  "title": "Months and Seasons",
+  "description": "Learn the months, seasons and how to say your birthday",
+  "vocabulary": [
+    { "word": "January", "phonetic": "/ˈdʒænjuəri/", "meaning": "tháng Một", "example": "My birthday is in January." },
+    { "word": "June", "phonetic": "/dʒuːn/", "meaning": "tháng Sáu", "example": "School ends in June." },
+    { "word": "December", "phonetic": "/dɪˈsembər/", "meaning": "tháng Mười hai", "example": "Christmas is in December." },
+    { "word": "spring", "phonetic": "/sprɪŋ/", "meaning": "mùa xuân", "example": "Flowers grow in spring." },
+    { "word": "summer", "phonetic": "/ˈsʌmər/", "meaning": "mùa hè", "example": "It is hot in summer." },
+    { "word": "winter", "phonetic": "/ˈwɪntər/", "meaning": "mùa đông", "example": "It is cold in winter." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "When is your birthday?" },
+    { "speaker": "B", "text": "It is in June. And yours?" },
+    { "speaker": "A", "text": "My birthday is in December." },
+    { "speaker": "B", "text": "Which season do you like?" }
+  ],
+  "sentences": [
+    { "text": "My birthday is in June.", "meaning": "Sinh nhật của tôi vào tháng Sáu." },
+    { "text": "It is hot in summer.", "meaning": "Mùa hè trời nóng." },
+    { "text": "I like spring.", "meaning": "Tôi thích mùa xuân." }
+  ],
+  "grammar": [
+    {
+      "title": "In + month / season",
+      "explanation": "Use 'in' before months and seasons: in June, in summer. Months always start with a capital letter.\nDùng 'in' trước tháng và mùa. Tên tháng viết hoa.",
+      "examples": [
+        { "text": "I was born in March.", "meaning": "Tôi sinh vào tháng Ba." },
+        { "text": "It snows in winter.", "meaning": "Mùa đông có tuyết." }
+      ]
+    },
+    {
+      "title": "When is ...? / Which ... do you like?",
+      "explanation": "Use 'When' for time questions and 'Which' to choose from a group.",
+      "examples": [
+        { "text": "When is your birthday?", "meaning": "Sinh nhật bạn khi nào?" },
+        { "text": "Which season do you like?", "meaning": "Bạn thích mùa nào?" }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'tháng Một'?", "options": ["January", "June", "December"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'tháng Sáu'?", "options": ["January", "June", "December"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'tháng Mười hai'?", "options": ["June", "January", "December"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'mùa xuân'?", "options": ["Spring", "Summer", "Winter"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'mùa đông'?", "options": ["Summer", "Winter", "Spring"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct word: My birthday is ___ June.", "options": ["on", "at", "in"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which sentence is correct?", "options": ["I was born in March.", "I was born in march.", "I was born on March."], "answer": 0 },
+    { "type": "multiple_choice", "question": "It is hot in ___.", "options": ["winter", "summer", "December"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'When is your birthday?' The best answer is:", "options": ["It is blue.", "I am ten.", "It is in June."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'I like spring.' mean?", "options": ["Tôi thích mùa xuân.", "Tôi thích mùa hè.", "Tôi không thích mùa đông."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

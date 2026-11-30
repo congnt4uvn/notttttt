@@ -1,0 +1,210 @@
+{
+  "id": "b2-20-negotiation",
+  "level": "B2",
+  "order": 20,
+  "title": "Negotiation Skills",
+  "description": "Make proposals and reach agreement",
+  "vocabulary": [
+    {
+      "word": "negotiate",
+      "phonetic": "/nɪˈɡəʊʃieɪt/",
+      "meaning": "đàm phán",
+      "example": "They negotiated a deal."
+    },
+    {
+      "word": "concession",
+      "phonetic": "/kənˈseʃn/",
+      "meaning": "sự nhượng bộ",
+      "example": "Both sides made concessions."
+    },
+    {
+      "word": "counteroffer",
+      "phonetic": "/ˈkaʊntərɒfə/",
+      "meaning": "đề nghị đối ứng",
+      "example": "He made a counteroffer."
+    },
+    {
+      "word": "deal",
+      "phonetic": "/diːl/",
+      "meaning": "thỏa thuận",
+      "example": "We closed the deal."
+    },
+    {
+      "word": "bargain",
+      "phonetic": "/ˈbɑːɡɪn/",
+      "meaning": "mặc cả",
+      "example": "She bargained hard."
+    },
+    {
+      "word": "terms",
+      "phonetic": "/tɜːmz/",
+      "meaning": "điều khoản",
+      "example": "Let's discuss the terms."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "We would be willing to lower the price, provided you ordered more."
+    },
+    {
+      "speaker": "B",
+      "text": "If you were to increase the order, we could offer a discount."
+    },
+    {
+      "speaker": "A",
+      "text": "Suppose we agreed on a ten percent discount, would you sign today?"
+    },
+    {
+      "speaker": "B",
+      "text": "We'd consider it, as long as the delivery terms remain the same."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "If you were to increase the order, we could offer a discount.",
+      "meaning": "Nếu các bạn tăng đơn hàng, chúng tôi có thể giảm giá."
+    },
+    {
+      "text": "Suppose we agreed on a ten percent discount, would you sign today?",
+      "meaning": "Giả sử chúng tôi đồng ý giảm mười phần trăm, bạn có ký hôm nay không?"
+    },
+    {
+      "text": "We'd consider it, as long as the terms remain the same.",
+      "meaning": "Chúng tôi sẽ cân nhắc, miễn là điều khoản không đổi."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Second conditional with 'were to'",
+      "explanation": "'If + subject + were to + verb' is a formal way to talk about unlikely future situations.",
+      "examples": [
+        {
+          "text": "If we were to agree, we would sign today.",
+          "meaning": "Nếu chúng ta đồng ý, chúng ta sẽ ký hôm nay."
+        },
+        {
+          "text": "If prices were to rise, we would change plans.",
+          "meaning": "Nếu giá tăng, chúng tôi sẽ đổi kế hoạch."
+        }
+      ]
+    },
+    {
+      "title": "Suppose / supposing",
+      "explanation": "Use 'suppose / supposing + past simple' to make a hypothetical suggestion.",
+      "examples": [
+        {
+          "text": "Suppose we met halfway?",
+          "meaning": "Giả sử chúng ta gặp nhau ở giữa thì sao?"
+        },
+        {
+          "text": "Supposing they refused, what then?",
+          "meaning": "Giả sử họ từ chối thì sao?"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'đàm phán'?",
+      "options": [
+        "negotiate",
+        "concession",
+        "counteroffer"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự nhượng bộ'?",
+      "options": [
+        "counteroffer",
+        "concession",
+        "deal"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'đề nghị đối ứng'?",
+      "options": [
+        "deal",
+        "bargain",
+        "counteroffer"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'thỏa thuận'?",
+      "options": [
+        "deal",
+        "bargain",
+        "terms"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'mặc cả'?",
+      "options": [
+        "terms",
+        "bargain",
+        "negotiate"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'điều khoản'?",
+      "options": [
+        "negotiate",
+        "concession",
+        "terms"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: If you ___ to increase the order, we could offer a discount.",
+      "options": [
+        "was",
+        "were",
+        "are"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: Suppose we ___ halfway, would you accept?",
+      "options": [
+        "meet",
+        "will meet",
+        "met"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: We'd accept, ___ long as the terms stay the same.",
+      "options": [
+        "as",
+        "so",
+        "than"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Both sides made concessions.' mean?",
+      "options": [
+        "Cả hai bên từ chối.",
+        "Cả hai bên đã nhượng bộ.",
+        "Cả hai bên cạnh tranh."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

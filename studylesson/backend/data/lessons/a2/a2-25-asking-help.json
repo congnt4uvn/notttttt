@@ -1,0 +1,57 @@
+{
+  "id": "a2-25-asking-help",
+  "level": "A2",
+  "order": 25,
+  "title": "Asking for Help",
+  "description": "Ask for help and offer help politely",
+  "vocabulary": [
+    { "word": "help", "phonetic": "/help/", "meaning": "giúp đỡ", "example": "Can you help me, please?" },
+    { "word": "favor", "phonetic": "/ˈfeɪvər/", "meaning": "việc nhờ vả", "example": "Can I ask you a favor?" },
+    { "word": "carry", "phonetic": "/ˈkæri/", "meaning": "mang, xách", "example": "Can I carry your bag?" },
+    { "word": "mind", "phonetic": "/maɪnd/", "meaning": "phiền, ngại", "example": "Do you mind closing the window?" },
+    { "word": "offer", "phonetic": "/ˈɒfər/", "meaning": "đề nghị giúp", "example": "She offered to help." },
+    { "word": "no problem", "phonetic": "/nəʊ ˈprɒbləm/", "meaning": "không sao đâu", "example": "No problem, I can do it." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "Excuse me, could you help me with this bag?" },
+    { "speaker": "B", "text": "Sure, no problem. Where do you want it?" },
+    { "speaker": "A", "text": "Would you mind putting it in the car?" },
+    { "speaker": "B", "text": "Not at all. Shall I carry the other one too?" }
+  ],
+  "sentences": [
+    { "text": "Could you help me, please?", "meaning": "Bạn giúp tôi được không?" },
+    { "text": "Would you mind closing the window?", "meaning": "Bạn có phiền đóng cửa sổ không?" },
+    { "text": "Shall I carry your bag?", "meaning": "Để tôi xách túi cho bạn nhé?" }
+  ],
+  "grammar": [
+    {
+      "title": "Could you / Would you mind + -ing",
+      "explanation": "Use 'Could you + verb?' and 'Would you mind + verb-ing?' to ask for help politely. To agree to 'Would you mind ...?' say 'Not at all.'",
+      "examples": [
+        { "text": "Could you open the door?", "meaning": "Bạn mở cửa giúp tôi được không?" },
+        { "text": "Would you mind helping me?", "meaning": "Bạn có phiền giúp tôi không?" }
+      ]
+    },
+    {
+      "title": "Offering help: Shall I / Can I / I'll",
+      "explanation": "Use 'Shall I ...?' or 'Can I ...?' to offer help. Use 'I'll ...' for a quick decision to help.",
+      "examples": [
+        { "text": "Shall I carry your bag?", "meaning": "Để tôi xách túi cho bạn nhé?" },
+        { "text": "I'll help you with that.", "meaning": "Tôi sẽ giúp bạn việc đó." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'giúp đỡ'?", "options": ["Help", "Carry", "Favor"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'việc nhờ vả'?", "options": ["Help", "Favor", "Offer"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'mang, xách'?", "options": ["Mind", "Offer", "Carry"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which phrase means 'không sao đâu'?", "options": ["No problem", "Excuse me", "Thank you"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct form: Would you mind ___ the window?", "options": ["close", "closing", "to close"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which sentence offers help?", "options": ["Open the door.", "I need help.", "Shall I carry your bag?"], "answer": 2 },
+    { "type": "multiple_choice", "question": "To agree to 'Would you mind opening the door?', you say:", "options": ["Not at all.", "Yes, I mind.", "I am sorry, no."], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which is the most polite request?", "options": ["Help me.", "Could you help me, please?", "You help me now."], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone says: 'Could you help me with this bag?' A good answer is:", "options": ["It is blue.", "I am ten.", "Sure, no problem."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'Shall I carry your bag?' mean?", "options": ["Để tôi xách túi cho bạn nhé?", "Bạn xách túi giúp tôi nhé?", "Túi của bạn nặng không?"], "answer": 0 }
+  ],
+  "pass_score": 70
+}

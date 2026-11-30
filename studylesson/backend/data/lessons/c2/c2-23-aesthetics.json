@@ -1,0 +1,210 @@
+{
+  "id": "c2-23-aesthetics",
+  "level": "C2",
+  "order": 23,
+  "title": "Aesthetics",
+  "description": "Discuss beauty, taste and the nature of art",
+  "vocabulary": [
+    {
+      "word": "aesthetic",
+      "phonetic": "/iːsˈθetɪk/",
+      "meaning": "thẩm mỹ",
+      "example": "An aesthetic judgment is subjective."
+    },
+    {
+      "word": "sublime",
+      "phonetic": "/səˈblaɪm/",
+      "meaning": "cao cả, hùng vĩ",
+      "example": "The mountains inspire a sense of the sublime."
+    },
+    {
+      "word": "subjective",
+      "phonetic": "/səbˈdʒektɪv/",
+      "meaning": "chủ quan",
+      "example": "Taste is subjective."
+    },
+    {
+      "word": "mimesis",
+      "phonetic": "/mɪˈmiːsɪs/",
+      "meaning": "sự mô phỏng",
+      "example": "Art as mimesis imitates reality."
+    },
+    {
+      "word": "kitsch",
+      "phonetic": "/kɪtʃ/",
+      "meaning": "đồ rẻ tiền, sến",
+      "example": "Kitsch is sentimental and cheap."
+    },
+    {
+      "word": "disinterested",
+      "phonetic": "/dɪsˈɪntrəstɪd/",
+      "meaning": "vô tư, không vụ lợi",
+      "example": "Aesthetic appreciation is disinterested."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "Whether beauty resides in the object or the observer is a question that has long divided philosophers."
+    },
+    {
+      "speaker": "B",
+      "text": "Were aesthetic judgments purely subjective, debate about art would be pointless."
+    },
+    {
+      "speaker": "A",
+      "text": "What Kant termed the sublime is an experience that exceeds comprehension."
+    },
+    {
+      "speaker": "B",
+      "text": "So pervasive is kitsch that distinguishing it from art is increasingly difficult."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "Whether beauty resides in the object or the observer has long divided philosophers.",
+      "meaning": "Việc cái đẹp nằm ở đối tượng hay người quan sát từ lâu đã chia rẽ các triết gia."
+    },
+    {
+      "text": "Were aesthetic judgments purely subjective, debate about art would be pointless.",
+      "meaning": "Nếu phán đoán thẩm mỹ hoàn toàn chủ quan, tranh luận về nghệ thuật sẽ vô nghĩa."
+    },
+    {
+      "text": "So pervasive is kitsch that distinguishing it from art is difficult.",
+      "meaning": "Đồ sến phổ biến đến mức khó phân biệt với nghệ thuật."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Whether-clauses as subjects",
+      "explanation": "A 'whether' clause can be the subject: Whether beauty is objective remains unresolved.",
+      "examples": [
+        {
+          "text": "Whether it works is unclear.",
+          "meaning": "Việc nó có hiệu quả hay không còn chưa rõ."
+        },
+        {
+          "text": "Whether art needs a purpose is debated.",
+          "meaning": "Việc nghệ thuật có cần mục đích hay không còn tranh luận."
+        }
+      ]
+    },
+    {
+      "title": "Were + purely + adjective",
+      "explanation": "Formal hypothetical: Were it purely subjective, ...",
+      "examples": [
+        {
+          "text": "Were taste purely personal, critics would be useless.",
+          "meaning": "Nếu thị hiếu hoàn toàn cá nhân, nhà phê bình sẽ vô dụng."
+        },
+        {
+          "text": "Were beauty objective, we would agree.",
+          "meaning": "Nếu cái đẹp khách quan, chúng ta sẽ đồng ý."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'thẩm mỹ'?",
+      "options": [
+        "aesthetic",
+        "sublime",
+        "subjective"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'cao cả, hùng vĩ'?",
+      "options": [
+        "subjective",
+        "sublime",
+        "mimesis"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'chủ quan'?",
+      "options": [
+        "mimesis",
+        "kitsch",
+        "subjective"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự mô phỏng'?",
+      "options": [
+        "mimesis",
+        "kitsch",
+        "disinterested"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'đồ rẻ tiền, sến'?",
+      "options": [
+        "disinterested",
+        "kitsch",
+        "aesthetic"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'vô tư, không vụ lợi'?",
+      "options": [
+        "aesthetic",
+        "sublime",
+        "disinterested"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: ___ it works is unclear.",
+      "options": [
+        "If",
+        "Whether",
+        "That if"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: ___ taste purely personal, critics would be useless.",
+      "options": [
+        "Was",
+        "Had",
+        "Were"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: So pervasive ___ kitsch that it is hard to distinguish.",
+      "options": [
+        "is",
+        "kitsch is",
+        "does"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Taste is subjective.' mean?",
+      "options": [
+        "Thị hiếu mang tính khách quan.",
+        "Thị hiếu mang tính chủ quan.",
+        "Thị hiếu không tồn tại."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

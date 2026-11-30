@@ -1,0 +1,210 @@
+{
+  "id": "c2-42-proverbs-idioms",
+  "level": "C2",
+  "order": 42,
+  "title": "Proverbs and Idiomatic Wisdom",
+  "description": "Understand and use proverbs and idioms with nuance",
+  "vocabulary": [
+    {
+      "word": "proverb",
+      "phonetic": "/ˈprɒvɜːb/",
+      "meaning": "tục ngữ",
+      "example": "A proverb distills wisdom."
+    },
+    {
+      "word": "a double-edged sword",
+      "phonetic": "/ə ˌdʌbl edʒd ˈsɔːd/",
+      "meaning": "con dao hai lưỡi",
+      "example": "Fame is a double-edged sword."
+    },
+    {
+      "word": "a red herring",
+      "phonetic": "/ə red ˈherɪŋ/",
+      "meaning": "mồi nhử đánh lạc hướng",
+      "example": "The clue was a red herring."
+    },
+    {
+      "word": "the elephant in the room",
+      "phonetic": "/ði ˈelɪfənt ɪn ðə ruːm/",
+      "meaning": "vấn đề lớn mà ai cũng tránh nói",
+      "example": "Debt is the elephant in the room."
+    },
+    {
+      "word": "burn the midnight oil",
+      "phonetic": "/bɜːn ðə ˈmɪdnaɪt ɔɪl/",
+      "meaning": "thức khuya làm việc",
+      "example": "He burned the midnight oil."
+    },
+    {
+      "word": "a Pyrrhic victory",
+      "phonetic": "/ə ˈpɪrɪk ˈvɪktəri/",
+      "meaning": "chiến thắng phải trả giá đắt",
+      "example": "It was a Pyrrhic victory."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "The merger, though lucrative, proved a Pyrrhic victory."
+    },
+    {
+      "speaker": "B",
+      "text": "No one dared mention the elephant in the room: the company's mounting debt."
+    },
+    {
+      "speaker": "A",
+      "text": "What at first seemed a clue turned out to be nothing more than a red herring."
+    },
+    {
+      "speaker": "B",
+      "text": "Fame, as many discover, is a double-edged sword."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "The merger, though lucrative, proved a Pyrrhic victory.",
+      "meaning": "Thương vụ sáp nhập tuy sinh lời nhưng hóa ra là chiến thắng phải trả giá đắt."
+    },
+    {
+      "text": "No one dared mention the elephant in the room.",
+      "meaning": "Không ai dám nhắc đến vấn đề lớn mà ai cũng tránh."
+    },
+    {
+      "text": "Fame, as many discover, is a double-edged sword.",
+      "meaning": "Danh tiếng, như nhiều người nhận ra, là con dao hai lưỡi."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Idioms: fixed phrases",
+      "explanation": "Idioms are fixed expressions with a meaning different from the literal words. Do not change the words.",
+      "examples": [
+        {
+          "text": "It's a red herring.",
+          "meaning": "Đó là mồi nhử đánh lạc hướng."
+        },
+        {
+          "text": "He burned the midnight oil.",
+          "meaning": "Anh ấy thức khuya làm việc."
+        }
+      ]
+    },
+    {
+      "title": "Idiom with parenthetical phrases",
+      "explanation": "Native speakers insert comments: 'as many discover', 'or so it seems'.",
+      "examples": [
+        {
+          "text": "Fame, as many discover, is costly.",
+          "meaning": "Danh tiếng, như nhiều người nhận ra, rất đắt giá."
+        },
+        {
+          "text": "It was, or so it seemed, a triumph.",
+          "meaning": "Nó là một thành công, hoặc có vẻ là vậy."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'tục ngữ'?",
+      "options": [
+        "proverb",
+        "a double-edged sword",
+        "a red herring"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'con dao hai lưỡi'?",
+      "options": [
+        "a red herring",
+        "a double-edged sword",
+        "the elephant in the room"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'mồi nhử đánh lạc hướng'?",
+      "options": [
+        "the elephant in the room",
+        "burn the midnight oil",
+        "a red herring"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'vấn đề lớn mà ai cũng tránh nói'?",
+      "options": [
+        "the elephant in the room",
+        "burn the midnight oil",
+        "a Pyrrhic victory"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'thức khuya làm việc'?",
+      "options": [
+        "a Pyrrhic victory",
+        "burn the midnight oil",
+        "proverb"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'chiến thắng phải trả giá đắt'?",
+      "options": [
+        "proverb",
+        "a double-edged sword",
+        "a Pyrrhic victory"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "'A Pyrrhic victory' means a victory that:",
+      "options": [
+        "is easy",
+        "costs too much",
+        "is deserved"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "'The elephant in the room' means a problem that is:",
+      "options": [
+        "very big animal",
+        "easy to solve",
+        "obvious but avoided"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "'A red herring' is something that:",
+      "options": [
+        "distracts from the truth",
+        "is delicious",
+        "is expensive"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Fame is a double-edged sword.' mean?",
+      "options": [
+        "Danh tiếng luôn có lợi.",
+        "Danh tiếng có cả mặt lợi và mặt hại.",
+        "Danh tiếng luôn có hại."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

@@ -1,0 +1,57 @@
+{
+  "id": "a1-35-kitchen",
+  "level": "A1",
+  "order": 35,
+  "title": "In the Kitchen",
+  "description": "Name things in the kitchen",
+  "vocabulary": [
+    { "word": "fridge", "phonetic": "/frɪdʒ/", "meaning": "tủ lạnh", "example": "The milk is in the fridge." },
+    { "word": "cup", "phonetic": "/kʌp/", "meaning": "cái tách", "example": "I have a cup of tea." },
+    { "word": "plate", "phonetic": "/pleɪt/", "meaning": "cái đĩa", "example": "Put the food on the plate." },
+    { "word": "spoon", "phonetic": "/spuːn/", "meaning": "cái muỗng", "example": "Use a spoon for soup." },
+    { "word": "knife", "phonetic": "/naɪf/", "meaning": "con dao", "example": "Be careful with the knife." },
+    { "word": "cook", "phonetic": "/kʊk/", "meaning": "nấu ăn", "example": "My mother cooks dinner." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "Where is the milk?" },
+    { "speaker": "B", "text": "It is in the fridge." },
+    { "speaker": "A", "text": "Where are the plates?" },
+    { "speaker": "B", "text": "They are on the table." }
+  ],
+  "sentences": [
+    { "text": "The milk is in the fridge.", "meaning": "Sữa ở trong tủ lạnh." },
+    { "text": "The plates are on the table.", "meaning": "Những cái đĩa ở trên bàn." },
+    { "text": "My mother cooks dinner.", "meaning": "Mẹ tôi nấu bữa tối." }
+  ],
+  "grammar": [
+    {
+      "title": "It is / They are",
+      "explanation": "Use 'it is' for one thing and 'they are' for many things.",
+      "examples": [
+        { "text": "It is a spoon.", "meaning": "Đó là một cái muỗng." },
+        { "text": "They are cups.", "meaning": "Đó là những cái tách." }
+      ]
+    },
+    {
+      "title": "Present simple with he / she: add -s",
+      "explanation": "With he / she / it add -s to the verb: cook → cooks, eat → eats.",
+      "examples": [
+        { "text": "She cooks rice.", "meaning": "Cô ấy nấu cơm." },
+        { "text": "He eats an egg.", "meaning": "Anh ấy ăn một quả trứng." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'tủ lạnh'?", "options": ["Fridge", "Cup", "Plate"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'cái tách'?", "options": ["Plate", "Cup", "Spoon"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'cái đĩa'?", "options": ["Cup", "Spoon", "Plate"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'cái muỗng'?", "options": ["Spoon", "Knife", "Plate"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'con dao'?", "options": ["Spoon", "Knife", "Cup"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct word: It ___ a spoon.", "options": ["are", "am", "is"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct word: They ___ cups.", "options": ["are", "is", "am"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct word: She ___ rice.", "options": ["cook", "cooks", "cooking"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'Where is the milk?' The best answer is:", "options": ["It is blue.", "I am ten.", "It is in the fridge."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'My mother cooks dinner.' mean?", "options": ["Mẹ tôi nấu bữa tối.", "Mẹ tôi ăn bữa tối.", "Mẹ tôi mua bữa tối."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

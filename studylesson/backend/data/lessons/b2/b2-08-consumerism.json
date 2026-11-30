@@ -1,0 +1,57 @@
+{
+  "id": "b2-08-consumerism",
+  "level": "B2",
+  "order": 8,
+  "title": "Consumerism and the Economy",
+  "description": "Discuss spending, advertising and economic trends with advanced relative clauses",
+  "vocabulary": [
+    { "word": "consumer", "phonetic": "/kənˈsjuːmə/", "meaning": "người tiêu dùng", "example": "Consumers are spending more online." },
+    { "word": "advertising", "phonetic": "/ˈædvətaɪzɪŋ/", "meaning": "quảng cáo", "example": "Advertising influences our choices." },
+    { "word": "inflation", "phonetic": "/ɪnˈfleɪʃn/", "meaning": "lạm phát", "example": "Inflation makes goods more expensive." },
+    { "word": "brand", "phonetic": "/brænd/", "meaning": "thương hiệu", "example": "She only buys famous brands." },
+    { "word": "impulse buying", "phonetic": "/ˈɪmpʌls ˈbaɪɪŋ/", "meaning": "mua sắm bốc đồng", "example": "Impulse buying wastes money." },
+    { "word": "recession", "phonetic": "/rɪˈseʃn/", "meaning": "suy thoái kinh tế", "example": "The country is in recession." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "The brand to which most people are loyal is not always the best." },
+    { "speaker": "B", "text": "Exactly. Consumers, whose choices are strongly influenced by advertising, often overspend." },
+    { "speaker": "A", "text": "Inflation, which has been rising, makes it worse." },
+    { "speaker": "B", "text": "That is why impulse buying, about which experts are worried, is a growing problem." }
+  ],
+  "sentences": [
+    { "text": "The brand to which most people are loyal is not always the best.", "meaning": "Thương hiệu mà đa số mọi người trung thành chưa chắc là tốt nhất." },
+    { "text": "Consumers, whose choices are influenced by advertising, often overspend.", "meaning": "Người tiêu dùng, những người bị quảng cáo ảnh hưởng, thường chi tiêu quá mức." },
+    { "text": "Inflation, which has been rising, makes goods more expensive.", "meaning": "Lạm phát, đang tăng, khiến hàng hóa đắt hơn." }
+  ],
+  "grammar": [
+    {
+      "title": "Relative clauses with prepositions: to which, about which, in which",
+      "explanation": "In formal English, put the preposition before 'which' / 'whom': the company for which she works. In informal English the preposition goes at the end: the company which she works for.\nTrong văn trang trọng, giới từ đứng trước which / whom.",
+      "examples": [
+        { "text": "The company for which she works is global.", "meaning": "Công ty mà cô ấy làm việc là công ty toàn cầu." },
+        { "text": "The person to whom I spoke was helpful.", "meaning": "Người mà tôi đã nói chuyện rất nhiệt tình." }
+      ]
+    },
+    {
+      "title": "Whose in relative clauses",
+      "explanation": "'Whose' shows possession and can be used for people and things.",
+      "examples": [
+        { "text": "A consumer whose income is low must save.", "meaning": "Người tiêu dùng có thu nhập thấp phải tiết kiệm." },
+        { "text": "A country whose economy is weak suffers.", "meaning": "Một đất nước có nền kinh tế yếu sẽ chịu thiệt." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'người tiêu dùng'?", "options": ["Consumer", "Brand", "Inflation"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'lạm phát'?", "options": ["Recession", "Inflation", "Advertising"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'thương hiệu'?", "options": ["Consumer", "Recession", "Brand"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'suy thoái kinh tế'?", "options": ["Recession", "Inflation", "Brand"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct form: The company for ___ she works is global.", "options": ["who", "which", "whose"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct form: The person to ___ I spoke was helpful.", "options": ["who", "which", "whom"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct form: A consumer ___ income is low must save.", "options": ["whose", "who", "that"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which sentence is more formal?", "options": ["The company which she works for is global.", "The company for which she works is global.", "The company she works for is global."], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone says: 'Impulse buying is a problem.' A good reply is:", "options": ["It is blue.", "I am ten.", "Yes, it is something about which experts are worried."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'Inflation makes goods more expensive.' mean?", "options": ["Lạm phát khiến hàng hóa đắt hơn.", "Lạm phát khiến hàng hóa rẻ hơn.", "Lạm phát không ảnh hưởng đến giá."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

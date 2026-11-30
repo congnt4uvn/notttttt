@@ -1,0 +1,210 @@
+{
+  "id": "c2-21-cognitive-science",
+  "level": "C2",
+  "order": 21,
+  "title": "Cognitive Science",
+  "description": "Discuss mind, perception and mental models",
+  "vocabulary": [
+    {
+      "word": "cognition",
+      "phonetic": "/kɒɡˈnɪʃn/",
+      "meaning": "nhận thức",
+      "example": "Cognition involves perception."
+    },
+    {
+      "word": "schema",
+      "phonetic": "/ˈskiːmə/",
+      "meaning": "lược đồ nhận thức",
+      "example": "A schema organizes knowledge."
+    },
+    {
+      "word": "heuristic",
+      "phonetic": "/hjʊˈrɪstɪk/",
+      "meaning": "đường tắt tư duy",
+      "example": "Heuristics speed up decisions."
+    },
+    {
+      "word": "working memory",
+      "phonetic": "/ˈwɜːkɪŋ ˈmeməri/",
+      "meaning": "trí nhớ làm việc",
+      "example": "Working memory is limited."
+    },
+    {
+      "word": "embodied",
+      "phonetic": "/ɪmˈbɒdid/",
+      "meaning": "gắn với cơ thể",
+      "example": "Cognition is embodied."
+    },
+    {
+      "word": "perception",
+      "phonetic": "/pəˈsepʃn/",
+      "meaning": "tri giác",
+      "example": "Perception is selective."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "What cognitive scientists have shown is that perception is an active construction."
+    },
+    {
+      "speaker": "B",
+      "text": "Were working memory unlimited, learning would be effortless."
+    },
+    {
+      "speaker": "A",
+      "text": "Not only do schemas organize knowledge, but they also shape what we notice."
+    },
+    {
+      "speaker": "B",
+      "text": "So reliant on heuristics are we that systematic errors are almost inevitable."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "Perception is an active construction.",
+      "meaning": "Tri giác là một sự kiến tạo chủ động."
+    },
+    {
+      "text": "Not only do schemas organize knowledge, but they also shape what we notice.",
+      "meaning": "Lược đồ không chỉ tổ chức tri thức mà còn định hình điều chúng ta chú ý."
+    },
+    {
+      "text": "So reliant on heuristics are we that systematic errors are inevitable.",
+      "meaning": "Chúng ta dựa vào đường tắt tư duy đến mức lỗi hệ thống gần như không thể tránh."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Not only do / does (inversion)",
+      "explanation": "Not only + do/does/did + subject + verb, but also ...",
+      "examples": [
+        {
+          "text": "Not only does it work, but it is cheap.",
+          "meaning": "Nó không chỉ hoạt động mà còn rẻ."
+        },
+        {
+          "text": "Not only did she win, but she broke a record.",
+          "meaning": "Cô ấy không chỉ thắng mà còn phá kỷ lục."
+        }
+      ]
+    },
+    {
+      "title": "So + adjective + be we that ...",
+      "explanation": "So reliant are we on X that ...",
+      "examples": [
+        {
+          "text": "So dependent are we that we can't stop.",
+          "meaning": "Chúng ta phụ thuộc đến mức không thể dừng."
+        },
+        {
+          "text": "So limited is memory that we forget quickly.",
+          "meaning": "Trí nhớ hạn chế đến mức ta quên nhanh."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'nhận thức'?",
+      "options": [
+        "cognition",
+        "schema",
+        "heuristic"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'lược đồ nhận thức'?",
+      "options": [
+        "heuristic",
+        "schema",
+        "working memory"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'đường tắt tư duy'?",
+      "options": [
+        "working memory",
+        "embodied",
+        "heuristic"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'trí nhớ làm việc'?",
+      "options": [
+        "working memory",
+        "embodied",
+        "perception"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'gắn với cơ thể'?",
+      "options": [
+        "perception",
+        "embodied",
+        "cognition"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'tri giác'?",
+      "options": [
+        "cognition",
+        "schema",
+        "perception"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: Not only ___ it work, but it is cheap.",
+      "options": [
+        "it does",
+        "does",
+        "is"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: So limited ___ memory that we forget quickly.",
+      "options": [
+        "memory is",
+        "does",
+        "is"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: ___ working memory unlimited, learning would be effortless.",
+      "options": [
+        "Were",
+        "Was",
+        "Had"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Perception is selective.' mean?",
+      "options": [
+        "Tri giác ghi lại mọi thứ.",
+        "Tri giác có tính chọn lọc.",
+        "Tri giác không tồn tại."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

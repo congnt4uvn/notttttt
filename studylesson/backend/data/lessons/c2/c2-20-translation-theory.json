@@ -1,0 +1,210 @@
+{
+  "id": "c2-20-translation-theory",
+  "level": "C2",
+  "order": 20,
+  "title": "Translation Theory",
+  "description": "Discuss equivalence, domestication and foreignization",
+  "vocabulary": [
+    {
+      "word": "equivalence",
+      "phonetic": "/ɪˈkwɪvələns/",
+      "meaning": "sự tương đương",
+      "example": "Perfect equivalence is rare."
+    },
+    {
+      "word": "domestication",
+      "phonetic": "/dəˌmestɪˈkeɪʃn/",
+      "meaning": "bản địa hóa",
+      "example": "Domestication makes the text familiar."
+    },
+    {
+      "word": "foreignization",
+      "phonetic": "/ˌfɒrənaɪˈzeɪʃn/",
+      "meaning": "giữ nét ngoại lai",
+      "example": "Foreignization preserves cultural difference."
+    },
+    {
+      "word": "source text",
+      "phonetic": "/sɔːs tekst/",
+      "meaning": "văn bản nguồn",
+      "example": "Stay faithful to the source text."
+    },
+    {
+      "word": "target audience",
+      "phonetic": "/ˈtɑːɡɪt ˈɔːdiəns/",
+      "meaning": "đối tượng đích",
+      "example": "Consider the target audience."
+    },
+    {
+      "word": "untranslatable",
+      "phonetic": "/ˌʌntrænzˈleɪtəbl/",
+      "meaning": "không dịch được",
+      "example": "Puns are often untranslatable."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "Seldom does perfect equivalence exist between two languages."
+    },
+    {
+      "speaker": "B",
+      "text": "What foreignization preserves is the cultural otherness of the source text."
+    },
+    {
+      "speaker": "A",
+      "text": "Were translators to domesticate everything, readers would never encounter difference."
+    },
+    {
+      "speaker": "B",
+      "text": "So embedded in culture is humor that some jokes are effectively untranslatable."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "Seldom does perfect equivalence exist between two languages.",
+      "meaning": "Hiếm khi có sự tương đương hoàn hảo giữa hai ngôn ngữ."
+    },
+    {
+      "text": "What foreignization preserves is the cultural otherness of the source text.",
+      "meaning": "Điều giữ nét ngoại lai bảo tồn là sự khác biệt văn hóa của văn bản nguồn."
+    },
+    {
+      "text": "Were translators to domesticate everything, readers would never encounter difference.",
+      "meaning": "Nếu dịch giả bản địa hóa mọi thứ, độc giả sẽ không bao giờ gặp sự khác biệt."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Seldom / rarely + inversion",
+      "explanation": "Use auxiliary + subject after Seldom / Rarely.",
+      "examples": [
+        {
+          "text": "Rarely does it work.",
+          "meaning": "Hiếm khi nó hiệu quả."
+        },
+        {
+          "text": "Seldom is it simple.",
+          "meaning": "Hiếm khi nó đơn giản."
+        }
+      ]
+    },
+    {
+      "title": "Were + to-infinitive",
+      "explanation": "Formal hypothetical: Were we to translate literally, meaning would be lost.",
+      "examples": [
+        {
+          "text": "Were we to translate it literally, meaning would be lost.",
+          "meaning": "Nếu chúng ta dịch sát nghĩa, ý nghĩa sẽ mất."
+        },
+        {
+          "text": "Were it possible, I would.",
+          "meaning": "Nếu có thể, tôi sẽ làm."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự tương đương'?",
+      "options": [
+        "equivalence",
+        "domestication",
+        "foreignization"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'bản địa hóa'?",
+      "options": [
+        "foreignization",
+        "domestication",
+        "source text"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'giữ nét ngoại lai'?",
+      "options": [
+        "source text",
+        "target audience",
+        "foreignization"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'văn bản nguồn'?",
+      "options": [
+        "source text",
+        "target audience",
+        "untranslatable"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'đối tượng đích'?",
+      "options": [
+        "untranslatable",
+        "target audience",
+        "equivalence"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'không dịch được'?",
+      "options": [
+        "equivalence",
+        "domestication",
+        "untranslatable"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: Seldom ___ perfect equivalence exist.",
+      "options": [
+        "perfect equivalence does",
+        "does",
+        "is"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: ___ we to translate literally, meaning would be lost.",
+      "options": [
+        "Was",
+        "Had",
+        "Were"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: What foreignization preserves ___ cultural otherness.",
+      "options": [
+        "is",
+        "are",
+        "be"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Puns are often untranslatable.' mean?",
+      "options": [
+        "Chơi chữ luôn dịch được.",
+        "Chơi chữ thường không dịch được.",
+        "Chơi chữ không tồn tại."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

@@ -1,0 +1,210 @@
+{
+  "id": "b2-11-mental-health",
+  "level": "B2",
+  "order": 11,
+  "title": "Mental Health",
+  "description": "Talk about wellbeing, stress and getting support",
+  "vocabulary": [
+    {
+      "word": "wellbeing",
+      "phonetic": "/ˈwelbiːɪŋ/",
+      "meaning": "sức khỏe tinh thần, sự an lạc",
+      "example": "Exercise improves wellbeing."
+    },
+    {
+      "word": "anxiety",
+      "phonetic": "/æŋˈzaɪəti/",
+      "meaning": "chứng lo âu",
+      "example": "She suffers from anxiety."
+    },
+    {
+      "word": "therapy",
+      "phonetic": "/ˈθerəpi/",
+      "meaning": "liệu pháp",
+      "example": "He went to therapy."
+    },
+    {
+      "word": "cope",
+      "phonetic": "/kəʊp/",
+      "meaning": "đối phó",
+      "example": "How do you cope with stress?"
+    },
+    {
+      "word": "burnout",
+      "phonetic": "/ˈbɜːnaʊt/",
+      "meaning": "kiệt sức vì làm việc",
+      "example": "Many workers experience burnout."
+    },
+    {
+      "word": "seek help",
+      "phonetic": "/siːk help/",
+      "meaning": "tìm kiếm sự giúp đỡ",
+      "example": "Don't be afraid to seek help."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "I've been feeling overwhelmed lately. I wish I could relax more."
+    },
+    {
+      "speaker": "B",
+      "text": "You ought to talk to someone. Seeking help is nothing to be ashamed of."
+    },
+    {
+      "speaker": "A",
+      "text": "If I had sought help earlier, I wouldn't have reached burnout."
+    },
+    {
+      "speaker": "B",
+      "text": "It's never too late. Many people find that therapy helps them cope."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "I wish I could relax more.",
+      "meaning": "Ước gì tôi có thể thư giãn hơn."
+    },
+    {
+      "text": "If I had sought help earlier, I wouldn't have reached burnout.",
+      "meaning": "Nếu tôi đã tìm sự giúp đỡ sớm hơn, tôi đã không bị kiệt sức."
+    },
+    {
+      "text": "Seeking help is nothing to be ashamed of.",
+      "meaning": "Tìm sự giúp đỡ không có gì đáng xấu hổ."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Wish + past simple / would",
+      "explanation": "Use 'wish + past simple' for present regrets and 'wish + would' for things that annoy you.",
+      "examples": [
+        {
+          "text": "I wish I had more free time.",
+          "meaning": "Ước gì tôi có nhiều thời gian rảnh hơn."
+        },
+        {
+          "text": "I wish he would listen.",
+          "meaning": "Ước gì anh ấy chịu lắng nghe."
+        }
+      ]
+    },
+    {
+      "title": "Gerund as subject",
+      "explanation": "An -ing form can be the subject of a sentence.",
+      "examples": [
+        {
+          "text": "Sleeping well is essential.",
+          "meaning": "Ngủ ngon là điều thiết yếu."
+        },
+        {
+          "text": "Talking to friends helps.",
+          "meaning": "Nói chuyện với bạn bè có ích."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sức khỏe tinh thần, sự an lạc'?",
+      "options": [
+        "wellbeing",
+        "anxiety",
+        "therapy"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'chứng lo âu'?",
+      "options": [
+        "therapy",
+        "anxiety",
+        "cope"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'liệu pháp'?",
+      "options": [
+        "cope",
+        "burnout",
+        "therapy"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'đối phó'?",
+      "options": [
+        "cope",
+        "burnout",
+        "seek help"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'kiệt sức vì làm việc'?",
+      "options": [
+        "seek help",
+        "burnout",
+        "wellbeing"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'tìm kiếm sự giúp đỡ'?",
+      "options": [
+        "wellbeing",
+        "anxiety",
+        "seek help"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: I wish I ___ more free time.",
+      "options": [
+        "have",
+        "had",
+        "would have"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: I wish he ___ listen.",
+      "options": [
+        "will",
+        "is",
+        "would"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: ___ well is essential.",
+      "options": [
+        "Sleeping",
+        "Sleep to",
+        "To sleeping"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Seeking help is nothing to be ashamed of.' mean?",
+      "options": [
+        "Tìm sự giúp đỡ là điều đáng xấu hổ.",
+        "Tìm sự giúp đỡ không có gì đáng xấu hổ.",
+        "Không ai cần giúp đỡ."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

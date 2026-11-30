@@ -1,0 +1,57 @@
+{
+  "id": "a1-30-simple-directions",
+  "level": "A1",
+  "order": 30,
+  "title": "Simple Directions",
+  "description": "Ask for and give simple directions",
+  "vocabulary": [
+    { "word": "left", "phonetic": "/left/", "meaning": "bên trái", "example": "Turn left." },
+    { "word": "right", "phonetic": "/raɪt/", "meaning": "bên phải", "example": "Turn right." },
+    { "word": "straight", "phonetic": "/streɪt/", "meaning": "thẳng", "example": "Go straight." },
+    { "word": "street", "phonetic": "/striːt/", "meaning": "con đường", "example": "This street is long." },
+    { "word": "far", "phonetic": "/fɑːr/", "meaning": "xa", "example": "Is it far?" },
+    { "word": "near", "phonetic": "/nɪər/", "meaning": "gần", "example": "It is near the bank." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "Excuse me, where is the station?" },
+    { "speaker": "B", "text": "Go straight. Then turn left." },
+    { "speaker": "A", "text": "Is it far?" },
+    { "speaker": "B", "text": "No, it is near. Thank you!" }
+  ],
+  "sentences": [
+    { "text": "Go straight.", "meaning": "Đi thẳng." },
+    { "text": "Turn left at the bank.", "meaning": "Rẽ trái ở ngân hàng." },
+    { "text": "The station is not far.", "meaning": "Nhà ga không xa." }
+  ],
+  "grammar": [
+    {
+      "title": "Directions with imperatives",
+      "explanation": "Use the base verb to tell someone where to go: go, turn, cross.",
+      "examples": [
+        { "text": "Turn right.", "meaning": "Rẽ phải." },
+        { "text": "Go straight for two minutes.", "meaning": "Đi thẳng hai phút." }
+      ]
+    },
+    {
+      "title": "Where is ...? / Excuse me",
+      "explanation": "Use 'Excuse me' to get someone's attention politely, then ask 'Where is ...?'.",
+      "examples": [
+        { "text": "Excuse me, where is the bank?", "meaning": "Xin lỗi, ngân hàng ở đâu?" },
+        { "text": "Excuse me, is it far?", "meaning": "Xin lỗi, nó có xa không?" }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'bên trái'?", "options": ["Left", "Right", "Straight"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'bên phải'?", "options": ["Left", "Right", "Near"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'thẳng'?", "options": ["Far", "Near", "Straight"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'xa'?", "options": ["Far", "Near", "Street"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'gần'?", "options": ["Far", "Near", "Left"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which phrase gets someone's attention politely?", "options": ["Hey you", "Go away", "Excuse me"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct word: ___ straight, then turn left.", "options": ["Go", "Going", "Goes"], "answer": 0 },
+    { "type": "multiple_choice", "question": "'Turn right' means:", "options": ["Rẽ trái", "Rẽ phải", "Đi thẳng"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'Where is the station?' The best answer is:", "options": ["It is blue.", "I am ten.", "Go straight, then turn left."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'The station is not far.' mean?", "options": ["Nhà ga không xa.", "Nhà ga rất xa.", "Nhà ga đã đóng."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

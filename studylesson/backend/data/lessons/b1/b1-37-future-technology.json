@@ -1,0 +1,57 @@
+{
+  "id": "b1-37-future-technology",
+  "level": "B1",
+  "order": 37,
+  "title": "Future Technology",
+  "description": "Make predictions about technology and the future",
+  "vocabulary": [
+    { "word": "robot", "phonetic": "/ˈrəʊbɒt/", "meaning": "người máy", "example": "Robots can do dangerous jobs." },
+    { "word": "artificial intelligence", "phonetic": "/ˌɑːtɪfɪʃl ɪnˈtelɪdʒəns/", "meaning": "trí tuệ nhân tạo", "example": "Artificial intelligence is developing fast." },
+    { "word": "invention", "phonetic": "/ɪnˈvenʃn/", "meaning": "phát minh", "example": "The phone is a great invention." },
+    { "word": "electric car", "phonetic": "/ɪˈlektrɪk kɑː/", "meaning": "xe điện", "example": "More people will drive electric cars." },
+    { "word": "likely", "phonetic": "/ˈlaɪkli/", "meaning": "có khả năng", "example": "It is likely to happen." },
+    { "word": "predict", "phonetic": "/prɪˈdɪkt/", "meaning": "dự đoán", "example": "Experts predict big changes." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "Do you think robots will replace teachers?" },
+    { "speaker": "B", "text": "I don't think so. They are unlikely to replace them completely." },
+    { "speaker": "A", "text": "But they are likely to help with many tasks." },
+    { "speaker": "B", "text": "Yes. By 2040, most people will probably be using electric cars as well." }
+  ],
+  "sentences": [
+    { "text": "Robots are unlikely to replace teachers completely.", "meaning": "Robot khó có thể thay thế hoàn toàn giáo viên." },
+    { "text": "Electric cars are likely to become more popular.", "meaning": "Xe điện có khả năng trở nên phổ biến hơn." },
+    { "text": "By 2040, most people will probably be using electric cars.", "meaning": "Đến năm 2040, hầu hết mọi người có lẽ sẽ dùng xe điện." }
+  ],
+  "grammar": [
+    {
+      "title": "Be likely / unlikely to + verb",
+      "explanation": "Use 'be likely to + verb' for something that will probably happen and 'be unlikely to + verb' for something that probably will not.\nDùng 'likely / unlikely to' để dự đoán khả năng.",
+      "examples": [
+        { "text": "It is likely to rain tomorrow.", "meaning": "Ngày mai có khả năng mưa." },
+        { "text": "He is unlikely to arrive on time.", "meaning": "Anh ấy khó có thể đến đúng giờ." }
+      ]
+    },
+    {
+      "title": "Future continuous: will be + verb-ing",
+      "explanation": "Use 'will be + -ing' for an action that will be in progress at a time in the future.",
+      "examples": [
+        { "text": "This time next year, I will be working abroad.", "meaning": "Giờ này năm sau, tôi sẽ đang làm việc ở nước ngoài." },
+        { "text": "In 2040, many people will be driving electric cars.", "meaning": "Năm 2040, nhiều người sẽ đang lái xe điện." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'người máy'?", "options": ["Robot", "Invention", "Predict"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which phrase means 'trí tuệ nhân tạo'?", "options": ["Electric car", "Artificial intelligence", "Invention"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'phát minh'?", "options": ["Robot", "Predict", "Invention"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'dự đoán'?", "options": ["Predict", "Likely", "Invention"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'có khả năng'?", "options": ["Predict", "Likely", "Robot"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct form: It is likely ___ rain tomorrow.", "options": ["rain", "raining", "to rain"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct form: He is ___ to arrive on time. (probably not)", "options": ["unlikely", "likely", "unlikelier"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct form: This time next year, I will ___ working abroad.", "options": ["am", "be", "been"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'Do you think robots will replace teachers?' A good answer is:", "options": ["It is blue.", "I am ten.", "I don't think so. They are unlikely to replace them completely."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'Electric cars are likely to become more popular.' mean?", "options": ["Xe điện có khả năng trở nên phổ biến hơn.", "Xe điện sẽ không bao giờ phổ biến.", "Xe điện đã rất phổ biến."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

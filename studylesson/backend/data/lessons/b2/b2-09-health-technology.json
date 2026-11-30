@@ -1,0 +1,57 @@
+{
+  "id": "b2-09-health-technology",
+  "level": "B2",
+  "order": 9,
+  "title": "Health and Technology",
+  "description": "Discuss medical advances and use participle clauses",
+  "vocabulary": [
+    { "word": "diagnosis", "phonetic": "/ˌdaɪəɡˈnəʊsɪs/", "meaning": "chẩn đoán", "example": "Early diagnosis saves lives." },
+    { "word": "treatment", "phonetic": "/ˈtriːtmənt/", "meaning": "điều trị", "example": "The treatment was successful." },
+    { "word": "wearable", "phonetic": "/ˈweərəbl/", "meaning": "thiết bị đeo được", "example": "Wearables track your heart rate." },
+    { "word": "vaccine", "phonetic": "/ˈvæksiːn/", "meaning": "vắc-xin", "example": "A vaccine was developed quickly." },
+    { "word": "remote", "phonetic": "/rɪˈməʊt/", "meaning": "từ xa", "example": "Remote consultations are common." },
+    { "word": "breakthrough", "phonetic": "/ˈbreɪkθruː/", "meaning": "bước đột phá", "example": "It was a major breakthrough." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "Having tracked my heart rate for a month, I noticed a problem." },
+    { "speaker": "B", "text": "Worried by the data, did you see a doctor?" },
+    { "speaker": "A", "text": "Yes. Using a remote consultation, I got a diagnosis the same day." },
+    { "speaker": "B", "text": "Technology is a real breakthrough, saving time and sometimes lives." }
+  ],
+  "sentences": [
+    { "text": "Having tracked my heart rate, I noticed a problem.", "meaning": "Sau khi theo dõi nhịp tim, tôi nhận thấy một vấn đề." },
+    { "text": "Worried by the data, I saw a doctor.", "meaning": "Lo lắng vì dữ liệu, tôi đã đi khám." },
+    { "text": "Using a remote consultation, I got a diagnosis the same day.", "meaning": "Nhờ tư vấn từ xa, tôi được chẩn đoán trong cùng ngày." }
+  ],
+  "grammar": [
+    {
+      "title": "Participle clauses (-ing and having + past participle)",
+      "explanation": "Use an -ing clause for an action happening at the same time. Use 'having + past participle' for an action that finished before the main action. The subject must be the same in both clauses.\nMệnh đề phân từ rút gọn câu khi hai mệnh đề cùng chủ ngữ.",
+      "examples": [
+        { "text": "Walking home, I met an old friend.", "meaning": "Trên đường đi bộ về nhà, tôi gặp một người bạn cũ." },
+        { "text": "Having finished the work, she went home.", "meaning": "Sau khi hoàn thành công việc, cô ấy về nhà." }
+      ]
+    },
+    {
+      "title": "Past participle clauses",
+      "explanation": "Use a past participle clause with a passive meaning: 'Worried by the news, he called her' = 'Because he was worried by the news'.",
+      "examples": [
+        { "text": "Built in 1900, the hospital is very old.", "meaning": "Được xây năm 1900, bệnh viện rất cũ." },
+        { "text": "Encouraged by the results, they continued.", "meaning": "Được khích lệ bởi kết quả, họ tiếp tục." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'chẩn đoán'?", "options": ["Diagnosis", "Treatment", "Vaccine"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'điều trị'?", "options": ["Diagnosis", "Treatment", "Breakthrough"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'thiết bị đeo được'?", "options": ["Remote", "Vaccine", "Wearable"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'từ xa'?", "options": ["Remote", "Wearable", "Treatment"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct form: ___ home, I met an old friend.", "options": ["Walked", "Walking", "Having walk"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct form: ___ finished the work, she went home.", "options": ["Finishing", "Finished to", "Having"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct form: ___ by the results, they continued. (they were encouraged)", "options": ["Encouraged", "Encouraging", "Having encourage"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which sentence has a participle clause?", "options": ["I walked home and met a friend.", "Walking home, I met a friend.", "I met a friend when I walked home."], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'How did you get a diagnosis so fast?' A good answer is:", "options": ["It is blue.", "I am ten.", "Using a remote consultation, I got it the same day."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'Having finished the work, she went home.' mean?", "options": ["Sau khi hoàn thành công việc, cô ấy về nhà.", "Cô ấy về nhà trước khi làm việc.", "Cô ấy không về nhà."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

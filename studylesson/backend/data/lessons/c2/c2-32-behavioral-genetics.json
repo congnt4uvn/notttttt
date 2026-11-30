@@ -1,0 +1,210 @@
+{
+  "id": "c2-32-behavioral-genetics",
+  "level": "C2",
+  "order": 32,
+  "title": "Behavioral Genetics",
+  "description": "Discuss nature versus nurture and what genes can explain",
+  "vocabulary": [
+    {
+      "word": "heritability",
+      "phonetic": "/ˌherɪtəˈbɪləti/",
+      "meaning": "tính di truyền",
+      "example": "Heritability estimates vary."
+    },
+    {
+      "word": "predisposition",
+      "phonetic": "/ˌpriːdɪspəˈzɪʃn/",
+      "meaning": "khuynh hướng bẩm sinh",
+      "example": "A genetic predisposition to anxiety."
+    },
+    {
+      "word": "epigenetics",
+      "phonetic": "/ˌepɪdʒəˈnetɪks/",
+      "meaning": "di truyền biểu sinh",
+      "example": "Epigenetics shows environment alters gene expression."
+    },
+    {
+      "word": "determinism",
+      "phonetic": "/dɪˈtɜːmɪnɪzəm/",
+      "meaning": "thuyết tất định",
+      "example": "Genetic determinism is simplistic."
+    },
+    {
+      "word": "interplay",
+      "phonetic": "/ˈɪntəpleɪ/",
+      "meaning": "sự tương tác",
+      "example": "The interplay of genes and environment."
+    },
+    {
+      "word": "trait",
+      "phonetic": "/treɪt/",
+      "meaning": "đặc điểm",
+      "example": "Height is a heritable trait."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "What the evidence suggests is a complex interplay between genes and environment."
+    },
+    {
+      "speaker": "B",
+      "text": "Not only do genes influence behavior, but behavior may in turn alter gene expression."
+    },
+    {
+      "speaker": "A",
+      "text": "Were genetic determinism correct, environment would be irrelevant."
+    },
+    {
+      "speaker": "B",
+      "text": "It is not nature versus nurture but nature through nurture that best describes development."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "What the evidence suggests is a complex interplay between genes and environment.",
+      "meaning": "Điều bằng chứng gợi ý là sự tương tác phức tạp giữa gen và môi trường."
+    },
+    {
+      "text": "Not only do genes influence behavior, but behavior may alter gene expression.",
+      "meaning": "Gen không chỉ ảnh hưởng hành vi mà hành vi cũng có thể thay đổi biểu hiện gen."
+    },
+    {
+      "text": "It is not nature versus nurture but nature through nurture.",
+      "meaning": "Không phải bản chất đối lập với nuôi dưỡng mà là bản chất thông qua nuôi dưỡng."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Not only do / does ... but ...",
+      "explanation": "Not only + auxiliary + subject + verb ...",
+      "examples": [
+        {
+          "text": "Not only does it help, but it heals.",
+          "meaning": "Nó không chỉ giúp mà còn chữa lành."
+        },
+        {
+          "text": "Not only did she learn, but she taught.",
+          "meaning": "Cô ấy không chỉ học mà còn dạy."
+        }
+      ]
+    },
+    {
+      "title": "Were + determinism correct",
+      "explanation": "Formal hypothetical: Were X correct, Y would be ...",
+      "examples": [
+        {
+          "text": "Were it correct, everything would differ.",
+          "meaning": "Nếu nó đúng, mọi thứ sẽ khác."
+        },
+        {
+          "text": "Were this so, we would know.",
+          "meaning": "Nếu thế, chúng ta đã biết."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'tính di truyền'?",
+      "options": [
+        "heritability",
+        "predisposition",
+        "epigenetics"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'khuynh hướng bẩm sinh'?",
+      "options": [
+        "epigenetics",
+        "predisposition",
+        "determinism"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'di truyền biểu sinh'?",
+      "options": [
+        "determinism",
+        "interplay",
+        "epigenetics"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'thuyết tất định'?",
+      "options": [
+        "determinism",
+        "interplay",
+        "trait"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự tương tác'?",
+      "options": [
+        "trait",
+        "interplay",
+        "heritability"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'đặc điểm'?",
+      "options": [
+        "heritability",
+        "predisposition",
+        "trait"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: Not only ___ genes influence behavior, but behavior alters genes.",
+      "options": [
+        "genes do",
+        "do",
+        "are"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: ___ determinism correct, environment would be irrelevant.",
+      "options": [
+        "Was",
+        "Had",
+        "Were"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: What the evidence suggests ___ an interplay.",
+      "options": [
+        "is",
+        "are",
+        "be"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Height is a heritable trait.' mean?",
+      "options": [
+        "Chiều cao không di truyền.",
+        "Chiều cao là một đặc điểm có tính di truyền.",
+        "Chiều cao là do giáo dục."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

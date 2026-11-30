@@ -1,0 +1,210 @@
+{
+  "id": "c2-11-political-philosophy",
+  "level": "C2",
+  "order": 11,
+  "title": "Political Philosophy",
+  "description": "Discuss justice, liberty and the social contract",
+  "vocabulary": [
+    {
+      "word": "social contract",
+      "phonetic": "/ˈsəʊʃl ˈkɒntrækt/",
+      "meaning": "khế ước xã hội",
+      "example": "The social contract binds citizens and state."
+    },
+    {
+      "word": "liberty",
+      "phonetic": "/ˈlɪbəti/",
+      "meaning": "tự do",
+      "example": "Liberty must be balanced with order."
+    },
+    {
+      "word": "sovereign",
+      "phonetic": "/ˈsɒvrɪn/",
+      "meaning": "có chủ quyền",
+      "example": "The state is sovereign."
+    },
+    {
+      "word": "legitimate",
+      "phonetic": "/lɪˈdʒɪtɪmət/",
+      "meaning": "chính đáng",
+      "example": "Is the government legitimate?"
+    },
+    {
+      "word": "coercion",
+      "phonetic": "/kəʊˈɜːʃn/",
+      "meaning": "sự cưỡng ép",
+      "example": "Coercion undermines consent."
+    },
+    {
+      "word": "egalitarian",
+      "phonetic": "/ɪˌɡælɪˈteəriən/",
+      "meaning": "chủ nghĩa bình đẳng",
+      "example": "An egalitarian society values equality."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "It is by consent that a government derives its legitimacy."
+    },
+    {
+      "speaker": "B",
+      "text": "Were liberty to be pursued without restraint, order would collapse."
+    },
+    {
+      "speaker": "A",
+      "text": "What egalitarians insist upon is not uniformity but equal moral worth."
+    },
+    {
+      "speaker": "B",
+      "text": "Such is the tension between liberty and equality that no theory resolves it entirely."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "It is by consent that a government derives its legitimacy.",
+      "meaning": "Chính nhờ sự đồng thuận mà chính phủ có tính chính danh."
+    },
+    {
+      "text": "What egalitarians insist upon is equal moral worth.",
+      "meaning": "Điều những người bình đẳng nhấn mạnh là giá trị đạo đức ngang nhau."
+    },
+    {
+      "text": "Such is the tension between liberty and equality that no theory resolves it.",
+      "meaning": "Căng thẳng giữa tự do và bình đẳng lớn đến mức không lý thuyết nào giải quyết hoàn toàn."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Fronted adverbials in cleft: It is by ... that ...",
+      "explanation": "Use 'It is + adverbial + that ...' to foreground how or why.",
+      "examples": [
+        {
+          "text": "It is through dialogue that we progress.",
+          "meaning": "Chính nhờ đối thoại chúng ta tiến bộ."
+        },
+        {
+          "text": "It is by law that order is kept.",
+          "meaning": "Chính nhờ luật pháp trật tự được giữ."
+        }
+      ]
+    },
+    {
+      "title": "Not ... but ... (contrastive emphasis)",
+      "explanation": "Use 'not X but Y' to refine a claim.",
+      "examples": [
+        {
+          "text": "It is not freedom but fairness that matters.",
+          "meaning": "Không phải tự do mà là công bằng mới quan trọng."
+        },
+        {
+          "text": "They sought not power but justice.",
+          "meaning": "Họ tìm kiếm không phải quyền lực mà là công lý."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'khế ước xã hội'?",
+      "options": [
+        "social contract",
+        "liberty",
+        "sovereign"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'tự do'?",
+      "options": [
+        "sovereign",
+        "liberty",
+        "legitimate"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'có chủ quyền'?",
+      "options": [
+        "legitimate",
+        "coercion",
+        "sovereign"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'chính đáng'?",
+      "options": [
+        "legitimate",
+        "coercion",
+        "egalitarian"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự cưỡng ép'?",
+      "options": [
+        "egalitarian",
+        "coercion",
+        "social contract"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'chủ nghĩa bình đẳng'?",
+      "options": [
+        "social contract",
+        "liberty",
+        "egalitarian"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: It is by consent ___ a government is legitimate.",
+      "options": [
+        "what",
+        "that",
+        "which"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: They sought not power ___ justice.",
+      "options": [
+        "or",
+        "than",
+        "but"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: Such ___ the tension that no theory resolves it.",
+      "options": [
+        "is",
+        "it is",
+        "does"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Coercion undermines consent.' mean?",
+      "options": [
+        "Sự cưỡng ép củng cố sự đồng thuận.",
+        "Sự cưỡng ép làm suy yếu sự đồng thuận.",
+        "Đồng thuận luôn được cưỡng ép."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

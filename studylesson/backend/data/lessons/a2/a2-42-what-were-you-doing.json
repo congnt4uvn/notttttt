@@ -1,0 +1,210 @@
+{
+  "id": "a2-42-what-were-you-doing",
+  "level": "A2",
+  "order": 42,
+  "title": "What Were You Doing?",
+  "description": "Describe actions in progress in the past",
+  "vocabulary": [
+    {
+      "word": "at the time",
+      "phonetic": "/æt ðə taɪm/",
+      "meaning": "vào lúc đó",
+      "example": "I was sleeping at the time."
+    },
+    {
+      "word": "while",
+      "phonetic": "/waɪl/",
+      "meaning": "trong khi",
+      "example": "I called while she was cooking."
+    },
+    {
+      "word": "suddenly",
+      "phonetic": "/ˈsʌdənli/",
+      "meaning": "đột nhiên",
+      "example": "Suddenly, the phone rang."
+    },
+    {
+      "word": "noise",
+      "phonetic": "/nɔɪz/",
+      "meaning": "tiếng ồn",
+      "example": "I heard a loud noise."
+    },
+    {
+      "word": "ring",
+      "phonetic": "/rɪŋ/",
+      "meaning": "reo",
+      "example": "The phone rang."
+    },
+    {
+      "word": "at that moment",
+      "phonetic": "/æt ðæt ˈməʊmənt/",
+      "meaning": "vào khoảnh khắc đó",
+      "example": "At that moment, it started to rain."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "What were you doing at eight o'clock last night?"
+    },
+    {
+      "speaker": "B",
+      "text": "I was watching TV. Suddenly, the phone rang."
+    },
+    {
+      "speaker": "A",
+      "text": "Who was it?"
+    },
+    {
+      "speaker": "B",
+      "text": "It was my friend. She was asking about homework."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "I was watching TV at eight o'clock.",
+      "meaning": "Lúc tám giờ tôi đang xem TV."
+    },
+    {
+      "text": "While I was cooking, the phone rang.",
+      "meaning": "Khi tôi đang nấu ăn, điện thoại reo."
+    },
+    {
+      "text": "They were playing football.",
+      "meaning": "Họ đang chơi bóng đá."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Past continuous: was / were + -ing",
+      "explanation": "Use the past continuous for an action in progress at a past time.",
+      "examples": [
+        {
+          "text": "I was reading at nine.",
+          "meaning": "Lúc chín giờ tôi đang đọc sách."
+        },
+        {
+          "text": "We were walking home.",
+          "meaning": "Chúng tôi đang đi bộ về nhà."
+        }
+      ]
+    },
+    {
+      "title": "Past continuous and past simple",
+      "explanation": "Use the past continuous for the long action and the past simple for the short event.",
+      "examples": [
+        {
+          "text": "I was sleeping when the phone rang.",
+          "meaning": "Tôi đang ngủ thì điện thoại reo."
+        },
+        {
+          "text": "While she was cooking, he came home.",
+          "meaning": "Khi cô ấy đang nấu ăn, anh ấy về nhà."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'vào lúc đó'?",
+      "options": [
+        "at the time",
+        "while",
+        "suddenly"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'trong khi'?",
+      "options": [
+        "suddenly",
+        "while",
+        "noise"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'đột nhiên'?",
+      "options": [
+        "noise",
+        "ring",
+        "suddenly"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'tiếng ồn'?",
+      "options": [
+        "noise",
+        "ring",
+        "at that moment"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'reo'?",
+      "options": [
+        "at that moment",
+        "ring",
+        "at the time"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'vào khoảnh khắc đó'?",
+      "options": [
+        "at the time",
+        "while",
+        "at that moment"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: I ___ watching TV at eight.",
+      "options": [
+        "were",
+        "was",
+        "am"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: They ___ playing football.",
+      "options": [
+        "was",
+        "are",
+        "were"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: I was sleeping when the phone ___.",
+      "options": [
+        "rang",
+        "was ring",
+        "ringing"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'While I was cooking, the phone rang.' mean?",
+      "options": [
+        "Tôi nấu ăn sau khi điện thoại reo.",
+        "Khi tôi đang nấu ăn, điện thoại reo.",
+        "Điện thoại reo vì tôi nấu ăn."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

@@ -1,0 +1,210 @@
+{
+  "id": "a2-31-neighborhood",
+  "level": "A2",
+  "order": 31,
+  "title": "My Neighborhood",
+  "description": "Describe the area where you live",
+  "vocabulary": [
+    {
+      "word": "neighbor",
+      "phonetic": "/ˈneɪbər/",
+      "meaning": "hàng xóm",
+      "example": "My neighbor is friendly."
+    },
+    {
+      "word": "quiet",
+      "phonetic": "/ˈkwaɪət/",
+      "meaning": "yên tĩnh",
+      "example": "It is a quiet street."
+    },
+    {
+      "word": "busy",
+      "phonetic": "/ˈbɪzi/",
+      "meaning": "đông đúc, bận rộn",
+      "example": "The market is busy."
+    },
+    {
+      "word": "corner shop",
+      "phonetic": "/ˈkɔːnə ʃɒp/",
+      "meaning": "cửa hàng ở góc phố",
+      "example": "I buy milk at the corner shop."
+    },
+    {
+      "word": "safe",
+      "phonetic": "/seɪf/",
+      "meaning": "an toàn",
+      "example": "The area is safe at night."
+    },
+    {
+      "word": "lively",
+      "phonetic": "/ˈlaɪvli/",
+      "meaning": "sôi động",
+      "example": "The street is lively on weekends."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "What is your neighborhood like?"
+    },
+    {
+      "speaker": "B",
+      "text": "It is quiet and safe. There is a small park near my house."
+    },
+    {
+      "speaker": "A",
+      "text": "Are there any shops?"
+    },
+    {
+      "speaker": "B",
+      "text": "Yes, there is a corner shop and a few cafes."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "There is a small park near my house.",
+      "meaning": "Có một công viên nhỏ gần nhà tôi."
+    },
+    {
+      "text": "My neighbors are friendly.",
+      "meaning": "Hàng xóm của tôi rất thân thiện."
+    },
+    {
+      "text": "The street is lively on weekends.",
+      "meaning": "Đường phố sôi động vào cuối tuần."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "There is / There are + any in questions",
+      "explanation": "Use 'Is there a ...?' for one thing and 'Are there any ...?' for many things.",
+      "examples": [
+        {
+          "text": "Are there any shops near here?",
+          "meaning": "Gần đây có cửa hàng nào không?"
+        },
+        {
+          "text": "Is there a bank?",
+          "meaning": "Có ngân hàng không?"
+        }
+      ]
+    },
+    {
+      "title": "Describing places with adjectives",
+      "explanation": "Use be + adjective: The street is quiet. The area is safe.",
+      "examples": [
+        {
+          "text": "The street is quiet.",
+          "meaning": "Con phố yên tĩnh."
+        },
+        {
+          "text": "The market is very busy.",
+          "meaning": "Chợ rất đông đúc."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'hàng xóm'?",
+      "options": [
+        "neighbor",
+        "quiet",
+        "busy"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'yên tĩnh'?",
+      "options": [
+        "busy",
+        "quiet",
+        "corner shop"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'đông đúc, bận rộn'?",
+      "options": [
+        "corner shop",
+        "safe",
+        "busy"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'cửa hàng ở góc phố'?",
+      "options": [
+        "corner shop",
+        "safe",
+        "lively"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'an toàn'?",
+      "options": [
+        "lively",
+        "safe",
+        "neighbor"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sôi động'?",
+      "options": [
+        "neighbor",
+        "quiet",
+        "lively"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: ___ any shops near here?",
+      "options": [
+        "Is there",
+        "Are there",
+        "There is"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: The street ___ quiet.",
+      "options": [
+        "are",
+        "am",
+        "is"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Someone asks: 'What is your neighborhood like?' A good answer is:",
+      "options": [
+        "It is quiet and safe.",
+        "It is Monday.",
+        "I am ten."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'My neighbors are friendly.' mean?",
+      "options": [
+        "Tôi có nhiều hàng xóm.",
+        "Hàng xóm của tôi rất thân thiện.",
+        "Hàng xóm của tôi ồn ào."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

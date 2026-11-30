@@ -1,0 +1,210 @@
+{
+  "id": "a2-33-clothes-shopping",
+  "level": "A2",
+  "order": 33,
+  "title": "Buying Clothes",
+  "description": "Choose clothes and talk about size and fit",
+  "vocabulary": [
+    {
+      "word": "size",
+      "phonetic": "/saɪz/",
+      "meaning": "cỡ, kích cỡ",
+      "example": "What size do you wear?"
+    },
+    {
+      "word": "fitting room",
+      "phonetic": "/ˈfɪtɪŋ ruːm/",
+      "meaning": "phòng thử đồ",
+      "example": "The fitting room is over there."
+    },
+    {
+      "word": "too big",
+      "phonetic": "/tuː bɪɡ/",
+      "meaning": "quá rộng",
+      "example": "This shirt is too big."
+    },
+    {
+      "word": "suit",
+      "phonetic": "/suːt/",
+      "meaning": "hợp với",
+      "example": "That color suits you."
+    },
+    {
+      "word": "sale",
+      "phonetic": "/seɪl/",
+      "meaning": "đợt giảm giá",
+      "example": "The jacket is on sale."
+    },
+    {
+      "word": "receipt",
+      "phonetic": "/rɪˈsiːt/",
+      "meaning": "hóa đơn",
+      "example": "Keep your receipt."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "Can I try this jacket on?"
+    },
+    {
+      "speaker": "B",
+      "text": "Of course. The fitting room is over there."
+    },
+    {
+      "speaker": "A",
+      "text": "It is too big. Do you have a smaller size?"
+    },
+    {
+      "speaker": "B",
+      "text": "Yes, here you are. It suits you."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "Can I try this jacket on?",
+      "meaning": "Tôi mặc thử áo khoác này được không?"
+    },
+    {
+      "text": "This shirt is too big for me.",
+      "meaning": "Cái áo này quá rộng với tôi."
+    },
+    {
+      "text": "The jacket is on sale.",
+      "meaning": "Áo khoác đang giảm giá."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Too + adjective",
+      "explanation": "Use 'too + adjective' to say something is more than you need: too big, too small, too expensive.",
+      "examples": [
+        {
+          "text": "These shoes are too small.",
+          "meaning": "Đôi giày này quá chật."
+        },
+        {
+          "text": "It is too expensive.",
+          "meaning": "Nó quá đắt."
+        }
+      ]
+    },
+    {
+      "title": "Comparatives: smaller, bigger, cheaper",
+      "explanation": "Add -er to short adjectives and use 'than' to compare.",
+      "examples": [
+        {
+          "text": "Do you have a smaller size?",
+          "meaning": "Bạn có cỡ nhỏ hơn không?"
+        },
+        {
+          "text": "This one is cheaper than that one.",
+          "meaning": "Cái này rẻ hơn cái kia."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'cỡ, kích cỡ'?",
+      "options": [
+        "size",
+        "fitting room",
+        "too big"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'phòng thử đồ'?",
+      "options": [
+        "too big",
+        "fitting room",
+        "suit"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'quá rộng'?",
+      "options": [
+        "suit",
+        "sale",
+        "too big"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'hợp với'?",
+      "options": [
+        "suit",
+        "sale",
+        "receipt"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'đợt giảm giá'?",
+      "options": [
+        "receipt",
+        "sale",
+        "size"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'hóa đơn'?",
+      "options": [
+        "size",
+        "fitting room",
+        "receipt"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: This shirt is ___ big for me.",
+      "options": [
+        "very enough",
+        "too",
+        "so many"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: Do you have a ___ size?",
+      "options": [
+        "small than",
+        "most small",
+        "smaller"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Someone asks: 'Can I help you?' A good answer is:",
+      "options": [
+        "Can I try this jacket on?",
+        "It is Monday.",
+        "I am ten."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'The jacket is on sale.' mean?",
+      "options": [
+        "Áo khoác đã bán hết.",
+        "Áo khoác đang giảm giá.",
+        "Áo khoác rất đắt."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

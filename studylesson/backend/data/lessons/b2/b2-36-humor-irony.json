@@ -1,0 +1,210 @@
+{
+  "id": "b2-36-humor-irony",
+  "level": "B2",
+  "order": 36,
+  "title": "Humor and Irony",
+  "description": "Understand humor, sarcasm and irony in English",
+  "vocabulary": [
+    {
+      "word": "sarcasm",
+      "phonetic": "/ˈsɑːkæzəm/",
+      "meaning": "sự châm biếm",
+      "example": "Her sarcasm was obvious."
+    },
+    {
+      "word": "irony",
+      "phonetic": "/ˈaɪrəni/",
+      "meaning": "sự mỉa mai",
+      "example": "It's ironic that the fire station burned down."
+    },
+    {
+      "word": "pun",
+      "phonetic": "/pʌn/",
+      "meaning": "chơi chữ",
+      "example": "That was a terrible pun."
+    },
+    {
+      "word": "witty",
+      "phonetic": "/ˈwɪti/",
+      "meaning": "dí dỏm",
+      "example": "He is a witty speaker."
+    },
+    {
+      "word": "deadpan",
+      "phonetic": "/ˈdedpæn/",
+      "meaning": "nghiêm mặt khi đùa",
+      "example": "He delivered the joke deadpan."
+    },
+    {
+      "word": "tongue-in-cheek",
+      "phonetic": "/ˌtʌŋ ɪn ˈtʃiːk/",
+      "meaning": "nói đùa, không nghiêm túc",
+      "example": "It was a tongue-in-cheek remark."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "'What lovely weather,' he said, as it poured with rain."
+    },
+    {
+      "speaker": "B",
+      "text": "He must have been joking. That was sarcasm if ever I heard it."
+    },
+    {
+      "speaker": "A",
+      "text": "It's ironic that the weather forecaster forgot his umbrella."
+    },
+    {
+      "speaker": "B",
+      "text": "He was being tongue-in-cheek; he can't have been serious."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "'What lovely weather,' he said, as it poured with rain.",
+      "meaning": "'Thời tiết đẹp quá,' anh ấy nói khi trời đang mưa xối xả."
+    },
+    {
+      "text": "He must have been joking.",
+      "meaning": "Chắc hẳn anh ấy đang đùa."
+    },
+    {
+      "text": "He can't have been serious.",
+      "meaning": "Anh ấy không thể nghiêm túc được."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Modals of deduction: must / can't / might have",
+      "explanation": "Use 'must have' (almost certain), 'can't have' (almost impossible) and 'might have' (possible).",
+      "examples": [
+        {
+          "text": "He must have been joking.",
+          "meaning": "Chắc hẳn anh ấy đang đùa."
+        },
+        {
+          "text": "She can't have meant it.",
+          "meaning": "Cô ấy không thể có ý đó."
+        }
+      ]
+    },
+    {
+      "title": "Understanding tone",
+      "explanation": "Sarcasm says the opposite of what is meant: 'Great, another meeting!' (= annoying).",
+      "examples": [
+        {
+          "text": "Oh great, it's raining again!",
+          "meaning": "Ồ tuyệt, lại mưa nữa rồi!"
+        },
+        {
+          "text": "Thanks a lot, you've ruined it.",
+          "meaning": "Cảm ơn nhiều nhé, bạn làm hỏng hết rồi."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự châm biếm'?",
+      "options": [
+        "sarcasm",
+        "irony",
+        "pun"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự mỉa mai'?",
+      "options": [
+        "pun",
+        "irony",
+        "witty"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'chơi chữ'?",
+      "options": [
+        "witty",
+        "deadpan",
+        "pun"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'dí dỏm'?",
+      "options": [
+        "witty",
+        "deadpan",
+        "tongue-in-cheek"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'nghiêm mặt khi đùa'?",
+      "options": [
+        "tongue-in-cheek",
+        "deadpan",
+        "sarcasm"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'nói đùa, không nghiêm túc'?",
+      "options": [
+        "sarcasm",
+        "irony",
+        "tongue-in-cheek"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: He ___ have been joking. (almost certain)",
+      "options": [
+        "can't",
+        "must",
+        "shouldn't"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: She ___ have meant it. (almost impossible)",
+      "options": [
+        "must",
+        "ought",
+        "can't"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "'Oh great, it's raining again!' (when you are annoyed) is:",
+      "options": [
+        "sarcasm",
+        "a plain compliment",
+        "a weather report"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'It was a tongue-in-cheek remark.' mean?",
+      "options": [
+        "Đó là một lời xúc phạm.",
+        "Đó là một lời nói đùa không nghiêm túc.",
+        "Đó là một lời hứa."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

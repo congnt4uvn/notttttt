@@ -1,0 +1,210 @@
+{
+  "id": "c1-35-social-movements",
+  "level": "C1",
+  "order": 35,
+  "title": "Social Movements",
+  "description": "Discuss how collective action creates change",
+  "vocabulary": [
+    {
+      "word": "grassroots",
+      "phonetic": "/ˈɡrɑːsruːts/",
+      "meaning": "cấp cơ sở",
+      "example": "A grassroots movement began."
+    },
+    {
+      "word": "mobilize",
+      "phonetic": "/ˈməʊbəlaɪz/",
+      "meaning": "huy động",
+      "example": "Activists mobilized thousands."
+    },
+    {
+      "word": "petition",
+      "phonetic": "/pəˈtɪʃn/",
+      "meaning": "bản kiến nghị",
+      "example": "They signed a petition."
+    },
+    {
+      "word": "solidarity",
+      "phonetic": "/ˌsɒlɪˈdærəti/",
+      "meaning": "sự đoàn kết",
+      "example": "They showed solidarity."
+    },
+    {
+      "word": "advocate",
+      "phonetic": "/ˈædvəkeɪt/",
+      "meaning": "ủng hộ, vận động",
+      "example": "She advocates for reform."
+    },
+    {
+      "word": "backlash",
+      "phonetic": "/ˈbæklæʃ/",
+      "meaning": "phản ứng dữ dội",
+      "example": "The policy provoked a backlash."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "It was not until thousands had mobilized that the government listened."
+    },
+    {
+      "speaker": "B",
+      "text": "Such was the strength of the movement that policy changed within months."
+    },
+    {
+      "speaker": "A",
+      "text": "Had activists not shown solidarity, the reform would never have passed."
+    },
+    {
+      "speaker": "B",
+      "text": "What began as a grassroots campaign became a national movement."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "It was not until thousands had mobilized that the government listened.",
+      "meaning": "Mãi đến khi hàng nghìn người huy động thì chính phủ mới lắng nghe."
+    },
+    {
+      "text": "Such was the strength of the movement that policy changed.",
+      "meaning": "Sức mạnh của phong trào lớn đến nỗi chính sách thay đổi trong vài tháng."
+    },
+    {
+      "text": "What began as a grassroots campaign became a national movement.",
+      "meaning": "Điều bắt đầu như một chiến dịch cơ sở đã trở thành phong trào quốc gia."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "It was not until ... that ...",
+      "explanation": "Use this to emphasize when something finally happened.",
+      "examples": [
+        {
+          "text": "It was not until 1990 that it changed.",
+          "meaning": "Mãi đến năm 1990 nó mới thay đổi."
+        },
+        {
+          "text": "It was not until she left that I knew.",
+          "meaning": "Mãi đến khi cô ấy đi tôi mới biết."
+        }
+      ]
+    },
+    {
+      "title": "Such + be + noun + that",
+      "explanation": "Use 'Such was the + noun + that' for emphasis.",
+      "examples": [
+        {
+          "text": "Such was the demand that stocks ran out.",
+          "meaning": "Nhu cầu lớn đến nỗi hàng hết."
+        },
+        {
+          "text": "Such is the power of unity that nothing resists it.",
+          "meaning": "Sức mạnh của đoàn kết lớn đến nỗi không gì chống lại được."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'cấp cơ sở'?",
+      "options": [
+        "grassroots",
+        "mobilize",
+        "petition"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'huy động'?",
+      "options": [
+        "petition",
+        "mobilize",
+        "solidarity"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'bản kiến nghị'?",
+      "options": [
+        "solidarity",
+        "advocate",
+        "petition"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự đoàn kết'?",
+      "options": [
+        "solidarity",
+        "advocate",
+        "backlash"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'ủng hộ, vận động'?",
+      "options": [
+        "backlash",
+        "advocate",
+        "grassroots"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'phản ứng dữ dội'?",
+      "options": [
+        "grassroots",
+        "mobilize",
+        "backlash"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: It was not until 1990 ___ it changed.",
+      "options": [
+        "when",
+        "that",
+        "did"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: Such ___ the demand that stocks ran out.",
+      "options": [
+        "is it",
+        "did",
+        "was"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: ___ activists not shown solidarity, the reform would have failed.",
+      "options": [
+        "Had",
+        "Did",
+        "Have"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'The policy provoked a backlash.' mean?",
+      "options": [
+        "Chính sách được ủng hộ.",
+        "Chính sách gây ra phản ứng dữ dội.",
+        "Chính sách bị lãng quên."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

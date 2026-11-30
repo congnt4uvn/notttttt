@@ -1,0 +1,210 @@
+{
+  "id": "c1-37-modernist-literature",
+  "level": "C1",
+  "order": 37,
+  "title": "Modernist Literature",
+  "description": "Discuss stream of consciousness and experimental writing",
+  "vocabulary": [
+    {
+      "word": "stream of consciousness",
+      "phonetic": "/striːm əv ˈkɒnʃəsnəs/",
+      "meaning": "dòng ý thức",
+      "example": "The novel uses stream of consciousness."
+    },
+    {
+      "word": "fragmented",
+      "phonetic": "/ˈfræɡmentɪd/",
+      "meaning": "rời rạc, phân mảnh",
+      "example": "The narrative is fragmented."
+    },
+    {
+      "word": "alienation",
+      "phonetic": "/ˌeɪliəˈneɪʃn/",
+      "meaning": "sự xa lánh",
+      "example": "Alienation is a central theme."
+    },
+    {
+      "word": "experimental",
+      "phonetic": "/ɪkˌsperɪˈmentl/",
+      "meaning": "mang tính thử nghiệm",
+      "example": "It is an experimental novel."
+    },
+    {
+      "word": "narrator",
+      "phonetic": "/nəˈreɪtə/",
+      "meaning": "người kể chuyện",
+      "example": "The narrator is unreliable."
+    },
+    {
+      "word": "symbolism",
+      "phonetic": "/ˈsɪmbəlɪzəm/",
+      "meaning": "chủ nghĩa biểu tượng",
+      "example": "The book is full of symbolism."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "Characteristic of modernist fiction is a fragmented narrative that mirrors modern alienation."
+    },
+    {
+      "speaker": "B",
+      "text": "Not only does the author use stream of consciousness, but he also experiments with time."
+    },
+    {
+      "speaker": "A",
+      "text": "What readers find disorienting is the unreliable narrator."
+    },
+    {
+      "speaker": "B",
+      "text": "Had the novel been written conventionally, it would have lost its power."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "Characteristic of modernist fiction is a fragmented narrative.",
+      "meaning": "Đặc trưng của tiểu thuyết hiện đại chủ nghĩa là lối kể phân mảnh."
+    },
+    {
+      "text": "Not only does the author use stream of consciousness, but he also experiments with time.",
+      "meaning": "Tác giả không chỉ dùng dòng ý thức mà còn thử nghiệm với thời gian."
+    },
+    {
+      "text": "What readers find disorienting is the unreliable narrator.",
+      "meaning": "Điều khiến độc giả mất phương hướng là người kể chuyện không đáng tin."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Fronting: Characteristic of ... is ...",
+      "explanation": "Place a phrase at the start of the sentence for emphasis: Typical of the era is a sense of loss.",
+      "examples": [
+        {
+          "text": "Central to the novel is alienation.",
+          "meaning": "Trọng tâm của tiểu thuyết là sự xa lánh."
+        },
+        {
+          "text": "Striking is his use of symbolism.",
+          "meaning": "Đáng chú ý là cách ông dùng biểu tượng."
+        }
+      ]
+    },
+    {
+      "title": "Not only + inversion",
+      "explanation": "Use 'Not only + auxiliary + subject'.",
+      "examples": [
+        {
+          "text": "Not only does he write, but he paints.",
+          "meaning": "Ông ấy không chỉ viết mà còn vẽ."
+        },
+        {
+          "text": "Not only is it bold, but it is original.",
+          "meaning": "Nó không chỉ táo bạo mà còn độc đáo."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'dòng ý thức'?",
+      "options": [
+        "stream of consciousness",
+        "fragmented",
+        "alienation"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'rời rạc, phân mảnh'?",
+      "options": [
+        "alienation",
+        "fragmented",
+        "experimental"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự xa lánh'?",
+      "options": [
+        "experimental",
+        "narrator",
+        "alienation"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'mang tính thử nghiệm'?",
+      "options": [
+        "experimental",
+        "narrator",
+        "symbolism"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'người kể chuyện'?",
+      "options": [
+        "symbolism",
+        "narrator",
+        "stream of consciousness"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'chủ nghĩa biểu tượng'?",
+      "options": [
+        "stream of consciousness",
+        "fragmented",
+        "symbolism"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct fronting: Central to the novel ___ alienation.",
+      "options": [
+        "are",
+        "is",
+        "does"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: Not only ___ he write, but he paints.",
+      "options": [
+        "he does",
+        "is",
+        "does"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: What readers find disorienting ___ the narrator.",
+      "options": [
+        "is",
+        "are",
+        "be"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'The narrative is fragmented.' mean?",
+      "options": [
+        "Lối kể chuyện liền mạch.",
+        "Lối kể chuyện rời rạc.",
+        "Lối kể chuyện ngắn gọn."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

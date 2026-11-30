@@ -1,0 +1,210 @@
+{
+  "id": "c1-08-sociolinguistics",
+  "level": "C1",
+  "order": 8,
+  "title": "Sociolinguistics",
+  "description": "Discuss language, dialect and social identity",
+  "vocabulary": [
+    {
+      "word": "dialect",
+      "phonetic": "/ˈdaɪəlekt/",
+      "meaning": "phương ngữ",
+      "example": "Regional dialects vary."
+    },
+    {
+      "word": "register",
+      "phonetic": "/ˈredʒɪstə/",
+      "meaning": "văn phong, mức độ trang trọng",
+      "example": "Choose the right register."
+    },
+    {
+      "word": "code-switching",
+      "phonetic": "/ˈkəʊd swɪtʃɪŋ/",
+      "meaning": "chuyển đổi mã ngôn ngữ",
+      "example": "Code-switching is common among bilinguals."
+    },
+    {
+      "word": "prestige",
+      "phonetic": "/preˈstiːʒ/",
+      "meaning": "uy tín",
+      "example": "Standard English carries prestige."
+    },
+    {
+      "word": "vernacular",
+      "phonetic": "/vəˈnækjələ/",
+      "meaning": "ngôn ngữ bản địa",
+      "example": "The vernacular is rich in idioms."
+    },
+    {
+      "word": "stigmatize",
+      "phonetic": "/ˈstɪɡmətaɪz/",
+      "meaning": "kỳ thị",
+      "example": "Some accents are stigmatized."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "It is widely acknowledged that dialects are as valid as standard varieties."
+    },
+    {
+      "speaker": "B",
+      "text": "Were it not for code-switching, bilinguals could not navigate both communities."
+    },
+    {
+      "speaker": "A",
+      "text": "What is stigmatized in one setting may carry prestige in another."
+    },
+    {
+      "speaker": "B",
+      "text": "Such is the power of accent that it can shape first impressions."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "Dialects are as valid as standard varieties.",
+      "meaning": "Phương ngữ có giá trị như các biến thể chuẩn."
+    },
+    {
+      "text": "Such is the power of accent that it can shape first impressions.",
+      "meaning": "Sức mạnh của giọng nói lớn đến nỗi nó có thể tạo ấn tượng đầu tiên."
+    },
+    {
+      "text": "What is stigmatized in one setting may carry prestige in another.",
+      "meaning": "Điều bị kỳ thị ở bối cảnh này có thể có uy tín ở bối cảnh khác."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Such + be + noun + that (inversion)",
+      "explanation": "'Such is / was the + noun + that ...' emphasizes degree.",
+      "examples": [
+        {
+          "text": "Such was the noise that nobody slept.",
+          "meaning": "Tiếng ồn lớn đến nỗi không ai ngủ được."
+        },
+        {
+          "text": "Such is her influence that all listen.",
+          "meaning": "Ảnh hưởng của cô ấy lớn đến nỗi ai cũng lắng nghe."
+        }
+      ]
+    },
+    {
+      "title": "Nominal relative clause with what",
+      "explanation": "'What + clause' can be the subject: What is stigmatized varies by community.",
+      "examples": [
+        {
+          "text": "What matters is clarity.",
+          "meaning": "Điều quan trọng là sự rõ ràng."
+        },
+        {
+          "text": "What people say reveals their background.",
+          "meaning": "Điều mọi người nói tiết lộ xuất thân của họ."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'phương ngữ'?",
+      "options": [
+        "dialect",
+        "register",
+        "code-switching"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'văn phong, mức độ trang trọng'?",
+      "options": [
+        "code-switching",
+        "register",
+        "prestige"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'chuyển đổi mã ngôn ngữ'?",
+      "options": [
+        "prestige",
+        "vernacular",
+        "code-switching"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'uy tín'?",
+      "options": [
+        "prestige",
+        "vernacular",
+        "stigmatize"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'ngôn ngữ bản địa'?",
+      "options": [
+        "stigmatize",
+        "vernacular",
+        "dialect"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'kỳ thị'?",
+      "options": [
+        "dialect",
+        "register",
+        "stigmatize"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: Such ___ the noise that nobody slept.",
+      "options": [
+        "were it",
+        "was",
+        "is it"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: ___ matters is clarity.",
+      "options": [
+        "That",
+        "Which",
+        "What"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: Such is her influence ___ all listen.",
+      "options": [
+        "that",
+        "what",
+        "which"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Code-switching is common among bilinguals.' mean?",
+      "options": [
+        "Người song ngữ không bao giờ đổi ngôn ngữ.",
+        "Chuyển đổi mã ngôn ngữ phổ biến ở người song ngữ.",
+        "Chuyển đổi mã là điều hiếm gặp."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

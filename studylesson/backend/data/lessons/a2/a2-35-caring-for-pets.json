@@ -1,0 +1,210 @@
+{
+  "id": "a2-35-caring-for-pets",
+  "level": "A2",
+  "order": 35,
+  "title": "Caring for Pets",
+  "description": "Talk about pets and how to look after them",
+  "vocabulary": [
+    {
+      "word": "feed",
+      "phonetic": "/fiːd/",
+      "meaning": "cho ăn",
+      "example": "I feed my dog twice a day."
+    },
+    {
+      "word": "walk the dog",
+      "phonetic": "/wɔːk ðə dɒɡ/",
+      "meaning": "dắt chó đi dạo",
+      "example": "I walk the dog every morning."
+    },
+    {
+      "word": "vet",
+      "phonetic": "/vet/",
+      "meaning": "bác sĩ thú y",
+      "example": "We took the cat to the vet."
+    },
+    {
+      "word": "cage",
+      "phonetic": "/keɪdʒ/",
+      "meaning": "cái lồng",
+      "example": "The bird is in a cage."
+    },
+    {
+      "word": "clean",
+      "phonetic": "/kliːn/",
+      "meaning": "làm sạch",
+      "example": "Clean the cage every week."
+    },
+    {
+      "word": "take care of",
+      "phonetic": "/teɪk keər ɒv/",
+      "meaning": "chăm sóc",
+      "example": "I take care of my cat."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "Do you have a pet?"
+    },
+    {
+      "speaker": "B",
+      "text": "Yes, I have a dog. I feed him twice a day and walk him every morning."
+    },
+    {
+      "speaker": "A",
+      "text": "You should take him to the vet once a year."
+    },
+    {
+      "speaker": "B",
+      "text": "I know. I take good care of him."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "I feed my dog twice a day.",
+      "meaning": "Tôi cho chó ăn hai lần một ngày."
+    },
+    {
+      "text": "You should take him to the vet.",
+      "meaning": "Bạn nên đưa nó đến bác sĩ thú y."
+    },
+    {
+      "text": "You must clean the cage every week.",
+      "meaning": "Bạn phải làm sạch lồng mỗi tuần."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Should for advice",
+      "explanation": "Use 'should + verb' to give advice: You should feed your pet every day.",
+      "examples": [
+        {
+          "text": "You should walk the dog.",
+          "meaning": "Bạn nên dắt chó đi dạo."
+        },
+        {
+          "text": "You shouldn't give him chocolate.",
+          "meaning": "Bạn không nên cho nó ăn sô cô la."
+        }
+      ]
+    },
+    {
+      "title": "Adverbs of frequency",
+      "explanation": "Always, usually, sometimes, never go before the main verb.",
+      "examples": [
+        {
+          "text": "I always feed him in the morning.",
+          "meaning": "Tôi luôn cho nó ăn vào buổi sáng."
+        },
+        {
+          "text": "She never forgets to walk the dog.",
+          "meaning": "Cô ấy không bao giờ quên dắt chó đi dạo."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'cho ăn'?",
+      "options": [
+        "feed",
+        "walk the dog",
+        "vet"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'dắt chó đi dạo'?",
+      "options": [
+        "vet",
+        "walk the dog",
+        "cage"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'bác sĩ thú y'?",
+      "options": [
+        "cage",
+        "clean",
+        "vet"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'cái lồng'?",
+      "options": [
+        "cage",
+        "clean",
+        "take care of"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'làm sạch'?",
+      "options": [
+        "take care of",
+        "clean",
+        "feed"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'chăm sóc'?",
+      "options": [
+        "feed",
+        "walk the dog",
+        "take care of"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: You ___ walk the dog every day.",
+      "options": [
+        "shoulds",
+        "should",
+        "should to"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word order: I ___ feed him in the morning.",
+      "options": [
+        "feed always",
+        "am always",
+        "always"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Someone asks: 'Do you have a pet?' A good answer is:",
+      "options": [
+        "Yes, I have a dog.",
+        "It is blue.",
+        "I am ten."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'You shouldn't give him chocolate.' mean?",
+      "options": [
+        "Bạn phải cho nó ăn sô cô la.",
+        "Bạn không nên cho nó ăn sô cô la.",
+        "Nó thích sô cô la."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

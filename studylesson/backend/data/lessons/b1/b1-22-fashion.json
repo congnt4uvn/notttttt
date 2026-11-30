@@ -1,0 +1,57 @@
+{
+  "id": "b1-22-fashion",
+  "level": "B1",
+  "order": 22,
+  "title": "Fashion and Appearance",
+  "description": "Talk about clothes, style and how things look",
+  "vocabulary": [
+    { "word": "fashionable", "phonetic": "/ˈfæʃnəbl/", "meaning": "hợp thời trang", "example": "That jacket is very fashionable." },
+    { "word": "style", "phonetic": "/staɪl/", "meaning": "phong cách", "example": "I like her style." },
+    { "word": "fit", "phonetic": "/fɪt/", "meaning": "vừa", "example": "These jeans don't fit me." },
+    { "word": "suit", "phonetic": "/suːt/", "meaning": "hợp với", "example": "That color suits you." },
+    { "word": "casual", "phonetic": "/ˈkæʒuəl/", "meaning": "thoải mái, giản dị", "example": "I prefer casual clothes." },
+    { "word": "formal", "phonetic": "/ˈfɔːml/", "meaning": "trang trọng", "example": "You must wear formal clothes." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "How do I look in this jacket?" },
+    { "speaker": "B", "text": "It looks great. The color really suits you." },
+    { "speaker": "A", "text": "Does it fit well?" },
+    { "speaker": "B", "text": "Yes. It seems to be the right size." }
+  ],
+  "sentences": [
+    { "text": "That color really suits you.", "meaning": "Màu đó rất hợp với bạn." },
+    { "text": "These jeans don't fit me.", "meaning": "Chiếc quần jean này không vừa với tôi." },
+    { "text": "It looks great on you.", "meaning": "Nó trông rất đẹp trên người bạn." }
+  ],
+  "grammar": [
+    {
+      "title": "Look, seem, feel + adjective",
+      "explanation": "Use 'look / seem / feel + adjective' to describe how something appears or feels. Use 'look like + noun'.",
+      "examples": [
+        { "text": "You look tired.", "meaning": "Trông bạn có vẻ mệt." },
+        { "text": "She looks like her mother.", "meaning": "Cô ấy trông giống mẹ." }
+      ]
+    },
+    {
+      "title": "Fit vs suit",
+      "explanation": "'Fit' is about size and shape. 'Suit' is about whether something looks good on you.",
+      "examples": [
+        { "text": "This shirt fits me well.", "meaning": "Chiếc áo này vừa với tôi." },
+        { "text": "Blue suits you.", "meaning": "Màu xanh hợp với bạn." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'hợp thời trang'?", "options": ["Fashionable", "Casual", "Formal"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'phong cách'?", "options": ["Fit", "Style", "Suit"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'thoải mái, giản dị'?", "options": ["Formal", "Fashionable", "Casual"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'trang trọng'?", "options": ["Formal", "Casual", "Style"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which verb is about size and shape?", "options": ["Suit", "Fit", "Look"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which verb is about looking good on someone?", "options": ["Fit", "Seem", "Suit"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct form: You ___ tired.", "options": ["look", "look like", "looks"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct form: She looks ___ her mother.", "options": ["as", "like", "than"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'How do I look in this jacket?' A good answer is:", "options": ["It is blue.", "I am ten.", "It looks great. The color suits you."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'These jeans don't fit me.' mean?", "options": ["Chiếc quần jean này không vừa với tôi.", "Chiếc quần jean này rất đẹp.", "Chiếc quần jean này rất đắt."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

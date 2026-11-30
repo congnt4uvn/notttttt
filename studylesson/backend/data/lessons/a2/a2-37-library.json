@@ -1,0 +1,210 @@
+{
+  "id": "a2-37-library",
+  "level": "A2",
+  "order": 37,
+  "title": "At the Library",
+  "description": "Borrow books and follow library rules",
+  "vocabulary": [
+    {
+      "word": "library",
+      "phonetic": "/ˈlaɪbrəri/",
+      "meaning": "thư viện",
+      "example": "I study at the library."
+    },
+    {
+      "word": "borrow",
+      "phonetic": "/ˈbɒrəʊ/",
+      "meaning": "mượn",
+      "example": "I want to borrow this book."
+    },
+    {
+      "word": "return",
+      "phonetic": "/rɪˈtɜːn/",
+      "meaning": "trả lại",
+      "example": "Please return the book on time."
+    },
+    {
+      "word": "library card",
+      "phonetic": "/ˈlaɪbrəri kɑːd/",
+      "meaning": "thẻ thư viện",
+      "example": "Do you have a library card?"
+    },
+    {
+      "word": "fine",
+      "phonetic": "/faɪn/",
+      "meaning": "tiền phạt",
+      "example": "You pay a fine if you are late."
+    },
+    {
+      "word": "shelf",
+      "phonetic": "/ʃelf/",
+      "meaning": "giá sách",
+      "example": "The book is on the top shelf."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "Hello. Can I borrow this book, please?"
+    },
+    {
+      "speaker": "B",
+      "text": "Do you have a library card?"
+    },
+    {
+      "speaker": "A",
+      "text": "Yes, here it is. How long can I keep the book?"
+    },
+    {
+      "speaker": "B",
+      "text": "You can keep it for two weeks. You must return it on time."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "Can I borrow this book?",
+      "meaning": "Tôi mượn quyển sách này được không?"
+    },
+    {
+      "text": "You must return it in two weeks.",
+      "meaning": "Bạn phải trả sách trong hai tuần."
+    },
+    {
+      "text": "You can't eat in the library.",
+      "meaning": "Bạn không được ăn trong thư viện."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Must and can't for rules",
+      "explanation": "Use 'must' for rules you have to follow and 'can't' for things that are not allowed.",
+      "examples": [
+        {
+          "text": "You must be quiet.",
+          "meaning": "Bạn phải giữ yên lặng."
+        },
+        {
+          "text": "You can't use your phone here.",
+          "meaning": "Bạn không được dùng điện thoại ở đây."
+        }
+      ]
+    },
+    {
+      "title": "How long ...?",
+      "explanation": "Use 'How long can I ...?' to ask about a period of time.",
+      "examples": [
+        {
+          "text": "How long can I keep the book?",
+          "meaning": "Tôi được giữ sách bao lâu?"
+        },
+        {
+          "text": "You can keep it for two weeks.",
+          "meaning": "Bạn có thể giữ nó hai tuần."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'thư viện'?",
+      "options": [
+        "library",
+        "borrow",
+        "return"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'mượn'?",
+      "options": [
+        "return",
+        "borrow",
+        "library card"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'trả lại'?",
+      "options": [
+        "library card",
+        "fine",
+        "return"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'thẻ thư viện'?",
+      "options": [
+        "library card",
+        "fine",
+        "shelf"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'tiền phạt'?",
+      "options": [
+        "shelf",
+        "fine",
+        "library"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'giá sách'?",
+      "options": [
+        "library",
+        "borrow",
+        "shelf"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: You ___ return the book on time. (rule)",
+      "options": [
+        "can",
+        "must",
+        "might"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: You ___ eat in the library. (not allowed)",
+      "options": [
+        "must",
+        "should to",
+        "can't"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "A librarian asks: 'Do you have a library card?' A good answer is:",
+      "options": [
+        "Yes, here it is.",
+        "It is blue.",
+        "I am ten."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'How long can I keep the book?' mean?",
+      "options": [
+        "Tôi mượn sách ở đâu?",
+        "Tôi được giữ sách bao lâu?",
+        "Sách này giá bao nhiêu?"
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

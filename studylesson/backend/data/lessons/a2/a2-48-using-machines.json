@@ -1,0 +1,210 @@
+{
+  "id": "a2-48-using-machines",
+  "level": "A2",
+  "order": 48,
+  "title": "Using Machines",
+  "description": "Give simple instructions for using an ATM or machine",
+  "vocabulary": [
+    {
+      "word": "press",
+      "phonetic": "/pres/",
+      "meaning": "nhấn",
+      "example": "Press the green button."
+    },
+    {
+      "word": "button",
+      "phonetic": "/ˈbʌtn/",
+      "meaning": "nút bấm",
+      "example": "Push the red button."
+    },
+    {
+      "word": "insert",
+      "phonetic": "/ɪnˈsɜːt/",
+      "meaning": "đút vào",
+      "example": "Insert your card."
+    },
+    {
+      "word": "enter",
+      "phonetic": "/ˈentə/",
+      "meaning": "nhập",
+      "example": "Enter your PIN."
+    },
+    {
+      "word": "screen",
+      "phonetic": "/skriːn/",
+      "meaning": "màn hình",
+      "example": "Look at the screen."
+    },
+    {
+      "word": "take",
+      "phonetic": "/teɪk/",
+      "meaning": "lấy",
+      "example": "Take your money."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "How do I use this machine?"
+    },
+    {
+      "speaker": "B",
+      "text": "First, insert your card. Then enter your PIN."
+    },
+    {
+      "speaker": "A",
+      "text": "What do I do next?"
+    },
+    {
+      "speaker": "B",
+      "text": "Press the green button and take your money."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "First, insert your card.",
+      "meaning": "Đầu tiên, hãy đút thẻ vào."
+    },
+    {
+      "text": "Then enter your PIN.",
+      "meaning": "Sau đó nhập mã PIN."
+    },
+    {
+      "text": "Finally, take your money.",
+      "meaning": "Cuối cùng, lấy tiền của bạn."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Imperatives for instructions",
+      "explanation": "Use the base verb to give instructions: Press, insert, enter, take.",
+      "examples": [
+        {
+          "text": "Press the button.",
+          "meaning": "Hãy nhấn nút."
+        },
+        {
+          "text": "Don't forget your card.",
+          "meaning": "Đừng quên thẻ của bạn."
+        }
+      ]
+    },
+    {
+      "title": "Sequence words: first, then, next, finally",
+      "explanation": "Use sequence words to put instructions in order.",
+      "examples": [
+        {
+          "text": "First, turn it on.",
+          "meaning": "Đầu tiên, hãy bật nó lên."
+        },
+        {
+          "text": "Finally, press the green button.",
+          "meaning": "Cuối cùng, hãy nhấn nút xanh."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'nhấn'?",
+      "options": [
+        "press",
+        "button",
+        "insert"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'nút bấm'?",
+      "options": [
+        "insert",
+        "button",
+        "enter"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'đút vào'?",
+      "options": [
+        "enter",
+        "screen",
+        "insert"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'nhập'?",
+      "options": [
+        "enter",
+        "screen",
+        "take"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'màn hình'?",
+      "options": [
+        "take",
+        "screen",
+        "press"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'lấy'?",
+      "options": [
+        "press",
+        "button",
+        "take"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: ___ your card into the machine.",
+      "options": [
+        "Inserting",
+        "Insert",
+        "Inserts"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: ___, enter your PIN.",
+      "options": [
+        "Because",
+        "Until",
+        "Then"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: ___ forget your card.",
+      "options": [
+        "Don't",
+        "Not",
+        "No"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Finally, take your money.' mean?",
+      "options": [
+        "Đầu tiên, lấy tiền.",
+        "Cuối cùng, lấy tiền của bạn.",
+        "Đừng lấy tiền."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

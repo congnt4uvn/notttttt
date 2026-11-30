@@ -1,0 +1,210 @@
+{
+  "id": "a2-41-asking-information",
+  "level": "A2",
+  "order": 41,
+  "title": "Asking for Information",
+  "description": "Ask polite questions to get information",
+  "vocabulary": [
+    {
+      "word": "information",
+      "phonetic": "/ˌɪnfəˈmeɪʃn/",
+      "meaning": "thông tin",
+      "example": "I need some information."
+    },
+    {
+      "word": "opening hours",
+      "phonetic": "/ˈəʊpnɪŋ ˈaʊəz/",
+      "meaning": "giờ mở cửa",
+      "example": "What are the opening hours?"
+    },
+    {
+      "word": "tourist office",
+      "phonetic": "/ˈtʊərɪst ˈɒfɪs/",
+      "meaning": "văn phòng du lịch",
+      "example": "Go to the tourist office."
+    },
+    {
+      "word": "map",
+      "phonetic": "/mæp/",
+      "meaning": "bản đồ",
+      "example": "Can I have a map?"
+    },
+    {
+      "word": "close",
+      "phonetic": "/kləʊz/",
+      "meaning": "đóng cửa",
+      "example": "The museum closes at five."
+    },
+    {
+      "word": "free",
+      "phonetic": "/friː/",
+      "meaning": "miễn phí",
+      "example": "The entrance is free."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "Excuse me, could you tell me when the museum opens?"
+    },
+    {
+      "speaker": "B",
+      "text": "It opens at nine and closes at five."
+    },
+    {
+      "speaker": "A",
+      "text": "Do you know if the entrance is free?"
+    },
+    {
+      "speaker": "B",
+      "text": "Yes, it is free for students. Here is a map."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "Could you tell me when the museum opens?",
+      "meaning": "Bạn có thể cho tôi biết bảo tàng mở cửa khi nào không?"
+    },
+    {
+      "text": "Do you know if it is free?",
+      "meaning": "Bạn có biết nó có miễn phí không?"
+    },
+    {
+      "text": "The museum closes at five.",
+      "meaning": "Bảo tàng đóng cửa lúc năm giờ."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Indirect questions",
+      "explanation": "Use 'Could you tell me ...?' and keep the word order of a statement: Could you tell me where the station is?",
+      "examples": [
+        {
+          "text": "Could you tell me where the bank is?",
+          "meaning": "Bạn có thể cho tôi biết ngân hàng ở đâu không?"
+        },
+        {
+          "text": "Do you know what time it opens?",
+          "meaning": "Bạn có biết mấy giờ nó mở cửa không?"
+        }
+      ]
+    },
+    {
+      "title": "Do you know if ...?",
+      "explanation": "Use 'if' for yes/no indirect questions.",
+      "examples": [
+        {
+          "text": "Do you know if it is open?",
+          "meaning": "Bạn có biết nó có mở cửa không?"
+        },
+        {
+          "text": "Could you tell me if the entrance is free?",
+          "meaning": "Bạn có thể cho tôi biết lối vào có miễn phí không?"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'thông tin'?",
+      "options": [
+        "information",
+        "opening hours",
+        "tourist office"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'giờ mở cửa'?",
+      "options": [
+        "tourist office",
+        "opening hours",
+        "map"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'văn phòng du lịch'?",
+      "options": [
+        "map",
+        "close",
+        "tourist office"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'bản đồ'?",
+      "options": [
+        "map",
+        "close",
+        "free"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'đóng cửa'?",
+      "options": [
+        "free",
+        "close",
+        "information"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'miễn phí'?",
+      "options": [
+        "information",
+        "opening hours",
+        "free"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word order: Could you tell me ___?",
+      "options": [
+        "where is the station",
+        "where the station is",
+        "the station where is"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: Do you know ___ it is open?",
+      "options": [
+        "what",
+        "who",
+        "if"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Someone asks: 'Could you tell me when the museum opens?' A good answer is:",
+      "options": [
+        "It opens at nine.",
+        "It is blue.",
+        "I am ten."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'The museum closes at five.' mean?",
+      "options": [
+        "Bảo tàng mở cửa lúc năm giờ.",
+        "Bảo tàng đóng cửa lúc năm giờ.",
+        "Bảo tàng miễn phí lúc năm giờ."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

@@ -1,0 +1,57 @@
+{
+  "id": "a2-02-shopping",
+  "level": "A2",
+  "order": 2,
+  "title": "Shopping",
+  "description": "Ask about prices and buy things in a shop",
+  "vocabulary": [
+    { "word": "price", "phonetic": "/praɪs/", "meaning": "giá", "example": "What is the price of this shirt?" },
+    { "word": "cheap", "phonetic": "/tʃiːp/", "meaning": "rẻ", "example": "This bag is cheap." },
+    { "word": "expensive", "phonetic": "/ɪkˈspensɪv/", "meaning": "đắt", "example": "That phone is expensive." },
+    { "word": "customer", "phonetic": "/ˈkʌstəmər/", "meaning": "khách hàng", "example": "The customer wants a blue shirt." },
+    { "word": "size", "phonetic": "/saɪz/", "meaning": "cỡ, kích cỡ", "example": "What size do you wear?" },
+    { "word": "try on", "phonetic": "/traɪ ɒn/", "meaning": "mặc thử", "example": "Can I try on this jacket?" }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "Can I help you?" },
+    { "speaker": "B", "text": "Yes, how much is this shirt?" },
+    { "speaker": "A", "text": "It is twenty dollars." },
+    { "speaker": "B", "text": "That is a little expensive. Do you have a cheaper one?" }
+  ],
+  "sentences": [
+    { "text": "How much does it cost?", "meaning": "Nó giá bao nhiêu?" },
+    { "text": "Can I try on this jacket?", "meaning": "Tôi có thể mặc thử áo khoác này không?" },
+    { "text": "I will take it.", "meaning": "Tôi sẽ lấy nó." }
+  ],
+  "grammar": [
+    {
+      "title": "How much is / are ...?",
+      "explanation": "Use 'How much is' for one item and 'How much are' for many items.",
+      "examples": [
+        { "text": "How much is this shirt?", "meaning": "Cái áo này giá bao nhiêu?" },
+        { "text": "How much are these shoes?", "meaning": "Đôi giày này giá bao nhiêu?" }
+      ]
+    },
+    {
+      "title": "Comparatives: cheaper, more expensive",
+      "explanation": "Add -er to short adjectives (cheap → cheaper). Use 'more' with long adjectives (expensive → more expensive).\nDùng 'than' để so sánh.",
+      "examples": [
+        { "text": "This bag is cheaper than that bag.", "meaning": "Cái túi này rẻ hơn cái túi kia." },
+        { "text": "That phone is more expensive than this phone.", "meaning": "Cái điện thoại kia đắt hơn cái này." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'giá'?", "options": ["Price", "Size", "Customer"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'rẻ'?", "options": ["Expensive", "Cheap", "Size"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'đắt'?", "options": ["Cheap", "Price", "Expensive"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'khách hàng'?", "options": ["Customer", "Size", "Price"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which phrase means 'mặc thử'?", "options": ["Take", "Try on", "Cost"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct word: How much ___ these shoes?", "options": ["is", "am", "are"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct word: This bag is ___ than that bag.", "options": ["cheaper", "more cheap", "cheapest"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct word: This phone is ___ than that phone.", "options": ["expensiver", "more expensive", "most expensive"], "answer": 1 },
+    { "type": "multiple_choice", "question": "A shop assistant says: 'Can I help you?' The best answer is:", "options": ["I am ten.", "It is Monday.", "Yes, how much is this shirt?"], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'I will take it.' mean?", "options": ["Tôi sẽ lấy nó.", "Tôi sẽ mặc thử nó.", "Tôi không thích nó."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

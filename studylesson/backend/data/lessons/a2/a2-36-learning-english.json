@@ -1,0 +1,210 @@
+{
+  "id": "a2-36-learning-english",
+  "level": "A2",
+  "order": 36,
+  "title": "Learning English",
+  "description": "Talk about how and why you study English",
+  "vocabulary": [
+    {
+      "word": "grammar",
+      "phonetic": "/ˈɡræmə/",
+      "meaning": "ngữ pháp",
+      "example": "I study grammar every day."
+    },
+    {
+      "word": "vocabulary",
+      "phonetic": "/vəˈkæbjələri/",
+      "meaning": "từ vựng",
+      "example": "I learn ten new words a day."
+    },
+    {
+      "word": "practice",
+      "phonetic": "/ˈpræktɪs/",
+      "meaning": "luyện tập",
+      "example": "You need to practice speaking."
+    },
+    {
+      "word": "mistake",
+      "phonetic": "/mɪˈsteɪk/",
+      "meaning": "lỗi sai",
+      "example": "Everyone makes mistakes."
+    },
+    {
+      "word": "improve",
+      "phonetic": "/ɪmˈpruːv/",
+      "meaning": "cải thiện",
+      "example": "I want to improve my English."
+    },
+    {
+      "word": "fluent",
+      "phonetic": "/ˈfluːənt/",
+      "meaning": "trôi chảy",
+      "example": "She speaks fluent English."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "Why are you learning English?"
+    },
+    {
+      "speaker": "B",
+      "text": "I want to get a better job. I need to improve my speaking."
+    },
+    {
+      "speaker": "A",
+      "text": "How do you practice?"
+    },
+    {
+      "speaker": "B",
+      "text": "I talk to my friends and I listen to English songs every day."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "I want to improve my speaking.",
+      "meaning": "Tôi muốn cải thiện kỹ năng nói."
+    },
+    {
+      "text": "Everyone makes mistakes.",
+      "meaning": "Ai cũng mắc lỗi."
+    },
+    {
+      "text": "I practice English every day.",
+      "meaning": "Tôi luyện tiếng Anh mỗi ngày."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Want / need + to + verb",
+      "explanation": "After want and need use 'to + verb': I want to improve. You need to practice.",
+      "examples": [
+        {
+          "text": "I want to speak English well.",
+          "meaning": "Tôi muốn nói tiếng Anh giỏi."
+        },
+        {
+          "text": "You need to practice every day.",
+          "meaning": "Bạn cần luyện tập mỗi ngày."
+        }
+      ]
+    },
+    {
+      "title": "How often / every day",
+      "explanation": "Use 'How often' to ask about frequency and 'every day / twice a week' to answer.",
+      "examples": [
+        {
+          "text": "How often do you study?",
+          "meaning": "Bạn học thường xuyên thế nào?"
+        },
+        {
+          "text": "I study every day.",
+          "meaning": "Tôi học mỗi ngày."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'ngữ pháp'?",
+      "options": [
+        "grammar",
+        "vocabulary",
+        "practice"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'từ vựng'?",
+      "options": [
+        "practice",
+        "vocabulary",
+        "mistake"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'luyện tập'?",
+      "options": [
+        "mistake",
+        "improve",
+        "practice"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'lỗi sai'?",
+      "options": [
+        "mistake",
+        "improve",
+        "fluent"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'cải thiện'?",
+      "options": [
+        "fluent",
+        "improve",
+        "grammar"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'trôi chảy'?",
+      "options": [
+        "grammar",
+        "vocabulary",
+        "fluent"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: I want ___ improve my speaking.",
+      "options": [
+        "-",
+        "to",
+        "for"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: You need ___ every day.",
+      "options": [
+        "practicing to",
+        "practice to",
+        "to practice"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Someone asks: 'Why are you learning English?' A good answer is:",
+      "options": [
+        "I want to get a better job.",
+        "It is blue.",
+        "I am ten."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Everyone makes mistakes.' mean?",
+      "options": [
+        "Không ai mắc lỗi.",
+        "Ai cũng mắc lỗi.",
+        "Tôi mắc nhiều lỗi."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

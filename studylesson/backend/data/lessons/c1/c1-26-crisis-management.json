@@ -1,0 +1,210 @@
+{
+  "id": "c1-26-crisis-management",
+  "level": "C1",
+  "order": 26,
+  "title": "Crisis Management",
+  "description": "Discuss responding to emergencies and communicating clearly",
+  "vocabulary": [
+    {
+      "word": "crisis",
+      "phonetic": "/ˈkraɪsɪs/",
+      "meaning": "cuộc khủng hoảng",
+      "example": "The company faced a crisis."
+    },
+    {
+      "word": "contingency plan",
+      "phonetic": "/kənˈtɪndʒənsi plæn/",
+      "meaning": "kế hoạch dự phòng",
+      "example": "We have a contingency plan."
+    },
+    {
+      "word": "spokesperson",
+      "phonetic": "/ˈspəʊkspɜːsn/",
+      "meaning": "người phát ngôn",
+      "example": "The spokesperson issued a statement."
+    },
+    {
+      "word": "damage control",
+      "phonetic": "/ˈdæmɪdʒ kənˈtrəʊl/",
+      "meaning": "kiểm soát thiệt hại",
+      "example": "They launched damage control."
+    },
+    {
+      "word": "reputation",
+      "phonetic": "/ˌrepjuˈteɪʃn/",
+      "meaning": "danh tiếng",
+      "example": "Reputation takes years to build."
+    },
+    {
+      "word": "mitigate",
+      "phonetic": "/ˈmɪtɪɡeɪt/",
+      "meaning": "giảm thiểu",
+      "example": "Steps were taken to mitigate harm."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "Had a contingency plan been in place, the damage might have been mitigated."
+    },
+    {
+      "speaker": "B",
+      "text": "Only after the spokesperson spoke did the panic subside."
+    },
+    {
+      "speaker": "A",
+      "text": "What a company says in a crisis determines its reputation."
+    },
+    {
+      "speaker": "B",
+      "text": "Should the situation worsen, additional measures will be implemented."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "Had a contingency plan been in place, the damage might have been mitigated.",
+      "meaning": "Nếu có kế hoạch dự phòng, thiệt hại có thể đã được giảm thiểu."
+    },
+    {
+      "text": "Only after the spokesperson spoke did the panic subside.",
+      "meaning": "Chỉ sau khi người phát ngôn lên tiếng thì sự hoảng loạn mới lắng xuống."
+    },
+    {
+      "text": "Should the situation worsen, additional measures will be implemented.",
+      "meaning": "Nếu tình hình xấu đi, các biện pháp bổ sung sẽ được thực hiện."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Should + subject (inverted first conditional)",
+      "explanation": "'Should + subject + verb' = 'If + subject + should + verb', used for formal possibilities.",
+      "examples": [
+        {
+          "text": "Should you require help, ask.",
+          "meaning": "Nếu bạn cần giúp, hãy hỏi."
+        },
+        {
+          "text": "Should it rain, the event will move indoors.",
+          "meaning": "Nếu trời mưa, sự kiện sẽ chuyển vào trong nhà."
+        }
+      ]
+    },
+    {
+      "title": "Only after / only when + inversion",
+      "explanation": "Invert the main clause after 'Only after'.",
+      "examples": [
+        {
+          "text": "Only after the news did they act.",
+          "meaning": "Chỉ sau khi có tin họ mới hành động."
+        },
+        {
+          "text": "Only when asked did he speak.",
+          "meaning": "Chỉ khi được hỏi anh ấy mới nói."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'cuộc khủng hoảng'?",
+      "options": [
+        "crisis",
+        "contingency plan",
+        "spokesperson"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'kế hoạch dự phòng'?",
+      "options": [
+        "spokesperson",
+        "contingency plan",
+        "damage control"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'người phát ngôn'?",
+      "options": [
+        "damage control",
+        "reputation",
+        "spokesperson"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'kiểm soát thiệt hại'?",
+      "options": [
+        "damage control",
+        "reputation",
+        "mitigate"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'danh tiếng'?",
+      "options": [
+        "mitigate",
+        "reputation",
+        "crisis"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'giảm thiểu'?",
+      "options": [
+        "crisis",
+        "contingency plan",
+        "mitigate"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: ___ you require help, ask.",
+      "options": [
+        "Would",
+        "Should",
+        "Did"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: Only after the news ___ they act.",
+      "options": [
+        "they did",
+        "had",
+        "did"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: Had a plan been in place, damage might have been ___.",
+      "options": [
+        "mitigated",
+        "mitigate",
+        "mitigating"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Reputation takes years to build.' mean?",
+      "options": [
+        "Danh tiếng có ngay lập tức.",
+        "Danh tiếng mất nhiều năm để xây dựng.",
+        "Danh tiếng không quan trọng."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

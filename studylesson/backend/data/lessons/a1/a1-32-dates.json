@@ -1,0 +1,57 @@
+{
+  "id": "a1-32-dates",
+  "level": "A1",
+  "order": 32,
+  "title": "Dates and Ordinal Numbers",
+  "description": "Say the date and use first, second, third",
+  "vocabulary": [
+    { "word": "first", "phonetic": "/fɜːst/", "meaning": "thứ nhất", "example": "Today is the first of May." },
+    { "word": "second", "phonetic": "/ˈsekənd/", "meaning": "thứ hai", "example": "It is the second lesson." },
+    { "word": "third", "phonetic": "/θɜːd/", "meaning": "thứ ba", "example": "She is third in the race." },
+    { "word": "date", "phonetic": "/deɪt/", "meaning": "ngày tháng", "example": "What is the date today?" },
+    { "word": "today", "phonetic": "/təˈdeɪ/", "meaning": "hôm nay", "example": "Today is Monday." },
+    { "word": "tomorrow", "phonetic": "/təˈmɒrəʊ/", "meaning": "ngày mai", "example": "Tomorrow is Tuesday." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "What is the date today?" },
+    { "speaker": "B", "text": "It is the fifth of May." },
+    { "speaker": "A", "text": "When is your birthday?" },
+    { "speaker": "B", "text": "It is on the twentieth of June." }
+  ],
+  "sentences": [
+    { "text": "Today is the first of May.", "meaning": "Hôm nay là ngày mùng một tháng Năm." },
+    { "text": "My birthday is on the twentieth of June.", "meaning": "Sinh nhật tôi vào ngày hai mươi tháng Sáu." },
+    { "text": "Tomorrow is the sixth.", "meaning": "Ngày mai là mùng sáu." }
+  ],
+  "grammar": [
+    {
+      "title": "Ordinal numbers",
+      "explanation": "Ordinal numbers show order: first, second, third, fourth, fifth ... Most add -th: fourth, fifth, sixth, tenth.\nSố thứ tự: first, second, third, rồi thêm -th.",
+      "examples": [
+        { "text": "the fourth of July", "meaning": "ngày mùng bốn tháng Bảy" },
+        { "text": "the tenth lesson", "meaning": "bài học thứ mười" }
+      ]
+    },
+    {
+      "title": "On + date",
+      "explanation": "Use 'on' with dates: on the first of May, on the twentieth of June.",
+      "examples": [
+        { "text": "My birthday is on the fifth of May.", "meaning": "Sinh nhật tôi vào ngày mùng năm tháng Năm." },
+        { "text": "The exam is on the tenth.", "meaning": "Kỳ thi vào ngày mùng mười." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'thứ nhất'?", "options": ["First", "Second", "Third"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'thứ hai (số thứ tự)'?", "options": ["First", "Second", "Third"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'thứ ba (số thứ tự)'?", "options": ["First", "Second", "Third"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'hôm nay'?", "options": ["Today", "Tomorrow", "Date"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'ngày mai'?", "options": ["Today", "Tomorrow", "First"], "answer": 1 },
+    { "type": "multiple_choice", "question": "The ordinal of 5 is ___.", "options": ["fiveth", "five", "fifth"], "answer": 2 },
+    { "type": "multiple_choice", "question": "The ordinal of 10 is ___.", "options": ["tenth", "tenth-one", "teneth"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct word: My birthday is ___ the fifth of May.", "options": ["in", "on", "at"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'What is the date today?' The best answer is:", "options": ["It is blue.", "I am ten.", "It is the fifth of May."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'Tomorrow is the sixth.' mean?", "options": ["Ngày mai là mùng sáu.", "Hôm nay là mùng sáu.", "Hôm qua là mùng sáu."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

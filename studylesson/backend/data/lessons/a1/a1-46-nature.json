@@ -1,0 +1,57 @@
+{
+  "id": "a1-46-nature",
+  "level": "A1",
+  "order": 46,
+  "title": "Nature",
+  "description": "Describe nature: rivers, mountains and trees",
+  "vocabulary": [
+    { "word": "river", "phonetic": "/ˈrɪvər/", "meaning": "con sông", "example": "The river is long." },
+    { "word": "mountain", "phonetic": "/ˈmaʊntən/", "meaning": "ngọn núi", "example": "The mountain is high." },
+    { "word": "sea", "phonetic": "/siː/", "meaning": "biển", "example": "The sea is blue." },
+    { "word": "forest", "phonetic": "/ˈfɒrɪst/", "meaning": "khu rừng", "example": "Many animals live in the forest." },
+    { "word": "sun", "phonetic": "/sʌn/", "meaning": "mặt trời", "example": "The sun is hot." },
+    { "word": "moon", "phonetic": "/muːn/", "meaning": "mặt trăng", "example": "The moon is bright." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "Look at that mountain!" },
+    { "speaker": "B", "text": "It is very high." },
+    { "speaker": "A", "text": "Is there a river near it?" },
+    { "speaker": "B", "text": "Yes, there is a long river and a green forest." }
+  ],
+  "sentences": [
+    { "text": "The mountain is high.", "meaning": "Ngọn núi cao." },
+    { "text": "The river is long.", "meaning": "Con sông dài." },
+    { "text": "The sea is blue.", "meaning": "Biển có màu xanh." }
+  ],
+  "grammar": [
+    {
+      "title": "Adjective + noun / noun + is + adjective",
+      "explanation": "You can say 'a long river' (adjective before noun) or 'The river is long' (adjective after be).",
+      "examples": [
+        { "text": "a high mountain", "meaning": "một ngọn núi cao" },
+        { "text": "The mountain is high.", "meaning": "Ngọn núi cao." }
+      ]
+    },
+    {
+      "title": "There is / There are",
+      "explanation": "Use 'There is' for one thing and 'There are' for many things.",
+      "examples": [
+        { "text": "There is a river here.", "meaning": "Có một con sông ở đây." },
+        { "text": "There are many trees.", "meaning": "Có nhiều cây." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'con sông'?", "options": ["River", "Sea", "Forest"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'ngọn núi'?", "options": ["River", "Mountain", "Forest"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'biển'?", "options": ["Mountain", "Forest", "Sea"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'khu rừng'?", "options": ["Forest", "Moon", "Sun"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'mặt trăng'?", "options": ["Sun", "Moon", "Sea"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which phrase is correct?", "options": ["river long a", "a river long", "a long river"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct word: There ___ a river here.", "options": ["is", "are", "am"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct word: There ___ many trees.", "options": ["is", "are", "am"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone says: 'Look at that mountain!' A good reply is:", "options": ["It is blue.", "I am ten.", "It is very high."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'The sea is blue.' mean?", "options": ["Biển có màu xanh.", "Biển rất lớn.", "Biển rất lạnh."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

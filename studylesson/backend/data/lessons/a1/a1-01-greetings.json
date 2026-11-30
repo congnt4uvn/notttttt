@@ -1,0 +1,50 @@
+{
+  "id": "a1-01-greetings",
+  "level": "A1",
+  "order": 1,
+  "title": "Greetings",
+  "description": "Say hello and introduce yourself",
+  "vocabulary": [
+    { "word": "hello", "phonetic": "/həˈloʊ/", "meaning": "xin chào", "example": "Hello, my name is Anna." },
+    { "word": "goodbye", "phonetic": "/ˌɡʊdˈbaɪ/", "meaning": "tạm biệt", "example": "Goodbye, see you tomorrow." },
+    { "word": "thank you", "phonetic": "/ˈθæŋk juː/", "meaning": "cảm ơn", "example": "Thank you for your help." },
+    { "word": "sorry", "phonetic": "/ˈsɒri/", "meaning": "xin lỗi", "example": "I'm sorry I'm late." },
+    { "word": "please", "phonetic": "/pliːz/", "meaning": "làm ơn", "example": "Sit down, please." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "Hi, how are you?" },
+    { "speaker": "B", "text": "I'm fine, thank you. And you?" },
+    { "speaker": "A", "text": "I'm good. My name is Tom." },
+    { "speaker": "B", "text": "Nice to meet you, Tom. I'm Anna." }
+  ],
+  "sentences": [
+    { "text": "Nice to meet you.", "meaning": "Rất vui được gặp bạn." },
+    { "text": "How are you today?", "meaning": "Hôm nay bạn thế nào?" },
+    { "text": "See you tomorrow.", "meaning": "Hẹn gặp lại ngày mai." }
+  ],
+  "grammar": [
+    {
+      "title": "To be: am / is / are",
+      "explanation": "Use 'am' with I, 'is' with he / she / it, and 'are' with you / we / they.\nDùng 'am' với I, 'is' với he / she / it, 'are' với you / we / they.",
+      "examples": [
+        { "text": "I am Tom.", "meaning": "Tôi là Tom." },
+        { "text": "She is my friend.", "meaning": "Cô ấy là bạn của tôi." },
+        { "text": "You are very kind.", "meaning": "Bạn rất tốt bụng." },
+        { "text": "We are students.", "meaning": "Chúng tôi là học sinh." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'xin chào'?", "options": ["Goodbye", "Hello", "Sorry"], "answer": 1 },
+    { "type": "multiple_choice", "question": "You leave a friend. You say:", "options": ["Hello", "Please", "Goodbye"], "answer": 2 },
+    { "type": "multiple_choice", "question": "How do you say 'cảm ơn' in English?", "options": ["Thank you", "Sorry", "Please"], "answer": 0 },
+    { "type": "multiple_choice", "question": "You step on someone's foot. You say:", "options": ["Please", "Sorry", "Hello"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct word: Nice to ___ you.", "options": ["see", "go", "meet"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Someone asks: 'How are you?' The best answer is:", "options": ["I'm fine, thank you.", "My name is Tom.", "See you tomorrow."], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'làm ơn'?", "options": ["Sorry", "Goodbye", "Please"], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'See you tomorrow.' mean?", "options": ["Rất vui được gặp bạn.", "Hẹn gặp lại ngày mai.", "Hôm nay bạn thế nào?"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct word: Hello, my ___ is Anna.", "options": ["family", "sorry", "name"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct word: I'm fine, ___ you.", "options": ["thank", "please", "sorry"], "answer": 0 }
+  ],
+  "pass_score": 70
+}

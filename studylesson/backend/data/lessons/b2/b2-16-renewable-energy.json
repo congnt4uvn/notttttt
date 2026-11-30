@@ -1,0 +1,210 @@
+{
+  "id": "b2-16-renewable-energy",
+  "level": "B2",
+  "order": 16,
+  "title": "Renewable Energy",
+  "description": "Discuss energy sources and the transition to clean power",
+  "vocabulary": [
+    {
+      "word": "solar panel",
+      "phonetic": "/ˈsəʊlə ˈpænl/",
+      "meaning": "tấm pin mặt trời",
+      "example": "We installed solar panels."
+    },
+    {
+      "word": "wind turbine",
+      "phonetic": "/wɪnd ˈtɜːbaɪn/",
+      "meaning": "tuabin gió",
+      "example": "Wind turbines generate electricity."
+    },
+    {
+      "word": "fossil fuel",
+      "phonetic": "/ˈfɒsl ˈfjuːəl/",
+      "meaning": "nhiên liệu hóa thạch",
+      "example": "Fossil fuels cause pollution."
+    },
+    {
+      "word": "grid",
+      "phonetic": "/ɡrɪd/",
+      "meaning": "lưới điện",
+      "example": "Energy is fed into the grid."
+    },
+    {
+      "word": "phase out",
+      "phonetic": "/feɪz aʊt/",
+      "meaning": "loại bỏ dần",
+      "example": "Coal will be phased out."
+    },
+    {
+      "word": "capacity",
+      "phonetic": "/kəˈpæsəti/",
+      "meaning": "công suất",
+      "example": "The plant has a large capacity."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "By 2040, coal power will have been phased out."
+    },
+    {
+      "speaker": "B",
+      "text": "More wind turbines are going to be built offshore."
+    },
+    {
+      "speaker": "A",
+      "text": "If we hadn't invested in solar, we wouldn't have such cheap power now."
+    },
+    {
+      "speaker": "B",
+      "text": "Provided that the grid is modernized, renewables could supply most of our energy."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "By 2040, coal will have been phased out.",
+      "meaning": "Đến năm 2040, than đá sẽ bị loại bỏ dần."
+    },
+    {
+      "text": "More wind turbines are going to be built offshore.",
+      "meaning": "Sẽ có thêm nhiều tuabin gió được xây ngoài khơi."
+    },
+    {
+      "text": "Provided that the grid is modernized, renewables could supply most of our energy.",
+      "meaning": "Miễn là lưới điện được hiện đại hóa, năng lượng tái tạo có thể cung cấp phần lớn năng lượng."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Future perfect passive",
+      "explanation": "Use 'will have been + past participle' for something that will be completed before a future time.",
+      "examples": [
+        {
+          "text": "The project will have been completed by June.",
+          "meaning": "Dự án sẽ được hoàn thành trước tháng Sáu."
+        },
+        {
+          "text": "Coal will have been phased out.",
+          "meaning": "Than đá sẽ bị loại bỏ dần."
+        }
+      ]
+    },
+    {
+      "title": "Provided that / as long as",
+      "explanation": "Use 'provided that' or 'as long as' to mean 'only if'.",
+      "examples": [
+        {
+          "text": "You can go provided that you finish your work.",
+          "meaning": "Bạn có thể đi miễn là bạn hoàn thành công việc."
+        },
+        {
+          "text": "It will work as long as the grid is stable.",
+          "meaning": "Nó sẽ hoạt động miễn là lưới điện ổn định."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'tấm pin mặt trời'?",
+      "options": [
+        "solar panel",
+        "wind turbine",
+        "fossil fuel"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'tuabin gió'?",
+      "options": [
+        "fossil fuel",
+        "wind turbine",
+        "grid"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'nhiên liệu hóa thạch'?",
+      "options": [
+        "grid",
+        "phase out",
+        "fossil fuel"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'lưới điện'?",
+      "options": [
+        "grid",
+        "phase out",
+        "capacity"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'loại bỏ dần'?",
+      "options": [
+        "capacity",
+        "phase out",
+        "solar panel"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'công suất'?",
+      "options": [
+        "solar panel",
+        "wind turbine",
+        "capacity"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: The project will have ___ completed by June.",
+      "options": [
+        "be",
+        "been",
+        "being"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the best word: You can go ___ that you finish your work.",
+      "options": [
+        "although",
+        "unless",
+        "provided"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: Coal will have been ___ out.",
+      "options": [
+        "phased",
+        "phase",
+        "phasing"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Fossil fuels cause pollution.' mean?",
+      "options": [
+        "Nhiên liệu hóa thạch sạch.",
+        "Nhiên liệu hóa thạch gây ô nhiễm.",
+        "Nhiên liệu hóa thạch rẻ."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

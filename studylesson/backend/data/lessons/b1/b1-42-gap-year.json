@@ -1,0 +1,57 @@
+{
+  "id": "b1-42-gap-year",
+  "level": "B1",
+  "order": 42,
+  "title": "Gap Year and Travel Abroad",
+  "description": "Talk about long trips and recent activities",
+  "vocabulary": [
+    { "word": "gap year", "phonetic": "/ɡæp jɪə/", "meaning": "năm nghỉ giữa chặng", "example": "She took a gap year before university." },
+    { "word": "backpack", "phonetic": "/ˈbækpæk/", "meaning": "ba lô; đi du lịch bụi", "example": "He backpacked across Asia." },
+    { "word": "culture shock", "phonetic": "/ˈkʌltʃə ʃɒk/", "meaning": "cú sốc văn hóa", "example": "I felt culture shock in Japan." },
+    { "word": "exchange student", "phonetic": "/ɪksˈtʃeɪndʒ ˈstjuːdnt/", "meaning": "sinh viên trao đổi", "example": "She is an exchange student in Canada." },
+    { "word": "homesick", "phonetic": "/ˈhəʊmsɪk/", "meaning": "nhớ nhà", "example": "I felt homesick at first." },
+    { "word": "adapt", "phonetic": "/əˈdæpt/", "meaning": "thích nghi", "example": "It took time to adapt." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "You look tanned. Where have you been?" },
+    { "speaker": "B", "text": "I've been traveling around Asia for three months." },
+    { "speaker": "A", "text": "How many countries have you visited?" },
+    { "speaker": "B", "text": "Six so far. I've been learning a lot about different cultures." }
+  ],
+  "sentences": [
+    { "text": "I've been traveling around Asia for three months.", "meaning": "Tôi đã đi du lịch khắp châu Á được ba tháng." },
+    { "text": "I've visited six countries so far.", "meaning": "Cho đến nay tôi đã đến sáu quốc gia." },
+    { "text": "It took time to adapt to the new culture.", "meaning": "Mất thời gian để thích nghi với nền văn hóa mới." }
+  ],
+  "grammar": [
+    {
+      "title": "Present perfect continuous vs present perfect simple",
+      "explanation": "Use the continuous form (have been + -ing) to focus on the activity and how long it has lasted. Use the simple form (have + past participle) to focus on the result or the number.\nLiên tục: nhấn mạnh quá trình. Đơn: nhấn mạnh kết quả, số lượng.",
+      "examples": [
+        { "text": "I've been traveling for three months.", "meaning": "Tôi đã đi du lịch được ba tháng." },
+        { "text": "I've visited six countries.", "meaning": "Tôi đã đến sáu quốc gia." }
+      ]
+    },
+    {
+      "title": "It takes time to + verb",
+      "explanation": "Use 'It takes + time + to + verb' for how long something needs. Add 'for + person' if needed.",
+      "examples": [
+        { "text": "It took three weeks to adapt.", "meaning": "Mất ba tuần để thích nghi." },
+        { "text": "It takes me an hour to get to work.", "meaning": "Tôi mất một tiếng để đến chỗ làm." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which phrase means 'cú sốc văn hóa'?", "options": ["Culture shock", "Gap year", "Exchange student"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'nhớ nhà'?", "options": ["Adapt", "Homesick", "Backpack"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'thích nghi'?", "options": ["Homesick", "Backpack", "Adapt"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which phrase means 'sinh viên trao đổi'?", "options": ["Exchange student", "Gap year", "Culture shock"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the best form (focus on the activity): I ___ traveling for three months.", "options": ["have visited", "have been", "am been"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the best form (focus on the number): I ___ six countries so far.", "options": ["have been visiting", "visit", "have visited"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct form: It took three weeks ___ adapt.", "options": ["to", "for to", "-ing"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct form: It takes me an hour ___ get to work.", "options": ["for", "to", "at"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'Where have you been?' A good answer is:", "options": ["It is blue.", "I am ten.", "I've been traveling around Asia."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'I've visited six countries so far.' mean?", "options": ["Cho đến nay tôi đã đến sáu quốc gia.", "Tôi sẽ đến sáu quốc gia.", "Tôi chưa đến quốc gia nào."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

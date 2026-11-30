@@ -1,0 +1,57 @@
+{
+  "id": "a2-14-quantities",
+  "level": "A2",
+  "order": 14,
+  "title": "How Much and How Many",
+  "description": "Talk about quantities of food and things",
+  "vocabulary": [
+    { "word": "a lot of", "phonetic": "/ə lɒt əv/", "meaning": "nhiều", "example": "We have a lot of rice." },
+    { "word": "a few", "phonetic": "/ə fjuː/", "meaning": "một vài", "example": "I have a few friends here." },
+    { "word": "a little", "phonetic": "/ə ˈlɪtl/", "meaning": "một ít", "example": "I need a little sugar." },
+    { "word": "enough", "phonetic": "/ɪˈnʌf/", "meaning": "đủ", "example": "We have enough food." },
+    { "word": "too much", "phonetic": "/tuː mʌtʃ/", "meaning": "quá nhiều", "example": "There is too much salt." },
+    { "word": "bottle", "phonetic": "/ˈbɒtl/", "meaning": "chai", "example": "I bought a bottle of water." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "How much milk do we have?" },
+    { "speaker": "B", "text": "We have a little milk, but not enough." },
+    { "speaker": "A", "text": "And how many eggs do we have?" },
+    { "speaker": "B", "text": "We have a few eggs. I will buy a bottle of milk." }
+  ],
+  "sentences": [
+    { "text": "How much milk do we have?", "meaning": "Chúng ta có bao nhiêu sữa?" },
+    { "text": "We have a few eggs.", "meaning": "Chúng ta có vài quả trứng." },
+    { "text": "There is too much salt in the soup.", "meaning": "Có quá nhiều muối trong món súp." }
+  ],
+  "grammar": [
+    {
+      "title": "How much / How many",
+      "explanation": "Use 'How many' with countable nouns (eggs, apples). Use 'How much' with uncountable nouns (milk, water, rice).\n'How many' dùng với danh từ đếm được, 'How much' với danh từ không đếm được.",
+      "examples": [
+        { "text": "How many apples do you want?", "meaning": "Bạn muốn bao nhiêu quả táo?" },
+        { "text": "How much water do you drink?", "meaning": "Bạn uống bao nhiêu nước?" }
+      ]
+    },
+    {
+      "title": "A few / a little",
+      "explanation": "Use 'a few' with countable nouns and 'a little' with uncountable nouns.",
+      "examples": [
+        { "text": "I have a few books.", "meaning": "Tôi có vài quyển sách." },
+        { "text": "I have a little money.", "meaning": "Tôi có một ít tiền." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which phrase means 'nhiều'?", "options": ["A lot of", "A few", "A little"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which phrase means 'một vài'?", "options": ["A little", "A few", "Enough"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'đủ'?", "options": ["Bottle", "A lot of", "Enough"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which phrase means 'quá nhiều'?", "options": ["Too much", "A little", "A few"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct word: How ___ eggs do we have?", "options": ["much", "many", "little"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct word: How ___ milk do we have?", "options": ["many", "few", "much"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct word: I have ___ books.", "options": ["a few", "a little", "much"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct word: I have ___ money.", "options": ["a few", "a little", "many"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'How many eggs do we have?' The best answer is:", "options": ["It is blue.", "I am ten.", "We have a few eggs."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'There is too much salt in the soup.' mean?", "options": ["Có quá nhiều muối trong món súp.", "Món súp không có muối.", "Món súp có một ít muối."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

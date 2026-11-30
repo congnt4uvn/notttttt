@@ -1,0 +1,210 @@
+{
+  "id": "c1-25-sustainable-development",
+  "level": "C1",
+  "order": 25,
+  "title": "Sustainable Development",
+  "description": "Discuss balancing growth with environmental protection",
+  "vocabulary": [
+    {
+      "word": "sustainable",
+      "phonetic": "/səˈsteɪnəbl/",
+      "meaning": "bền vững",
+      "example": "Sustainable growth is vital."
+    },
+    {
+      "word": "depletion",
+      "phonetic": "/dɪˈpliːʃn/",
+      "meaning": "sự cạn kiệt",
+      "example": "Resource depletion is serious."
+    },
+    {
+      "word": "footprint",
+      "phonetic": "/ˈfʊtprɪnt/",
+      "meaning": "dấu chân (môi trường)",
+      "example": "Reduce your carbon footprint."
+    },
+    {
+      "word": "circular economy",
+      "phonetic": "/ˈsɜːkjələ ɪˈkɒnəmi/",
+      "meaning": "kinh tế tuần hoàn",
+      "example": "A circular economy reuses materials."
+    },
+    {
+      "word": "long-term",
+      "phonetic": "/ˌlɒŋ ˈtɜːm/",
+      "meaning": "dài hạn",
+      "example": "We need long-term planning."
+    },
+    {
+      "word": "trade-off",
+      "phonetic": "/ˈtreɪd ɒf/",
+      "meaning": "sự đánh đổi",
+      "example": "There is a trade-off between cost and quality."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "Not until resources are depleted do many realize the cost of overuse."
+    },
+    {
+      "speaker": "B",
+      "text": "Were a circular economy adopted, waste would be dramatically reduced."
+    },
+    {
+      "speaker": "A",
+      "text": "What sustainable development requires is a balance between growth and conservation."
+    },
+    {
+      "speaker": "B",
+      "text": "It is imperative that long-term goals take precedence over short-term profit."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "Not until resources are depleted do many realize the cost.",
+      "meaning": "Chỉ khi tài nguyên cạn kiệt nhiều người mới nhận ra cái giá."
+    },
+    {
+      "text": "Were a circular economy adopted, waste would be reduced.",
+      "meaning": "Nếu áp dụng kinh tế tuần hoàn, rác thải sẽ giảm mạnh."
+    },
+    {
+      "text": "What sustainable development requires is a balance.",
+      "meaning": "Điều phát triển bền vững đòi hỏi là sự cân bằng."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Not until + inversion",
+      "explanation": "After 'Not until + clause', invert the main clause.",
+      "examples": [
+        {
+          "text": "Not until it ended did they realize.",
+          "meaning": "Mãi đến khi nó kết thúc họ mới nhận ra."
+        },
+        {
+          "text": "Not until later did she understand.",
+          "meaning": "Mãi sau này cô ấy mới hiểu."
+        }
+      ]
+    },
+    {
+      "title": "Take precedence over",
+      "explanation": "'Take precedence over' means 'be more important than'.",
+      "examples": [
+        {
+          "text": "Safety takes precedence over speed.",
+          "meaning": "An toàn quan trọng hơn tốc độ."
+        },
+        {
+          "text": "Long-term goals take precedence over profit.",
+          "meaning": "Mục tiêu dài hạn quan trọng hơn lợi nhuận."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'bền vững'?",
+      "options": [
+        "sustainable",
+        "depletion",
+        "footprint"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự cạn kiệt'?",
+      "options": [
+        "footprint",
+        "depletion",
+        "circular economy"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'dấu chân (môi trường)'?",
+      "options": [
+        "circular economy",
+        "long-term",
+        "footprint"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'kinh tế tuần hoàn'?",
+      "options": [
+        "circular economy",
+        "long-term",
+        "trade-off"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'dài hạn'?",
+      "options": [
+        "trade-off",
+        "long-term",
+        "sustainable"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự đánh đổi'?",
+      "options": [
+        "sustainable",
+        "depletion",
+        "trade-off"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: Not until it ended ___ they realize.",
+      "options": [
+        "they did",
+        "did",
+        "had"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: Safety ___ precedence over speed.",
+      "options": [
+        "take",
+        "taking",
+        "takes"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: ___ a circular economy adopted, waste would fall.",
+      "options": [
+        "Were",
+        "Was",
+        "Had"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'There is a trade-off between cost and quality.' mean?",
+      "options": [
+        "Chi phí và chất lượng luôn tăng cùng nhau.",
+        "Có sự đánh đổi giữa chi phí và chất lượng.",
+        "Không có sự đánh đổi nào."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

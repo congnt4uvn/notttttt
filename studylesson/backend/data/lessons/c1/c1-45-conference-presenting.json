@@ -1,0 +1,210 @@
+{
+  "id": "c1-45-conference-presenting",
+  "level": "C1",
+  "order": 45,
+  "title": "Conference Presentations",
+  "description": "Present research and respond to questions",
+  "vocabulary": [
+    {
+      "word": "abstract",
+      "phonetic": "/ˈæbstrækt/",
+      "meaning": "bản tóm tắt",
+      "example": "The abstract summarizes the paper."
+    },
+    {
+      "word": "keynote",
+      "phonetic": "/ˈkiːnəʊt/",
+      "meaning": "bài phát biểu chính",
+      "example": "The keynote was inspiring."
+    },
+    {
+      "word": "panel",
+      "phonetic": "/ˈpænl/",
+      "meaning": "ban thảo luận",
+      "example": "She sat on the panel."
+    },
+    {
+      "word": "rebuttal",
+      "phonetic": "/rɪˈbʌtl/",
+      "meaning": "sự phản bác",
+      "example": "He offered a rebuttal."
+    },
+    {
+      "word": "findings",
+      "phonetic": "/ˈfaɪndɪŋz/",
+      "meaning": "phát hiện",
+      "example": "Our findings are preliminary."
+    },
+    {
+      "word": "implication",
+      "phonetic": "/ˌɪmplɪˈkeɪʃn/",
+      "meaning": "hàm ý",
+      "example": "The implications are significant."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "Allow me to begin by outlining the main findings of our study."
+    },
+    {
+      "speaker": "B",
+      "text": "Were these results to be replicated, the implications would be significant."
+    },
+    {
+      "speaker": "A",
+      "text": "Should you have any questions, I will be happy to address them."
+    },
+    {
+      "speaker": "B",
+      "text": "What I would like to stress is that these findings are preliminary."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "Allow me to begin by outlining the main findings.",
+      "meaning": "Xin cho phép tôi bắt đầu bằng việc nêu các phát hiện chính."
+    },
+    {
+      "text": "Were these results replicated, the implications would be significant.",
+      "meaning": "Nếu các kết quả này được tái lập, hàm ý sẽ rất đáng kể."
+    },
+    {
+      "text": "What I would like to stress is that these findings are preliminary.",
+      "meaning": "Điều tôi muốn nhấn mạnh là các phát hiện này còn sơ bộ."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Formal signposting",
+      "explanation": "Use phrases like: Allow me to ... / Turning now to ... / To sum up ... / I would like to stress ...",
+      "examples": [
+        {
+          "text": "Turning now to the results, ...",
+          "meaning": "Chuyển sang phần kết quả, ..."
+        },
+        {
+          "text": "To sum up, the data suggest ...",
+          "meaning": "Tóm lại, dữ liệu gợi ý ..."
+        }
+      ]
+    },
+    {
+      "title": "Should you ... (formal conditional)",
+      "explanation": "Use 'Should you have any questions, ...' to invite questions politely.",
+      "examples": [
+        {
+          "text": "Should you have questions, please ask.",
+          "meaning": "Nếu bạn có câu hỏi, xin hãy hỏi."
+        },
+        {
+          "text": "Should this arise, we will respond.",
+          "meaning": "Nếu điều này xảy ra, chúng tôi sẽ phản hồi."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'bản tóm tắt'?",
+      "options": [
+        "abstract",
+        "keynote",
+        "panel"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'bài phát biểu chính'?",
+      "options": [
+        "panel",
+        "keynote",
+        "rebuttal"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'ban thảo luận'?",
+      "options": [
+        "rebuttal",
+        "findings",
+        "panel"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự phản bác'?",
+      "options": [
+        "rebuttal",
+        "findings",
+        "implication"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'phát hiện'?",
+      "options": [
+        "implication",
+        "findings",
+        "abstract"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'hàm ý'?",
+      "options": [
+        "abstract",
+        "keynote",
+        "implication"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the best phrase: ___ me to begin by outlining the findings.",
+      "options": [
+        "Let to",
+        "Allow",
+        "Make"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: ___ you have any questions, please ask.",
+      "options": [
+        "Would",
+        "Did",
+        "Should"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct phrase: ___ now to the results, ...",
+      "options": [
+        "Turning",
+        "Turned",
+        "Turn to"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'The findings are preliminary.' mean?",
+      "options": [
+        "Các phát hiện là cuối cùng.",
+        "Các phát hiện còn sơ bộ.",
+        "Không có phát hiện nào."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

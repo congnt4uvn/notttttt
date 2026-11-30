@@ -1,0 +1,58 @@
+{
+  "id": "b1-50-history-museums",
+  "level": "B1",
+  "order": 50,
+  "title": "History and Museums",
+  "description": "Talk about historical places and events",
+  "vocabulary": [
+    { "word": "museum", "phonetic": "/mjuˈziːəm/", "meaning": "bảo tàng", "example": "We visited a history museum." },
+    { "word": "ancient", "phonetic": "/ˈeɪnʃənt/", "meaning": "cổ xưa", "example": "It is an ancient temple." },
+    { "word": "century", "phonetic": "/ˈsentʃəri/", "meaning": "thế kỷ", "example": "It was built in the 15th century." },
+    { "word": "empire", "phonetic": "/ˈempaɪə/", "meaning": "đế chế", "example": "The Roman Empire was huge." },
+    { "word": "artifact", "phonetic": "/ˈɑːtɪfækt/", "meaning": "cổ vật", "example": "The museum displays ancient artifacts." },
+    { "word": "preserve", "phonetic": "/prɪˈzɜːv/", "meaning": "bảo tồn", "example": "We must preserve our heritage." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "When was this temple built?" },
+    { "speaker": "B", "text": "It was built in the 11th century." },
+    { "speaker": "A", "text": "Is it still used today?" },
+    { "speaker": "B", "text": "Yes. It has been preserved carefully, and thousands of people visit it every year." }
+  ],
+  "sentences": [
+    { "text": "The temple was built in the 11th century.", "meaning": "Ngôi đền được xây vào thế kỷ 11." },
+    { "text": "It has been preserved carefully.", "meaning": "Nó đã được bảo tồn cẩn thận." },
+    { "text": "The museum displays ancient artifacts.", "meaning": "Bảo tàng trưng bày các cổ vật." }
+  ],
+  "grammar": [
+    {
+      "title": "Passive voice in different tenses",
+      "explanation": "Past simple passive: was / were + past participle. Present perfect passive: has / have been + past participle. Present simple passive: is / are + past participle.",
+      "examples": [
+        { "text": "The temple was built in 1010.", "meaning": "Ngôi đền được xây vào năm 1010." },
+        { "text": "The temple has been preserved for 1,000 years.", "meaning": "Ngôi đền đã được bảo tồn suốt 1.000 năm." },
+        { "text": "Artifacts are displayed in glass cases.", "meaning": "Các cổ vật được trưng bày trong tủ kính." }
+      ]
+    },
+    {
+      "title": "Dates and centuries",
+      "explanation": "Use 'in + year / century' and 'in the + ordinal + century'. Say years in two parts: 1945 = nineteen forty-five.",
+      "examples": [
+        { "text": "It was built in the 15th century.", "meaning": "Nó được xây vào thế kỷ 15." },
+        { "text": "The war ended in 1945.", "meaning": "Cuộc chiến kết thúc năm 1945." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'bảo tàng'?", "options": ["Museum", "Empire", "Artifact"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'thế kỷ'?", "options": ["Empire", "Century", "Museum"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'đế chế'?", "options": ["Century", "Artifact", "Empire"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'cổ vật'?", "options": ["Artifact", "Century", "Museum"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'bảo tồn'?", "options": ["Display", "Preserve", "Museum"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct form: The temple ___ built in 1010.", "options": ["is", "has", "was"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct form: The temple has ___ preserved for 1,000 years.", "options": ["been", "be", "was"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct form: Artifacts ___ displayed in glass cases.", "options": ["is", "are", "was"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'When was this temple built?' A good answer is:", "options": ["It is blue.", "I am ten.", "It was built in the 11th century."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'It has been preserved carefully.' mean?", "options": ["Nó đã được bảo tồn cẩn thận.", "Nó đã bị phá hủy.", "Nó sẽ được xây dựng."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

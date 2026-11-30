@@ -1,0 +1,210 @@
+{
+  "id": "b2-18-cultural-identity",
+  "level": "B2",
+  "order": 18,
+  "title": "Cultural Identity",
+  "description": "Discuss what shapes a person's cultural identity",
+  "vocabulary": [
+    {
+      "word": "identity",
+      "phonetic": "/aɪˈdentəti/",
+      "meaning": "bản sắc",
+      "example": "Language is part of identity."
+    },
+    {
+      "word": "belong",
+      "phonetic": "/bɪˈlɒŋ/",
+      "meaning": "thuộc về",
+      "example": "Where do you feel you belong?"
+    },
+    {
+      "word": "ancestor",
+      "phonetic": "/ˈænsestə/",
+      "meaning": "tổ tiên",
+      "example": "Our ancestors lived here."
+    },
+    {
+      "word": "customs",
+      "phonetic": "/ˈkʌstəmz/",
+      "meaning": "phong tục",
+      "example": "Customs vary across regions."
+    },
+    {
+      "word": "stereotype",
+      "phonetic": "/ˈsteriətaɪp/",
+      "meaning": "định kiến",
+      "example": "Avoid stereotypes."
+    },
+    {
+      "word": "diversity",
+      "phonetic": "/daɪˈvɜːsəti/",
+      "meaning": "sự đa dạng",
+      "example": "The city values diversity."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "What makes you feel that you belong to a culture?"
+    },
+    {
+      "speaker": "B",
+      "text": "Whatever people say, language is at the heart of identity."
+    },
+    {
+      "speaker": "A",
+      "text": "Even so, however different customs may be, people share many values."
+    },
+    {
+      "speaker": "B",
+      "text": "Stereotypes are what we should avoid, whoever we meet."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "Whatever people say, language is at the heart of identity.",
+      "meaning": "Dù mọi người nói gì, ngôn ngữ vẫn là cốt lõi của bản sắc."
+    },
+    {
+      "text": "However different customs may be, people share many values.",
+      "meaning": "Dù phong tục khác nhau đến đâu, con người vẫn chung nhiều giá trị."
+    },
+    {
+      "text": "Whoever we meet, we should avoid stereotypes.",
+      "meaning": "Dù gặp ai, chúng ta cũng nên tránh định kiến."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Whatever / whoever / however",
+      "explanation": "Use -ever words to mean 'it doesn't matter what / who / how': Whatever you decide, I'll support you.",
+      "examples": [
+        {
+          "text": "Whatever you decide, I'll help.",
+          "meaning": "Dù bạn quyết định gì, tôi sẽ giúp."
+        },
+        {
+          "text": "However hard it is, we must try.",
+          "meaning": "Khó đến đâu, chúng ta cũng phải thử."
+        }
+      ]
+    },
+    {
+      "title": "Even so / nevertheless",
+      "explanation": "Use 'even so' or 'nevertheless' to introduce a contrasting point.",
+      "examples": [
+        {
+          "text": "It is difficult. Even so, we must try.",
+          "meaning": "Điều đó khó. Dù vậy chúng ta phải thử."
+        },
+        {
+          "text": "It is risky; nevertheless, it is worth it.",
+          "meaning": "Nó rủi ro; tuy nhiên nó xứng đáng."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'bản sắc'?",
+      "options": [
+        "identity",
+        "belong",
+        "ancestor"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'thuộc về'?",
+      "options": [
+        "ancestor",
+        "belong",
+        "customs"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'tổ tiên'?",
+      "options": [
+        "customs",
+        "stereotype",
+        "ancestor"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'phong tục'?",
+      "options": [
+        "customs",
+        "stereotype",
+        "diversity"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'định kiến'?",
+      "options": [
+        "diversity",
+        "stereotype",
+        "identity"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự đa dạng'?",
+      "options": [
+        "identity",
+        "belong",
+        "diversity"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: ___ you decide, I'll help.",
+      "options": [
+        "However",
+        "Whatever",
+        "Whoever"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: ___ hard it is, we must try.",
+      "options": [
+        "Whatever",
+        "Whoever",
+        "However"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: It is difficult. ___, we must try.",
+      "options": [
+        "Even so",
+        "Because",
+        "Unless"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Language is at the heart of identity.' mean?",
+      "options": [
+        "Ngôn ngữ không liên quan đến bản sắc.",
+        "Ngôn ngữ là cốt lõi của bản sắc.",
+        "Bản sắc làm thay đổi ngôn ngữ."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

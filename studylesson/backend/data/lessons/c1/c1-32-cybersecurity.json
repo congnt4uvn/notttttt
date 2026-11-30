@@ -1,0 +1,210 @@
+{
+  "id": "c1-32-cybersecurity",
+  "level": "C1",
+  "order": 32,
+  "title": "Cybersecurity",
+  "description": "Discuss digital threats and protection",
+  "vocabulary": [
+    {
+      "word": "breach",
+      "phonetic": "/briːtʃ/",
+      "meaning": "vụ xâm nhập",
+      "example": "There was a security breach."
+    },
+    {
+      "word": "phishing",
+      "phonetic": "/ˈfɪʃɪŋ/",
+      "meaning": "lừa đảo qua email",
+      "example": "Phishing attacks are common."
+    },
+    {
+      "word": "encryption",
+      "phonetic": "/ɪnˈkrɪpʃn/",
+      "meaning": "mã hóa",
+      "example": "Encryption protects data."
+    },
+    {
+      "word": "vulnerability",
+      "phonetic": "/ˌvʌlnərəˈbɪləti/",
+      "meaning": "lỗ hổng",
+      "example": "A vulnerability was found."
+    },
+    {
+      "word": "firewall",
+      "phonetic": "/ˈfaɪəwɔːl/",
+      "meaning": "tường lửa",
+      "example": "The firewall blocked the attack."
+    },
+    {
+      "word": "two-factor authentication",
+      "phonetic": "/ˌtuː ˈfæktər ɔːˌθentɪˈkeɪʃn/",
+      "meaning": "xác thực hai yếu tố",
+      "example": "Enable two-factor authentication."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "Hardly had the vulnerability been discovered when hackers exploited it."
+    },
+    {
+      "speaker": "B",
+      "text": "Not only must data be encrypted, but access must also be restricted."
+    },
+    {
+      "speaker": "A",
+      "text": "Had the firm applied the patch, the breach would never have occurred."
+    },
+    {
+      "speaker": "B",
+      "text": "Should you receive a suspicious email, do not click any links."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "Hardly had the vulnerability been discovered when hackers exploited it.",
+      "meaning": "Lỗ hổng vừa được phát hiện thì tin tặc đã khai thác nó."
+    },
+    {
+      "text": "Had the firm applied the patch, the breach would never have occurred.",
+      "meaning": "Nếu công ty đã vá lỗi, vụ xâm nhập sẽ không xảy ra."
+    },
+    {
+      "text": "Should you receive a suspicious email, do not click any links.",
+      "meaning": "Nếu bạn nhận được email đáng ngờ, đừng nhấp vào liên kết nào."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Hardly ... when / No sooner ... than",
+      "explanation": "Use inversion after 'Hardly / No sooner' to show one event right after another.",
+      "examples": [
+        {
+          "text": "Hardly had it begun when it ended.",
+          "meaning": "Nó vừa bắt đầu thì đã kết thúc."
+        },
+        {
+          "text": "No sooner had he logged in than it crashed.",
+          "meaning": "Anh ấy vừa đăng nhập thì nó sập."
+        }
+      ]
+    },
+    {
+      "title": "Should + subject for formal advice",
+      "explanation": "Use 'Should you + verb' for formal conditionals.",
+      "examples": [
+        {
+          "text": "Should you need help, contact us.",
+          "meaning": "Nếu bạn cần giúp, hãy liên hệ chúng tôi."
+        },
+        {
+          "text": "Should this occur, report it.",
+          "meaning": "Nếu điều này xảy ra, hãy báo cáo."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'vụ xâm nhập'?",
+      "options": [
+        "breach",
+        "phishing",
+        "encryption"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'lừa đảo qua email'?",
+      "options": [
+        "encryption",
+        "phishing",
+        "vulnerability"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'mã hóa'?",
+      "options": [
+        "vulnerability",
+        "firewall",
+        "encryption"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'lỗ hổng'?",
+      "options": [
+        "vulnerability",
+        "firewall",
+        "two-factor authentication"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'tường lửa'?",
+      "options": [
+        "two-factor authentication",
+        "firewall",
+        "breach"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'xác thực hai yếu tố'?",
+      "options": [
+        "breach",
+        "phishing",
+        "two-factor authentication"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: Hardly ___ it begun when it ended.",
+      "options": [
+        "it had",
+        "had",
+        "did"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: No sooner had he logged in ___ it crashed.",
+      "options": [
+        "when",
+        "that",
+        "than"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: ___ you need help, contact us.",
+      "options": [
+        "Should",
+        "Would",
+        "Did"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Encryption protects data.' mean?",
+      "options": [
+        "Mã hóa xóa dữ liệu.",
+        "Mã hóa bảo vệ dữ liệu.",
+        "Mã hóa làm chậm dữ liệu."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

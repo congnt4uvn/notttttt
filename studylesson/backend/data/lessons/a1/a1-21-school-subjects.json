@@ -1,0 +1,57 @@
+{
+  "id": "a1-21-school-subjects",
+  "level": "A1",
+  "order": 21,
+  "title": "School Subjects",
+  "description": "Talk about school subjects and your favorite lessons",
+  "vocabulary": [
+    { "word": "math", "phonetic": "/mæθ/", "meaning": "môn toán", "example": "I have math on Monday." },
+    { "word": "English", "phonetic": "/ˈɪŋɡlɪʃ/", "meaning": "môn tiếng Anh", "example": "English is my favorite subject." },
+    { "word": "science", "phonetic": "/ˈsaɪəns/", "meaning": "môn khoa học", "example": "We do experiments in science." },
+    { "word": "history", "phonetic": "/ˈhɪstri/", "meaning": "môn lịch sử", "example": "History is interesting." },
+    { "word": "music", "phonetic": "/ˈmjuːzɪk/", "meaning": "môn âm nhạc", "example": "We sing in music class." },
+    { "word": "subject", "phonetic": "/ˈsʌbdʒɪkt/", "meaning": "môn học", "example": "What is your favorite subject?" }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "What is your favorite subject?" },
+    { "speaker": "B", "text": "I like English. What about you?" },
+    { "speaker": "A", "text": "I like math." },
+    { "speaker": "B", "text": "Math is difficult for me." }
+  ],
+  "sentences": [
+    { "text": "My favorite subject is English.", "meaning": "Môn học yêu thích của tôi là tiếng Anh." },
+    { "text": "I have math on Monday.", "meaning": "Tôi có môn toán vào thứ Hai." },
+    { "text": "Science is interesting.", "meaning": "Môn khoa học thú vị." }
+  ],
+  "grammar": [
+    {
+      "title": "My favorite ... is ...",
+      "explanation": "Use 'My favorite + noun + is + ...' to say what you like best.\nDùng cấu trúc này để nói điều bạn thích nhất.",
+      "examples": [
+        { "text": "My favorite color is blue.", "meaning": "Màu yêu thích của tôi là màu xanh." },
+        { "text": "My favorite subject is music.", "meaning": "Môn học yêu thích của tôi là âm nhạc." }
+      ]
+    },
+    {
+      "title": "Adjectives after be",
+      "explanation": "Use an adjective after 'is / are' to describe a subject: Math is difficult. History is interesting.",
+      "examples": [
+        { "text": "English is easy.", "meaning": "Tiếng Anh dễ." },
+        { "text": "Science is fun.", "meaning": "Khoa học thật vui." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'môn toán'?", "options": ["Math", "Music", "History"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'môn khoa học'?", "options": ["English", "Science", "Math"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'môn lịch sử'?", "options": ["Music", "Science", "History"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'môn âm nhạc'?", "options": ["Music", "History", "Subject"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'môn học'?", "options": ["Science", "Subject", "Math"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct word: My favorite subject ___ English.", "options": ["are", "am", "is"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct word: Math ___ difficult for me.", "options": ["is", "are", "am"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which sentence is correct?", "options": ["Favorite my subject is English.", "My favorite subject is English.", "My subject favorite English is."], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'What is your favorite subject?' The best answer is:", "options": ["It is blue.", "I am ten.", "My favorite subject is English."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'Science is interesting.' mean?", "options": ["Khoa học thú vị.", "Khoa học khó.", "Khoa học nhàm chán."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

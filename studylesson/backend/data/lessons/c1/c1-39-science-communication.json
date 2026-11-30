@@ -1,0 +1,210 @@
+{
+  "id": "c1-39-science-communication",
+  "level": "C1",
+  "order": 39,
+  "title": "Science Communication",
+  "description": "Discuss how to explain science to the public",
+  "vocabulary": [
+    {
+      "word": "jargon",
+      "phonetic": "/ˈdʒɑːɡən/",
+      "meaning": "biệt ngữ",
+      "example": "Avoid jargon."
+    },
+    {
+      "word": "oversimplify",
+      "phonetic": "/ˌəʊvəˈsɪmplɪfaɪ/",
+      "meaning": "đơn giản hóa quá mức",
+      "example": "Don't oversimplify results."
+    },
+    {
+      "word": "peer review",
+      "phonetic": "/ˈpɪə rɪˈvjuː/",
+      "meaning": "bình duyệt",
+      "example": "The paper passed peer review."
+    },
+    {
+      "word": "misrepresent",
+      "phonetic": "/ˌmɪsreprɪˈzent/",
+      "meaning": "xuyên tạc",
+      "example": "The media misrepresented the study."
+    },
+    {
+      "word": "accessible",
+      "phonetic": "/əkˈsesəbl/",
+      "meaning": "dễ tiếp cận",
+      "example": "Make science accessible."
+    },
+    {
+      "word": "sample size",
+      "phonetic": "/ˈsɑːmpl saɪz/",
+      "meaning": "kích thước mẫu",
+      "example": "The sample size was small."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "Scientists are often urged to communicate findings in accessible language."
+    },
+    {
+      "speaker": "B",
+      "text": "What the public needs is clarity without oversimplification."
+    },
+    {
+      "speaker": "A",
+      "text": "Had the study's limitations been explained, the headline would not have misled readers."
+    },
+    {
+      "speaker": "B",
+      "text": "So technical is some research that translating it demands real skill."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "Scientists are urged to communicate findings in accessible language.",
+      "meaning": "Các nhà khoa học thường được kêu gọi truyền đạt phát hiện bằng ngôn ngữ dễ hiểu."
+    },
+    {
+      "text": "What the public needs is clarity without oversimplification.",
+      "meaning": "Điều công chúng cần là sự rõ ràng mà không đơn giản hóa quá mức."
+    },
+    {
+      "text": "So technical is some research that translating it demands skill.",
+      "meaning": "Một số nghiên cứu chuyên sâu đến mức việc diễn giải nó đòi hỏi kỹ năng thực sự."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Passive with 'urge / encourage / expect'",
+      "explanation": "Use 'be urged / encouraged / expected + to-infinitive'.",
+      "examples": [
+        {
+          "text": "Researchers are expected to share data.",
+          "meaning": "Các nhà nghiên cứu được kỳ vọng chia sẻ dữ liệu."
+        },
+        {
+          "text": "Scientists are encouraged to explain.",
+          "meaning": "Các nhà khoa học được khuyến khích giải thích."
+        }
+      ]
+    },
+    {
+      "title": "Without + -ing",
+      "explanation": "Use 'without + -ing' for 'not doing'.",
+      "examples": [
+        {
+          "text": "Explain it without using jargon.",
+          "meaning": "Hãy giải thích mà không dùng biệt ngữ."
+        },
+        {
+          "text": "He spoke without hesitating.",
+          "meaning": "Anh ấy nói mà không do dự."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'biệt ngữ'?",
+      "options": [
+        "jargon",
+        "oversimplify",
+        "peer review"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'đơn giản hóa quá mức'?",
+      "options": [
+        "peer review",
+        "oversimplify",
+        "misrepresent"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'bình duyệt'?",
+      "options": [
+        "misrepresent",
+        "accessible",
+        "peer review"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'xuyên tạc'?",
+      "options": [
+        "misrepresent",
+        "accessible",
+        "sample size"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'dễ tiếp cận'?",
+      "options": [
+        "sample size",
+        "accessible",
+        "jargon"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'kích thước mẫu'?",
+      "options": [
+        "jargon",
+        "oversimplify",
+        "sample size"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: Researchers are expected ___ share data.",
+      "options": [
+        "-",
+        "to",
+        "for"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: Explain it without ___ jargon.",
+      "options": [
+        "use",
+        "to use",
+        "using"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: So technical ___ some research that translating it is hard.",
+      "options": [
+        "is",
+        "it is",
+        "does"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Make science accessible.' mean?",
+      "options": [
+        "Hãy giấu khoa học.",
+        "Hãy làm cho khoa học dễ tiếp cận.",
+        "Hãy làm khoa học phức tạp hơn."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

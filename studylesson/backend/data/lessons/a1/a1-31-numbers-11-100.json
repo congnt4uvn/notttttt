@@ -1,0 +1,57 @@
+{
+  "id": "a1-31-numbers-11-100",
+  "level": "A1",
+  "order": 31,
+  "title": "Numbers 11 to 100",
+  "description": "Count to one hundred and say phone numbers and prices",
+  "vocabulary": [
+    { "word": "eleven", "phonetic": "/ɪˈlevn/", "meaning": "mười một", "example": "There are eleven players." },
+    { "word": "twenty", "phonetic": "/ˈtwenti/", "meaning": "hai mươi", "example": "She is twenty." },
+    { "word": "thirty", "phonetic": "/ˈθɜːti/", "meaning": "ba mươi", "example": "I have thirty books." },
+    { "word": "fifty", "phonetic": "/ˈfɪfti/", "meaning": "năm mươi", "example": "It costs fifty dollars." },
+    { "word": "ninety", "phonetic": "/ˈnaɪnti/", "meaning": "chín mươi", "example": "He is ninety years old." },
+    { "word": "hundred", "phonetic": "/ˈhʌndrəd/", "meaning": "một trăm", "example": "One hundred students." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "How many students are in your class?" },
+    { "speaker": "B", "text": "There are thirty-five students." },
+    { "speaker": "A", "text": "What is your phone number?" },
+    { "speaker": "B", "text": "It is zero nine one, two three four." }
+  ],
+  "sentences": [
+    { "text": "There are thirty-five students.", "meaning": "Có ba mươi lăm học sinh." },
+    { "text": "The book costs fifty dollars.", "meaning": "Quyển sách giá năm mươi đô la." },
+    { "text": "She is twenty years old.", "meaning": "Cô ấy hai mươi tuổi." }
+  ],
+  "grammar": [
+    {
+      "title": "Tens and units: twenty-one, thirty-five",
+      "explanation": "For numbers 21-99, say the tens word and the unit with a hyphen: twenty-one, thirty-five, ninety-nine.",
+      "examples": [
+        { "text": "twenty-one", "meaning": "hai mươi mốt" },
+        { "text": "forty-eight", "meaning": "bốn mươi tám" }
+      ]
+    },
+    {
+      "title": "How many ...?",
+      "explanation": "Use 'How many + plural noun' to ask about a number. Answer with 'There are + number'.",
+      "examples": [
+        { "text": "How many books do you have?", "meaning": "Bạn có bao nhiêu quyển sách?" },
+        { "text": "There are fifty books.", "meaning": "Có năm mươi quyển sách." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'mười một'?", "options": ["Eleven", "Twenty", "Thirty"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'hai mươi'?", "options": ["Thirty", "Twenty", "Fifty"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'ba mươi'?", "options": ["Twenty", "Ninety", "Thirty"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'năm mươi'?", "options": ["Fifty", "Ninety", "Hundred"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'một trăm'?", "options": ["Ninety", "Hundred", "Fifty"], "answer": 1 },
+    { "type": "multiple_choice", "question": "How do you write 35 in words?", "options": ["thirty five", "three-five", "thirty-five"], "answer": 2 },
+    { "type": "multiple_choice", "question": "How do you write 48 in words?", "options": ["forty-eight", "fourty-eight", "forty eighty"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct word: How ___ books do you have?", "options": ["much", "many", "old"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'How many students are in your class?' The best answer is:", "options": ["It is blue.", "I am ten.", "There are thirty-five students."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'She is twenty years old.' mean?", "options": ["Cô ấy hai mươi tuổi.", "Cô ấy mười hai tuổi.", "Cô ấy hai mốt tuổi."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

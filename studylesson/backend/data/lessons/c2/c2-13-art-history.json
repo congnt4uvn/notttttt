@@ -1,0 +1,210 @@
+{
+  "id": "c2-13-art-history",
+  "level": "C2",
+  "order": 13,
+  "title": "Art History",
+  "description": "Discuss movements, influence and interpretation in art",
+  "vocabulary": [
+    {
+      "word": "movement",
+      "phonetic": "/ˈmuːvmənt/",
+      "meaning": "trào lưu",
+      "example": "Impressionism was a major movement."
+    },
+    {
+      "word": "patron",
+      "phonetic": "/ˈpeɪtrən/",
+      "meaning": "người bảo trợ",
+      "example": "The artist depended on a patron."
+    },
+    {
+      "word": "avant-garde",
+      "phonetic": "/ˌævɒŋ ˈɡɑːd/",
+      "meaning": "tiên phong",
+      "example": "The avant-garde challenged tradition."
+    },
+    {
+      "word": "provenance",
+      "phonetic": "/ˈprɒvənəns/",
+      "meaning": "nguồn gốc xuất xứ",
+      "example": "The painting's provenance is disputed."
+    },
+    {
+      "word": "canvas",
+      "phonetic": "/ˈkænvəs/",
+      "meaning": "toan vẽ",
+      "example": "He painted on canvas."
+    },
+    {
+      "word": "masterpiece",
+      "phonetic": "/ˈmɑːstəpiːs/",
+      "meaning": "kiệt tác",
+      "example": "It is regarded as a masterpiece."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "Hardly had the movement emerged when critics condemned it as scandalous."
+    },
+    {
+      "speaker": "B",
+      "text": "What the avant-garde rejected was the very notion of academic tradition."
+    },
+    {
+      "speaker": "A",
+      "text": "Were the painting's provenance to be verified, its value would soar."
+    },
+    {
+      "speaker": "B",
+      "text": "So influential was the school that its techniques shaped a century of art."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "Hardly had the movement emerged when critics condemned it.",
+      "meaning": "Trào lưu vừa xuất hiện thì giới phê bình đã lên án."
+    },
+    {
+      "text": "What the avant-garde rejected was academic tradition.",
+      "meaning": "Điều giới tiên phong bác bỏ là chính khái niệm truyền thống hàn lâm."
+    },
+    {
+      "text": "So influential was the school that its techniques shaped a century of art.",
+      "meaning": "Trường phái có ảnh hưởng lớn đến mức kỹ thuật của nó định hình một thế kỷ nghệ thuật."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Hardly / scarcely ... when",
+      "explanation": "Use 'Hardly had + subject + participle + when + past simple'.",
+      "examples": [
+        {
+          "text": "Hardly had it opened when it sold out.",
+          "meaning": "Nó vừa mở cửa thì đã bán hết."
+        },
+        {
+          "text": "Scarcely had she painted it when it was bought.",
+          "meaning": "Cô ấy vừa vẽ xong thì nó đã được mua."
+        }
+      ]
+    },
+    {
+      "title": "Regarded as / considered",
+      "explanation": "Use 'be regarded as + noun' for reputation.",
+      "examples": [
+        {
+          "text": "It is regarded as a masterpiece.",
+          "meaning": "Nó được coi là một kiệt tác."
+        },
+        {
+          "text": "He is regarded as a pioneer.",
+          "meaning": "Ông ấy được coi là người tiên phong."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'trào lưu'?",
+      "options": [
+        "movement",
+        "patron",
+        "avant-garde"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'người bảo trợ'?",
+      "options": [
+        "avant-garde",
+        "patron",
+        "provenance"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'tiên phong'?",
+      "options": [
+        "provenance",
+        "canvas",
+        "avant-garde"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'nguồn gốc xuất xứ'?",
+      "options": [
+        "provenance",
+        "canvas",
+        "masterpiece"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'toan vẽ'?",
+      "options": [
+        "masterpiece",
+        "canvas",
+        "movement"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'kiệt tác'?",
+      "options": [
+        "movement",
+        "patron",
+        "masterpiece"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: Hardly ___ it opened when it sold out.",
+      "options": [
+        "it had",
+        "had",
+        "did"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: It is regarded ___ a masterpiece.",
+      "options": [
+        "like",
+        "to",
+        "as"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: So influential ___ the school that it shaped a century.",
+      "options": [
+        "was",
+        "the school was",
+        "did"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'The avant-garde challenged tradition.' mean?",
+      "options": [
+        "Giới tiên phong bảo vệ truyền thống.",
+        "Giới tiên phong thách thức truyền thống.",
+        "Truyền thống không bị ảnh hưởng."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

@@ -1,0 +1,57 @@
+{
+  "id": "a1-44-supermarket",
+  "level": "A1",
+  "order": 44,
+  "title": "At the Supermarket",
+  "description": "Buy food and ask where things are",
+  "vocabulary": [
+    { "word": "supermarket", "phonetic": "/ˈsuːpəmɑːkɪt/", "meaning": "siêu thị", "example": "We go to the supermarket." },
+    { "word": "basket", "phonetic": "/ˈbɑːskɪt/", "meaning": "cái giỏ", "example": "I need a basket." },
+    { "word": "milk", "phonetic": "/mɪlk/", "meaning": "sữa", "example": "I buy milk." },
+    { "word": "bread", "phonetic": "/bred/", "meaning": "bánh mì", "example": "Bread is on the shelf." },
+    { "word": "kilo", "phonetic": "/ˈkiːləʊ/", "meaning": "ký (kilôgam)", "example": "One kilo of rice." },
+    { "word": "pay", "phonetic": "/peɪ/", "meaning": "trả tiền", "example": "I pay at the desk." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "Excuse me, where is the milk?" },
+    { "speaker": "B", "text": "It is next to the bread." },
+    { "speaker": "A", "text": "Thank you. I also need a kilo of rice." },
+    { "speaker": "B", "text": "The rice is over there." }
+  ],
+  "sentences": [
+    { "text": "Where is the milk?", "meaning": "Sữa ở đâu?" },
+    { "text": "I need a kilo of rice.", "meaning": "Tôi cần một ký gạo." },
+    { "text": "I pay at the desk.", "meaning": "Tôi trả tiền ở quầy." }
+  ],
+  "grammar": [
+    {
+      "title": "I need + noun",
+      "explanation": "Use 'I need + noun' to say what you must buy or have.",
+      "examples": [
+        { "text": "I need some milk.", "meaning": "Tôi cần một ít sữa." },
+        { "text": "She needs a basket.", "meaning": "Cô ấy cần một cái giỏ." }
+      ]
+    },
+    {
+      "title": "A kilo of / a bottle of / a packet of",
+      "explanation": "Use 'a ... of' to talk about amounts: a kilo of rice, a bottle of water, a packet of noodles.",
+      "examples": [
+        { "text": "a bottle of water", "meaning": "một chai nước" },
+        { "text": "a packet of noodles", "meaning": "một gói mì" }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'siêu thị'?", "options": ["Supermarket", "Basket", "Kilo"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'cái giỏ'?", "options": ["Kilo", "Basket", "Bread"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'sữa'?", "options": ["Bread", "Pay", "Milk"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'bánh mì'?", "options": ["Bread", "Milk", "Basket"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'trả tiền'?", "options": ["Need", "Pay", "Kilo"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct word: I need a ___ of rice.", "options": ["bottle", "packet of", "kilo"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct word: a ___ of water.", "options": ["bottle", "kilo", "basket"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct word: She ___ a basket.", "options": ["need", "needs", "needing"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'Where is the milk?' A good answer is:", "options": ["It is blue.", "I am ten.", "It is next to the bread."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'I pay at the desk.' mean?", "options": ["Tôi trả tiền ở quầy.", "Tôi mua sữa ở quầy.", "Tôi đợi ở quầy."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

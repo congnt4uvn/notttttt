@@ -1,0 +1,210 @@
+{
+  "id": "c2-22-historiography",
+  "level": "C2",
+  "order": 22,
+  "title": "Historiography",
+  "description": "Discuss how history is written and interpreted",
+  "vocabulary": [
+    {
+      "word": "historiography",
+      "phonetic": "/ˌhɪstɔːriˈɒɡrəfi/",
+      "meaning": "sử học (nghiên cứu cách viết sử)",
+      "example": "Historiography studies how history is written."
+    },
+    {
+      "word": "narrative",
+      "phonetic": "/ˈnærətɪv/",
+      "meaning": "lối kể",
+      "example": "The dominant narrative was challenged."
+    },
+    {
+      "word": "revisionist",
+      "phonetic": "/rɪˈvɪʒənɪst/",
+      "meaning": "theo chủ nghĩa xét lại",
+      "example": "A revisionist account of the war."
+    },
+    {
+      "word": "teleological",
+      "phonetic": "/ˌtiːliəˈlɒdʒɪkl/",
+      "meaning": "mục đích luận",
+      "example": "Teleological history assumes progress."
+    },
+    {
+      "word": "contingency",
+      "phonetic": "/kənˈtɪndʒənsi/",
+      "meaning": "tính ngẫu nhiên",
+      "example": "History is shaped by contingency."
+    },
+    {
+      "word": "anachronism",
+      "phonetic": "/əˈnækrənɪzəm/",
+      "meaning": "sự sai niên đại",
+      "example": "Avoid anachronism."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "It is not the events themselves but their interpretation that constitutes historiography."
+    },
+    {
+      "speaker": "B",
+      "text": "Were historians to ignore contingency, history would appear inevitable."
+    },
+    {
+      "speaker": "A",
+      "text": "What revisionists contest is the teleological assumption that progress is inevitable."
+    },
+    {
+      "speaker": "B",
+      "text": "So easily does anachronism creep in that vigilance is constantly required."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "It is not the events themselves but their interpretation that constitutes historiography.",
+      "meaning": "Không phải bản thân sự kiện mà cách diễn giải chúng mới cấu thành sử học."
+    },
+    {
+      "text": "Were historians to ignore contingency, history would appear inevitable.",
+      "meaning": "Nếu sử gia bỏ qua tính ngẫu nhiên, lịch sử sẽ trông như tất yếu."
+    },
+    {
+      "text": "So easily does anachronism creep in that vigilance is required.",
+      "meaning": "Sai niên đại len vào dễ dàng đến mức luôn cần cảnh giác."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "It is not X but Y that ...",
+      "explanation": "Use for strong contrastive emphasis.",
+      "examples": [
+        {
+          "text": "It is not luck but effort that counts.",
+          "meaning": "Không phải may mắn mà nỗ lực mới quan trọng."
+        },
+        {
+          "text": "It is not the date but the cause that matters.",
+          "meaning": "Không phải ngày tháng mà nguyên nhân mới quan trọng."
+        }
+      ]
+    },
+    {
+      "title": "So + adverb + does + subject + ...",
+      "explanation": "Inversion with 'so + adverb': So easily does it happen that ...",
+      "examples": [
+        {
+          "text": "So often does he err that nobody trusts him.",
+          "meaning": "Anh ta sai thường xuyên đến mức không ai tin."
+        },
+        {
+          "text": "So quickly did it spread that panic followed.",
+          "meaning": "Nó lan nhanh đến mức hoảng loạn xảy ra."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sử học (nghiên cứu cách viết sử)'?",
+      "options": [
+        "historiography",
+        "narrative",
+        "revisionist"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'lối kể'?",
+      "options": [
+        "revisionist",
+        "narrative",
+        "teleological"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'theo chủ nghĩa xét lại'?",
+      "options": [
+        "teleological",
+        "contingency",
+        "revisionist"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'mục đích luận'?",
+      "options": [
+        "teleological",
+        "contingency",
+        "anachronism"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'tính ngẫu nhiên'?",
+      "options": [
+        "anachronism",
+        "contingency",
+        "historiography"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự sai niên đại'?",
+      "options": [
+        "historiography",
+        "narrative",
+        "anachronism"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: It is not luck ___ effort that counts.",
+      "options": [
+        "or",
+        "but",
+        "than"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: So often ___ he err that nobody trusts him.",
+      "options": [
+        "he does",
+        "is",
+        "does"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: ___ historians to ignore contingency, history would seem inevitable.",
+      "options": [
+        "Were",
+        "Was",
+        "Had"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Avoid anachronism.' mean?",
+      "options": [
+        "Hãy dùng sai niên đại.",
+        "Hãy tránh sai niên đại.",
+        "Hãy bỏ qua lịch sử."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

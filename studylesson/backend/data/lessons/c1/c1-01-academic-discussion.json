@@ -1,0 +1,57 @@
+{
+  "id": "c1-01-academic-discussion",
+  "level": "C1",
+  "order": 1,
+  "title": "Academic Discussion",
+  "description": "Present arguments and discuss complex ideas in a formal way",
+  "vocabulary": [
+    { "word": "argue", "phonetic": "/ˈɑːɡjuː/", "meaning": "lập luận, tranh luận", "example": "Some experts argue that technology reduces creativity." },
+    { "word": "consequence", "phonetic": "/ˈkɒnsɪkwəns/", "meaning": "hệ quả", "example": "The consequences were serious." },
+    { "word": "significant", "phonetic": "/sɪɡˈnɪfɪkənt/", "meaning": "đáng kể, quan trọng", "example": "There was a significant increase in sales." },
+    { "word": "nevertheless", "phonetic": "/ˌnevəðəˈles/", "meaning": "tuy nhiên", "example": "It is expensive. Nevertheless, it is worth it." },
+    { "word": "furthermore", "phonetic": "/ˌfɜːðəˈmɔː/", "meaning": "hơn nữa", "example": "Furthermore, the plan is practical." },
+    { "word": "undermine", "phonetic": "/ˌʌndəˈmaɪn/", "meaning": "làm suy yếu", "example": "Constant criticism can undermine confidence." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "Some experts argue that remote work reduces productivity." },
+    { "speaker": "B", "text": "That may be true. Nevertheless, it offers greater flexibility." },
+    { "speaker": "A", "text": "Furthermore, it saves a significant amount of commuting time." },
+    { "speaker": "B", "text": "Had companies realized this earlier, they would have changed sooner." }
+  ],
+  "sentences": [
+    { "text": "Some experts argue that technology reduces creativity.", "meaning": "Một số chuyên gia lập luận rằng công nghệ làm giảm sự sáng tạo." },
+    { "text": "It is expensive; nevertheless, it is worth the investment.", "meaning": "Nó đắt; tuy nhiên nó xứng đáng với khoản đầu tư." },
+    { "text": "Had I known, I would have acted differently.", "meaning": "Nếu tôi biết trước, tôi đã hành động khác." }
+  ],
+  "grammar": [
+    {
+      "title": "Linking devices: nevertheless, furthermore, however",
+      "explanation": "Use formal linking words to connect ideas. 'Furthermore' adds an idea; 'nevertheless' and 'however' show contrast. A comma usually follows them.\nTừ nối trang trọng giúp bài lập luận mạch lạc.",
+      "examples": [
+        { "text": "The plan is cheap. Furthermore, it is practical.", "meaning": "Kế hoạch này rẻ. Hơn nữa, nó thực tế." },
+        { "text": "The plan is risky. Nevertheless, we should try it.", "meaning": "Kế hoạch này rủi ro. Tuy nhiên chúng ta nên thử." }
+      ]
+    },
+    {
+      "title": "Third conditional and inversion",
+      "explanation": "Third conditional: if + past perfect, would have + past participle. In formal English, drop 'if' and invert: Had I known, I would have acted differently.",
+      "examples": [
+        { "text": "If I had known, I would have helped.", "meaning": "Nếu tôi biết, tôi đã giúp." },
+        { "text": "Had I known, I would have helped.", "meaning": "Giá mà tôi biết, tôi đã giúp." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'hệ quả'?", "options": ["Consequence", "Argue", "Undermine"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'tuy nhiên'?", "options": ["Furthermore", "Nevertheless", "Significant"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'hơn nữa'?", "options": ["Nevertheless", "Argue", "Furthermore"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'đáng kể, quan trọng'?", "options": ["Significant", "Consequence", "Undermine"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'làm suy yếu'?", "options": ["Argue", "Undermine", "Consequence"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the best linking word: The plan is risky. ___, we should try it.", "options": ["Furthermore", "Because", "Nevertheless"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the best linking word: It is cheap. ___, it is practical.", "options": ["Furthermore", "However", "Nevertheless"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct third conditional: If I had known, I ___ helped.", "options": ["would", "would have", "will have"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which sentence uses inversion correctly?", "options": ["Had I known, I would have helped.", "I had known, would have helped.", "Did I know, I would helped."], "answer": 0 },
+    { "type": "multiple_choice", "question": "What does 'Constant criticism can undermine confidence.' mean?", "options": ["Sự chỉ trích liên tục có thể làm suy yếu sự tự tin.", "Sự chỉ trích giúp tăng sự tự tin.", "Sự tự tin không bị ảnh hưởng bởi lời chỉ trích."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

@@ -1,0 +1,210 @@
+{
+  "id": "a2-39-workplaces",
+  "level": "A2",
+  "order": 39,
+  "title": "Jobs and Workplaces",
+  "description": "Say what people do and where they work",
+  "vocabulary": [
+    {
+      "word": "office",
+      "phonetic": "/ˈɒfɪs/",
+      "meaning": "văn phòng",
+      "example": "She works in an office."
+    },
+    {
+      "word": "factory",
+      "phonetic": "/ˈfæktri/",
+      "meaning": "nhà máy",
+      "example": "He works in a factory."
+    },
+    {
+      "word": "nurse",
+      "phonetic": "/nɜːs/",
+      "meaning": "y tá",
+      "example": "My aunt is a nurse."
+    },
+    {
+      "word": "manager",
+      "phonetic": "/ˈmænɪdʒə/",
+      "meaning": "quản lý",
+      "example": "The manager is kind."
+    },
+    {
+      "word": "customer",
+      "phonetic": "/ˈkʌstəmə/",
+      "meaning": "khách hàng",
+      "example": "The shop has many customers."
+    },
+    {
+      "word": "salary",
+      "phonetic": "/ˈsæləri/",
+      "meaning": "tiền lương",
+      "example": "The salary is good."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "What does your sister do?"
+    },
+    {
+      "speaker": "B",
+      "text": "She is a nurse. She works in a hospital."
+    },
+    {
+      "speaker": "A",
+      "text": "Does she like her job?"
+    },
+    {
+      "speaker": "B",
+      "text": "Yes, she does. She helps people who are sick."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "She is a nurse and she works in a hospital.",
+      "meaning": "Cô ấy là y tá và làm việc ở bệnh viện."
+    },
+    {
+      "text": "A nurse is a person who helps sick people.",
+      "meaning": "Y tá là người giúp đỡ người bệnh."
+    },
+    {
+      "text": "He works in a factory.",
+      "meaning": "Anh ấy làm việc ở nhà máy."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Who for people",
+      "explanation": "Use 'who' to describe a person: A teacher is a person who teaches students.",
+      "examples": [
+        {
+          "text": "A doctor is a person who helps sick people.",
+          "meaning": "Bác sĩ là người giúp người bệnh."
+        },
+        {
+          "text": "A driver is a person who drives a bus.",
+          "meaning": "Tài xế là người lái xe buýt."
+        }
+      ]
+    },
+    {
+      "title": "Present simple for jobs",
+      "explanation": "Use the present simple to say what people do: He works in a factory.",
+      "examples": [
+        {
+          "text": "She works in an office.",
+          "meaning": "Cô ấy làm việc ở văn phòng."
+        },
+        {
+          "text": "They work in a hospital.",
+          "meaning": "Họ làm việc ở bệnh viện."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'văn phòng'?",
+      "options": [
+        "office",
+        "factory",
+        "nurse"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'nhà máy'?",
+      "options": [
+        "nurse",
+        "factory",
+        "manager"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'y tá'?",
+      "options": [
+        "manager",
+        "customer",
+        "nurse"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'quản lý'?",
+      "options": [
+        "manager",
+        "customer",
+        "salary"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'khách hàng'?",
+      "options": [
+        "salary",
+        "customer",
+        "office"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'tiền lương'?",
+      "options": [
+        "office",
+        "factory",
+        "salary"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: A nurse is a person ___ helps sick people.",
+      "options": [
+        "which",
+        "who",
+        "what"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: He ___ in a factory.",
+      "options": [
+        "work",
+        "working",
+        "works"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Someone asks: 'What does your sister do?' A good answer is:",
+      "options": [
+        "She is a nurse.",
+        "It is blue.",
+        "I am ten."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'He works in a factory.' mean?",
+      "options": [
+        "Anh ấy sở hữu một nhà máy.",
+        "Anh ấy làm việc ở nhà máy.",
+        "Anh ấy thích nhà máy."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

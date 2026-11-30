@@ -1,0 +1,210 @@
+{
+  "id": "a2-38-delays",
+  "level": "A2",
+  "order": 38,
+  "title": "Delays and Cancellations",
+  "description": "Talk about late transport and explain problems",
+  "vocabulary": [
+    {
+      "word": "delayed",
+      "phonetic": "/dɪˈleɪd/",
+      "meaning": "bị hoãn",
+      "example": "The train is delayed."
+    },
+    {
+      "word": "cancelled",
+      "phonetic": "/ˈkænsld/",
+      "meaning": "bị hủy",
+      "example": "My flight was cancelled."
+    },
+    {
+      "word": "announcement",
+      "phonetic": "/əˈnaʊnsmənt/",
+      "meaning": "thông báo",
+      "example": "Listen to the announcement."
+    },
+    {
+      "word": "platform",
+      "phonetic": "/ˈplætfɔːm/",
+      "meaning": "sân ga",
+      "example": "The train leaves from platform two."
+    },
+    {
+      "word": "sorry for the delay",
+      "phonetic": "/ˈsɒri fə ðə dɪˈleɪ/",
+      "meaning": "xin lỗi vì sự chậm trễ",
+      "example": "We are sorry for the delay."
+    },
+    {
+      "word": "wait",
+      "phonetic": "/weɪt/",
+      "meaning": "chờ",
+      "example": "We have to wait for an hour."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "Excuse me, why is the train late?"
+    },
+    {
+      "speaker": "B",
+      "text": "It is delayed because of the storm."
+    },
+    {
+      "speaker": "A",
+      "text": "How long do we have to wait?"
+    },
+    {
+      "speaker": "B",
+      "text": "About an hour. We are sorry for the delay."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "The train is delayed because of the storm.",
+      "meaning": "Tàu bị hoãn vì bão."
+    },
+    {
+      "text": "My flight was cancelled.",
+      "meaning": "Chuyến bay của tôi bị hủy."
+    },
+    {
+      "text": "We have to wait for an hour.",
+      "meaning": "Chúng tôi phải chờ một tiếng."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Because + reason",
+      "explanation": "Use 'because + clause' to give a reason.",
+      "examples": [
+        {
+          "text": "The train is late because it is raining.",
+          "meaning": "Tàu trễ vì trời mưa."
+        },
+        {
+          "text": "I was late because I missed the bus.",
+          "meaning": "Tôi đến muộn vì lỡ xe buýt."
+        }
+      ]
+    },
+    {
+      "title": "Have to + verb",
+      "explanation": "Use 'have to' for something you must do. Past: had to.",
+      "examples": [
+        {
+          "text": "We have to wait.",
+          "meaning": "Chúng tôi phải chờ."
+        },
+        {
+          "text": "I had to take a taxi.",
+          "meaning": "Tôi đã phải đi taxi."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'bị hoãn'?",
+      "options": [
+        "delayed",
+        "cancelled",
+        "announcement"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'bị hủy'?",
+      "options": [
+        "announcement",
+        "cancelled",
+        "platform"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'thông báo'?",
+      "options": [
+        "platform",
+        "sorry for the delay",
+        "announcement"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sân ga'?",
+      "options": [
+        "platform",
+        "sorry for the delay",
+        "wait"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'xin lỗi vì sự chậm trễ'?",
+      "options": [
+        "wait",
+        "sorry for the delay",
+        "delayed"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'chờ'?",
+      "options": [
+        "delayed",
+        "cancelled",
+        "wait"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: The train is late ___ it is raining.",
+      "options": [
+        "so",
+        "because",
+        "but"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: We ___ to wait for an hour.",
+      "options": [
+        "has",
+        "are",
+        "have"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Someone asks: 'Why is the train late?' A good answer is:",
+      "options": [
+        "Because of the storm.",
+        "It is blue.",
+        "I am ten."
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'My flight was cancelled.' mean?",
+      "options": [
+        "Chuyến bay của tôi bị hoãn.",
+        "Chuyến bay của tôi bị hủy.",
+        "Chuyến bay của tôi đã cất cánh."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

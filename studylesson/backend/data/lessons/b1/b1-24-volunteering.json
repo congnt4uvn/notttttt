@@ -1,0 +1,57 @@
+{
+  "id": "b1-24-volunteering",
+  "level": "B1",
+  "order": 24,
+  "title": "Volunteering and Charity",
+  "description": "Talk about helping others and why it matters",
+  "vocabulary": [
+    { "word": "charity", "phonetic": "/ˈtʃærəti/", "meaning": "tổ chức từ thiện", "example": "She works for a charity." },
+    { "word": "donate", "phonetic": "/dəʊˈneɪt/", "meaning": "quyên góp", "example": "We donated old clothes." },
+    { "word": "volunteer", "phonetic": "/ˌvɒlənˈtɪər/", "meaning": "tình nguyện viên", "example": "He is a volunteer at the hospital." },
+    { "word": "homeless", "phonetic": "/ˈhəʊmləs/", "meaning": "vô gia cư", "example": "Many homeless people need help." },
+    { "word": "raise money", "phonetic": "/reɪz ˈmʌni/", "meaning": "gây quỹ", "example": "We raised money for the school." },
+    { "word": "make a difference", "phonetic": "/meɪk ə ˈdɪfrəns/", "meaning": "tạo ra sự khác biệt", "example": "Small actions make a difference." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "I decided to volunteer at a local charity." },
+    { "speaker": "B", "text": "That's great! What does it involve?" },
+    { "speaker": "A", "text": "I help to serve food to homeless people." },
+    { "speaker": "B", "text": "I would love to join you. I enjoy helping other people." }
+  ],
+  "sentences": [
+    { "text": "I decided to volunteer at a local charity.", "meaning": "Tôi quyết định làm tình nguyện tại một tổ chức từ thiện địa phương." },
+    { "text": "I enjoy helping other people.", "meaning": "Tôi thích giúp đỡ người khác." },
+    { "text": "We raised money for the school.", "meaning": "Chúng tôi đã gây quỹ cho trường học." }
+  ],
+  "grammar": [
+    {
+      "title": "Verb + to-infinitive or verb + -ing",
+      "explanation": "Some verbs take 'to + verb' (decide, hope, plan, want). Others take the -ing form (enjoy, avoid, finish, suggest).\nMột số động từ đi với to V, một số đi với V-ing.",
+      "examples": [
+        { "text": "I decided to volunteer.", "meaning": "Tôi quyết định làm tình nguyện." },
+        { "text": "I enjoy volunteering.", "meaning": "Tôi thích làm tình nguyện." }
+      ]
+    },
+    {
+      "title": "Purpose: to / in order to / so that",
+      "explanation": "Use 'to' or 'in order to' + verb to give a reason for an action.",
+      "examples": [
+        { "text": "We raised money to help the school.", "meaning": "Chúng tôi gây quỹ để giúp trường học." },
+        { "text": "She works hard in order to make a difference.", "meaning": "Cô ấy làm việc chăm chỉ để tạo ra sự khác biệt." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'tổ chức từ thiện'?", "options": ["Charity", "Volunteer", "Donate"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'quyên góp'?", "options": ["Homeless", "Donate", "Charity"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'vô gia cư'?", "options": ["Volunteer", "Charity", "Homeless"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which phrase means 'gây quỹ'?", "options": ["Raise money", "Make a difference", "Donate"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct form: I decided ___ at a charity.", "options": ["volunteering", "to volunteer", "volunteer"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct form: I enjoy ___ other people.", "options": ["to help", "help", "helping"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct form: We raised money ___ help the school.", "options": ["to", "for to", "-ing"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which verb is followed by -ing?", "options": ["decide", "enjoy", "hope"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone says: 'I decided to volunteer.' A good reply is:", "options": ["It is blue.", "I am ten.", "That's great! What does it involve?"], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'We raised money for the school.' mean?", "options": ["Chúng tôi đã gây quỹ cho trường học.", "Chúng tôi đã tiêu tiền ở trường học.", "Chúng tôi sẽ xây trường học."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

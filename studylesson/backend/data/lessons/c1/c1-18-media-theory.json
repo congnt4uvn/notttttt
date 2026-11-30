@@ -1,0 +1,210 @@
+{
+  "id": "c1-18-media-theory",
+  "level": "C1",
+  "order": 18,
+  "title": "Media Theory",
+  "description": "Analyze how media shapes public opinion",
+  "vocabulary": [
+    {
+      "word": "framing",
+      "phonetic": "/ˈfreɪmɪŋ/",
+      "meaning": "cách đóng khung thông tin",
+      "example": "Framing affects interpretation."
+    },
+    {
+      "word": "agenda-setting",
+      "phonetic": "/əˈdʒendə ˈsetɪŋ/",
+      "meaning": "đặt chương trình nghị sự",
+      "example": "Media agenda-setting influences debate."
+    },
+    {
+      "word": "gatekeeper",
+      "phonetic": "/ˈɡeɪtkiːpə/",
+      "meaning": "người kiểm soát thông tin",
+      "example": "Editors act as gatekeepers."
+    },
+    {
+      "word": "sensationalism",
+      "phonetic": "/senˈseɪʃənəlɪzəm/",
+      "meaning": "chủ nghĩa giật gân",
+      "example": "Sensationalism sells."
+    },
+    {
+      "word": "echo chamber",
+      "phonetic": "/ˈekəʊ ˈtʃeɪmbə/",
+      "meaning": "buồng vang (nhận thông tin đồng nhất)",
+      "example": "Social media creates echo chambers."
+    },
+    {
+      "word": "objectivity",
+      "phonetic": "/ˌɒbdʒekˈtɪvəti/",
+      "meaning": "tính khách quan",
+      "example": "Objectivity is difficult to achieve."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "It is the framing of the story that shapes how audiences interpret events."
+    },
+    {
+      "speaker": "B",
+      "text": "So effective is agenda-setting that it determines what people consider important."
+    },
+    {
+      "speaker": "A",
+      "text": "Were gatekeepers to disappear, misinformation might spread unchecked."
+    },
+    {
+      "speaker": "B",
+      "text": "Not for a moment should we assume that objectivity is easy."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "It is the framing of the story that shapes interpretation.",
+      "meaning": "Chính cách đóng khung câu chuyện định hình cách người xem diễn giải sự kiện."
+    },
+    {
+      "text": "So effective is agenda-setting that it determines what is important.",
+      "meaning": "Việc đặt chương trình nghị sự hiệu quả đến mức nó quyết định điều gì quan trọng."
+    },
+    {
+      "text": "Not for a moment should we assume objectivity is easy.",
+      "meaning": "Không một khoảnh khắc nào được cho rằng khách quan là dễ."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Cleft sentences: It is ... that",
+      "explanation": "Use 'It is + noun phrase + that + clause' to emphasize one element.",
+      "examples": [
+        {
+          "text": "It is trust that matters.",
+          "meaning": "Chính niềm tin mới quan trọng."
+        },
+        {
+          "text": "It was the headline that misled readers.",
+          "meaning": "Chính tiêu đề đã đánh lừa độc giả."
+        }
+      ]
+    },
+    {
+      "title": "So + adjective + be + subject + that",
+      "explanation": "Inversion for emphasis of degree.",
+      "examples": [
+        {
+          "text": "So strong was the evidence that none doubted it.",
+          "meaning": "Bằng chứng mạnh đến nỗi không ai nghi ngờ."
+        },
+        {
+          "text": "So fast is news that it spreads in seconds.",
+          "meaning": "Tin tức nhanh đến mức lan truyền trong vài giây."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'cách đóng khung thông tin'?",
+      "options": [
+        "framing",
+        "agenda-setting",
+        "gatekeeper"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'đặt chương trình nghị sự'?",
+      "options": [
+        "gatekeeper",
+        "agenda-setting",
+        "sensationalism"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'người kiểm soát thông tin'?",
+      "options": [
+        "sensationalism",
+        "echo chamber",
+        "gatekeeper"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'chủ nghĩa giật gân'?",
+      "options": [
+        "sensationalism",
+        "echo chamber",
+        "objectivity"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'buồng vang (nhận thông tin đồng nhất)'?",
+      "options": [
+        "objectivity",
+        "echo chamber",
+        "framing"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'tính khách quan'?",
+      "options": [
+        "framing",
+        "agenda-setting",
+        "objectivity"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: It is trust ___ matters.",
+      "options": [
+        "what",
+        "that",
+        "who is"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: So strong ___ the evidence that none doubted it.",
+      "options": [
+        "the evidence was",
+        "did",
+        "was"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: Not for a moment ___ we assume it is easy.",
+      "options": [
+        "should",
+        "we should",
+        "do"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Framing affects interpretation.' mean?",
+      "options": [
+        "Cách đóng khung không quan trọng.",
+        "Cách đóng khung ảnh hưởng đến cách diễn giải.",
+        "Diễn giải quyết định khung hình."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

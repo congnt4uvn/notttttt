@@ -1,0 +1,57 @@
+{
+  "id": "b1-20-job-interview",
+  "level": "B1",
+  "order": 20,
+  "title": "Job Interview",
+  "description": "Answer common interview questions and talk about your strengths",
+  "vocabulary": [
+    { "word": "strength", "phonetic": "/streŋθ/", "meaning": "điểm mạnh", "example": "My main strength is teamwork." },
+    { "word": "weakness", "phonetic": "/ˈwiːknəs/", "meaning": "điểm yếu", "example": "My weakness is public speaking." },
+    { "word": "candidate", "phonetic": "/ˈkændɪdət/", "meaning": "ứng viên", "example": "She is the best candidate." },
+    { "word": "reference", "phonetic": "/ˈrefrəns/", "meaning": "thư giới thiệu", "example": "I can give you two references." },
+    { "word": "achieve", "phonetic": "/əˈtʃiːv/", "meaning": "đạt được", "example": "I achieved all my targets." },
+    { "word": "motivated", "phonetic": "/ˈməʊtɪveɪtɪd/", "meaning": "có động lực", "example": "I am highly motivated." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "Could you tell me about your strengths?" },
+    { "speaker": "B", "text": "I am organized, and I work well in a team." },
+    { "speaker": "A", "text": "Why do you want to work for us?" },
+    { "speaker": "B", "text": "I have always admired your company, and I believe I could contribute a lot." }
+  ],
+  "sentences": [
+    { "text": "I am organized, and I work well in a team.", "meaning": "Tôi có tổ chức và làm việc nhóm tốt." },
+    { "text": "I have always admired your company.", "meaning": "Tôi luôn ngưỡng mộ công ty của bạn." },
+    { "text": "I achieved all my targets last year.", "meaning": "Năm ngoái tôi đã đạt tất cả các mục tiêu." }
+  ],
+  "grammar": [
+    {
+      "title": "Describing yourself: adjectives and adverbs",
+      "explanation": "Use adjectives after 'be' (I am organized). Use adverbs to describe verbs (I work carefully). Many adverbs end in -ly.",
+      "examples": [
+        { "text": "I am a hard-working person.", "meaning": "Tôi là người chăm chỉ." },
+        { "text": "I communicate clearly.", "meaning": "Tôi giao tiếp rõ ràng." }
+      ]
+    },
+    {
+      "title": "Polite interview questions: Could you tell me ...?",
+      "explanation": "Use 'Could you tell me + question word + subject + verb?' for polite indirect questions.",
+      "examples": [
+        { "text": "Could you tell me what the salary is?", "meaning": "Bạn có thể cho tôi biết mức lương là bao nhiêu không?" },
+        { "text": "Could you tell me when I will hear from you?", "meaning": "Bạn có thể cho tôi biết khi nào tôi nhận được phản hồi không?" }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'điểm mạnh'?", "options": ["Strength", "Weakness", "Reference"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'điểm yếu'?", "options": ["Strength", "Weakness", "Candidate"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'ứng viên'?", "options": ["Reference", "Achieve", "Candidate"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'đạt được'?", "options": ["Achieve", "Motivated", "Reference"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'có động lực'?", "options": ["Candidate", "Motivated", "Strength"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct adverb: I communicate ___.", "options": ["clear", "more clear", "clearly"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct word order: Could you tell me ___?", "options": ["what the salary is", "what is the salary", "the salary what is"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which is a good answer about strengths?", "options": ["I don't know.", "I am organized and I work well in a team.", "Nothing."], "answer": 1 },
+    { "type": "multiple_choice", "question": "An interviewer asks: 'Why do you want to work for us?' A good answer is:", "options": ["It is blue.", "I am ten.", "I have always admired your company."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'I achieved all my targets last year.' mean?", "options": ["Năm ngoái tôi đã đạt tất cả các mục tiêu.", "Năm ngoái tôi không đạt mục tiêu nào.", "Năm nay tôi sẽ đạt các mục tiêu."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

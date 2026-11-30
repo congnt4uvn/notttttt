@@ -1,0 +1,210 @@
+{
+  "id": "c2-46-public-speaking-mastery",
+  "level": "C2",
+  "order": 46,
+  "title": "Public Speaking Mastery",
+  "description": "Deliver speeches with command and nuance",
+  "vocabulary": [
+    {
+      "word": "pause",
+      "phonetic": "/pɔːz/",
+      "meaning": "khoảng ngắt",
+      "example": "A well-timed pause adds emphasis."
+    },
+    {
+      "word": "cadence",
+      "phonetic": "/ˈkeɪdns/",
+      "meaning": "nhịp điệu giọng nói",
+      "example": "Vary your cadence."
+    },
+    {
+      "word": "rapport",
+      "phonetic": "/ræˈpɔː/",
+      "meaning": "mối quan hệ gắn kết",
+      "example": "Build rapport with the audience."
+    },
+    {
+      "word": "poise",
+      "phonetic": "/pɔɪz/",
+      "meaning": "sự điềm tĩnh",
+      "example": "She spoke with poise."
+    },
+    {
+      "word": "anecdote",
+      "phonetic": "/ˈænɪkdəʊt/",
+      "meaning": "giai thoại",
+      "example": "Open with an anecdote."
+    },
+    {
+      "word": "call to action",
+      "phonetic": "/kɔːl tuː ˈækʃn/",
+      "meaning": "lời kêu gọi hành động",
+      "example": "End with a call to action."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "So compelling was her cadence that no one dared glance at a phone."
+    },
+    {
+      "speaker": "B",
+      "text": "What distinguishes masterful speakers is the deliberate use of the pause."
+    },
+    {
+      "speaker": "A",
+      "text": "Not only did she build rapport through an anecdote, but she also closed with a powerful call to action."
+    },
+    {
+      "speaker": "B",
+      "text": "Were you to rush the opening, the audience would sense your anxiety."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "So compelling was her cadence that no one dared glance at a phone.",
+      "meaning": "Nhịp điệu giọng nói của bà cuốn hút đến mức không ai dám liếc điện thoại."
+    },
+    {
+      "text": "What distinguishes masterful speakers is the deliberate use of the pause.",
+      "meaning": "Điều phân biệt các diễn giả bậc thầy là việc dùng khoảng ngắt có chủ đích."
+    },
+    {
+      "text": "Not only did she build rapport, but she closed with a call to action.",
+      "meaning": "Bà không chỉ tạo sự gắn kết mà còn kết thúc bằng lời kêu gọi hành động."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Structure of a speech",
+      "explanation": "A strong speech has an opening hook, clear points, a memorable close and a call to action.",
+      "examples": [
+        {
+          "text": "Open with a striking anecdote.",
+          "meaning": "Hãy mở đầu bằng một giai thoại ấn tượng."
+        },
+        {
+          "text": "Close with a call to action.",
+          "meaning": "Hãy kết thúc bằng lời kêu gọi hành động."
+        }
+      ]
+    },
+    {
+      "title": "Inversion for oratorical emphasis",
+      "explanation": "So + adjective + was + subject + that ...",
+      "examples": [
+        {
+          "text": "So moving was it that many wept.",
+          "meaning": "Nó xúc động đến mức nhiều người khóc."
+        },
+        {
+          "text": "So bold was the plan that critics fell silent.",
+          "meaning": "Kế hoạch táo bạo đến mức giới phê bình im lặng."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'khoảng ngắt'?",
+      "options": [
+        "pause",
+        "cadence",
+        "rapport"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'nhịp điệu giọng nói'?",
+      "options": [
+        "rapport",
+        "cadence",
+        "poise"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'mối quan hệ gắn kết'?",
+      "options": [
+        "poise",
+        "anecdote",
+        "rapport"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự điềm tĩnh'?",
+      "options": [
+        "poise",
+        "anecdote",
+        "call to action"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'giai thoại'?",
+      "options": [
+        "call to action",
+        "anecdote",
+        "pause"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'lời kêu gọi hành động'?",
+      "options": [
+        "pause",
+        "cadence",
+        "call to action"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: So moving ___ it that many wept.",
+      "options": [
+        "it was",
+        "was",
+        "did"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: Not only ___ she build rapport, but she inspired.",
+      "options": [
+        "she did",
+        "was",
+        "did"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: ___ you to rush the opening, the audience would sense anxiety.",
+      "options": [
+        "Were",
+        "Was",
+        "Had"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Build rapport with the audience.' mean?",
+      "options": [
+        "Hãy tránh khán giả.",
+        "Hãy xây dựng sự gắn kết với khán giả.",
+        "Hãy phớt lờ khán giả."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

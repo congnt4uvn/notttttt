@@ -1,0 +1,210 @@
+{
+  "id": "c1-12-visual-art-criticism",
+  "level": "C1",
+  "order": 12,
+  "title": "Visual Art Criticism",
+  "description": "Analyze and critique visual art",
+  "vocabulary": [
+    {
+      "word": "composition",
+      "phonetic": "/ˌkɒmpəˈzɪʃn/",
+      "meaning": "bố cục",
+      "example": "The composition is balanced."
+    },
+    {
+      "word": "motif",
+      "phonetic": "/məʊˈtiːf/",
+      "meaning": "mô-típ",
+      "example": "A recurring motif appears."
+    },
+    {
+      "word": "evoke",
+      "phonetic": "/ɪˈvəʊk/",
+      "meaning": "gợi lên",
+      "example": "The painting evokes nostalgia."
+    },
+    {
+      "word": "provocative",
+      "phonetic": "/prəˈvɒkətɪv/",
+      "meaning": "mang tính khiêu khích",
+      "example": "The artwork is provocative."
+    },
+    {
+      "word": "juxtapose",
+      "phonetic": "/ˈdʒʌkstəpəʊz/",
+      "meaning": "đặt cạnh nhau (đối lập)",
+      "example": "The artist juxtaposes light and shadow."
+    },
+    {
+      "word": "subtle",
+      "phonetic": "/ˈsʌtl/",
+      "meaning": "tinh tế",
+      "example": "A subtle use of color."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "The painting, which evokes a profound sense of loss, juxtaposes light with shadow."
+    },
+    {
+      "speaker": "B",
+      "text": "What strikes the viewer is the subtlety of the composition."
+    },
+    {
+      "speaker": "A",
+      "text": "It is the recurring motif of the empty chair that conveys grief."
+    },
+    {
+      "speaker": "B",
+      "text": "Had the artist used brighter colors, the effect would have been entirely different."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "The painting evokes a profound sense of loss.",
+      "meaning": "Bức tranh gợi lên cảm giác mất mát sâu sắc."
+    },
+    {
+      "text": "What strikes the viewer is the subtlety of the composition.",
+      "meaning": "Điều gây ấn tượng với người xem là sự tinh tế của bố cục."
+    },
+    {
+      "text": "It is the recurring motif of the empty chair that conveys grief.",
+      "meaning": "Chính mô-típ chiếc ghế trống lặp lại truyền tải nỗi đau."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Cleft: It is ... that ...",
+      "explanation": "Use 'It is + emphasized element + that ...' to focus attention.",
+      "examples": [
+        {
+          "text": "It is the color that evokes emotion.",
+          "meaning": "Chính màu sắc gợi lên cảm xúc."
+        },
+        {
+          "text": "It was the composition that impressed me.",
+          "meaning": "Chính bố cục đã gây ấn tượng với tôi."
+        }
+      ]
+    },
+    {
+      "title": "Nominalization in criticism",
+      "explanation": "Turn verbs/adjectives into nouns: subtle → subtlety, compose → composition.",
+      "examples": [
+        {
+          "text": "The subtlety of the work is striking.",
+          "meaning": "Sự tinh tế của tác phẩm thật đáng chú ý."
+        },
+        {
+          "text": "The artist's use of color is remarkable.",
+          "meaning": "Cách dùng màu của nghệ sĩ thật đáng chú ý."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'bố cục'?",
+      "options": [
+        "composition",
+        "motif",
+        "evoke"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'mô-típ'?",
+      "options": [
+        "evoke",
+        "motif",
+        "provocative"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'gợi lên'?",
+      "options": [
+        "provocative",
+        "juxtapose",
+        "evoke"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'mang tính khiêu khích'?",
+      "options": [
+        "provocative",
+        "juxtapose",
+        "subtle"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'đặt cạnh nhau (đối lập)'?",
+      "options": [
+        "subtle",
+        "juxtapose",
+        "composition"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'tinh tế'?",
+      "options": [
+        "composition",
+        "motif",
+        "subtle"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: It is the color ___ evokes emotion.",
+      "options": [
+        "what",
+        "that",
+        "which is"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "The noun of 'subtle' is ___.",
+      "options": [
+        "subtleness",
+        "subtlely",
+        "subtlety"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: ___ the artist used brighter colors, the effect would have differed.",
+      "options": [
+        "Had",
+        "Did",
+        "Has"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'The artwork is provocative.' mean?",
+      "options": [
+        "Tác phẩm rất nhàm chán.",
+        "Tác phẩm mang tính khiêu khích.",
+        "Tác phẩm rất yên bình."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

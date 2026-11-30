@@ -1,0 +1,57 @@
+{
+  "id": "a1-27-daily-routine",
+  "level": "A1",
+  "order": 27,
+  "title": "My Day",
+  "description": "Describe the things you do every day",
+  "vocabulary": [
+    { "word": "get up", "phonetic": "/ɡet ʌp/", "meaning": "thức dậy", "example": "I get up at six." },
+    { "word": "go to school", "phonetic": "/ɡəʊ tə skuːl/", "meaning": "đi học", "example": "I go to school by bike." },
+    { "word": "go home", "phonetic": "/ɡəʊ həʊm/", "meaning": "về nhà", "example": "I go home at four." },
+    { "word": "do homework", "phonetic": "/duː ˈhəʊmwɜːk/", "meaning": "làm bài tập", "example": "I do homework after dinner." },
+    { "word": "watch TV", "phonetic": "/wɒtʃ ˌtiː ˈviː/", "meaning": "xem TV", "example": "We watch TV at night." },
+    { "word": "go to bed", "phonetic": "/ɡəʊ tə bed/", "meaning": "đi ngủ", "example": "I go to bed at ten." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "What time do you get up?" },
+    { "speaker": "B", "text": "I get up at six. What about you?" },
+    { "speaker": "A", "text": "I get up at seven." },
+    { "speaker": "B", "text": "And what time do you go to bed?" }
+  ],
+  "sentences": [
+    { "text": "I get up at six.", "meaning": "Tôi thức dậy lúc sáu giờ." },
+    { "text": "I go to school by bike.", "meaning": "Tôi đi học bằng xe đạp." },
+    { "text": "I go to bed at ten.", "meaning": "Tôi đi ngủ lúc mười giờ." }
+  ],
+  "grammar": [
+    {
+      "title": "Present simple for daily routines",
+      "explanation": "Use the present simple for things you do every day. With I / you / we / they use the base verb.\nDùng hiện tại đơn cho thói quen hằng ngày.",
+      "examples": [
+        { "text": "I do my homework.", "meaning": "Tôi làm bài tập về nhà." },
+        { "text": "They watch TV.", "meaning": "Họ xem TV." }
+      ]
+    },
+    {
+      "title": "What time ...? / at + time",
+      "explanation": "Ask the time of an action with 'What time ...?' and answer with 'at + time'.",
+      "examples": [
+        { "text": "What time do you get up?", "meaning": "Bạn thức dậy lúc mấy giờ?" },
+        { "text": "I get up at six.", "meaning": "Tôi thức dậy lúc sáu giờ." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which phrase means 'thức dậy'?", "options": ["Get up", "Go home", "Watch TV"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which phrase means 'đi học'?", "options": ["Go home", "Go to school", "Do homework"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which phrase means 'về nhà'?", "options": ["Go to bed", "Get up", "Go home"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which phrase means 'làm bài tập'?", "options": ["Do homework", "Watch TV", "Go to bed"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which phrase means 'đi ngủ'?", "options": ["Get up", "Go to bed", "Go home"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct word: I get up ___ six.", "options": ["in", "on", "at"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct word: They ___ TV at night.", "options": ["watch", "watches", "watching"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct word: I ___ my homework after dinner.", "options": ["does", "do", "doing"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'What time do you get up?' The best answer is:", "options": ["It is blue.", "I am ten.", "I get up at six."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'I go to bed at ten.' mean?", "options": ["Tôi đi ngủ lúc mười giờ.", "Tôi thức dậy lúc mười giờ.", "Tôi về nhà lúc mười giờ."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

@@ -1,0 +1,57 @@
+{
+  "id": "c2-04-idioms-figurative",
+  "level": "C2",
+  "order": 4,
+  "title": "Idioms and Figurative Language",
+  "description": "Understand and use idioms, metaphors and collocations naturally",
+  "vocabulary": [
+    { "word": "a blessing in disguise", "phonetic": "/ə ˈblesɪŋ ɪn dɪsˈɡaɪz/", "meaning": "trong cái rủi có cái may", "example": "Losing that job was a blessing in disguise." },
+    { "word": "the tip of the iceberg", "phonetic": "/ðə tɪp əv ðə ˈaɪsbɜːɡ/", "meaning": "phần nổi của tảng băng chìm", "example": "These problems are just the tip of the iceberg." },
+    { "word": "bite the bullet", "phonetic": "/baɪt ðə ˈbʊlɪt/", "meaning": "cắn răng chịu đựng", "example": "I decided to bite the bullet and apologize." },
+    { "word": "hit the nail on the head", "phonetic": "/hɪt ðə neɪl ɒn ðə hed/", "meaning": "nói trúng phóc", "example": "You hit the nail on the head." },
+    { "word": "a double-edged sword", "phonetic": "/ə ˌdʌbl edʒd ˈsɔːd/", "meaning": "con dao hai lưỡi", "example": "Technology is a double-edged sword." },
+    { "word": "come to terms with", "phonetic": "/kʌm tə tɜːmz wɪð/", "meaning": "chấp nhận (một thực tế khó khăn)", "example": "She's come to terms with the loss." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "Losing that contract seemed a disaster, but it was a blessing in disguise." },
+    { "speaker": "B", "text": "You hit the nail on the head. It forced us to innovate." },
+    { "speaker": "A", "text": "Still, these problems are only the tip of the iceberg." },
+    { "speaker": "B", "text": "We'll have to bite the bullet and restructure the whole department." }
+  ],
+  "sentences": [
+    { "text": "Losing that contract was a blessing in disguise.", "meaning": "Mất hợp đồng đó hóa ra lại là trong cái rủi có cái may." },
+    { "text": "These problems are only the tip of the iceberg.", "meaning": "Những vấn đề này chỉ là phần nổi của tảng băng chìm." },
+    { "text": "Technology is a double-edged sword.", "meaning": "Công nghệ là con dao hai lưỡi." }
+  ],
+  "grammar": [
+    {
+      "title": "Idioms: fixed expressions",
+      "explanation": "Idioms are fixed phrases whose meaning is not literal. You usually cannot change the words: 'a blessing in disguise' not 'a gift in disguise'. Learn them in full, with an example.\nThành ngữ là cụm cố định, không dịch từng từ.",
+      "examples": [
+        { "text": "It's raining cats and dogs.", "meaning": "Trời mưa như trút nước." },
+        { "text": "That exam was a piece of cake.", "meaning": "Bài thi đó dễ như ăn bánh." }
+      ]
+    },
+    {
+      "title": "Metaphors and collocations",
+      "explanation": "Metaphors describe one thing as another: 'Time is money.' Strong collocations sound natural: heavy rain (not strong rain), make a decision (not do a decision), deeply concerned.",
+      "examples": [
+        { "text": "Her words were a knife to the heart.", "meaning": "Lời của cô ấy như con dao đâm vào tim." },
+        { "text": "They reached a unanimous decision.", "meaning": "Họ đã đạt được quyết định nhất trí." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "'A blessing in disguise' means:", "options": ["Something bad that turns out good", "A religious ceremony", "A secret gift"], "answer": 0 },
+    { "type": "multiple_choice", "question": "'The tip of the iceberg' means:", "options": ["A cold place", "A small visible part of a bigger problem", "The end of a story"], "answer": 1 },
+    { "type": "multiple_choice", "question": "'Bite the bullet' means:", "options": ["Eat quickly", "Argue", "Face something unpleasant bravely"], "answer": 2 },
+    { "type": "multiple_choice", "question": "'Hit the nail on the head' means:", "options": ["Say exactly the right thing", "Make a mistake", "Do some building"], "answer": 0 },
+    { "type": "multiple_choice", "question": "'A double-edged sword' describes something that:", "options": ["is sharp", "has both good and bad effects", "is very expensive"], "answer": 1 },
+    { "type": "multiple_choice", "question": "'Come to terms with' means:", "options": ["Make an agreement", "Use a dictionary", "Accept a difficult reality"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which collocation sounds natural?", "options": ["heavy rain", "strong rain", "big rain"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which collocation sounds natural?", "options": ["do a decision", "make a decision", "take a decision of"], "answer": 1 },
+    { "type": "multiple_choice", "question": "'That exam was a piece of cake.' means the exam was:", "options": ["sweet", "very long", "very easy"], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'Technology is a double-edged sword.' mean?", "options": ["Công nghệ có cả lợi ích và rủi ro.", "Công nghệ rất sắc bén.", "Công nghệ luôn nguy hiểm."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

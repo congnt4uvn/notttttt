@@ -1,0 +1,57 @@
+{
+  "id": "b1-30-generations",
+  "level": "B1",
+  "order": 30,
+  "title": "Generations and Family Life",
+  "description": "Compare life today with life in the past",
+  "vocabulary": [
+    { "word": "generation", "phonetic": "/ˌdʒenəˈreɪʃn/", "meaning": "thế hệ", "example": "My generation grew up with the internet." },
+    { "word": "grandparents", "phonetic": "/ˈɡrænpeərənts/", "meaning": "ông bà", "example": "My grandparents live in the countryside." },
+    { "word": "bring up", "phonetic": "/brɪŋ ʌp/", "meaning": "nuôi dạy", "example": "She was brought up by her grandmother." },
+    { "word": "strict", "phonetic": "/strɪkt/", "meaning": "nghiêm khắc", "example": "My father was very strict." },
+    { "word": "respect", "phonetic": "/rɪˈspekt/", "meaning": "tôn trọng", "example": "We should respect older people." },
+    { "word": "gap", "phonetic": "/ɡæp/", "meaning": "khoảng cách", "example": "There is a generation gap." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "My grandparents would get up at five every day." },
+    { "speaker": "B", "text": "Life was harder then. They used to walk to school." },
+    { "speaker": "A", "text": "Were your parents strict when they brought you up?" },
+    { "speaker": "B", "text": "Yes, they were. We had to do our homework before we could play." }
+  ],
+  "sentences": [
+    { "text": "My grandparents would get up at five every day.", "meaning": "Ông bà tôi thường dậy lúc năm giờ mỗi ngày." },
+    { "text": "They used to walk to school.", "meaning": "Họ đã từng đi bộ đến trường." },
+    { "text": "We had to do our homework before we could play.", "meaning": "Chúng tôi phải làm bài tập trước khi được chơi." }
+  ],
+  "grammar": [
+    {
+      "title": "Would for past habits",
+      "explanation": "Use 'would + base verb' for repeated actions in the past. Use 'used to' for habits AND states. Do not use 'would' for states (like, have, be).\n'Would' chỉ dùng cho thói quen lặp lại, không dùng cho trạng thái.",
+      "examples": [
+        { "text": "Every summer we would visit our grandparents.", "meaning": "Mỗi mùa hè chúng tôi thường thăm ông bà." },
+        { "text": "I used to be shy.", "meaning": "Tôi đã từng nhút nhát." }
+      ]
+    },
+    {
+      "title": "Had to for past obligation",
+      "explanation": "Use 'had to + verb' to say something was necessary in the past. Negative: didn't have to.",
+      "examples": [
+        { "text": "We had to wear a uniform.", "meaning": "Chúng tôi phải mặc đồng phục." },
+        { "text": "We didn't have to pay.", "meaning": "Chúng tôi không phải trả tiền." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'thế hệ'?", "options": ["Generation", "Gap", "Respect"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which phrase means 'nuôi dạy'?", "options": ["Respect", "Bring up", "Strict"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'nghiêm khắc'?", "options": ["Gap", "Respect", "Strict"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'tôn trọng'?", "options": ["Respect", "Strict", "Gap"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct form: Every summer we ___ visit our grandparents. (repeated habit)", "options": ["did", "would", "will to"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which sentence is correct?", "options": ["I would be shy.", "I would to be shy.", "I used to be shy."], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct form: We ___ wear a uniform. (it was necessary)", "options": ["had to", "have to", "would to"], "answer": 0 },
+    { "type": "multiple_choice", "question": "'We didn't have to pay' means:", "options": ["We were not allowed to pay.", "It wasn't necessary to pay.", "We paid a lot."], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'Were your parents strict?' A good answer is:", "options": ["It is blue.", "I am ten.", "Yes, they were."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'They used to walk to school.' mean?", "options": ["Họ đã từng đi bộ đến trường.", "Họ sẽ đi bộ đến trường.", "Họ đang đi bộ đến trường."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

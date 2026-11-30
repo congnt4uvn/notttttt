@@ -1,0 +1,57 @@
+{
+  "id": "a1-14-hobbies",
+  "level": "A1",
+  "order": 14,
+  "title": "Hobbies",
+  "description": "Talk about what you like to do in your free time",
+  "vocabulary": [
+    { "word": "hobby", "phonetic": "/ˈhɒbi/", "meaning": "sở thích", "example": "My hobby is reading." },
+    { "word": "read", "phonetic": "/riːd/", "meaning": "đọc", "example": "I read books at night." },
+    { "word": "swim", "phonetic": "/swɪm/", "meaning": "bơi", "example": "We swim in the summer." },
+    { "word": "listen to music", "phonetic": "/ˈlɪsn tə ˈmjuːzɪk/", "meaning": "nghe nhạc", "example": "I listen to music on the bus." },
+    { "word": "play football", "phonetic": "/pleɪ ˈfʊtbɔːl/", "meaning": "chơi bóng đá", "example": "He plays football on Sunday." },
+    { "word": "free time", "phonetic": "/friː taɪm/", "meaning": "thời gian rảnh", "example": "I read in my free time." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "What do you do in your free time?" },
+    { "speaker": "B", "text": "I like listening to music. What about you?" },
+    { "speaker": "A", "text": "I like swimming." },
+    { "speaker": "B", "text": "That sounds fun!" }
+  ],
+  "sentences": [
+    { "text": "My hobby is reading.", "meaning": "Sở thích của tôi là đọc sách." },
+    { "text": "I like swimming.", "meaning": "Tôi thích bơi." },
+    { "text": "He plays football on Sunday.", "meaning": "Anh ấy chơi bóng đá vào Chủ nhật." }
+  ],
+  "grammar": [
+    {
+      "title": "Like + verb-ing",
+      "explanation": "After 'like', use the verb with -ing to talk about activities you enjoy.\nSau 'like' dùng V-ing để nói về hoạt động yêu thích.",
+      "examples": [
+        { "text": "I like swimming.", "meaning": "Tôi thích bơi." },
+        { "text": "She likes reading.", "meaning": "Cô ấy thích đọc sách." }
+      ]
+    },
+    {
+      "title": "Questions with 'Do you like ...?'",
+      "explanation": "Answer with 'Yes, I do.' or 'No, I don't.'",
+      "examples": [
+        { "text": "Do you like swimming?", "meaning": "Bạn có thích bơi không?" },
+        { "text": "Yes, I do.", "meaning": "Vâng, tôi thích." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'sở thích'?", "options": ["Hobby", "Free time", "Music"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'đọc'?", "options": ["Swim", "Read", "Play"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'bơi'?", "options": ["Read", "Listen", "Swim"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which phrase means 'nghe nhạc'?", "options": ["Listen to music", "Play football", "Read books"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which phrase means 'chơi bóng đá'?", "options": ["Swim", "Play football", "Free time"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which phrase means 'thời gian rảnh'?", "options": ["Hobby", "Weekend", "Free time"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct word: I like ___.", "options": ["swimming", "swim to", "swims"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Someone asks: 'Do you like swimming?' The best answer is:", "options": ["It is blue.", "Yes, I do.", "I am ten."], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'What do you do in your free time?' The best answer is:", "options": ["It is Monday.", "I am a doctor.", "I like listening to music."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'My hobby is reading.' mean?", "options": ["Sở thích của tôi là đọc sách.", "Sở thích của tôi là bơi.", "Tôi không thích đọc sách."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

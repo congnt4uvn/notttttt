@@ -1,0 +1,57 @@
+{
+  "id": "a2-18-childhood",
+  "level": "A2",
+  "order": 18,
+  "title": "Childhood Memories",
+  "description": "Talk about how life was different in the past",
+  "vocabulary": [
+    { "word": "childhood", "phonetic": "/ˈtʃaɪldhʊd/", "meaning": "thời thơ ấu", "example": "I had a happy childhood." },
+    { "word": "village", "phonetic": "/ˈvɪlɪdʒ/", "meaning": "ngôi làng", "example": "I grew up in a small village." },
+    { "word": "toy", "phonetic": "/tɔɪ/", "meaning": "đồ chơi", "example": "I had many toys." },
+    { "word": "grow up", "phonetic": "/ɡrəʊ ʌp/", "meaning": "lớn lên", "example": "I grew up in the countryside." },
+    { "word": "remember", "phonetic": "/rɪˈmembər/", "meaning": "nhớ", "example": "I remember my first teacher." },
+    { "word": "used to", "phonetic": "/ˈjuːst tuː/", "meaning": "đã từng", "example": "I used to play outside every day." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "Where did you grow up?" },
+    { "speaker": "B", "text": "I grew up in a small village." },
+    { "speaker": "A", "text": "What did you use to do after school?" },
+    { "speaker": "B", "text": "I used to play outside with my friends until dinner." }
+  ],
+  "sentences": [
+    { "text": "I grew up in a small village.", "meaning": "Tôi lớn lên ở một ngôi làng nhỏ." },
+    { "text": "I used to play outside every day.", "meaning": "Tôi đã từng chơi ngoài trời mỗi ngày." },
+    { "text": "I didn't use to watch TV.", "meaning": "Tôi đã không từng xem TV." }
+  ],
+  "grammar": [
+    {
+      "title": "Used to + verb",
+      "explanation": "Use 'used to' for habits or situations in the past that are not true now. Negative: didn't use to. Question: Did you use to ...?\nDùng 'used to' cho thói quen trong quá khứ.",
+      "examples": [
+        { "text": "I used to live in a village.", "meaning": "Tôi đã từng sống ở một ngôi làng." },
+        { "text": "Did you use to play football?", "meaning": "Bạn đã từng chơi bóng đá phải không?" }
+      ]
+    },
+    {
+      "title": "Past simple irregular verbs",
+      "explanation": "Some common irregular verbs: grow → grew, have → had, go → went, see → saw.",
+      "examples": [
+        { "text": "I grew up in the countryside.", "meaning": "Tôi lớn lên ở vùng quê." },
+        { "text": "We had a small house.", "meaning": "Chúng tôi có một ngôi nhà nhỏ." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'thời thơ ấu'?", "options": ["Childhood", "Village", "Toy"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'ngôi làng'?", "options": ["Toy", "Village", "Childhood"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'đồ chơi'?", "options": ["Village", "Childhood", "Toy"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which phrase means 'lớn lên'?", "options": ["Grow up", "Remember", "Used to"], "answer": 0 },
+    { "type": "multiple_choice", "question": "What is the past form of 'grow'?", "options": ["Growed", "Grew", "Grown to"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct form: I used to ___ in a village.", "options": ["living", "lived", "live"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct form: I didn't use to ___ TV.", "options": ["watch", "watched", "watching"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which sentence talks about a past habit?", "options": ["I play outside now.", "I used to play outside every day.", "I will play outside."], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'Where did you grow up?' The best answer is:", "options": ["It is blue.", "I am ten.", "I grew up in a small village."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'I didn't use to watch TV.' mean?", "options": ["Tôi đã không từng xem TV.", "Tôi luôn xem TV.", "Tôi sẽ xem TV."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

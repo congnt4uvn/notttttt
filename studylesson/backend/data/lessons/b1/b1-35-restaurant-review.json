@@ -1,0 +1,57 @@
+{
+  "id": "b1-35-restaurant-review",
+  "level": "B1",
+  "order": 35,
+  "title": "Restaurant Reviews",
+  "description": "Describe a dining experience and give a review",
+  "vocabulary": [
+    { "word": "atmosphere", "phonetic": "/ˈætməsfɪə/", "meaning": "không khí, bầu không khí", "example": "The restaurant has a lovely atmosphere." },
+    { "word": "service", "phonetic": "/ˈsɜːvɪs/", "meaning": "dịch vụ", "example": "The service was slow." },
+    { "word": "portion", "phonetic": "/ˈpɔːʃn/", "meaning": "khẩu phần", "example": "The portions were huge." },
+    { "word": "overpriced", "phonetic": "/ˌəʊvəˈpraɪst/", "meaning": "quá đắt", "example": "The drinks were overpriced." },
+    { "word": "recommend", "phonetic": "/ˌrekəˈmend/", "meaning": "giới thiệu", "example": "I would recommend this place." },
+    { "word": "tasty", "phonetic": "/ˈteɪsti/", "meaning": "ngon", "example": "The food was tasty." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "How was the new restaurant?" },
+    { "speaker": "B", "text": "The food was tasty, but the service was slower than I expected." },
+    { "speaker": "A", "text": "Would you recommend it?" },
+    { "speaker": "B", "text": "Yes, although it's a bit overpriced. If you go, order the fish." }
+  ],
+  "sentences": [
+    { "text": "The food was tasty, but the service was slow.", "meaning": "Đồ ăn ngon nhưng phục vụ chậm." },
+    { "text": "The portions were so big that I couldn't finish.", "meaning": "Khẩu phần lớn đến nỗi tôi không ăn hết." },
+    { "text": "I would recommend it, although it is a bit overpriced.", "meaning": "Tôi sẽ giới thiệu, mặc dù hơi đắt." }
+  ],
+  "grammar": [
+    {
+      "title": "Comparatives with 'than I expected'",
+      "explanation": "Use 'comparative + than + I expected / I thought' to compare reality with expectation.",
+      "examples": [
+        { "text": "It was cheaper than I expected.", "meaning": "Nó rẻ hơn tôi nghĩ." },
+        { "text": "The film was better than I thought.", "meaning": "Bộ phim hay hơn tôi nghĩ." }
+      ]
+    },
+    {
+      "title": "Linking opinions: but, although, however",
+      "explanation": "Use 'but' to join two ideas. Use 'although' + clause for a contrast. Use 'however,' to start a new sentence.",
+      "examples": [
+        { "text": "The food was great, but it was expensive.", "meaning": "Đồ ăn rất ngon, nhưng đắt." },
+        { "text": "Although it was expensive, it was worth it.", "meaning": "Mặc dù đắt nhưng nó xứng đáng." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'không khí, bầu không khí'?", "options": ["Atmosphere", "Portion", "Service"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'khẩu phần'?", "options": ["Service", "Portion", "Atmosphere"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'quá đắt'?", "options": ["Tasty", "Recommend", "Overpriced"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'ngon'?", "options": ["Tasty", "Overpriced", "Portion"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct form: It was ___ than I expected.", "options": ["cheap", "cheaper", "cheapest"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct word: ___ it was expensive, it was worth it.", "options": ["But", "However", "Although"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct word: The food was great, ___ it was expensive.", "options": ["but", "although", "because of"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the best word: The food was great. ___, the service was slow.", "options": ["Although", "However", "Because"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'Would you recommend it?' A good answer is:", "options": ["It is blue.", "I am ten.", "Yes, although it's a bit overpriced."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'It was cheaper than I expected.' mean?", "options": ["Nó rẻ hơn tôi nghĩ.", "Nó đắt hơn tôi nghĩ.", "Nó bằng giá tôi nghĩ."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

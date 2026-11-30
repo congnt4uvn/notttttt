@@ -1,0 +1,57 @@
+{
+  "id": "b1-03-environment",
+  "level": "B1",
+  "order": 3,
+  "title": "The Environment",
+  "description": "Talk about environmental problems and solutions",
+  "vocabulary": [
+    { "word": "pollution", "phonetic": "/pəˈluːʃn/", "meaning": "ô nhiễm", "example": "Air pollution is a big problem in cities." },
+    { "word": "recycle", "phonetic": "/ˌriːˈsaɪkl/", "meaning": "tái chế", "example": "We recycle paper and plastic." },
+    { "word": "waste", "phonetic": "/weɪst/", "meaning": "rác thải; lãng phí", "example": "Do not waste water." },
+    { "word": "energy", "phonetic": "/ˈenədʒi/", "meaning": "năng lượng", "example": "Solar energy is clean." },
+    { "word": "protect", "phonetic": "/prəˈtekt/", "meaning": "bảo vệ", "example": "We must protect the planet." },
+    { "word": "climate", "phonetic": "/ˈklaɪmət/", "meaning": "khí hậu", "example": "The climate is changing." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "What can we do to protect the environment?" },
+    { "speaker": "B", "text": "We should recycle more and use less plastic." },
+    { "speaker": "A", "text": "I walk to work now. It was my decision last year." },
+    { "speaker": "B", "text": "That is great. Small actions can make a big difference." }
+  ],
+  "sentences": [
+    { "text": "We should recycle paper and plastic.", "meaning": "Chúng ta nên tái chế giấy và nhựa." },
+    { "text": "Air pollution is caused by cars and factories.", "meaning": "Ô nhiễm không khí do ô tô và nhà máy gây ra." },
+    { "text": "If we waste less, we will protect the planet.", "meaning": "Nếu chúng ta lãng phí ít hơn, chúng ta sẽ bảo vệ hành tinh." }
+  ],
+  "grammar": [
+    {
+      "title": "Passive voice (present simple)",
+      "explanation": "Use 'am / is / are + past participle' when the action is more important than who does it.\nDùng câu bị động khi hành động quan trọng hơn người thực hiện.",
+      "examples": [
+        { "text": "Plastic is recycled in this factory.", "meaning": "Nhựa được tái chế ở nhà máy này." },
+        { "text": "Trees are cut down every day.", "meaning": "Cây bị chặt mỗi ngày." }
+      ]
+    },
+    {
+      "title": "Should / must for advice and obligation",
+      "explanation": "'Should' gives advice. 'Must' is stronger and shows a strong obligation.",
+      "examples": [
+        { "text": "We should use less plastic.", "meaning": "Chúng ta nên dùng ít nhựa hơn." },
+        { "text": "We must protect the planet.", "meaning": "Chúng ta phải bảo vệ hành tinh." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'ô nhiễm'?", "options": ["Pollution", "Energy", "Climate"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'tái chế'?", "options": ["Protect", "Recycle", "Waste"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'năng lượng'?", "options": ["Climate", "Waste", "Energy"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'bảo vệ'?", "options": ["Protect", "Recycle", "Waste"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'khí hậu'?", "options": ["Pollution", "Climate", "Energy"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct passive form: Plastic ___ in this factory.", "options": ["recycle", "recycling", "is recycled"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct passive form: Trees ___ down every day.", "options": ["are cut", "is cut", "cut"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word shows the strongest obligation?", "options": ["could", "should", "must"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Someone asks: 'What can we do to protect the environment?' A good answer is:", "options": ["We should recycle more.", "It is Monday.", "I am a student."], "answer": 0 },
+    { "type": "multiple_choice", "question": "What does 'We must protect the planet.' mean?", "options": ["Chúng ta có thể bảo vệ hành tinh.", "Chúng ta phải bảo vệ hành tinh.", "Chúng ta đã bảo vệ hành tinh."], "answer": 1 }
+  ],
+  "pass_score": 70
+}

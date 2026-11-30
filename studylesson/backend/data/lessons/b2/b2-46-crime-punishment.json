@@ -1,0 +1,210 @@
+{
+  "id": "b2-46-crime-punishment",
+  "level": "B2",
+  "order": 46,
+  "title": "Crime and Punishment",
+  "description": "Discuss justice, sentencing and rehabilitation",
+  "vocabulary": [
+    {
+      "word": "sentence",
+      "phonetic": "/ˈsentəns/",
+      "meaning": "bản án",
+      "example": "He received a long sentence."
+    },
+    {
+      "word": "rehabilitation",
+      "phonetic": "/ˌriːəˌbɪlɪˈteɪʃn/",
+      "meaning": "cải tạo, phục hồi",
+      "example": "Rehabilitation reduces crime."
+    },
+    {
+      "word": "deterrent",
+      "phonetic": "/dɪˈterənt/",
+      "meaning": "biện pháp răn đe",
+      "example": "Harsh sentences act as a deterrent."
+    },
+    {
+      "word": "offender",
+      "phonetic": "/əˈfendə/",
+      "meaning": "người phạm tội",
+      "example": "First-time offenders get lighter sentences."
+    },
+    {
+      "word": "convict",
+      "phonetic": "/kənˈvɪkt/",
+      "meaning": "kết án",
+      "example": "He was convicted of fraud."
+    },
+    {
+      "word": "prison",
+      "phonetic": "/ˈprɪzn/",
+      "meaning": "nhà tù",
+      "example": "Prisons are overcrowded."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "He was convicted of fraud and sentenced to five years in prison."
+    },
+    {
+      "speaker": "B",
+      "text": "Some argue that harsh sentences deter crime."
+    },
+    {
+      "speaker": "A",
+      "text": "Were rehabilitation to be prioritized, fewer offenders would reoffend."
+    },
+    {
+      "speaker": "B",
+      "text": "What is needed is a justice system that is both fair and effective."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "He was convicted of fraud and sentenced to five years.",
+      "meaning": "Anh ta bị kết tội lừa đảo và bị phạt năm năm tù."
+    },
+    {
+      "text": "Some argue that harsh sentences deter crime.",
+      "meaning": "Một số người cho rằng án nặng răn đe tội phạm."
+    },
+    {
+      "text": "What is needed is a justice system that is both fair and effective.",
+      "meaning": "Điều cần có là một hệ thống tư pháp vừa công bằng vừa hiệu quả."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Passive: be convicted of / sentenced to",
+      "explanation": "Use passive structures for legal events: He was convicted of fraud.",
+      "examples": [
+        {
+          "text": "She was convicted of theft.",
+          "meaning": "Cô ấy bị kết tội trộm cắp."
+        },
+        {
+          "text": "He was sentenced to two years.",
+          "meaning": "Anh ta bị tuyên hai năm tù."
+        }
+      ]
+    },
+    {
+      "title": "Were + to-infinitive conditional",
+      "explanation": "Use 'Were + subject + to + verb' for formal hypotheticals.",
+      "examples": [
+        {
+          "text": "Were prisons to improve, crime would fall.",
+          "meaning": "Nếu nhà tù được cải thiện, tội phạm sẽ giảm."
+        },
+        {
+          "text": "Were he to confess, he would get less.",
+          "meaning": "Nếu anh ta thú tội, anh ta sẽ nhận án nhẹ hơn."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'bản án'?",
+      "options": [
+        "sentence",
+        "rehabilitation",
+        "deterrent"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'cải tạo, phục hồi'?",
+      "options": [
+        "deterrent",
+        "rehabilitation",
+        "offender"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'biện pháp răn đe'?",
+      "options": [
+        "offender",
+        "convict",
+        "deterrent"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'người phạm tội'?",
+      "options": [
+        "offender",
+        "convict",
+        "prison"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'kết án'?",
+      "options": [
+        "prison",
+        "convict",
+        "sentence"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'nhà tù'?",
+      "options": [
+        "sentence",
+        "rehabilitation",
+        "prison"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: He was convicted ___ fraud.",
+      "options": [
+        "for",
+        "of",
+        "to"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: He was sentenced ___ two years.",
+      "options": [
+        "for to",
+        "of",
+        "to"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: ___ prisons to improve, crime would fall.",
+      "options": [
+        "Were",
+        "Was",
+        "Had"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Rehabilitation reduces crime.' mean?",
+      "options": [
+        "Cải tạo làm tăng tội phạm.",
+        "Cải tạo giúp giảm tội phạm.",
+        "Cải tạo không có tác dụng."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

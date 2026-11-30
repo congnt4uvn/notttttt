@@ -1,0 +1,210 @@
+{
+  "id": "b2-21-consumer-rights",
+  "level": "B2",
+  "order": 21,
+  "title": "Consumer Rights",
+  "description": "Know your rights and make a formal complaint",
+  "vocabulary": [
+    {
+      "word": "warranty",
+      "phonetic": "/ˈwɒrənti/",
+      "meaning": "bảo hành",
+      "example": "The phone has a one-year warranty."
+    },
+    {
+      "word": "refund",
+      "phonetic": "/ˈriːfʌnd/",
+      "meaning": "hoàn tiền",
+      "example": "I demanded a refund."
+    },
+    {
+      "word": "faulty",
+      "phonetic": "/ˈfɔːlti/",
+      "meaning": "bị lỗi",
+      "example": "The laptop is faulty."
+    },
+    {
+      "word": "entitled to",
+      "phonetic": "/ɪnˈtaɪtld tuː/",
+      "meaning": "có quyền",
+      "example": "You are entitled to a replacement."
+    },
+    {
+      "word": "compensation",
+      "phonetic": "/ˌkɒmpenˈseɪʃn/",
+      "meaning": "bồi thường",
+      "example": "They offered compensation."
+    },
+    {
+      "word": "lodge a complaint",
+      "phonetic": "/lɒdʒ ə kəmˈpleɪnt/",
+      "meaning": "nộp khiếu nại",
+      "example": "I lodged a complaint."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "I'd like to lodge a complaint. The laptop I bought is faulty."
+    },
+    {
+      "speaker": "B",
+      "text": "I'm sorry to hear that. When did you buy it?"
+    },
+    {
+      "speaker": "A",
+      "text": "I had it repaired twice, yet the problem persists."
+    },
+    {
+      "speaker": "B",
+      "text": "In that case, you are entitled to a full refund."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "I'd like to lodge a complaint.",
+      "meaning": "Tôi muốn nộp đơn khiếu nại."
+    },
+    {
+      "text": "I had the laptop repaired twice.",
+      "meaning": "Tôi đã mang laptop đi sửa hai lần."
+    },
+    {
+      "text": "You are entitled to a full refund.",
+      "meaning": "Bạn có quyền được hoàn tiền đầy đủ."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Causative: have something done",
+      "explanation": "Use 'have + object + past participle' when someone else does a service for you.",
+      "examples": [
+        {
+          "text": "I had my laptop repaired.",
+          "meaning": "Tôi đã mang laptop đi sửa."
+        },
+        {
+          "text": "She had her hair cut.",
+          "meaning": "Cô ấy đã đi cắt tóc."
+        }
+      ]
+    },
+    {
+      "title": "Formal complaint language",
+      "explanation": "I am writing to complain about ... / I would be grateful if you could ... / I look forward to your reply.",
+      "examples": [
+        {
+          "text": "I am writing to complain about the service.",
+          "meaning": "Tôi viết thư này để khiếu nại về dịch vụ."
+        },
+        {
+          "text": "I would be grateful if you could refund me.",
+          "meaning": "Tôi sẽ rất biết ơn nếu bạn có thể hoàn tiền cho tôi."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'bảo hành'?",
+      "options": [
+        "warranty",
+        "refund",
+        "faulty"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'hoàn tiền'?",
+      "options": [
+        "faulty",
+        "refund",
+        "entitled to"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'bị lỗi'?",
+      "options": [
+        "entitled to",
+        "compensation",
+        "faulty"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'có quyền'?",
+      "options": [
+        "entitled to",
+        "compensation",
+        "lodge a complaint"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'bồi thường'?",
+      "options": [
+        "lodge a complaint",
+        "compensation",
+        "warranty"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'nộp khiếu nại'?",
+      "options": [
+        "warranty",
+        "refund",
+        "lodge a complaint"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: I had my laptop ___.",
+      "options": [
+        "repair",
+        "repaired",
+        "repairing"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: She had her hair ___.",
+      "options": [
+        "cutting",
+        "to cut",
+        "cut"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the best phrase to start a letter: I am ___ to complain about the service.",
+      "options": [
+        "writing",
+        "written",
+        "write"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'You are entitled to a refund.' mean?",
+      "options": [
+        "Bạn phải trả tiền.",
+        "Bạn có quyền được hoàn tiền.",
+        "Bạn không được hoàn tiền."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

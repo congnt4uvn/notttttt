@@ -1,0 +1,210 @@
+{
+  "id": "c2-08-legal-language",
+  "level": "C2",
+  "order": 8,
+  "title": "The Language of Law",
+  "description": "Read and interpret formal legal English",
+  "vocabulary": [
+    {
+      "word": "hereby",
+      "phonetic": "/hɪəˈbaɪ/",
+      "meaning": "nay bằng văn bản này",
+      "example": "I hereby declare ..."
+    },
+    {
+      "word": "notwithstanding",
+      "phonetic": "/ˌnɒtwɪθˈstændɪŋ/",
+      "meaning": "bất chấp",
+      "example": "Notwithstanding the above, ..."
+    },
+    {
+      "word": "indemnify",
+      "phonetic": "/ɪnˈdemnɪfaɪ/",
+      "meaning": "bồi thường, bảo đảm",
+      "example": "The company shall indemnify the client."
+    },
+    {
+      "word": "clause",
+      "phonetic": "/klɔːz/",
+      "meaning": "điều khoản",
+      "example": "The clause is ambiguous."
+    },
+    {
+      "word": "thereof",
+      "phonetic": "/ðeərˈɒv/",
+      "meaning": "của điều đó",
+      "example": "Any breach thereof is punishable."
+    },
+    {
+      "word": "void",
+      "phonetic": "/vɔɪd/",
+      "meaning": "vô hiệu",
+      "example": "The contract is null and void."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "The party shall indemnify the other against any loss arising thereof."
+    },
+    {
+      "speaker": "B",
+      "text": "Notwithstanding the foregoing, either party may terminate the agreement."
+    },
+    {
+      "speaker": "A",
+      "text": "Should any clause be found void, the remainder shall remain in force."
+    },
+    {
+      "speaker": "B",
+      "text": "It is hereby agreed that no amendment shall take effect unless in writing."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "Notwithstanding the foregoing, either party may terminate.",
+      "meaning": "Bất chấp những điều trên, mỗi bên đều có thể chấm dứt thỏa thuận."
+    },
+    {
+      "text": "Should any clause be found void, the remainder remains in force.",
+      "meaning": "Nếu bất kỳ điều khoản nào bị vô hiệu, phần còn lại vẫn có hiệu lực."
+    },
+    {
+      "text": "It is hereby agreed that no amendment shall take effect unless in writing.",
+      "meaning": "Nay thỏa thuận rằng không sửa đổi nào có hiệu lực trừ khi bằng văn bản."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Shall in legal texts",
+      "explanation": "In legal English, 'shall' expresses obligation: The tenant shall pay rent monthly.",
+      "examples": [
+        {
+          "text": "The tenant shall pay rent.",
+          "meaning": "Bên thuê phải trả tiền thuê."
+        },
+        {
+          "text": "The parties shall cooperate.",
+          "meaning": "Các bên phải hợp tác."
+        }
+      ]
+    },
+    {
+      "title": "Archaic adverbs: hereby, thereof, herein",
+      "explanation": "Legal English uses fixed formal adverbs: hereby, herein, therein, thereof.",
+      "examples": [
+        {
+          "text": "The terms herein apply.",
+          "meaning": "Các điều khoản ở đây được áp dụng."
+        },
+        {
+          "text": "Any breach thereof is actionable.",
+          "meaning": "Mọi vi phạm điều đó đều có thể bị khởi kiện."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'nay bằng văn bản này'?",
+      "options": [
+        "hereby",
+        "notwithstanding",
+        "indemnify"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'bất chấp'?",
+      "options": [
+        "indemnify",
+        "notwithstanding",
+        "clause"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'bồi thường, bảo đảm'?",
+      "options": [
+        "clause",
+        "thereof",
+        "indemnify"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'điều khoản'?",
+      "options": [
+        "clause",
+        "thereof",
+        "void"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'của điều đó'?",
+      "options": [
+        "void",
+        "thereof",
+        "hereby"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'vô hiệu'?",
+      "options": [
+        "hereby",
+        "notwithstanding",
+        "void"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "In law, 'shall' usually expresses ___.",
+      "options": [
+        "future prediction",
+        "obligation",
+        "possibility"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: Any breach ___ is actionable.",
+      "options": [
+        "therein of",
+        "there",
+        "thereof"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: ___ any clause be void, the rest remains.",
+      "options": [
+        "Should",
+        "Would",
+        "Did"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'null and void' mean?",
+      "options": [
+        "Có hiệu lực",
+        "Vô hiệu hoàn toàn",
+        "Đang chờ xử lý"
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

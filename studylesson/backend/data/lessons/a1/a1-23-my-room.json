@@ -1,0 +1,57 @@
+{
+  "id": "a1-23-my-room",
+  "level": "A1",
+  "order": 23,
+  "title": "My Room",
+  "description": "Describe where things are in a room",
+  "vocabulary": [
+    { "word": "bed", "phonetic": "/bed/", "meaning": "cái giường", "example": "My bed is small." },
+    { "word": "lamp", "phonetic": "/læmp/", "meaning": "cái đèn", "example": "The lamp is on the desk." },
+    { "word": "window", "phonetic": "/ˈwɪndəʊ/", "meaning": "cửa sổ", "example": "Open the window." },
+    { "word": "door", "phonetic": "/dɔːr/", "meaning": "cửa ra vào", "example": "Close the door." },
+    { "word": "wall", "phonetic": "/wɔːl/", "meaning": "bức tường", "example": "The picture is on the wall." },
+    { "word": "floor", "phonetic": "/flɔːr/", "meaning": "sàn nhà", "example": "The cat is on the floor." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "Where is my book?" },
+    { "speaker": "B", "text": "It is on the bed." },
+    { "speaker": "A", "text": "Where is the lamp?" },
+    { "speaker": "B", "text": "It is next to the window." }
+  ],
+  "sentences": [
+    { "text": "The book is on the bed.", "meaning": "Quyển sách ở trên giường." },
+    { "text": "The lamp is next to the window.", "meaning": "Cái đèn ở cạnh cửa sổ." },
+    { "text": "The cat is under the desk.", "meaning": "Con mèo ở dưới bàn." }
+  ],
+  "grammar": [
+    {
+      "title": "Prepositions of place: on, under, in, next to",
+      "explanation": "on = ở trên, under = ở dưới, in = ở trong, next to = ở cạnh.",
+      "examples": [
+        { "text": "The bag is on the chair.", "meaning": "Cái túi ở trên ghế." },
+        { "text": "The ball is under the bed.", "meaning": "Quả bóng ở dưới giường." }
+      ]
+    },
+    {
+      "title": "Where is / Where are",
+      "explanation": "Use 'Where is' for one thing and 'Where are' for many things.",
+      "examples": [
+        { "text": "Where is my pen?", "meaning": "Bút của tôi ở đâu?" },
+        { "text": "Where are my shoes?", "meaning": "Giày của tôi ở đâu?" }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'cái giường'?", "options": ["Bed", "Lamp", "Door"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'cái đèn'?", "options": ["Bed", "Lamp", "Wall"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'cửa sổ'?", "options": ["Door", "Floor", "Window"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'cửa ra vào'?", "options": ["Door", "Window", "Wall"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'sàn nhà'?", "options": ["Wall", "Floor", "Bed"], "answer": 1 },
+    { "type": "multiple_choice", "question": "The book is ___ the bed. (on top)", "options": ["under", "in", "on"], "answer": 2 },
+    { "type": "multiple_choice", "question": "The ball is ___ the bed. (below)", "options": ["under", "on", "next to"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct word: Where ___ my shoes?", "options": ["is", "are", "am"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'Where is my book?' The best answer is:", "options": ["It is blue.", "I am ten.", "It is on the bed."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'The lamp is next to the window.' mean?", "options": ["Cái đèn ở cạnh cửa sổ.", "Cái đèn ở trên cửa sổ.", "Cái đèn ở dưới cửa sổ."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

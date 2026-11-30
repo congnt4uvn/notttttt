@@ -1,0 +1,210 @@
+{
+  "id": "b2-24-remote-work",
+  "level": "B2",
+  "order": 24,
+  "title": "Remote Work",
+  "description": "Discuss working from home and flexibility",
+  "vocabulary": [
+    {
+      "word": "flexible",
+      "phonetic": "/ˈfleksəbl/",
+      "meaning": "linh hoạt",
+      "example": "I have flexible hours."
+    },
+    {
+      "word": "commute",
+      "phonetic": "/kəˈmjuːt/",
+      "meaning": "đi làm hằng ngày",
+      "example": "I save time on my commute."
+    },
+    {
+      "word": "isolation",
+      "phonetic": "/ˌaɪsəˈleɪʃn/",
+      "meaning": "sự cô lập",
+      "example": "Isolation can affect remote workers."
+    },
+    {
+      "word": "productivity",
+      "phonetic": "/ˌprɒdʌkˈtɪvəti/",
+      "meaning": "năng suất",
+      "example": "Productivity has increased."
+    },
+    {
+      "word": "deadline",
+      "phonetic": "/ˈdedlaɪn/",
+      "meaning": "hạn chót",
+      "example": "We meet deadlines online."
+    },
+    {
+      "word": "work-life balance",
+      "phonetic": "/wɜːk laɪf ˈbæləns/",
+      "meaning": "cân bằng công việc và cuộc sống",
+      "example": "Remote work improves work-life balance."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "Working from home has become commonplace."
+    },
+    {
+      "speaker": "B",
+      "text": "Many employees prefer it, as it allows them to avoid commuting."
+    },
+    {
+      "speaker": "A",
+      "text": "However, being isolated from colleagues can be a drawback."
+    },
+    {
+      "speaker": "B",
+      "text": "Having said that, productivity has gone up in most companies."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "Working from home has become commonplace.",
+      "meaning": "Làm việc tại nhà đã trở nên phổ biến."
+    },
+    {
+      "text": "Being isolated from colleagues can be a drawback.",
+      "meaning": "Bị cô lập khỏi đồng nghiệp có thể là một nhược điểm."
+    },
+    {
+      "text": "Having said that, productivity has gone up.",
+      "meaning": "Dù vậy, năng suất đã tăng."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Gerunds as subjects and objects",
+      "explanation": "Use -ing forms as subjects and after prepositions: Working from home saves time. They are tired of commuting.",
+      "examples": [
+        {
+          "text": "Commuting wastes time.",
+          "meaning": "Đi lại hằng ngày làm mất thời gian."
+        },
+        {
+          "text": "She is tired of working alone.",
+          "meaning": "Cô ấy chán làm việc một mình."
+        }
+      ]
+    },
+    {
+      "title": "Discourse markers: however, having said that, on the other hand",
+      "explanation": "Use these to show contrast and balance an argument.",
+      "examples": [
+        {
+          "text": "It saves time. However, it can be lonely.",
+          "meaning": "Nó tiết kiệm thời gian. Tuy nhiên, nó có thể cô đơn."
+        },
+        {
+          "text": "On the other hand, productivity is higher.",
+          "meaning": "Mặt khác, năng suất cao hơn."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'linh hoạt'?",
+      "options": [
+        "flexible",
+        "commute",
+        "isolation"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'đi làm hằng ngày'?",
+      "options": [
+        "isolation",
+        "commute",
+        "productivity"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự cô lập'?",
+      "options": [
+        "productivity",
+        "deadline",
+        "isolation"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'năng suất'?",
+      "options": [
+        "productivity",
+        "deadline",
+        "work-life balance"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'hạn chót'?",
+      "options": [
+        "work-life balance",
+        "deadline",
+        "flexible"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'cân bằng công việc và cuộc sống'?",
+      "options": [
+        "flexible",
+        "commute",
+        "work-life balance"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: ___ from home saves time.",
+      "options": [
+        "Work to",
+        "Working",
+        "To working"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: She is tired of ___ alone.",
+      "options": [
+        "work",
+        "to work",
+        "working"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the best marker: It saves time. ___, it can be lonely.",
+      "options": [
+        "However",
+        "Because",
+        "So"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Productivity has increased.' mean?",
+      "options": [
+        "Năng suất đã giảm.",
+        "Năng suất đã tăng.",
+        "Năng suất không đổi."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

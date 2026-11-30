@@ -1,0 +1,57 @@
+{
+  "id": "b1-29-public-transport",
+  "level": "B1",
+  "order": 29,
+  "title": "Public Transport",
+  "description": "Talk about commuting and public transport problems",
+  "vocabulary": [
+    { "word": "commute", "phonetic": "/kəˈmjuːt/", "meaning": "đi làm hằng ngày", "example": "I commute by bus." },
+    { "word": "rush hour", "phonetic": "/rʌʃ ˈaʊər/", "meaning": "giờ cao điểm", "example": "The streets are full during rush hour." },
+    { "word": "platform", "phonetic": "/ˈplætfɔːm/", "meaning": "sân ga", "example": "The train leaves from platform two." },
+    { "word": "timetable", "phonetic": "/ˈtaɪmteɪbl/", "meaning": "lịch trình, thời gian biểu", "example": "Check the timetable first." },
+    { "word": "cancel", "phonetic": "/ˈkænsl/", "meaning": "hủy", "example": "The train was cancelled." },
+    { "word": "single / return ticket", "phonetic": "/ˈsɪŋɡl / rɪˈtɜːn ˈtɪkɪt/", "meaning": "vé một chiều / khứ hồi", "example": "I'd like a return ticket." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "Excuse me, which platform does the train to Hue leave from?" },
+    { "speaker": "B", "text": "It leaves from platform three, but it has been delayed." },
+    { "speaker": "A", "text": "How long will it take to get there?" },
+    { "speaker": "B", "text": "It takes about eight hours. Would you like a single or a return ticket?" }
+  ],
+  "sentences": [
+    { "text": "The train to Hue leaves from platform three.", "meaning": "Chuyến tàu đi Huế khởi hành từ sân ga số ba." },
+    { "text": "The train has been delayed.", "meaning": "Chuyến tàu đã bị hoãn." },
+    { "text": "I'd like a return ticket, please.", "meaning": "Cho tôi một vé khứ hồi." }
+  ],
+  "grammar": [
+    {
+      "title": "Present perfect passive",
+      "explanation": "Use 'has / have been + past participle' for something that has happened to a person or thing, often with a present result.\nDùng bị động hiện tại hoàn thành khi hành động có kết quả ở hiện tại.",
+      "examples": [
+        { "text": "The train has been cancelled.", "meaning": "Chuyến tàu đã bị hủy." },
+        { "text": "Our tickets have been booked.", "meaning": "Vé của chúng tôi đã được đặt." }
+      ]
+    },
+    {
+      "title": "Prepositions of movement and transport",
+      "explanation": "Use 'by' for transport (by bus), 'on' for getting on public transport (get on the bus) and 'in' for cars (get in the car).",
+      "examples": [
+        { "text": "I commute by train.", "meaning": "Tôi đi làm bằng tàu hỏa." },
+        { "text": "Get on the bus at the next stop.", "meaning": "Lên xe buýt ở trạm tiếp theo." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'đi làm hằng ngày'?", "options": ["Commute", "Cancel", "Platform"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which phrase means 'giờ cao điểm'?", "options": ["Timetable", "Rush hour", "Platform"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'sân ga'?", "options": ["Commute", "Timetable", "Platform"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'hủy'?", "options": ["Cancel", "Commute", "Platform"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which phrase means 'vé khứ hồi'?", "options": ["Single ticket", "Return ticket", "Timetable"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct passive: The train has ___ cancelled.", "options": ["be", "was", "been"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct passive: Our tickets have ___ booked.", "options": ["been", "be", "being"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct word: Get ___ the bus at the next stop.", "options": ["in", "on", "by"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'Would you like a single or a return ticket?' A good answer is:", "options": ["It is blue.", "I am ten.", "A return ticket, please."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'The train has been delayed.' mean?", "options": ["Chuyến tàu đã bị hoãn.", "Chuyến tàu đã đến sớm.", "Chuyến tàu đã bị hủy."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

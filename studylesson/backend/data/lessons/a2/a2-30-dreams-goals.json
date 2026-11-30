@@ -1,0 +1,57 @@
+{
+  "id": "a2-30-dreams-goals",
+  "level": "A2",
+  "order": 30,
+  "title": "Dreams and Goals",
+  "description": "Talk about your goals and what you hope to do in the future",
+  "vocabulary": [
+    { "word": "dream", "phonetic": "/driːm/", "meaning": "ước mơ", "example": "My dream is to travel the world." },
+    { "word": "goal", "phonetic": "/ɡəʊl/", "meaning": "mục tiêu", "example": "My goal is to pass the exam." },
+    { "word": "hope", "phonetic": "/həʊp/", "meaning": "hy vọng", "example": "I hope to become a doctor." },
+    { "word": "want to be", "phonetic": "/wɒnt tə biː/", "meaning": "muốn trở thành", "example": "I want to be a teacher." },
+    { "word": "work hard", "phonetic": "/wɜːk hɑːd/", "meaning": "làm việc chăm chỉ", "example": "You must work hard to succeed." },
+    { "word": "succeed", "phonetic": "/səkˈsiːd/", "meaning": "thành công", "example": "I hope you succeed." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "What do you want to be in the future?" },
+    { "speaker": "B", "text": "I want to be a doctor. I hope to study medicine." },
+    { "speaker": "A", "text": "That sounds difficult." },
+    { "speaker": "B", "text": "Yes, but I am going to work hard to reach my goal." }
+  ],
+  "sentences": [
+    { "text": "I want to be a doctor.", "meaning": "Tôi muốn trở thành bác sĩ." },
+    { "text": "I hope to study abroad.", "meaning": "Tôi hy vọng được đi du học." },
+    { "text": "I am going to work hard to reach my goal.", "meaning": "Tôi sẽ làm việc chăm chỉ để đạt mục tiêu." }
+  ],
+  "grammar": [
+    {
+      "title": "Want / hope / plan + to + verb",
+      "explanation": "After want, hope, plan, decide, use 'to + base verb'.\nSau want, hope, plan, decide dùng 'to + động từ nguyên mẫu'.",
+      "examples": [
+        { "text": "I hope to travel the world.", "meaning": "Tôi hy vọng được đi khắp thế giới." },
+        { "text": "She plans to study English.", "meaning": "Cô ấy dự định học tiếng Anh." }
+      ]
+    },
+    {
+      "title": "Be going to for plans",
+      "explanation": "Use 'be going to + verb' for plans you have already decided.",
+      "examples": [
+        { "text": "I am going to save money.", "meaning": "Tôi sẽ tiết kiệm tiền." },
+        { "text": "They are going to open a shop.", "meaning": "Họ sẽ mở một cửa hàng." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'ước mơ'?", "options": ["Dream", "Goal", "Hope"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'mục tiêu'?", "options": ["Dream", "Goal", "Succeed"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'hy vọng'?", "options": ["Goal", "Dream", "Hope"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'thành công'?", "options": ["Succeed", "Hope", "Dream"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct form: I hope ___ travel the world.", "options": ["-", "to", "for"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct form: She plans ___ English.", "options": ["study", "studying", "to study"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct form: I am ___ to save money.", "options": ["going", "go", "went"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct form: They ___ going to open a shop.", "options": ["is", "are", "am"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'What do you want to be in the future?' The best answer is:", "options": ["It is blue.", "I am ten.", "I want to be a doctor."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'I hope to study abroad.' mean?", "options": ["Tôi hy vọng được đi du học.", "Tôi đã đi du học.", "Tôi không muốn đi du học."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

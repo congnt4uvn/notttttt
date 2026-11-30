@@ -1,0 +1,58 @@
+{
+  "id": "a1-07-my-house",
+  "level": "A1",
+  "order": 7,
+  "title": "My House",
+  "description": "Name rooms and things in a house",
+  "vocabulary": [
+    { "word": "house", "phonetic": "/haʊs/", "meaning": "ngôi nhà", "example": "I live in a small house." },
+    { "word": "kitchen", "phonetic": "/ˈkɪtʃɪn/", "meaning": "nhà bếp", "example": "My mother is in the kitchen." },
+    { "word": "bedroom", "phonetic": "/ˈbedruːm/", "meaning": "phòng ngủ", "example": "My bedroom is big." },
+    { "word": "bathroom", "phonetic": "/ˈbɑːθruːm/", "meaning": "phòng tắm", "example": "The bathroom is near the bedroom." },
+    { "word": "table", "phonetic": "/ˈteɪbl/", "meaning": "cái bàn", "example": "The book is on the table." },
+    { "word": "chair", "phonetic": "/tʃeər/", "meaning": "cái ghế", "example": "Sit on the chair, please." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "Where do you live?" },
+    { "speaker": "B", "text": "I live in a small house." },
+    { "speaker": "A", "text": "How many bedrooms are there?" },
+    { "speaker": "B", "text": "There are two bedrooms and one kitchen." }
+  ],
+  "sentences": [
+    { "text": "This is my house.", "meaning": "Đây là nhà của tôi." },
+    { "text": "The table is in the kitchen.", "meaning": "Cái bàn ở trong nhà bếp." },
+    { "text": "There is a chair in my bedroom.", "meaning": "Có một cái ghế trong phòng ngủ của tôi." }
+  ],
+  "grammar": [
+    {
+      "title": "Prepositions of place: in, on, under",
+      "explanation": "in = bên trong, on = ở trên (bề mặt), under = ở dưới.",
+      "examples": [
+        { "text": "The cat is in the kitchen.", "meaning": "Con mèo ở trong bếp." },
+        { "text": "The book is on the table.", "meaning": "Quyển sách ở trên bàn." },
+        { "text": "The bag is under the chair.", "meaning": "Cái túi ở dưới ghế." }
+      ]
+    },
+    {
+      "title": "Where is / Where are",
+      "explanation": "Use 'Where is' for one thing and 'Where are' for many things.",
+      "examples": [
+        { "text": "Where is the kitchen?", "meaning": "Nhà bếp ở đâu?" },
+        { "text": "Where are my books?", "meaning": "Sách của tôi ở đâu?" }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'ngôi nhà'?", "options": ["House", "Table", "Chair"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'nhà bếp'?", "options": ["Bedroom", "Kitchen", "Bathroom"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'phòng ngủ'?", "options": ["Kitchen", "Bathroom", "Bedroom"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'phòng tắm'?", "options": ["Bathroom", "Bedroom", "House"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'cái bàn'?", "options": ["Chair", "Table", "House"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'cái ghế'?", "options": ["Table", "Kitchen", "Chair"], "answer": 2 },
+    { "type": "multiple_choice", "question": "The book is ___ the table.", "options": ["on", "under", "at"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct word: ___ is the kitchen?", "options": ["Who", "Where", "What"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'Where do you live?' The best answer is:", "options": ["I am ten.", "It is red.", "I live in a small house."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'This is my house.' mean?", "options": ["Đây là nhà của tôi.", "Đây là bàn của tôi.", "Đây là phòng ngủ của tôi."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

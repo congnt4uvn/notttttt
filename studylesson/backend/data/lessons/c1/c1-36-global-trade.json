@@ -1,0 +1,210 @@
+{
+  "id": "c1-36-global-trade",
+  "level": "C1",
+  "order": 36,
+  "title": "Global Trade",
+  "description": "Discuss tariffs, supply chains and trade agreements",
+  "vocabulary": [
+    {
+      "word": "tariff",
+      "phonetic": "/ˈtærɪf/",
+      "meaning": "thuế quan",
+      "example": "A new tariff was imposed."
+    },
+    {
+      "word": "supply chain",
+      "phonetic": "/səˈplaɪ tʃeɪn/",
+      "meaning": "chuỗi cung ứng",
+      "example": "Supply chains were disrupted."
+    },
+    {
+      "word": "export",
+      "phonetic": "/ˈekspɔːt/",
+      "meaning": "xuất khẩu",
+      "example": "Exports rose sharply."
+    },
+    {
+      "word": "protectionism",
+      "phonetic": "/prəˈtekʃənɪzəm/",
+      "meaning": "chủ nghĩa bảo hộ",
+      "example": "Protectionism harms trade."
+    },
+    {
+      "word": "trade deficit",
+      "phonetic": "/treɪd ˈdefɪsɪt/",
+      "meaning": "thâm hụt thương mại",
+      "example": "The trade deficit widened."
+    },
+    {
+      "word": "bilateral",
+      "phonetic": "/ˌbaɪˈlætərəl/",
+      "meaning": "song phương",
+      "example": "A bilateral agreement was signed."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "Were tariffs to be removed, trade would flourish."
+    },
+    {
+      "speaker": "B",
+      "text": "Not until the supply chain broke did firms realize their dependence."
+    },
+    {
+      "speaker": "A",
+      "text": "Rarely have exports grown so quickly."
+    },
+    {
+      "speaker": "B",
+      "text": "Provided that both parties comply, the bilateral agreement will benefit all."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "Were tariffs to be removed, trade would flourish.",
+      "meaning": "Nếu thuế quan được dỡ bỏ, thương mại sẽ phát triển."
+    },
+    {
+      "text": "Not until the supply chain broke did firms realize their dependence.",
+      "meaning": "Mãi đến khi chuỗi cung ứng đứt gãy các công ty mới nhận ra sự phụ thuộc."
+    },
+    {
+      "text": "Rarely have exports grown so quickly.",
+      "meaning": "Hiếm khi xuất khẩu tăng nhanh như vậy."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Not until + inversion",
+      "explanation": "Invert the main clause after 'Not until + clause'.",
+      "examples": [
+        {
+          "text": "Not until it failed did they change.",
+          "meaning": "Mãi đến khi thất bại họ mới thay đổi."
+        },
+        {
+          "text": "Not until noon did he reply.",
+          "meaning": "Mãi đến trưa anh ấy mới trả lời."
+        }
+      ]
+    },
+    {
+      "title": "Provided that / providing",
+      "explanation": "Use these to state a necessary condition.",
+      "examples": [
+        {
+          "text": "Provided that you pay, we deliver.",
+          "meaning": "Miễn là bạn trả tiền, chúng tôi giao hàng."
+        },
+        {
+          "text": "Providing it is safe, we proceed.",
+          "meaning": "Miễn là an toàn, chúng ta tiếp tục."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'thuế quan'?",
+      "options": [
+        "tariff",
+        "supply chain",
+        "export"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'chuỗi cung ứng'?",
+      "options": [
+        "export",
+        "supply chain",
+        "protectionism"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'xuất khẩu'?",
+      "options": [
+        "protectionism",
+        "trade deficit",
+        "export"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'chủ nghĩa bảo hộ'?",
+      "options": [
+        "protectionism",
+        "trade deficit",
+        "bilateral"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'thâm hụt thương mại'?",
+      "options": [
+        "bilateral",
+        "trade deficit",
+        "tariff"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'song phương'?",
+      "options": [
+        "tariff",
+        "supply chain",
+        "bilateral"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: Not until it failed ___ they change.",
+      "options": [
+        "they did",
+        "did",
+        "had"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: ___ that you pay, we deliver.",
+      "options": [
+        "Unless",
+        "Whereas",
+        "Provided"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: Rarely ___ exports grown so quickly.",
+      "options": [
+        "have",
+        "exports have",
+        "did"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'The trade deficit widened.' mean?",
+      "options": [
+        "Thâm hụt thương mại biến mất.",
+        "Thâm hụt thương mại mở rộng.",
+        "Thặng dư thương mại tăng."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

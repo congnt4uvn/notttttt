@@ -1,0 +1,210 @@
+{
+  "id": "b2-41-formal-emails",
+  "level": "B2",
+  "order": 41,
+  "title": "Writing Formal Emails",
+  "description": "Write clear, polite and effective formal emails",
+  "vocabulary": [
+    {
+      "word": "regarding",
+      "phonetic": "/rɪˈɡɑːdɪŋ/",
+      "meaning": "liên quan đến",
+      "example": "I am writing regarding your advert."
+    },
+    {
+      "word": "enclose",
+      "phonetic": "/ɪnˈkləʊz/",
+      "meaning": "đính kèm",
+      "example": "I enclose my CV."
+    },
+    {
+      "word": "at your earliest convenience",
+      "phonetic": "/ət jɔː ˈɜːliɪst kənˈviːniəns/",
+      "meaning": "sớm nhất có thể",
+      "example": "Please reply at your earliest convenience."
+    },
+    {
+      "word": "sincerely",
+      "phonetic": "/sɪnˈsɪəli/",
+      "meaning": "trân trọng",
+      "example": "Yours sincerely,"
+    },
+    {
+      "word": "inquire",
+      "phonetic": "/ɪnˈkwaɪə/",
+      "meaning": "hỏi thăm, tìm hiểu",
+      "example": "I am writing to inquire about the course."
+    },
+    {
+      "word": "attachment",
+      "phonetic": "/əˈtætʃmənt/",
+      "meaning": "tệp đính kèm",
+      "example": "Please see the attachment."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "Dear Ms. Brown, I am writing to inquire about the position advertised."
+    },
+    {
+      "speaker": "B",
+      "text": "I would be grateful if you could send me further details."
+    },
+    {
+      "speaker": "A",
+      "text": "I enclose my CV and would appreciate it if you could reply at your earliest convenience."
+    },
+    {
+      "speaker": "B",
+      "text": "Yours sincerely, Nam Tran."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "I am writing to inquire about the position.",
+      "meaning": "Tôi viết thư để hỏi về vị trí tuyển dụng."
+    },
+    {
+      "text": "I would be grateful if you could send me details.",
+      "meaning": "Tôi sẽ rất biết ơn nếu bạn có thể gửi chi tiết."
+    },
+    {
+      "text": "Please reply at your earliest convenience.",
+      "meaning": "Vui lòng trả lời sớm nhất có thể."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Formal requests: I would be grateful if you could ...",
+      "explanation": "Use polite structures in formal emails: I would be grateful if ... / I would appreciate it if ...",
+      "examples": [
+        {
+          "text": "I would appreciate it if you could reply.",
+          "meaning": "Tôi sẽ rất cảm kích nếu bạn có thể trả lời."
+        },
+        {
+          "text": "I would be grateful if you could confirm.",
+          "meaning": "Tôi sẽ rất biết ơn nếu bạn có thể xác nhận."
+        }
+      ]
+    },
+    {
+      "title": "Formal openings and closings",
+      "explanation": "Dear Mr. / Ms. + surname ... Yours sincerely (known name) / Yours faithfully (unknown name).",
+      "examples": [
+        {
+          "text": "Dear Ms. Brown,",
+          "meaning": "Kính gửi bà Brown,"
+        },
+        {
+          "text": "Yours faithfully,",
+          "meaning": "Trân trọng,"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'liên quan đến'?",
+      "options": [
+        "regarding",
+        "enclose",
+        "at your earliest convenience"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'đính kèm'?",
+      "options": [
+        "at your earliest convenience",
+        "enclose",
+        "sincerely"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sớm nhất có thể'?",
+      "options": [
+        "sincerely",
+        "inquire",
+        "at your earliest convenience"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'trân trọng'?",
+      "options": [
+        "sincerely",
+        "inquire",
+        "attachment"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'hỏi thăm, tìm hiểu'?",
+      "options": [
+        "attachment",
+        "inquire",
+        "regarding"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'tệp đính kèm'?",
+      "options": [
+        "regarding",
+        "enclose",
+        "attachment"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: I would be ___ if you could reply.",
+      "options": [
+        "gratefully",
+        "grateful",
+        "gratitude"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct phrase: Please reply at your earliest ___.",
+      "options": [
+        "convenient",
+        "conveniently",
+        "convenience"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which is a formal opening?",
+      "options": [
+        "Dear Ms. Brown,",
+        "Hi there!",
+        "Hey Brown,"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'I enclose my CV.' mean?",
+      "options": [
+        "Tôi quên CV của tôi.",
+        "Tôi đính kèm CV của tôi.",
+        "Tôi sửa CV của tôi."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

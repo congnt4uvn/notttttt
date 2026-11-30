@@ -1,0 +1,210 @@
+{
+  "id": "c2-31-anthropology",
+  "level": "C2",
+  "order": 31,
+  "title": "Anthropology",
+  "description": "Discuss culture, kinship and ritual from an anthropological view",
+  "vocabulary": [
+    {
+      "word": "ethnography",
+      "phonetic": "/eθˈnɒɡrəfi/",
+      "meaning": "dân tộc học mô tả",
+      "example": "Ethnography involves long fieldwork."
+    },
+    {
+      "word": "kinship",
+      "phonetic": "/ˈkɪnʃɪp/",
+      "meaning": "quan hệ họ hàng",
+      "example": "Kinship structures vary."
+    },
+    {
+      "word": "rite of passage",
+      "phonetic": "/ˌraɪt əv ˈpæsɪdʒ/",
+      "meaning": "nghi lễ chuyển giai đoạn",
+      "example": "Graduation is a rite of passage."
+    },
+    {
+      "word": "cultural relativism",
+      "phonetic": "/ˈkʌltʃərəl ˈrelətɪvɪzəm/",
+      "meaning": "thuyết tương đối văn hóa",
+      "example": "Cultural relativism resists judgment."
+    },
+    {
+      "word": "participant observation",
+      "phonetic": "/pɑːˈtɪsɪpənt ˌɒbzəˈveɪʃn/",
+      "meaning": "quan sát tham dự",
+      "example": "Participant observation immerses the researcher."
+    },
+    {
+      "word": "taboo",
+      "phonetic": "/təˈbuː/",
+      "meaning": "điều cấm kỵ",
+      "example": "Every society has its taboos."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "It is by immersing themselves in a community that ethnographers gain genuine insight."
+    },
+    {
+      "speaker": "B",
+      "text": "What cultural relativism cautions against is judging other societies by one's own standards."
+    },
+    {
+      "speaker": "A",
+      "text": "Were participant observation to be abandoned, much anthropological knowledge would be lost."
+    },
+    {
+      "speaker": "B",
+      "text": "So varied are kinship systems that no single model can capture them."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "It is by immersing themselves in a community that ethnographers gain insight.",
+      "meaning": "Chính nhờ hòa mình vào cộng đồng mà các nhà dân tộc học có được hiểu biết thực sự."
+    },
+    {
+      "text": "What cultural relativism cautions against is judging other societies by one's own standards.",
+      "meaning": "Điều thuyết tương đối văn hóa cảnh báo là đánh giá xã hội khác theo chuẩn của mình."
+    },
+    {
+      "text": "So varied are kinship systems that no single model can capture them.",
+      "meaning": "Hệ thống thân tộc đa dạng đến mức không mô hình đơn lẻ nào nắm được."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Caution against + -ing",
+      "explanation": "Use 'caution against + -ing' or 'warn against + -ing'.",
+      "examples": [
+        {
+          "text": "He cautioned against rushing.",
+          "meaning": "Ông ấy cảnh báo chớ vội vàng."
+        },
+        {
+          "text": "They warned against generalizing.",
+          "meaning": "Họ cảnh báo chớ khái quát hóa."
+        }
+      ]
+    },
+    {
+      "title": "It is by + -ing that",
+      "explanation": "Cleft focusing on means.",
+      "examples": [
+        {
+          "text": "It is by observing that we learn.",
+          "meaning": "Chính nhờ quan sát chúng ta học."
+        },
+        {
+          "text": "It is by living there that she understood.",
+          "meaning": "Chính nhờ sống ở đó mà cô ấy hiểu."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'dân tộc học mô tả'?",
+      "options": [
+        "ethnography",
+        "kinship",
+        "rite of passage"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'quan hệ họ hàng'?",
+      "options": [
+        "rite of passage",
+        "kinship",
+        "cultural relativism"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'nghi lễ chuyển giai đoạn'?",
+      "options": [
+        "cultural relativism",
+        "participant observation",
+        "rite of passage"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'thuyết tương đối văn hóa'?",
+      "options": [
+        "cultural relativism",
+        "participant observation",
+        "taboo"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'quan sát tham dự'?",
+      "options": [
+        "taboo",
+        "participant observation",
+        "ethnography"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'điều cấm kỵ'?",
+      "options": [
+        "ethnography",
+        "kinship",
+        "taboo"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: He cautioned against ___.",
+      "options": [
+        "to rush",
+        "rushing",
+        "rush"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: It is by ___ that we learn.",
+      "options": [
+        "to observe",
+        "observe",
+        "observing"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: So varied ___ kinship systems that no model fits.",
+      "options": [
+        "are",
+        "kinship systems are",
+        "do"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Every society has its taboos.' mean?",
+      "options": [
+        "Không xã hội nào có điều cấm kỵ.",
+        "Xã hội nào cũng có những điều cấm kỵ.",
+        "Điều cấm kỵ đã biến mất."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

@@ -1,0 +1,57 @@
+{
+  "id": "b2-06-workplace-conflict",
+  "level": "B2",
+  "order": 6,
+  "title": "Workplace Conflict",
+  "description": "Discuss disagreements at work and express regrets",
+  "vocabulary": [
+    { "word": "conflict", "phonetic": "/ˈkɒnflɪkt/", "meaning": "xung đột", "example": "There was a conflict between two colleagues." },
+    { "word": "compromise", "phonetic": "/ˈkɒmprəmaɪz/", "meaning": "thỏa hiệp", "example": "We reached a compromise." },
+    { "word": "resolve", "phonetic": "/rɪˈzɒlv/", "meaning": "giải quyết", "example": "We resolved the issue." },
+    { "word": "tension", "phonetic": "/ˈtenʃn/", "meaning": "căng thẳng", "example": "There was tension in the office." },
+    { "word": "mediate", "phonetic": "/ˈmiːdieɪt/", "meaning": "hòa giải", "example": "The manager mediated the discussion." },
+    { "word": "regret", "phonetic": "/rɪˈɡret/", "meaning": "hối tiếc", "example": "I regret what I said." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "I wish I hadn't shouted at my colleague yesterday." },
+    { "speaker": "B", "text": "If you had stayed calm, the argument wouldn't have escalated." },
+    { "speaker": "A", "text": "I know. If only I had listened to him first." },
+    { "speaker": "B", "text": "If you apologize today, you will probably resolve the tension." }
+  ],
+  "sentences": [
+    { "text": "I wish I hadn't shouted at my colleague yesterday.", "meaning": "Ước gì hôm qua tôi đã không hét vào mặt đồng nghiệp." },
+    { "text": "If you had stayed calm, the argument wouldn't have escalated.", "meaning": "Nếu bạn đã bình tĩnh, cuộc tranh cãi đã không leo thang." },
+    { "text": "If only I had listened to him first.", "meaning": "Giá mà tôi đã lắng nghe anh ấy trước." }
+  ],
+  "grammar": [
+    {
+      "title": "Third conditional: if + past perfect, would have + past participle",
+      "explanation": "Use the third conditional for imaginary situations in the past and their imagined results.\nDùng câu điều kiện loại 3 cho tình huống giả định trong quá khứ.",
+      "examples": [
+        { "text": "If I had known, I would have helped.", "meaning": "Nếu tôi đã biết, tôi đã giúp." },
+        { "text": "If they had communicated better, there wouldn't have been a conflict.", "meaning": "Nếu họ đã giao tiếp tốt hơn, đã không có xung đột." }
+      ]
+    },
+    {
+      "title": "Wish / if only + past perfect",
+      "explanation": "Use 'wish / if only + past perfect' to express regret about the past.",
+      "examples": [
+        { "text": "I wish I had apologized.", "meaning": "Ước gì tôi đã xin lỗi." },
+        { "text": "If only we had listened to each other.", "meaning": "Giá mà chúng ta đã lắng nghe nhau." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'xung đột'?", "options": ["Conflict", "Compromise", "Tension"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'thỏa hiệp'?", "options": ["Resolve", "Compromise", "Regret"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'giải quyết'?", "options": ["Mediate", "Tension", "Resolve"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'hòa giải'?", "options": ["Mediate", "Conflict", "Regret"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'hối tiếc'?", "options": ["Compromise", "Regret", "Tension"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct form: If I ___ known, I would have helped.", "options": ["knew", "have", "had"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct form: If they had communicated better, there ___ been a conflict.", "options": ["wouldn't have", "won't have", "wouldn't"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct form: I wish I ___ apologized.", "options": ["have", "had", "would"], "answer": 1 },
+    { "type": "multiple_choice", "question": "A colleague says: 'I wish I hadn't shouted.' A helpful reply is:", "options": ["It is blue.", "I am ten.", "If you apologize today, you may resolve the tension."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'If only we had listened to each other.' mean?", "options": ["Giá mà chúng ta đã lắng nghe nhau.", "Chúng ta đang lắng nghe nhau.", "Chúng ta sẽ lắng nghe nhau."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

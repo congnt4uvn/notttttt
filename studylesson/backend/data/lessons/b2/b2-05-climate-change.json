@@ -1,0 +1,57 @@
+{
+  "id": "b2-05-climate-change",
+  "level": "B2",
+  "order": 5,
+  "title": "Climate Change",
+  "description": "Discuss causes, effects and solutions using reporting structures",
+  "vocabulary": [
+    { "word": "global warming", "phonetic": "/ˌɡləʊbl ˈwɔːmɪŋ/", "meaning": "sự nóng lên toàn cầu", "example": "Global warming is accelerating." },
+    { "word": "emission", "phonetic": "/ɪˈmɪʃn/", "meaning": "khí thải", "example": "We must reduce carbon emissions." },
+    { "word": "renewable", "phonetic": "/rɪˈnjuːəbl/", "meaning": "tái tạo được", "example": "Solar is a renewable energy source." },
+    { "word": "sea level", "phonetic": "/siː ˈlevl/", "meaning": "mực nước biển", "example": "Sea levels are rising." },
+    { "word": "sustainable", "phonetic": "/səˈsteɪnəbl/", "meaning": "bền vững", "example": "We need sustainable solutions." },
+    { "word": "mitigate", "phonetic": "/ˈmɪtɪɡeɪt/", "meaning": "giảm nhẹ", "example": "Policies aim to mitigate the damage." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "It is believed that the planet will warm by two degrees by 2050." },
+    { "speaker": "B", "text": "Scientists are said to be extremely worried about rising sea levels." },
+    { "speaker": "A", "text": "By 2050, we will have cut emissions by half, if the plans work." },
+    { "speaker": "B", "text": "Hopefully. Renewable energy is expected to play a major role." }
+  ],
+  "sentences": [
+    { "text": "It is believed that the planet will warm by two degrees.", "meaning": "Người ta tin rằng hành tinh sẽ nóng lên hai độ." },
+    { "text": "Scientists are said to be extremely worried.", "meaning": "Các nhà khoa học được cho là vô cùng lo lắng." },
+    { "text": "By 2050, we will have cut emissions by half.", "meaning": "Đến năm 2050, chúng ta sẽ cắt giảm một nửa lượng khí thải." }
+  ],
+  "grammar": [
+    {
+      "title": "Passive reporting structures: It is said that / He is said to ...",
+      "explanation": "Use 'It is said / believed / thought / expected that + clause' or 'Subject + is said / believed / expected + to-infinitive' to report general opinions without saying who thinks so.\nCấu trúc bị động tường thuật ý kiến chung.",
+      "examples": [
+        { "text": "It is believed that the temperature will rise.", "meaning": "Người ta tin rằng nhiệt độ sẽ tăng." },
+        { "text": "The temperature is expected to rise.", "meaning": "Nhiệt độ được dự kiến sẽ tăng." }
+      ]
+    },
+    {
+      "title": "Future perfect: will have + past participle",
+      "explanation": "Use the future perfect for something that will be completed before a specific time in the future.",
+      "examples": [
+        { "text": "By 2040, we will have built many solar farms.", "meaning": "Đến năm 2040, chúng ta sẽ xây nhiều trang trại điện mặt trời." },
+        { "text": "By then, sea levels will have risen.", "meaning": "Đến lúc đó, mực nước biển sẽ dâng lên." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which phrase means 'sự nóng lên toàn cầu'?", "options": ["Global warming", "Sea level", "Emission"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'khí thải'?", "options": ["Renewable", "Emission", "Mitigate"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'tái tạo được'?", "options": ["Sustainable", "Emission", "Renewable"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'bền vững'?", "options": ["Sustainable", "Mitigate", "Renewable"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'giảm nhẹ'?", "options": ["Emission", "Mitigate", "Sustainable"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct form: Temperatures are ___ to rise.", "options": ["said", "saying", "expect"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Rewrite: 'People believe he is honest.' → 'He ___ to be honest.'", "options": ["believes", "is believed", "was believing"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct form: By 2040, we will ___ built many solar farms.", "options": ["has", "had", "have"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which sentence uses the future perfect?", "options": ["By then, sea levels will have risen.", "Sea levels are rising.", "Sea levels rose last year."], "answer": 0 },
+    { "type": "multiple_choice", "question": "What does 'The temperature is expected to rise.' mean?", "options": ["Nhiệt độ được dự kiến sẽ tăng.", "Nhiệt độ đã giảm.", "Nhiệt độ không thay đổi."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

@@ -1,0 +1,57 @@
+{
+  "id": "a1-37-at-the-park",
+  "level": "A1",
+  "order": 37,
+  "title": "At the Park",
+  "description": "Say what people are doing right now",
+  "vocabulary": [
+    { "word": "tree", "phonetic": "/triː/", "meaning": "cái cây", "example": "The bird is in the tree." },
+    { "word": "ball", "phonetic": "/bɔːl/", "meaning": "quả bóng", "example": "The boy has a ball." },
+    { "word": "play", "phonetic": "/pleɪ/", "meaning": "chơi", "example": "The children play." },
+    { "word": "sit", "phonetic": "/sɪt/", "meaning": "ngồi", "example": "I sit on the bench." },
+    { "word": "walk", "phonetic": "/wɔːk/", "meaning": "đi bộ", "example": "We walk in the park." },
+    { "word": "flower", "phonetic": "/ˈflaʊər/", "meaning": "bông hoa", "example": "The flowers are red." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "Look at the park! What are the children doing?" },
+    { "speaker": "B", "text": "They are playing with a ball." },
+    { "speaker": "A", "text": "And what is the man doing?" },
+    { "speaker": "B", "text": "He is sitting under a tree." }
+  ],
+  "sentences": [
+    { "text": "The children are playing with a ball.", "meaning": "Những đứa trẻ đang chơi bóng." },
+    { "text": "The man is sitting under a tree.", "meaning": "Người đàn ông đang ngồi dưới gốc cây." },
+    { "text": "I am walking in the park.", "meaning": "Tôi đang đi bộ trong công viên." }
+  ],
+  "grammar": [
+    {
+      "title": "Present continuous: am / is / are + verb-ing",
+      "explanation": "Use the present continuous for actions happening now: I am walking. He is sitting. They are playing.\nDùng cho hành động đang diễn ra bây giờ.",
+      "examples": [
+        { "text": "She is reading a book.", "meaning": "Cô ấy đang đọc sách." },
+        { "text": "They are running.", "meaning": "Họ đang chạy." }
+      ]
+    },
+    {
+      "title": "What are you / they doing?",
+      "explanation": "Ask 'What + am/is/are + subject + doing?' to ask about actions now.",
+      "examples": [
+        { "text": "What are you doing?", "meaning": "Bạn đang làm gì?" },
+        { "text": "I am playing football.", "meaning": "Tôi đang chơi bóng đá." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'cái cây'?", "options": ["Tree", "Ball", "Flower"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'quả bóng'?", "options": ["Tree", "Ball", "Flower"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'bông hoa'?", "options": ["Ball", "Tree", "Flower"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'ngồi'?", "options": ["Sit", "Walk", "Play"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'đi bộ'?", "options": ["Sit", "Walk", "Tree"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct word: They ___ playing with a ball.", "options": ["is", "am", "are"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct word: He is ___ under a tree.", "options": ["sitting", "sit", "sits"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct word: I ___ walking in the park.", "options": ["is", "am", "are"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone asks: 'What are you doing?' The best answer is:", "options": ["It is blue.", "I am ten.", "I am playing football."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'She is reading a book.' mean?", "options": ["Cô ấy đang đọc sách.", "Cô ấy đã đọc sách.", "Cô ấy sẽ đọc sách."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

@@ -1,0 +1,210 @@
+{
+  "id": "c2-40-negotiation-subtleties",
+  "level": "C2",
+  "order": 40,
+  "title": "Negotiation Subtleties",
+  "description": "Read between the lines in high-stakes negotiation",
+  "vocabulary": [
+    {
+      "word": "posture",
+      "phonetic": "/ˈpɒstʃə/",
+      "meaning": "lập trường",
+      "example": "He adopted a conciliatory posture."
+    },
+    {
+      "word": "brinkmanship",
+      "phonetic": "/ˈbrɪŋkmənʃɪp/",
+      "meaning": "chính sách bên miệng hố chiến tranh",
+      "example": "Brinkmanship raises the stakes."
+    },
+    {
+      "word": "conciliatory",
+      "phonetic": "/kənˈsɪliətəri/",
+      "meaning": "mang tính hòa giải",
+      "example": "A conciliatory gesture."
+    },
+    {
+      "word": "intransigent",
+      "phonetic": "/ɪnˈtrænsɪdʒənt/",
+      "meaning": "không khoan nhượng",
+      "example": "The intransigent side refused to budge."
+    },
+    {
+      "word": "overture",
+      "phonetic": "/ˈəʊvətʃʊə/",
+      "meaning": "đề nghị mở đầu",
+      "example": "A peace overture was made."
+    },
+    {
+      "word": "leverage",
+      "phonetic": "/ˈliːvərɪdʒ/",
+      "meaning": "đòn bẩy",
+      "example": "She held considerable leverage."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "Not for a moment did the intransigent delegation signal willingness to compromise."
+    },
+    {
+      "speaker": "B",
+      "text": "What the overture conveyed was less an offer than a test of resolve."
+    },
+    {
+      "speaker": "A",
+      "text": "Were leverage to shift, the entire posture of the talks would change."
+    },
+    {
+      "speaker": "B",
+      "text": "So delicate was the balance that a single remark could have wrecked it."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "Not for a moment did the intransigent delegation signal willingness to compromise.",
+      "meaning": "Phái đoàn cứng rắn không một khoảnh khắc nào cho thấy sẵn sàng thỏa hiệp."
+    },
+    {
+      "text": "What the overture conveyed was less an offer than a test of resolve.",
+      "meaning": "Điều lời đề nghị truyền tải là một phép thử quyết tâm hơn là một đề nghị."
+    },
+    {
+      "text": "So delicate was the balance that a single remark could have wrecked it.",
+      "meaning": "Cán cân mong manh đến mức chỉ một lời cũng có thể phá hỏng nó."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Less ... than ... (contrast)",
+      "explanation": "'less an X than a Y' means 'more a Y than an X'.",
+      "examples": [
+        {
+          "text": "It was less a plan than a hope.",
+          "meaning": "Nó là một hy vọng hơn là một kế hoạch."
+        },
+        {
+          "text": "It is less a rule than a habit.",
+          "meaning": "Nó là một thói quen hơn là một quy tắc."
+        }
+      ]
+    },
+    {
+      "title": "Could have + past participle",
+      "explanation": "Use 'could have + participle' for a past possibility that did not happen.",
+      "examples": [
+        {
+          "text": "A word could have ruined it.",
+          "meaning": "Một lời cũng có thể đã phá hỏng nó."
+        },
+        {
+          "text": "It could have ended differently.",
+          "meaning": "Nó có thể đã kết thúc khác đi."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'lập trường'?",
+      "options": [
+        "posture",
+        "brinkmanship",
+        "conciliatory"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'chính sách bên miệng hố chiến tranh'?",
+      "options": [
+        "conciliatory",
+        "brinkmanship",
+        "intransigent"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'mang tính hòa giải'?",
+      "options": [
+        "intransigent",
+        "overture",
+        "conciliatory"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'không khoan nhượng'?",
+      "options": [
+        "intransigent",
+        "overture",
+        "leverage"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'đề nghị mở đầu'?",
+      "options": [
+        "leverage",
+        "overture",
+        "posture"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'đòn bẩy'?",
+      "options": [
+        "posture",
+        "brinkmanship",
+        "leverage"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "'It was less a plan than a hope' means it was ___ a hope.",
+      "options": [
+        "less",
+        "more",
+        "exactly"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct form: A word could have ___ it.",
+      "options": [
+        "ruin",
+        "ruining",
+        "ruined"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: Not for a moment ___ they signal willingness.",
+      "options": [
+        "did",
+        "they did",
+        "had"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'She held considerable leverage.' mean?",
+      "options": [
+        "Cô ấy không có lợi thế.",
+        "Cô ấy có đòn bẩy đáng kể.",
+        "Cô ấy từ chối đàm phán."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}

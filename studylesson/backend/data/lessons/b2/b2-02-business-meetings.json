@@ -1,0 +1,57 @@
+{
+  "id": "b2-02-business-meetings",
+  "level": "B2",
+  "order": 2,
+  "title": "Business Meetings",
+  "description": "Make suggestions, discuss problems and agree on decisions",
+  "vocabulary": [
+    { "word": "agenda", "phonetic": "/əˈdʒendə/", "meaning": "chương trình nghị sự", "example": "Let's look at the agenda." },
+    { "word": "deadline", "phonetic": "/ˈdedlaɪn/", "meaning": "hạn chót", "example": "The deadline is next Friday." },
+    { "word": "propose", "phonetic": "/prəˈpəʊz/", "meaning": "đề xuất", "example": "I propose a new schedule." },
+    { "word": "budget", "phonetic": "/ˈbʌdʒɪt/", "meaning": "ngân sách", "example": "We have a limited budget." },
+    { "word": "postpone", "phonetic": "/pəˈspəʊn/", "meaning": "hoãn lại", "example": "We had to postpone the meeting." },
+    { "word": "reach an agreement", "phonetic": "/riːtʃ ən əˈɡriːmənt/", "meaning": "đạt được thỏa thuận", "example": "We finally reached an agreement." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "Shall we start with the first item on the agenda?" },
+    { "speaker": "B", "text": "Yes. I suggest postponing the launch because of the budget." },
+    { "speaker": "A", "text": "If we had more time, we could finish the product." },
+    { "speaker": "B", "text": "Then let's move the deadline to next month." }
+  ],
+  "sentences": [
+    { "text": "I suggest postponing the launch.", "meaning": "Tôi đề nghị hoãn việc ra mắt." },
+    { "text": "If we had more time, we could finish the project.", "meaning": "Nếu có nhiều thời gian hơn, chúng ta có thể hoàn thành dự án." },
+    { "text": "We need to reach an agreement by Friday.", "meaning": "Chúng ta cần đạt được thỏa thuận trước thứ Sáu." }
+  ],
+  "grammar": [
+    {
+      "title": "Second conditional: if + past simple, would / could + verb",
+      "explanation": "Use the second conditional for unreal or unlikely situations in the present or future.\nDùng câu điều kiện loại 2 cho tình huống không có thật.",
+      "examples": [
+        { "text": "If we had more money, we would hire more staff.", "meaning": "Nếu có thêm tiền, chúng ta sẽ thuê thêm nhân viên." },
+        { "text": "If I were you, I would postpone the meeting.", "meaning": "Nếu tôi là bạn, tôi sẽ hoãn cuộc họp." }
+      ]
+    },
+    {
+      "title": "Making suggestions",
+      "explanation": "Useful structures: I suggest + -ing / that we ... ; Why don't we ...? ; Let's ...",
+      "examples": [
+        { "text": "I suggest moving the deadline.", "meaning": "Tôi đề nghị dời hạn chót." },
+        { "text": "Why don't we start earlier?", "meaning": "Sao chúng ta không bắt đầu sớm hơn?" }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'hạn chót'?", "options": ["Deadline", "Agenda", "Budget"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'ngân sách'?", "options": ["Agenda", "Budget", "Deadline"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'hoãn lại'?", "options": ["Propose", "Claim", "Postpone"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which word means 'đề xuất'?", "options": ["Propose", "Postpone", "Budget"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct word: If we had more time, we ___ finish the project.", "options": ["will", "could", "can"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct word: If I ___ you, I would postpone the meeting.", "options": ["am", "was being", "were"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct word: I suggest ___ the launch.", "options": ["postponing", "postpone to", "postponed"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which sentence is a suggestion?", "options": ["I am busy.", "Why don't we start earlier?", "The budget is small."], "answer": 1 },
+    { "type": "multiple_choice", "question": "Someone says: 'The deadline is too close.' A helpful reply is:", "options": ["It is blue.", "I am ten.", "Let's move the deadline to next month."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'We need to reach an agreement by Friday.' mean?", "options": ["Chúng ta cần đạt được thỏa thuận trước thứ Sáu.", "Chúng ta cần hoãn cuộc họp đến thứ Sáu.", "Chúng ta đã đạt được thỏa thuận hôm thứ Sáu."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

@@ -1,0 +1,57 @@
+{
+  "id": "b1-23-doctor-visit",
+  "level": "B1",
+  "order": 23,
+  "title": "At the Doctor's",
+  "description": "Describe symptoms and understand medical advice",
+  "vocabulary": [
+    { "word": "symptom", "phonetic": "/ˈsɪmptəm/", "meaning": "triệu chứng", "example": "A cough is a common symptom." },
+    { "word": "prescription", "phonetic": "/prɪˈskrɪpʃn/", "meaning": "đơn thuốc", "example": "The doctor gave me a prescription." },
+    { "word": "appointment", "phonetic": "/əˈpɔɪntmənt/", "meaning": "cuộc hẹn", "example": "I have an appointment at ten." },
+    { "word": "sore throat", "phonetic": "/sɔː θrəʊt/", "meaning": "đau họng", "example": "I have a sore throat." },
+    { "word": "recover", "phonetic": "/rɪˈkʌvər/", "meaning": "hồi phục", "example": "He is recovering from the flu." },
+    { "word": "side effect", "phonetic": "/ˈsaɪd ɪfekt/", "meaning": "tác dụng phụ", "example": "This medicine has some side effects." }
+  ],
+  "conversation": [
+    { "speaker": "A", "text": "What seems to be the problem?" },
+    { "speaker": "B", "text": "I have had a sore throat and a cough for three days." },
+    { "speaker": "A", "text": "If you don't feel better in a few days, come back." },
+    { "speaker": "B", "text": "Should I take the medicine before or after meals?" }
+  ],
+  "sentences": [
+    { "text": "I have had a sore throat for three days.", "meaning": "Tôi bị đau họng ba ngày rồi." },
+    { "text": "If you don't feel better, come back.", "meaning": "Nếu bạn không thấy khỏe hơn, hãy quay lại." },
+    { "text": "You should drink plenty of water.", "meaning": "Bạn nên uống nhiều nước." }
+  ],
+  "grammar": [
+    {
+      "title": "Zero and first conditional for advice",
+      "explanation": "Zero conditional: if + present, present (general truths). First conditional: if + present, will / imperative (real future situations).",
+      "examples": [
+        { "text": "If you don't drink water, you get tired.", "meaning": "Nếu không uống nước, bạn sẽ mệt." },
+        { "text": "If you feel worse, call me.", "meaning": "Nếu bạn thấy tệ hơn, hãy gọi tôi." }
+      ]
+    },
+    {
+      "title": "Present perfect with for / since for symptoms",
+      "explanation": "Use 'have had + symptom + for / since' to say how long you have been ill.",
+      "examples": [
+        { "text": "I have had a headache since morning.", "meaning": "Tôi bị đau đầu từ sáng." },
+        { "text": "She has had a cough for a week.", "meaning": "Cô ấy bị ho một tuần rồi." }
+      ]
+    }
+  ],
+  "exercises": [
+    { "type": "multiple_choice", "question": "Which word means 'triệu chứng'?", "options": ["Symptom", "Prescription", "Appointment"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'đơn thuốc'?", "options": ["Appointment", "Prescription", "Recover"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Which word means 'cuộc hẹn'?", "options": ["Symptom", "Recover", "Appointment"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Which phrase means 'đau họng'?", "options": ["Sore throat", "Side effect", "Symptom"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Which word means 'hồi phục'?", "options": ["Prescription", "Recover", "Symptom"], "answer": 1 },
+    { "type": "multiple_choice", "question": "Choose the correct word: I have had a headache ___ morning.", "options": ["for", "during", "since"], "answer": 2 },
+    { "type": "multiple_choice", "question": "Choose the correct word: She has had a cough ___ a week.", "options": ["for", "since", "from"], "answer": 0 },
+    { "type": "multiple_choice", "question": "Choose the correct form: If you feel worse, ___ me.", "options": ["called", "call", "calling"], "answer": 1 },
+    { "type": "multiple_choice", "question": "A doctor asks: 'What seems to be the problem?' A good answer is:", "options": ["It is blue.", "I am ten.", "I have had a sore throat for three days."], "answer": 2 },
+    { "type": "multiple_choice", "question": "What does 'You should drink plenty of water.' mean?", "options": ["Bạn nên uống nhiều nước.", "Bạn không nên uống nước.", "Bạn đã uống nước."], "answer": 0 }
+  ],
+  "pass_score": 70
+}

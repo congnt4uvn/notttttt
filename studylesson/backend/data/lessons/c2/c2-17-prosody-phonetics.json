@@ -1,0 +1,210 @@
+{
+  "id": "c2-17-prosody-phonetics",
+  "level": "C2",
+  "order": 17,
+  "title": "Prosody and Intonation",
+  "description": "Discuss stress, rhythm and intonation in speech",
+  "vocabulary": [
+    {
+      "word": "intonation",
+      "phonetic": "/ˌɪntəˈneɪʃn/",
+      "meaning": "ngữ điệu",
+      "example": "Rising intonation signals a question."
+    },
+    {
+      "word": "stress",
+      "phonetic": "/stres/",
+      "meaning": "trọng âm",
+      "example": "Stress changes meaning."
+    },
+    {
+      "word": "rhythm",
+      "phonetic": "/ˈrɪðəm/",
+      "meaning": "nhịp điệu",
+      "example": "English has a stress-timed rhythm."
+    },
+    {
+      "word": "pitch",
+      "phonetic": "/pɪtʃ/",
+      "meaning": "cao độ",
+      "example": "Pitch rises at the end."
+    },
+    {
+      "word": "connected speech",
+      "phonetic": "/kəˈnektɪd spiːtʃ/",
+      "meaning": "lối nói nối âm",
+      "example": "Connected speech reduces sounds."
+    },
+    {
+      "word": "prominence",
+      "phonetic": "/ˈprɒmɪnəns/",
+      "meaning": "sự nổi bật",
+      "example": "Prominence highlights new information."
+    }
+  ],
+  "conversation": [
+    {
+      "speaker": "A",
+      "text": "What distinguishes the two meanings is intonation, not vocabulary."
+    },
+    {
+      "speaker": "B",
+      "text": "Were stress placed on a different syllable, the word would change class."
+    },
+    {
+      "speaker": "A",
+      "text": "It is the nuclear stress that signals what the speaker considers most important."
+    },
+    {
+      "speaker": "B",
+      "text": "So pervasive is connected speech that learners often fail to recognize familiar words."
+    }
+  ],
+  "sentences": [
+    {
+      "text": "What distinguishes the two meanings is intonation, not vocabulary.",
+      "meaning": "Điều phân biệt hai nghĩa là ngữ điệu, không phải từ vựng."
+    },
+    {
+      "text": "It is the nuclear stress that signals what the speaker considers most important.",
+      "meaning": "Chính trọng âm chính cho biết người nói coi điều gì là quan trọng nhất."
+    },
+    {
+      "text": "So pervasive is connected speech that learners often fail to recognize familiar words.",
+      "meaning": "Lối nói nối âm phổ biến đến mức người học thường không nhận ra từ quen thuộc."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Cleft sentences for focus",
+      "explanation": "Use cleft sentences in speech to put contrastive focus: It was JOHN who called (not Peter).",
+      "examples": [
+        {
+          "text": "It was John who called.",
+          "meaning": "Chính John đã gọi."
+        },
+        {
+          "text": "What I want is peace.",
+          "meaning": "Điều tôi muốn là hòa bình."
+        }
+      ]
+    },
+    {
+      "title": "Contrastive stress",
+      "explanation": "Stress a word to contrast it with another: I said 'blue', not 'black'.",
+      "examples": [
+        {
+          "text": "I wanted TEA, not coffee.",
+          "meaning": "Tôi muốn TRÀ, không phải cà phê."
+        },
+        {
+          "text": "She is FRENCH, not Spanish.",
+          "meaning": "Cô ấy là người PHÁP, không phải Tây Ban Nha."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'ngữ điệu'?",
+      "options": [
+        "intonation",
+        "stress",
+        "rhythm"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'trọng âm'?",
+      "options": [
+        "rhythm",
+        "stress",
+        "pitch"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'nhịp điệu'?",
+      "options": [
+        "pitch",
+        "connected speech",
+        "rhythm"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'cao độ'?",
+      "options": [
+        "pitch",
+        "connected speech",
+        "prominence"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'lối nói nối âm'?",
+      "options": [
+        "prominence",
+        "connected speech",
+        "intonation"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Which word or phrase means 'sự nổi bật'?",
+      "options": [
+        "intonation",
+        "stress",
+        "prominence"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: It was John ___ called.",
+      "options": [
+        "which",
+        "who",
+        "what"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct word: ___ I want is peace.",
+      "options": [
+        "That",
+        "Which",
+        "What"
+      ],
+      "answer": 2
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Choose the correct inversion: So pervasive ___ connected speech that learners fail.",
+      "options": [
+        "is",
+        "connected speech is",
+        "does"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "multiple_choice",
+      "question": "What does 'Rising intonation signals a question.' mean?",
+      "options": [
+        "Ngữ điệu xuống cao báo hiệu câu hỏi.",
+        "Ngữ điệu lên cao báo hiệu một câu hỏi.",
+        "Ngữ điệu không mang ý nghĩa."
+      ],
+      "answer": 1
+    }
+  ],
+  "pass_score": 70
+}
