@@ -4,7 +4,7 @@ Merge text/code files into one file, or split a merged file back into files.
 
 Usage:
 py merge_split.py merge --src . --out merge.txt
-py merge_split.py split --src merge.txt --out merged_out
+python merge_split.py split --src merge.txt --out merged_out
 
 """
 import argparse
